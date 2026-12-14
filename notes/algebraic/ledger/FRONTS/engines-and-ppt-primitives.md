@@ -43,7 +43,7 @@ Do **not** build a route assuming any of the following — each was explicitly r
 | **Nodal eggs** | Jason, Nov 20 | `M2` serves $r = 7$ only, not $r = 9$. |
 | **Serret curves** | Jason, Dec 1 | Arc-length elliptic division parked. |
 | **Elliptic-logarithm inverse (`jacobiAm`)** | Repo status (`Defs.lean`) | First-kind elliptic integral `ellipticF` is in $P$, but its inverse is open (dyadic multiples only), so no direct $\ell$-division. |
-| **Smooth plane cubic graph $y = \sqrt{x^3 + x^2 + \epsilon}$ ($\epsilon \ne 0$)** | `nonic-levels.md` §5 | Not a primitive (at $\epsilon = 0$ it is a legal Bézier $(m^2-1, m(m^2-1))$; open whether an ellipse offset can substitute). |
+| **Smooth plane cubic graph $y = \sqrt{x^3 + x^2 + \epsilon}$ ($\epsilon \ne 0$)** | `nonic-levels.md` §5 | Not a primitive (at $\epsilon = 0$ it is a legal Bézier $(m^2-1, m(m^2-1))$; an ellipse offset substitutes only abstractly, for $\epsilon<0$; the embedding is `D3` §5's partner condition, `LeadC-smooth-cubic.md`). |
 
 ---
 
