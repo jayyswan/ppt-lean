@@ -11,9 +11,10 @@ One folder per topic, named for the construction or investigation it belongs to:
 | Folder | Contents |
 | --- | --- |
 | `3d/` | 3D rotation of curves, the rotation formula and how it is baked |
-| `algebraic/` | the `PLAN-algebraic` programme (whole/non-total-real, Theorem H/W) |
+| `algebraic/` | the `PLAN-algebraic` programme (whole/non-total-real, Theorem H/W); see **`algebraic/ledger/INDEX.md`** for the unified cross-agent research ledger |
 | `exponential-motives/` | literature search on exponentiation of coefficient systems |
 | `hypergeometric/` | hypergeometric / Gauss, Kummer, Pfaff route |
+| `imports/` | read-only imported research archives (`RealAlgebraicsProject/` Claude sessions 25–123; `codex-2026-12/` Codex transcripts & curated outputs) |
 | `lambert/` | Lambert W: plan for the lower branch `W₋₁` |
 | `log-axes/` | survey: trendlines on log-scale chart axes (not in `Defs`) |
 | `notation/` | a notation for writing PowerPoint constructions (`GUIDE.md`) and the catalogue of constructions (`CONSTRUCTIONS.md`) |
