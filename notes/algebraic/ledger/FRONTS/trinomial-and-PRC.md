@@ -1,0 +1,85 @@
+# Front 4: All-Degree Frontier — Trinomial Closure, PRC, Auxiliaries & Unbounded Towers
+
+**Status:** **Highest-priority strategic front** (Jason's Dec 12 direction in Codex turn [171]: prioritize all-degree methods / unrestricted trinomials rather than spending all budget on degree-9-specific tricks that break above degree 10).
+
+**Three nested questions:**
+- **(Q1) $M = \mathbb{R}_{\mathrm{alg}}$?** (MO 518307: closure of $L = \mathbb{R} \cap \mathbb{Q}^{\mathrm{solv}}$ under real roots of $x^n + ax + b$).
+- **(Q2) $M_8 = \mathbb{R}_{\mathrm{alg}}$?** ($M$ + real roots of all degree-$\le 8$ polynomials).
+- **(Q3) $P = \mathbb{R}_{\mathrm{alg}}$?** (Full PowerPoint toolkit of `Pptc/Defs.lean`).
+
+---
+
+## 1. Equivalent Forms of Real Closedness (The Frontier Ladder)
+
+Every one of these is **equivalent** to real closedness of $P$ (and the starred ones hold for $M$ and $M_8$ too, using only `F1` + `F2` trinomials!):
+
+1. **`(MS-tr)`:** $\mathbb{Q}^{\mathrm{tr}} \subseteq P$ (`S81.1`, audited confirmed `S92.1`; `S92.2` proves $(B) \Rightarrow (A)$ using only `F1, F2` `*`).
+2. **`(MS-2)`:** Every polynomial over $P$ of degree $n \ge 10$ with $r = 1$ ($n$ odd) or $r = 2$ ($n$ even) real roots has its real roots in $P$ (`S91.1`, audited confirmed `S107.1`). *Price:* degree doubling — degree $2m$ at $r = 2$ contains all of degree $m$ (`S91.3`), so degree 18 contains every open nonic case.
+3. **`(MS-C)` $\iff$ PRC:** Every geometrically integral curve over $F$ with a smooth real point has an $F$-point (`S91.2`, audited confirmed `S107.1`; uses only `F1, F2` `*`). **For any $F \subset \mathbb{R}_{\mathrm{alg}}$ closed under real trinomial roots: $F$ is real closed $\iff$ $F$ is PRC** (`S98.3`, audited `S121.5`).
+4. **`(MS-Sym)`:** $F$ absorbs real roots of every degree-$d \ge d_0$ polynomial with group $S_d$ over a number field inside $F$ (`S98.3`, `*`; also Codex S02 equivalence: $S_N$ with $r = 2$ or $r = N$, $N = k!$ suffices).
+5. **`(RG_S)`:** $P$ has no real Galois $S$-extension for any nonabelian simple $S$ with $m(S) \ge 9$ (`S82.1`, audited confirmed `S97.1`).
+6. **`(MS-43′)`:** Every twisted Chebyshev moment surface $M_{n,K}$ has a $P$-point with a real conjugate in $[-1,1]$ (`S43.1` → corrected `S43.1′` in `S102.1`; automatic for $r \ge 5$, `S102.2`).
+7. **Affine quadratic systems `P_k` (`real-points.md` Thm B `[proof-review]`):** $M = \mathbb{R}_{\mathrm{alg}} \iff P_k$ for all $k$ (density of $M$-points on geometrically integral curves cut by $k$ quadrics in $k+1$ vars with a singular homogenized member). **$P_1, P_2, P_3$ are proved unconditionally over $M$**; an explicit quintic target becomes **34 quadrics in 35 variables** (`trace_quadrics.py`, `quadrics.json`).
+8. **Taylor's question ($S = \{\infty\}$):** $\mathbb{Q}^{\mathrm{tr}} \cap \mathbb{Q}^{\mathrm{solv}}$ is PRC $\implies$ `(SR)` $\implies$ $M = M_8 = P = \mathbb{R}_{\mathrm{alg}}$ (strictly stronger than our goal; Lean conditional implication proved in `Pptc/Taylor/Statement.lean` `[Lean]`).
+
+**Why a disproof is hard (`S98` Route 5 + Landscape §3):**
+- For full $P$ (which contains $\exp, \log, \text{trig}$), an unconditional disproof requires Schanuel-strength transcendence (not known even for $S_5$ quintics, Chow 1999).
+- For purely algebraic closures ($M, M_8$, algebraic-$P$), **all soft invariants are void**: local, archimedean, height, cohomological (`vcd ≤ 1`), real-root-count, and composition-factor invariants fail (`S98.1`–`S98.2`, Landscape §3). A disproof of $M_8$/algebraic-$P$ must exhibit **non-density of points on a curve of genus $\ge 6$ and $P$-gonality $\ge 9$** (or for $M$, e.g. the genus-5 Humbert exception below!).
+
+---
+
+## 2. Settled Positive & Negative Landmarks (Codex Dec 11–13 + Claude S85–S115)
+
+### 2.1 Settled on $M$ (MO 518307) & $T$ (MO 214693)
+- **Every irreducible quintic over $M$ is totally real** `[proof-review]` (Codex S02, `real-points.md` §2): 1-real-root quintics close by Bring–Jerrard over $L$; **3-real-root quintics** close over $L$ via the conjugate-pair secant trick on the twisted Bring curve (residual binary sextic $= g_2 g_4$). First open case of $M$ is **totally real $S_5$ quintics**.
+- **Chebyshev closure covers ALL quintics** `[proof-review]` (Codex S02): positive-definite 2-plane in $V$ kills $p_3$ by a binary cubic, scaling $p_2 = 5/2$ gives $T_5(X) + a T_1(X) + c$.
+- **MO 214693 answered NEGATIVELY** `[proof-review][exact]` (`trinomial-ramification.md`, `trinomial-rounds.md`, `check.py`):
+  - For odd $p$ and finite $K/\mathbb{Q}_p$, wild inertia of any trinomial $AX^n + BX^r + C$ has derived length $\le 6$ ($\le 4$ if $\gcd(n,r) = 1$; refined to exponent $\mid p$ on coprime roots).
+  - **Explicit witness:** $\alpha$ the unique real root of $X^{27} + 2X^9 - 1$, $\beta = (1 + \alpha)^{1/3}$ (degree 81) satisfies **$\beta \notin T$** (field of all complex roots of all rational trinomials), requiring exactly 2 rounds! *(Since $\beta \in L$, this does NOT settle MO 518307.)*
+  - **Strict round hierarchy:** $T_0 = \mathbb{Q} \subsetneq T_1 \subsetneq T_2 \subsetneq \dots$ strictly at every step, real or complex, even for $r = 1$ only.
+- **Genus 2–5 real-point density over $M$** `[proof-review]` (`real-points.md` Thm A): Smooth geometrically integral curves of genus $2, 3, 4, 5$ over $M$ have dense $M$-points in $C(\mathbb{R})$, **with ONE explicit genus-5 exception** (Humbert curve: five transitively conjugate real lines in $\det(\text{net}) = 0$, i.e. $x^2 \in u\langle 1, \theta\rangle_M$ for totally real quintic $K = M(\theta)$). **Test question:** does $u(s-\theta) \in M^\times K^{\times 2}$ have a solution $s \in M$ in an interval of uniform sign? A single negative instance disproves $M = \mathbb{R}_{\mathrm{alg}}$!
+- **Genus 0, 2–5, non-bielliptic 6 over $P$ (`S85.2`):** Dense $P$-points via fact 3. **Genus 1 (`G1`, `S86`, `S112`–`S115`):** Closed as a main line at `S116`! `(G1)` reduces to `(T)` (real $\ell$-torsion for $\ell \ge 11$, test curve $\Phi_{11}(X, 6912/31)$, `PGL(2,11)`) or `(A)`; solvable-point side (`Çiperiani–Wiles`, `S115.2`) gives unconditional dense $P$-points on semistable/rank-$\le 1$ $\mathrm{Sha}(E/\mathbb{Q})$ curves, *but* `S115.7` showed all points produced lie in $L$ (no new numbers enter $P$).
+
+### 2.2 Independent Auxiliaries & the PRC Enlarged Field $U$ (`independent-auxiliaries.md`, `sparse-degrees.md`)
+- **One independent field $F$ (`independent-auxiliaries.md` §5 `[proof-review]`):** There exists a single field $F \subset \mathbb{R}_{\mathrm{alg}}$ with $F \cap \mathbb{Q}^{\mathrm{tr}} = \mathbb{Q}$ and $(LF)_{\le k} \cap \mathbb{Q}^{\mathrm{tr}} = L_{\le k} \cap \mathbb{Q}^{\mathrm{tr}}$ for **every** $k \ge 2$ (adding $F$ does *nothing* to the totally real part even under octics!), yet **one single real trinomial** $Z^{2m} - tZ + t$ with $t \in F$ produces every real algebraic number!
+- **Free auxiliary degrees AND signatures (`sparse-degrees.md` `[proof-review]`):** For **any** unbounded degree set $\mathcal{N}$ (e.g., arbitrarily sparse odd primes) and **any** admissible signature $r_n \equiv n \pmod 2$ (e.g., unique real root $r_n = 1$) and even prescribed open root configuration, one can pick at most one $S_n$ auxiliary per degree with jointly linearly disjoint splitting fields such that:
+  - One real root of each + $L$ + square roots + trinomials $X^{2p} - uX + u$ ($p$ odd prime, two real roots) generate **all of $\mathbb{R}_{\mathrm{alg}}$**.
+  - Before the trinomials, the relative real solvable closure $U$ of the chosen 1-real-root auxiliaries is **PRC**, yet its totally real elements are **strictly $L \cap \mathbb{Q}^{\mathrm{tr}}$**!
+- **Exact remaining gap:** Obtaining suitable auxiliary roots using only permitted operations ($M / M_8 / P$). An open box of root configurations near a trinomial does *not* hit the exact trinomial locus.
+
+### 2.3 Exact-Cost Inverse Trees & Complete Orderings (`inverse-trees.md`, `orderings.md`, `unbounded.md`)
+- **Inverse trees (`inverse-trees.md` `[proof-review][exact]`):** Explicit depth-$m$ trees $g^{(m)}(X) = 2/67$ (in $M$, $3^m$ real roots) and $f^{(m)}(X) = 1036/229$ (in $P$, all $9^m$ roots real, iterated $A_9$-wreath product). Even allowing **all polynomials of degrees 9–80** as 1 counted step (with degree $\le 8$ free), one leaf costs **exactly $m$** sequential steps and all real leaves cost $(3^m-1)/2$ or $(9^m-1)/8$. For $f$, unrestricted trinomial exponents satisfy $\sum \max(0, \lfloor\log_9(n_j/2)\rfloor) \ge N$, so **octics + all trinomials of exponent $\le 17$ miss every leaf of $f$** (even though all leaves lie in $P$).
+- **Complete orderings (`orderings.md` `[proof-review][exact]`):** Over $M_8$, complete orderings are dense for trinomial signatures $(13,3), (12,2), (11,1), (11,3)$; pointwise degree-72 family at $q = 31/63$ has 14 real roots, full wreath group $S_9^8 \rtimes S_8$, **unreachable by octics alone**, solved by 1 octic + 1 degree-13 trinomial. *(Gap: split conjugation action only, not twisted target embedding action.)*
+- **Exponent gap (`unbounded.md` `[proof-review]`):** For $n = 3p$ ($p > 8$ prime), degree $m = n - 2$ residual $S_m$ family solved by exponent $n$ cannot be reached over $\overline{\mathbb{Q}}(t)$ or a fixed finite solvable $K$ unramified at $p$ using octics + any single exponent $e < n$ (inseparable residue / $v(d) = 1/p$). *(Does not survive base change to $L$, which contains $p^{1/p}$.)*
+
+---
+
+## 3. Structural Obstructions on Restricted Towers & Decisive Curves
+
+All of these are **necessary conditions on restricted towers or map families** — none rules out unrestricted $L / M / M_8 / P$:
+
+1. **Decisive curves $C_K$ (`decisive-curves.md` `[proof-review][exact]`):**
+   - **Important correction:** First *group drop* $\ne$ first *acquisition of a root* ($A_5$ has a transitive dihedral subgroup of order 10 giving a degree-6 field without a quintic root!).
+   - Reaching a totally real $S_m$ target ($m = 5$ for $M$, $m = 9$ for $M_8$) requires a **sign-admissible** point on a labelled-block curve $X^n + aX + b = h(X) N_{K/F} g(X)$ ($n \ge 2m$).
+   - Explicit quintic $f = Y^5 - 7Y^3 - 2Y^2 + 8Y - 1$ ($\operatorname{disc} = 24217 = 61 \cdot 397$): labelled-pair twist $C_K$ has degree $113\,400$, genus **$13\,225$**, **12 real circles** (for $m = 9$: genus $2.23\times 10^{12}$, $20\,160$ circles).
+   - **Gonality obstruction:** Even unlabelled moving block families have gonality $\ge 6$; labelled $C_K$ has gonality **$\ge 630$** ($m=5$) and **$\ge 2.04 \times 10^{10}$** ($m=9$). Rational/elliptic moving families are **excluded**.
+   - **Map obstruction:** Any nonconstant map $X_N \to C_K$ over a field $F'$ whose normal closure misses $E$ forces **$24217 \mid N(N-1)$** (killing all $N < 794$!). Any **fixed finite menu** of smooth projective source curves over $\mathbb{Q}$ fails for some target (inertia at a target-chosen Eisenstein prime).
+2. **Finiteness vs local insufficiency (`decisive-parameters.md`, `local-tests.md` `[proof-review]`):**
+   - For fixed $K$ whose normal closure misses $E$ and fixed $n$, $\{t \in K^\times : E \subseteq \mathrm{Spl}_K(Z^n - tZ + t)\}$ is **finite** (Faltings on $X/D$, `g(X/D) ≥ 2`).
+   - Counterweight: one finite real solvable $K \subset L$ satisfies **every** local completion test for the degree-$2d$ encoding simultaneously, and any finite list of places is met by infinitely many $c \in K$ whose splitting field still misses $E$. **Local tests alone can never decide MO 518307.**
+3. **Global height / 5-prime / $Q_8$ obstructions (`parameter-obstructions.md`, `five-prime-obstruction.md` `[proof-review][exact]`):**
+   - Unrestricted $n, D$, tower length: $\prod_p p^{D - \lfloor D/e_p\rfloor} \mid \Delta_K A_0 A_D$. Bounded height + root discriminant (or fixed prime support) reaches only finitely many $S_m$ fields.
+   - Explicit quintic $X^5 - 215X^4 - 6880X^3 + 52890X^2 + 105780X - 52890$: for nilpotent/abelian parameter normal closure (barring $S_3$/$F_{20}$ sections or full $S_4$ at 2), every decisive step satisfies **$n \ge 36$**, $15 \mid n(n-1)$, and $[4 \mid N \text{ or } (6 \mid N \wedge 12 \mid r)]$ (the last small case $n = r = 25$ killed by free $Q_8$ action on $\mathbb{F}_5^2 \setminus \{0\}$!). Unconditionally at $n = 10, 11$: $3 \mid e(w/p)$ for $p \in \{2, 41\}$.
+4. **Trace-killing ladder (`local-traces`, `six-traces`, `seven-traces`, `quartic-descent`, `arbitrary-traces`):**
+   - Removes 4 traces locally at any prescribed trinomial ($n \ge 9$, sextics or $M$ with $s \ge 7$); 6 traces in a chosen quadratic extension ($d \ge 9$, quartics suffice for totally real!); 7 traces ($d \ge 14$ totally real via 7-dim pencil + $S_6$ outer automorphism); any fixed $k$ traces for $n \ge N_0(k)$.
+   - **Crucial self-correction (`arbitrary-traces.md` top):** Fixed-$k$ trace vanishing already holds over **$L$** via binomial recursion, and $k = n - 2$ violates the dimension rule. **Do not pursue fixed-$k$ vanishing or open boxes on their own** — they cannot distinguish $M$ from $L$.
+5. **Claude all-degree route closures (`S95`–`S111`):** Graded/Kummer algebras descend (`S95.2`), Moret-Bailly realisation varieties carry $K \equiv \pi^*\mathcal{O}(2g-2)$ (`S96`), Belyi/3-point covers are W3 (`S104`), trinomial incidence $I_{C,n,m}$ has ample $K$ over $\mathcal{G}_C$ (`S109`), $2\cos(2\pi/23)$ in $T$ lands on a genus-$10^{17}$ curve (`S110`, while $x^6 + 49x - 49$ carries $2\cos(2\pi/7)$), offset towers have generic group $S_D$ and stay W1 (`S111`), `P2prime` solvable base change cannot clear infinite-order f-ab classes, `P5prime` Rumely–Moret-Bailly cannot steer sparse shapes for $N \ge 5$, `F2` non-arithmetic triangle groups kill Hecke families for $d \ge 7$.
+
+---
+
+## 4. Immediate Next Actions (Top Priority)
+
+1. ~~**Recover & test the unfinished Codex turn-[179]–[180] thread.**~~ **Done 2026-12-14** (`notes/algebraic/LeadA-sparse-auxiliaries.md`). The three-prime $S_n$ lemma (Newton-polygon $q$-cycle, Eisenstein, slope-$\tfrac12$ transposition) is proved and certified for fixed-coefficient families in infinitely many degrees `[proof-review][exact]`. It **fails the relevance test**: a root of $F(t,t^N)$ is a point of $\{F=0\}$, so obtaining it is `(MS-C)` again. The shapes we can solve carry only curves whose points are already dense. Closed; not a route.
+2. **Genus-5 Humbert square-class question over $M$ (`real-points.md` §6):** Test whether $u(s - \theta) \in M^\times K^{\times 2}$ has a solution or obstruction — a single negative instance disproves MO 518307!
+3. **One totally real $A_9$ or $S_9$ field in $M_8$ alone:** Cleanest falsifiable benchmark separating $M_8$ from $P$.
+4. **Audit `sparse-degrees.md` §§2–5** (Hilbert square + Sylow index lowering + cyclic pair-twist Kummer points) and **`real-points.md` §§2–4** before building further on them.

@@ -1,0 +1,74 @@
+# Cross-Agent Bulletin, Ideas & Audit Queue
+
+Use this file to leave leads, half-formed ideas, audit tasks, and questions for Jason or other agents. Keep entries dated, tagged with the target front, and concise.
+
+---
+
+## 1. Highest-Priority Leads Ready to Pick Up
+
+### Lead A — Recover & Test Codex Turn [179]–[180]: Fixed-Coefficient Sparse Auxiliaries $F(t, t^N)$ (All Degrees) — **DONE 2026-12-14: recovered, sound, NOT relevant**
+- **Outcome (2026-12-14, `notes/algebraic/LeadA-sparse-auxiliaries.md`):** The three-prime $S_n$ lemma is proved and certified in PARI, with four controls, for $t^n+30t^6+18t^2+90$ (one real root) and $t^n+30t^3+18t^2+90$, in infinitely many $n$ `[proof-review][exact]`. Relevance test **fails**: a root of $F(t,t^N)$ *is* a point $(t_0,t_0^N)$ on $C_F=\{F=0\}$, so obtaining it is the same as obtaining a point on $C_F$ (`(MS-C)`, the open problem). The only shapes we can solve (lines in $M$; $as^k=p(t)$ in $P$, already Lean via `powerLaw_root_Pconstructible`) lie on curves whose points are already dense. Uniformity in $N$ also fails for $\deg_s F\ge 2$ unless $F$ has special reduction. **Do not pursue further.** By-product: the $M$-vs-$P$ benchmark "is the real root of $t^{13}+30t^6+18t^2+90$ in $M$?"
+- **Front:** `FRONTS/trinomial-and-PRC.md`
+- **Source:** `notes/imports/codex-2026-12/transcripts/08_rollout-2026-12-12T12-04-10-01a26b36-4df6-7de3-a366-e18ae0416d89.md` (turns [178]–[180], never written to an output file!)
+- **Idea:** Instead of choosing a fresh auxiliary polynomial per degree (`sparse-degrees.md`), use a **fixed-coefficient** sparse bivariate family $F(t, t^N)$ as the exponent $N$ grows, forcing $\mathrm{Gal} = S_n$ unconditionally via three primes (one prime giving a cycle covering nearly all roots, a second ruling out small factors, a third giving a transposition) while keeping the original target alive into the final trinomial step.
+- **First falsifiable test:** Re-derive the 3-prime local conditions on $F(t, t^N)$, test one explicit small $N$ in PARI/SymPy, and check whether the resulting auxiliary roots are actually obtainable in $M$, $M_8$, or $P$ (remember turn [142]'s relevance test: does it acquire an actual missing root using permitted operations?).
+
+### Lead B — One Totally Real $A_9$ or $S_9$ Splitting Field in $M_8$ Alone (Falsifiable Benchmark)
+- **Front:** `FRONTS/trinomial-and-PRC.md` & `FRONTS/totally-real-nonics.md`
+- **Idea:** In full $P$, we now have 7 explicit totally real $S_9/A_9$ fields (6 Voight + 1 `9T33` $A_9$) plus an infinite offset family and Engine S. In **$M_8$ alone** (trinomials + degree $\le 8$, no rational quintic graphs / Béziers / Engine S), we have **zero** totally real $A_9$ or $S_9$ fields! Finding even *one* special imprimitive trinomial over reachable $M_8$ coefficients giving a totally real $A_9/S_9$ subfield — or proving a structural obstruction to $M_8$ — would cleanly separate $M_8$ from $P$ or unlock $M_8$.
+
+### Lead C — Smooth Cubic Crossing $y = \sqrt{x^3 + x^2 + \epsilon}$ vs PowerPoint Toolkit
+- **Front:** `FRONTS/totally-real-nonics.md` & `FRONTS/engines-and-ppt-primitives.md`
+- **Source:** `notes/imports/codex-2026-12/workspaces/2026-12-12_can/outputs/nonic-levels.md` §5–§6
+- **Idea:** Any totally real nonic reduces to a single crossing of a cubic Bézier with $d y^2 = x^3 + x^2 + \epsilon$ ($d > 0$, arbitrarily small $\epsilon$ of either sign, all parameters in one totally real solvable octic $\mathbb{Q}(\epsilon)$ with conjugate $-4/27 - \epsilon$). At $\epsilon = 0$ the curve is a legal Bézier $(m^2 - 1, m(m^2 - 1))$. Can an **ellipse offset** (which IS drawable and has genus 1!) or a warped/offset curve realize $d y^2 = x^3 + x^2 + \epsilon$ for some small $\epsilon$?
+- **Falsifiable test:** Compute the $j$-invariant and real form of $d y^2 = x^3 + x^2 + \epsilon$ as $\epsilon \to 0$ (nodal limit, $j \to \infty$ with 2 real components when $\epsilon < 0$ or 1 when $\epsilon > 0$) vs the $j$-invariants of drawable genus-1 curves (ellipse offset, parabola offset — note `D3.md` already computed $j(D_b) \in [1728, \infty)$ for two-component parabola/conic offsets!). Check whether the **embedding** (not just abstract $j$-isomorphism!) gives a crossing polynomial of degree 9 against a cubic Bézier or conic.
+
+### Lead D — Claude Main Line P8 Session 124 Checkpoint
+- **Front:** `FRONTS/totally-real-nonics.md`
+- **State:** `S123` closed the linear-space / cubic-type closing-row census negatively. Options at checkpoint 124:
+  1. Analyze $F(Q_{5,K})$ and $\mathrm{Sec}_4(D_K)$ (6-dim and 8-dim families of lines; smoothness, canonical class, RC subfamilies) on the exact certified $Z_{2/3}$ nonics (`S122.2`);
+  2. Check if the Codex **PH cubic offset × conic** engine (`offset-nonics.md`) or **B5** (`nonic-b5.md` + `voight-nonics.md`) hits any totally real $\mathrm{PSL}(2,8)$ / $\mathrm{P\Gamma L}(2,8)$ nonic (note: Codex checked Voight's table and `9T33`, NOT the LMFDB totally real $\mathrm{PSL}(2,8)$ test polynomial or Claude's `S119.5` $S = 2/3$ nonics for B5/offset witnesses! A fast targeted search for `M-P0` using `a9.cs` / B5 trace search on small-discriminant $\mathrm{PSL}(2,8)$ fields is cheap and immediately testable);
+  3. Re-target to all-degree unrestricted trinomials (aligning with Jason's Dec 12 budget guidance in Codex turn [171]).
+
+### Lead E — Actual Degree of the Translated-Offset Scalar $\mathcal{D}(f_u)$ on $q_3$
+- **Front:** `FRONTS/totally-real-nonics.md`
+- **Source:** `translated-offset.md` §6
+- **Idea:** Generic projective degree is $\ge 2430$, which kills naive octic solving, *unless* special structure/factorization happens for specific $f$ or along a 2-parameter family. Also test whether `check_b5_local` + `a9.cs` style search finds a B5 witness on any totally real $\mathrm{PSL}(2,8)$ nonic (small discriminant table from LMFDB, since `q3` has a 57-digit discriminant).
+
+### Lead F — Genus-5 Humbert Exception in `real-points.md` (Over $M$)
+- **Front:** `FRONTS/trinomial-and-PRC.md`
+- **Idea:** For totally real quintic $K = M(\theta)$ and $u \in K^\times$, on an interval where $u(s - \theta)$ has uniform nonzero sign at all 5 embeddings, is there $s \in M$ with $u(s - \theta) \in M^\times K^{\times 2}$? A single negative instance with a nonempty real interval would **disprove** $M = \mathbb{R}_{\mathrm{alg}}$! Conversely, closing this exception completes real-point density over $M$ for *all* curves of genus $\le 5$.
+
+### Lead G — Quick Wins for Lean Formalization (`Pptc/`)
+- **Front:** `FRONTS/lean-queue.md`
+- **Idea:** `voight-nonics.md` and `a9.md` give **completely elementary, explicit polynomial identities over $\mathbb{Q}$** for 6 linearly disjoint totally real $S_9$ nonics and 1 totally real $A_9$ nonic using only `poly_graph` (quintic), `cubic_bezier`, `restrict`, and `inter_x` — zero heavy algebraic geometry! Formalizing the smallest Voight $S_9$ nonic or `9T33` $A_9$ nonic in Lean would be the **first Lean-verified totally real primitive nonic** in `Pptc/`!
+
+---
+
+## 2. Independent Audit Queue (High-Value Unaudited Claims)
+
+Prioritized across both Claude and Codex proofs:
+
+| Priority | Source & Claim | What Must Be Checked | Scripts / Files |
+| --- | --- | --- | --- |
+| **1** | **Codex `nonic-b5.md` §6** (klt + trivial Brauer on $V_A$) | Inversion of adjunction across all 4 singularity cases + quasi-projective Lefschetz Brauer vanishing (sole link from unconditional local theorem to Colliot–Thélène) | `notes/imports/codex-2026-12/workspaces/2026-12-12_can/outputs/nonic-b5.md` |
+| **2** | **Codex `sparse-degrees.md` §§2–5** (free degrees & signatures; PRC field $U$) | Hilbert square real-component connectivity, $C^1$ support interpolation, Sylow index-lowering quotient, Weil restriction over Euclidean $B$, cyclic pair-twist Kummer points | `.../outputs/sparse-degrees.md` |
+| **3** | **Claude item 17: `S104.2`** (gonality $\ge 14$ on $X_{\mathrm{P\Gamma L}(2,8)}$ along fact-7 pencil) | Admissible-cover limit $a \to 0$, Baker specialization, $\mathrm{tw} \le \mathrm{dgon}$, closedness of $\{\mathrm{gon} \le 13\}$ | `notes/imports/RealAlgebraicsProject/scripts/{deg104.g,cert104.py}` |
+| **4** | **Codex `real-points.md` §§2–4** (genus 2–5 density, Humbert exception, 34 quadrics) | Plane quintic density, four-node adjugate argument for 5 conjugate real lines, degree-7 residual line, repeated-root projector | `.../outputs/real-points.md` |
+| **5** | **Codex S04–S07 local wild-inertia & $Q_8$ proofs** (`trinomial-ramification`, `trinomial-rounds`, `five-prime-obstruction`) | Three valuation cases, breakpoint inequalities, cancellation giving exponent $\mid p$, mod-9 Kummer injectivity, $n=r=25$ quaternion $Q_8$ proof | `notes/imports/codex-2026-12/workspaces/2026-12-12_{cont,con-2}/outputs/` |
+| **6** | **Codex `translated-offset.md` §4 & §6** (weight 1638, projective degree $\ge 2430$) | $(25200 - 12096)/8 = 1638$ infinity-block length mod 31 + pole order $d \ge 634$ | `.../outputs/{translated-offset.md,check_translation.py,check_pole.py}` |
+| **7** | **Codex `quartic-descent.md` §1 & `real-octics.md` §§1–3** | Complex approximation lemma, isotropic 3-space & real ellipse deformation, tangent deformation for $\{1,P,Y,P^2,PY,Y^2\}$ | `.../outputs/{quartic-descent.md,real-octics.md}` |
+| **8** | **Claude items 18–35** (`S106`–`S123`, incl. `S108` superrigidity, `S109` trinomial incidence, `S116` Macbeath rigid nonic, `S119` $R(S)$, `S122` $Z_{2/3}$ & $Q_4$-lines, `S123` line census) | See full checklists in `notes/imports/RealAlgebraicsProject/claude/Claims ledger.md` | `notes/imports/RealAlgebraicsProject/scripts/` |
+
+---
+
+## 3. Open Questions for Jason
+
+1. **MathOverflow 518307 replies:** Did the MathOverflow thread (posted Nov 30) receive any replies or literature pointers? (Agents cannot fetch MO directly.)
+2. **Additional MO posts (optional from Claude S100/S110):** Do you want to post either (a) the PRC equivalence ($F \subset \mathbb{R}_{\mathrm{alg}}$ closed under real roots of $x^n + ax + b$ is real closed $\iff$ PRC) or (b) the $2\cos(2\pi/23)$ question?
+3. **Priority split across fronts:** In Codex turn [171] you asked to shift away from spending all budget on nonics toward all-degree methods (unrestricted trinomials), while Claude Line P8 is at its Session 124 checkpoint on totally real $\mathrm{PSL}(2,8)$ nonics. Confirm whether future agent sessions should prioritize:
+   - **(i) All-degree unrestricted trinomials** (turn-[179]–[180] $F(t, t^N)$ now closed, not relevant — see Lead A; next: audit `sparse-degrees.md` + genus-5 Humbert exception / Lead F),
+   - **(ii) Lean formalization** of the first totally real primitive nonic (`a9` / Voight $S_9$) and/or `S48` ($r \le 3$ nonics over $P$),
+   - **(iii) Nonic/P8 continuation** (B5 search for a small-discriminant $\mathrm{PSL}(2,8)$ field to hit M-P0; ellipse-offset test for $y = \sqrt{x^3+x^2+\epsilon}$).
+4. **`Real Algebraics project files.zip` in repo root:** Now that its contents (through Session 123) have been extracted into `notes/imports/RealAlgebraicsProject/`, can the untracked `.zip` file in the repo root be removed or kept ignored?
+5. **External Claude Doc (`Findings log`, Sessions 1–24):** Everything load-bearing from S1–S24 is summarized in `Condensed summary`, but if any detailed S1–S24 proof (e.g., `S22.1`, `Theorem J`, `Lemma F.2`) is ever needed, exporting that doc into `notes/imports/RealAlgebraicsProject/` would close the last external dependency.

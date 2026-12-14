@@ -1,0 +1,77 @@
+# Front 5: Engines & PowerPoint Primitives (Verified Toolkit Inventory)
+
+**Authoritative source of truth:** `Pptc/Defs.lean` + Jason's explicit scope rulings (Nov 19–Dec 10, 2026). **Never assume a curve or operation is drawable without verifying it here and in `Pptc/Defs.lean`.**
+
+---
+
+## 1. Verified Toolkit Rules (What Is Allowed in $P$)
+
+### 1.1 Algebraic & Analytic Facts (1–7)
+1. $P$ is a field containing $L = \mathbb{R} \cap \mathbb{Q}^{\mathrm{solv}}$ (`[Lean]`, `Pptc/Solvable/Main.lean`).
+2. Real roots of trinomials $x^D + ax + b$ ($a, b \in P$, any $D \ge 2$) lie in $P$ (`[Lean]`, `Pptc/Taylor/Engine.lean`).
+3. Real roots of every polynomial of degree $\le 8$ with coefficients in $P$ lie in $P$ (`[Lean]`, `Pptc/Octic/Main.lean`, `Pptc/TotallyReal/Main.lean`).
+4. Real roots of $x^D = c_3 x^3 + c_2 x^2 + c_1 x + c_0$ ($D > 3$, 4 $P$-dials; and $x^D = \text{quartic}$ via `T1`).
+5. Bézier $\times$ Bézier: $U(t)^3 + \lambda U(t)^2 + V(t)^2 = 0$ (degree 9, 8 dials, 1 condition; locus $Z_K$ of degree 108).
+6. Fact-6 decics (12 parameters; parked).
+7. **Chebyshev trinomials:** $T_p(x) + a T_q(x) + c = 0$ — **real roots in $[-1, 1]$ ONLY** (corrected in `S102.1` audit; automatic for $r \ge 5$ by `S102.2`, final after Dec 6 ruling that catenary is not constructible). Generalized by **Engine S (`T7`)**: $A\cos p\theta + B\sin p\theta + C\cos q\theta + D\sin q\theta + E = 0$, read via $t = \tan(\theta/2)$ (4 $P$-dials; degree $2p$, or $2p-1$ with root at $\theta = \pi$; all roots real when $(|C|+|D|+|E|)^2 < A^2+B^2$).
+
+### 1.2 Curve & Geometric Rules (1–8, Jason Nov 20 – Dec 1)
+1. **Any $P$-affine map** on any constructible curve (full $\mathrm{GL}_2(P) \ltimes P^2$, verified from integer-degree rotations + axis scalings in `scripts/shear91.py` `[exact]`).
+2. **$\mathbb{Q}$-polynomial graphs of degree $\le 6$** (`poly_graph` trendlines: strict degree cap 6, **rational coefficients only** for degrees 5 and 6).
+3. **Any two constructible curves may be crossed** (`inter_x`, `inter_y`, with `restrict` to compact rational/$P$ intervals).
+4. **General cubic Béziers with $P$-constructible control points** (`cubic_bezier`, degree $\le 3$; closure is an affine image of $y^2 = x^2(x \pm 1)$ or cusp, 6 parameters, no intrinsic invariant).
+5. **$P$ is closed under $\exp, \log, \sin, \cos, \tan$** and their inverses on real domains.
+6. **Power curves $y = c \cdot x^{p/q}$** for any rational exponent $p/q \in \mathbb{Q}$ and $c \in P$.
+7. Created on $x \ge 0$ **including the origin** (restriction applies at creation only; reflections give all real branches; the cusp $(0,0)$ is a $P$-point on every power curve).
+8. **Arc-length tracing and measuring** on any drawable curve between $P$-points (use only when a construction needs it; do not steer research toward arc lengths).
+9. **Offsets** of any drawable curve at any $P$-distance (including genus-1 curves like ellipse offsets and parabola offsets; PH cubic Bézier offset gives a rational quintic curve!).
+10. **Text-warp curves (`Pptc/Warp/Bilinear.lean` `[Lean]`):** rational quartics including **genuine eggs** ($a^2(D(x)-2y)^2 = D(x)^2 x(2a-x)$, 5 $P$-parameters) and **piriforms**.
+
+---
+
+## 2. Explicitly NOT Allowed / Unavailable (Hard Toolkit Limits)
+
+Do **not** build a route assuming any of the following — each was explicitly ruled out by Jason or `Pptc/Defs.lean`:
+
+| Disallowed / Unavailable Primitive | Ruling & Reason | What It Kills |
+| --- | --- | --- |
+| **Graphs of degree $\ge 5$ polynomials with $P$ coefficients** | Jason, Nov 19 (`S51.3` moot) | $P$-quintic/sextic base curves; only $\mathbb{Q}$-graphs $\deg \le 6$ and $P$-quartic graphs (`T1`) exist. |
+| **Rational-function graphs $y = A(x)/B(x)$ of degree $> 1/1$** | Jason, Dec 10 | Direct `S120.2` drawability of the `S119` $\mathrm{P\Gamma L}(2,8)$ family; only degree-1/1 hyperbolas exist. |
+| **Two-curve combining operations** (sum/product/quotient of curves) | `Z4`, `Y1c`, Jason Dec 1 | `W1` holds for the whole toolkit: curves interact only through $P$-numbers. |
+| **Unboundedly many $P$-parameters with linear degree growth** | `G2`, Jason Dec 1 | `Route 2` & Wooley `(BD)`: offset towers give $M_j \le 6 + 3j$ vs $D_j = (j+2)2^j$ ($M \approx 3\log_2 D$). |
+| **Catenary $y = \cosh(p\phi)$ / hyperbolic Chebyshev readout** | Jason, Dec 6 | `S43.1′` $[-1,1]$ restriction is final (only `a = 0` covered via numbers $\cosh c, \sinh c$). |
+| **Nodal eggs** | Jason, Nov 20 | `M2` serves $r = 7$ only, not $r = 9$. |
+| **Serret curves** | Jason, Dec 1 | Arc-length elliptic division parked. |
+| **Elliptic-logarithm inverse (`jacobiAm`)** | Repo status (`Defs.lean`) | First-kind elliptic integral `ellipticF` is in $P$, but its inverse is open (dyadic multiples only), so no direct $\ell$-division. |
+| **Smooth plane cubic graph $y = \sqrt{x^3 + x^2 + \epsilon}$ ($\epsilon \ne 0$)** | `nonic-levels.md` §5 | Not a primitive (at $\epsilon = 0$ it is a legal Bézier $(m^2-1, m(m^2-1))$; open whether an ellipse offset can substitute). |
+
+---
+
+## 3. Verified Engines & Degree-9 / Degree-10 Ladder
+
+| Engine / Row | Curves Crossed | Dials / Scope | Tschirnhaus Variety & Degree | Real Reach / Notes |
+| --- | --- | --- | --- | --- |
+| **T0** `[Lean]` | `power_law 9` $\times$ $\mathbb{Q}$-sextic | $\mathbb{Q}$ | $V_2 = \{p_1 = p_2 = 0\}$ (Meyer) | Closes all nonreal rational nonics |
+| **T1** `[Lean]` | `power_law 9` $\times$ $P$-quartic (`Lemma Q`) | $P$ | $V_4 = \{p_1 = \dots = p_4 = 0\}$ | $r \le 5$ (Rolle); closes $r \le 3$ via `S48` |
+| **T2** (`n=7,8` `[Lean]`) | `power_law ±1/2` $\times$ quartic graph | $P$ | Odd engine $t R(t^2) - e_9$ | 1 $P$-line in $L_{135}$ off pairing $\mathbb{P}^3$'s closes $r = 9$ |
+| **Row B5** (`S62`–`S65`, `nonic-b5`) | $\mathbb{Q}$-quintic graph $\times$ cubic Bézier $(t^2, a t^3 + b t)$ | $\mathbb{Q}$ (or $P$ + 1 inv $I$) | $V_A = \{p_1=p_3=p_5=0\} \subset \mathbb{P}(K\times\mathbb{Q})$ (Fano index 1) | Reaches $r = 9$! Local+Br proved; closed 6 Voight $S_9$ + 1 $A_9$ |
+| **Row E (`T6`)** (`D1E`) | $\mathbb{Q}$-sextic graph $\times$ Bézier $(t^2, \text{cubic})$ | $\mathbb{Q}$ ($F = 9, c_{\text{lin}} = 1$) | $25 p_3 p_7 = 21 p_5^2$ (deg **10**, contains $L_{135}$) | Normal form $\sigma(t)E(t^2)+r(t)$; dominated over $P$ |
+| **Row F** (`D0`) | $\mathbb{Q}$-sextic $\times$ egg | $\mathbb{Q}$ ($F = 9$) | Hypersurface deg **26** | Dominated by E |
+| **Row $D_K$** (`S77`, `S121.3`) | Cubic Bézier $\times$ $y = x^3$ | $P$ | $\{Q_4 = Q_5 = 0\}$ $(4,5)$ CI, deg **20** | Closes **every $r$**; norms from $w^3 = -A(t)$ |
+| **Row D4** (`D4`) | Two $P$-quartics (rotated) | $P$ ($F = 6$) | Hypersurface deg **$\ge 36$** | Killed for Lemma A |
+| **Row E3 / $G3_S$** (`S61`, `S123`) | General Bézier $\times$ fixed $\mathbb{Q}$-sextic $S$ | $P$ (gap-free) | Hypersurface deg **$> 43$** ($T_6$) | Not cubic-type (`S123`) |
+| **Fact 5 ($Z_K$)** | Bézier $\times$ Bézier | $P$ (8 dials) | Hypersurface deg **108** | Reaches $r \le 7$? |
+| **Row EQ ($Z_{EQ}$ / $H_A$)** | Egg $\times$ $\mathbb{Q}$-quintic | $P$ (gap-free) | Deg **144** (nonics), **48** (decics $H_A$) | **Real reach 10** with genuine eggs (`S73.4`) |
+| **Row G ($Z_G$)** (`D0-G`) | Bézier $\times$ $P$-quartic | $P$ ($F = 7$) | Irreducible hypersurface deg **180** | Reaches every $r$ (incl. 7, 9); no line route |
+| **Row M2** (`S57`–`S58`) | Bézier $\times$ genuine egg | $P$ ($c_\tau = 0$) | Fixed generator $\ge 2638$ ($\ge 662$ $V$-orbits) | $r = 7$ only (nodal eggs disallowed) |
+| **$y^3 = x^4 \times$ Bézier** (`S71.3`) | Power curve $y^3=x^4$ $\times$ cubic Bézier | $P$ | Codim 3 (patterns A, B) | Reaches $r = 7$ cleanly; no $P$-point source |
+| **PH Cubic Offset $\times$ Conic** (`offset-nonics`) | Offset of $(u^3-3u, 3u^2)$ $\times$ $P$-conic | $P$ (8-dim translated) | Translated locus: $888\times 888$ $\det \mathcal{D}$, weight **1638**, proj deg $\ge 2430$ | Reaches $r = 9$! Infinite disjoint $S_9$ family outside Möbius-B5 |
+| **Engine O** (`S37`–`S40`) | $S_{\text{ord}}$ lines in $L_{135}$ ($\mathbb{P}(1,2,3)$) | $P$ (via T2) | General-type surface $Y_K$ | Reaches $r \in \{1,3,5,9\}$, never 7; not trinomial pullback |
+| **Engine S (`T7`, `C1`)** | Two sheared `sine` curves | $P$ (4 dials) | $M_{n,K}$ (deg 5040 at $n=9$, $K = O(18)$) | **All degrees, all signatures**, totally real $S_n$ for all $n$ |
+
+---
+
+## 4. Constructor Bottleneck (`Q3`, `G2`, `S111`)
+
+- Every algebraic curve in `Pptc/Defs.lean` has the form $\mathrm{Aff} \circ (\mathrm{offset} \circ \mathrm{Aff})^j(B)$, with parameter count $M_j \le 6 + 3j$ and degree $D_j = (j+2) 2^j$ (`G2.md`, `S111.3`).
+- Because every non-base offset summand adds a binary-quadratic square root $\sqrt{Q_j(t)}$, the circle-method / Wooley invariant is trapped at $\dim X / R \le 4/n + 1/e + o(1)$ (`Q3.md`). Breaking `W1` inside $P$ requires either **towers** (not single drawings) or a genuinely new curve constructor with $\ge c \cdot n$ $P$-parameters per $K$-condition (a `Defs.lean` change — Jason's decision only).
