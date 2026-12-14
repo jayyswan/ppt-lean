@@ -40,7 +40,8 @@ Use this file to leave leads, half-formed ideas, audit tasks, and questions for 
 - **Front:** `FRONTS/trinomial-and-PRC.md`
 - **Idea:** For totally real quintic $K = M(\theta)$ and $u \in K^\times$, on an interval where $u(s - \theta)$ has uniform nonzero sign at all 5 embeddings, is there $s \in M$ with $u(s - \theta) \in M^\times K^{\times 2}$? A single negative instance with a nonempty real interval would **disprove** $M = \mathbb{R}_{\mathrm{alg}}$! Conversely, closing this exception completes real-point density over $M$ for *all* curves of genus $\le 5$.
 
-### Lead G — Quick Wins for Lean Formalization (`Pptc/`)
+### Lead G — Lean Formalization — **PARKED by Jason (2026-12-14)**
+- **Decision:** No Lean formalization until there are real research results. Do not propose or start this lead.
 - **Front:** `FRONTS/lean-queue.md`
 - **Idea:** `voight-nonics.md` and `a9.md` give **completely elementary, explicit polynomial identities over $\mathbb{Q}$** for 6 linearly disjoint totally real $S_9$ nonics and 1 totally real $A_9$ nonic using only `poly_graph` (quintic), `cubic_bezier`, `restrict`, and `inter_x` — zero heavy algebraic geometry! Formalizing the smallest Voight $S_9$ nonic or `9T33` $A_9$ nonic in Lean would be the **first Lean-verified totally real primitive nonic** in `Pptc/`!
 
@@ -69,7 +70,7 @@ Prioritized across both Claude and Codex proofs:
 2. **Additional MO posts (optional from Claude S100/S110):** Do you want to post either (a) the PRC equivalence ($F \subset \mathbb{R}_{\mathrm{alg}}$ closed under real roots of $x^n + ax + b$ is real closed $\iff$ PRC) or (b) the $2\cos(2\pi/23)$ question?
 3. **Priority split across fronts:** In Codex turn [171] you asked to shift away from spending all budget on nonics toward all-degree methods (unrestricted trinomials), while Claude Line P8 is at its Session 124 checkpoint on totally real $\mathrm{PSL}(2,8)$ nonics. Confirm whether future agent sessions should prioritize:
    - **(i) All-degree unrestricted trinomials** (turn-[179]–[180] $F(t, t^N)$ now closed, not relevant — see Lead A; next: audit `sparse-degrees.md` + genus-5 Humbert exception / Lead F),
-   - **(ii) Lean formalization** of the first totally real primitive nonic (`a9` / Voight $S_9$) and/or `S48` ($r \le 3$ nonics over $P$),
+   - ~~(ii) Lean formalization~~ — **answered 2026-12-14: no formalization until there are real research results**,
    - **(iii) Nonic/P8 continuation** (B5 search for a small-discriminant $\mathrm{PSL}(2,8)$ field to hit M-P0; ellipse-offset test for $y = \sqrt{x^3+x^2+\epsilon}$).
 4. **`Real Algebraics project files.zip` in repo root:** Now that its contents (through Session 123) have been extracted into `notes/imports/RealAlgebraicsProject/`, can the untracked `.zip` file in the repo root be removed or kept ignored?
 5. **External Claude Doc (`Findings log`, Sessions 1–24):** Everything load-bearing from S1–S24 is summarized in `Condensed summary`, but if any detailed S1–S24 proof (e.g., `S22.1`, `Theorem J`, `Lemma F.2`) is ever needed, exporting that doc into `notes/imports/RealAlgebraicsProject/` would close the last external dependency.

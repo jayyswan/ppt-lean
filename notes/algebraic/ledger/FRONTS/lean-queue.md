@@ -19,7 +19,9 @@
 
 ---
 
-## 2. Formalization Backlog (Ranked by Impact / Effort Ratio)
+## 2. Formalization Backlog — PARKED
+
+**Jason (2026-12-14): no new Lean formalization until there are real research results.** This table is a reference list of what *could* be formalized later. It is not a work queue: do not propose or start these items, and do not treat formalization as progress on the research fronts.
 
 | Priority | Target | Paper Source & Epistemic Status | Why It Matters & Estimated Effort |
 | --- | --- | --- | --- |

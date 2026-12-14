@@ -9,7 +9,7 @@
 - **Status:** **Closed on paper `[proof-audited][interval]`** (`S48.1` + `S48.2`, audited **confirmed** by fresh agent in `S112.4`; `cert48.py` rerun with `mpmath.iv` at 203 bits). Supersedes repo's `THREE-PAIRS` (`T4`, `N1a.md`, `Z8.md`).
 - **Mechanism:** Uniform-in-$K$ chain of steps of degree $\le 6$ (and square roots) using lines in $V_3 = \{p_1 = p_2 = p_3 = 0\}$ through a $P$-point (a genus-13 $(2,2,3)$ curve on a quartic del Pezzo; a real $(2,2)$ singular member of its pencil gives a degree-6 $P$-map) to reach $V_4 = \{p_1 = \dots = p_4 = 0\}$, which feeds the `[Lean]` engine $x^9 = \text{quartic}$ (`T1`, `Pptc/Octic/Engine.lean`).
 - **Independent confirmation (Codex `real-octics.md`):** Independently proved 4-trace killing ($p_1 = \dots = p_4 = 0$) in every degree $n \ge 9$ with $r \ge 1, s \ge 3$ over $M_8$ via line on $V_3$ + isotropic plane + degree-8 conic $\cap$ quartic `[proof-review][exact]`.
-- **Lean gap:** Ready to formalize in `Pptc/` (see `FRONTS/lean-queue.md`).
+- **Lean gap:** Not formalized; formalization is parked until there are real research results (`FRONTS/lean-queue.md`).
 
 ---
 
@@ -58,6 +58,5 @@ Hardest non-totally-real nonic signature: the trace quadric $\{p_1 = p_2 = 0\}$ 
 
 ## 4. Next Concrete Moves
 
-1. **Formalize `S48` ($r \le 3$ nonics over $P$) in Lean** (`Pptc/NonicReal/` currently empty — gives the first over-$P$ nonic theorem in Lean!).
-2. **Test the singular-surface $(2,2,3,4)$ target of `Nonic-five-cubic.md` §5** for any $P$-rational curve / fibration structure, or check whether $\mathrm{PSp}_4(3)$ is easier to rule out / attack than $A_9$ itself.
-3. **Note on strategic priority:** By `S81.1`/`S91.1`, closing totally real nonics (or degree-18 $r = 2$ in `(MS-2)`) implies both $r = 5$ and $r = 7$; treat $r = 5, 7$ as specialized laboratories (especially `Nonic-five-cubic`) rather than independent blockers of the full goal.
+1. **Test the singular-surface $(2,2,3,4)$ target of `Nonic-five-cubic.md` §5** for any $P$-rational curve / fibration structure, or check whether $\mathrm{PSp}_4(3)$ is easier to rule out / attack than $A_9$ itself.
+2. **Note on strategic priority:** By `S81.1`/`S91.1`, closing totally real nonics (or degree-18 $r = 2$ in `(MS-2)`) implies both $r = 5$ and $r = 7$; treat $r = 5, 7$ as specialized laboratories (especially `Nonic-five-cubic`) rather than independent blockers of the full goal.

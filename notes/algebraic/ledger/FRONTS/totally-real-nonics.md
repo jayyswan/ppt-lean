@@ -90,7 +90,6 @@
 
 ## 5. Next Concrete Tests
 
-1. **P8 Session 124 checkpoint + cheap M-P0 test:** Run a B5 trace-zero search (like `a9.cs`) on small-discriminant totally real $\mathrm{PSL}(2,8)$ nonics from LMFDB to see if `M-P0` falls unconditionally in $P$ immediately; decide whether to pursue $F(Q_{5,K})$ or pivot P8 to all-degree methods.
+1. **P8 Session 124 checkpoint:** The cheap B5 search for M-P0 is **closed as infeasible** (2026-12-14, `notes/algebraic/LeadDF-triage.md` §2: the smallest totally real 9T27/9T32 fields have root disc $\ge 1.36\cdot10^4$; the expected search radius is about $5\cdot10^{13}$). Decide between $F(Q_{5,K})$, a moving-family B5 on the `S119` family, or pivoting P8 to all-degree methods.
 2. **Smooth cubic vs ellipse offset:** Test whether a drawable genus-1 curve (ellipse offset, parabola offset) can cross a cubic Bézier or conic with the exact degree-9 incidence of `nonic-levels.md` §5–§6 ($dy^2 = x^3 + x^2 + \epsilon$).
-3. **Lean quick win:** Formalize the smallest Voight $S_9$ nonic or `9T33` $A_9$ nonic in `Pptc/` (first Lean-verified primitive totally real nonic).
-4. **Audit `nonic-b5.md` §6** (klt + Brauer) before citing the Colliot–Thélène conditional reduction externally.
+3. **Audit `nonic-b5.md` §6** (klt + Brauer) before citing the Colliot–Thélène conditional reduction externally.
