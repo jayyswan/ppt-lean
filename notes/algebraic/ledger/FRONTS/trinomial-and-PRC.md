@@ -80,6 +80,6 @@ All of these are **necessary conditions on restricted towers or map families** �
 ## 4. Immediate Next Actions (Top Priority)
 
 1. ~~**Recover & test the unfinished Codex turn-[179]–[180] thread.**~~ **Done 2026-12-14** (`notes/algebraic/LeadA-sparse-auxiliaries.md`). The three-prime $S_n$ lemma (Newton-polygon $q$-cycle, Eisenstein, slope-$\tfrac12$ transposition) is proved and certified for fixed-coefficient families in infinitely many degrees `[proof-review][exact]`. It **fails the relevance test**: a root of $F(t,t^N)$ is a point of $\{F=0\}$, so obtaining it is `(MS-C)` again. The shapes we can solve carry only curves whose points are already dense. Closed; not a route.
-2. **Genus-5 Humbert square-class question over $M$ (`real-points.md` §6):** Test whether $u(s - \theta) \in M^\times K^{\times 2}$ has a solution or obstruction — a single negative instance disproves MO 518307!
+2. ~~**Genus-5 Humbert square-class question over $M$ (`real-points.md` §6).**~~ **Demoted 2026-12-14** (`notes/algebraic/LeadDF-triage.md` §1). Any instance presupposes a totally real quintic outside $M$, so it is not a disproof route. It stays open as an intermediate density question. Its sub-question is whether the Humbert curves of rational $S_5$ quintics have $L$-points.
 3. **One totally real $A_9$ or $S_9$ field in $M_8$ alone:** Cleanest falsifiable benchmark separating $M_8$ from $P$.
 4. **Audit `sparse-degrees.md` §§2–5** (Hilbert square + Sylow index lowering + cyclic pair-twist Kummer points) and **`real-points.md` §§2–4** before building further on them.
