@@ -25,6 +25,13 @@
 - **Smaller singular-surface target (§5):** Imposing $T(Y^2/x) = T(Y^4/x) = 0$ makes $[Y]$ a singular point of $S_{x,L}$ (splitting the residual $(2,2,3)$ degree-12 system into two **sextics**!). Second Krawczyk certificate passes; **missing step:** an $F$-point $Y$ near that branch on the $(2,2,3,4)$ surface in $\mathbb{P}^6$.
 - **Note:** $\mathrm{PSp}_4(3)$ is **distinct** from Claude's 21 simple groups of `S82.4` (it has minimal permutation degree 27).
 
+### 2.1a Line-First Form and the Twisted-Cubic Locus (`Nonic-five-twisted-cubic.md`, 2026-12-15)
+- **Line-first form `[proof]`:** the construction above is equivalent to: a line $\mathbb P(M)$ on $X=\{T(v)=T(v^3)=0\}\subset\mathbb P^7$, plus $u$ with $T(uMM)=T(u^2M)=0$ and $81T(u^3)=T(u)^3$. Then $p_3=-\tfrac{T(u)}3 s\,p_2$ on $N=\langle u-T(u)/9, M\rangle$. Over each $M$ there are 12 planes, cut out on $\mathbb P^3$ by a pencil of quadrics $\{T(vu^2)\}_{v\in M}$ and a cubic.
+- **No rank-2 member `[proof]`:** every member has rank $\ge3$ ($=3$ iff $T(w^4/v)=0$). The §5 trick (rank 2 gives 6 + 6) has no line-first analogue.
+- **Twisted-cubic locus $Z'$ `[proof-review]`:** if the base quartic contains a line, then 12 = 3 + 9 and a cubic gives an $F$-plane. $Z'$ is exactly $V_4=hF[g]_{\le3}$ (extension-field Vosper), and by the residue theorem the cubic on $V_4$ has Waring rank 2. Normal form: $g f_g'(g)\in F^\times K^{\times3}$ plus two trace conditions on the cube root, a Kummer (cube-class) condition.
+- **Tests `[numerical]`:** fibre over generic $g$ = **2916** ($=2^2 3^6$, full Bézout; homotopy with 0 failures), monodromy orbit of one solution $\ge 200$. Real-type solutions with good real conics ($p_4$ sign change) **exist** for signature $(5,2)$, so there is no S45.1-type sign obstruction. Verdict: real-feasible, but an $F$-point on a 2916-sheeted cover, which is the same wall as §5 and D3P.
+- **Untested codim-1 leads:** "coplanar four" (12 = 4 + 8 on the base elliptic quartic, a quartic and an octic step), and Eckardt points on $S_{x,L}$ (one Eckardt point forces line group $\ne\mathrm{PSp}_4(3)$, hence 1).
+
 ### 2.2 Other $A_9\ r = 5$ Routes & Scoped Kills
 - **Trace-form obstruction on $V_3$-lines (`S45.1` `[proof-review]`):** For $r = 5$ ($s = 2$), $p_4 > 0$ strictly on every real line in $V_3$ (isotropy/radical sign lemma; numerically $\ge 0.12 |y|^4$). **Lines in $V_3$ are dead for $r = 5$.**
 - **Conics in $V_3$ (`S45`–`S56`):** Real conics *do* reach $V_4$ when the plane has trace signature $(2,1)$ (`Lemma C`, $\operatorname{Tr}(Q_1 Q_2) < 0$), *but* every natural slice has high degree with full monodromy:
@@ -59,4 +66,5 @@ Hardest non-totally-real nonic signature: the trace quadric $\{p_1 = p_2 = 0\}$ 
 ## 4. Next Concrete Moves
 
 1. **Test the singular-surface $(2,2,3,4)$ target of `Nonic-five-cubic.md` §5** for any $P$-rational curve / fibration structure, or check whether $\mathrm{PSp}_4(3)$ is easier to rule out / attack than $A_9$ itself.
+1a. **Codim-1 splittings (`Nonic-five-twisted-cubic.md` §5):** compute the degree of the "coplanar four" divisor $Z_4$, or of the Eckardt divisor, along an $F$-rational curve of lines or of $L$'s. Only a count $\le 8$, or Galois splitting, would make either a route. The twisted-cubic locus $Z'$ is done (2916-sheeted).
 2. **Note on strategic priority:** By `S81.1`/`S91.1`, closing totally real nonics (or degree-18 $r = 2$ in `(MS-2)`) implies both $r = 5$ and $r = 7$; treat $r = 5, 7$ as specialized laboratories (especially `Nonic-five-cubic`) rather than independent blockers of the full goal.
