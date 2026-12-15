@@ -1,0 +1,45 @@
+# N5E monodromy runs (N5E_monodromy2.py seeds 31,32 R=0.4; 41,42 R=2.0; 43 R=1.2; N5E_rebase.py seeds 51,52 R=0.8 s0=1.0)
+seed 31 loop 0: failed 3 (first pass 6), moved 74, injective True
+seed 31 loop 1: failed 4 (first pass 9), moved 91, injective True
+seed 31 loop 2: failed 1 (first pass 3), moved 77, injective True
+seed 31 loop 3: failed 3 (first pass 8), moved 96, injective True
+seed 32 loop 0: failed 4 (first pass 8), moved 102, injective True
+seed 32 loop 1: failed 1 (first pass 4), moved 48, injective True
+seed 32 loop 2: failed 0 (first pass 3), moved 68, injective True
+seed 32 loop 3: failed 0 (first pass 2), moved 62, injective True
+seed 41 loop 0: failed 5 (first pass 18), moved 128, injective True
+seed 41 loop 1: failed 4 (first pass 16), moved 113, injective True
+seed 41 loop 2: failed 7 (first pass 25), moved 126, injective True
+seed 42 loop 0: failed 7 (first pass 12), moved 114, injective True
+seed 42 loop 1: failed 9 (first pass 22), moved 111, injective True
+seed 42 loop 2: failed 0 (first pass 7), moved 68, injective True
+seed 43 loop 0: failed 9 (first pass 17), moved 125, injective True
+seed 43 loop 1: failed 5 (first pass 11), moved 118, injective True
+seed 43 loop 2: failed 7 (first pass 13), moved 112, injective True
+transferred: max residual 4.8e-11, min pairwise distance 6.77e-01, s' of the three stragglers [-1.1569+0.j -1.1494+0.j -1.1559-0.j]
+rebase seed 51 loop 0: failed 0, moved 18, stragglers -> [  5  11 101]
+rebase seed 51 loop 1: failed 4, moved 133, stragglers -> [130 101 102]
+rebase seed 51 loop 2: failed 4, moved 109, stragglers -> [ 21  11 130]
+transferred: max residual 4.8e-11, min pairwise distance 6.77e-01, s' of the three stragglers [-1.1569+0.j -1.1494+0.j -1.1559-0.j]
+rebase seed 52 loop 0: failed 6, moved 91, stragglers -> [  5  11 148]
+rebase seed 52 loop 1: failed 1, moved 121, stragglers -> [130  69  58]
+rebase seed 52 loop 2: failed 3, moved 94, stragglers -> [  5  11 113]
+
+# N5E_orbits.py
+23 loops; orbit sizes: [150]
+complete permutation, cycle type: [15, 13, 11, 8, 5, 5, 3, 2, 2, 2, 2, 1, ...]
+complete permutation, cycle type: [41, 15, 2, 2, 2, 1, ...]
+complete permutation, cycle type: [21, 12, 7, 4, 4, 3, 3, 2, 2, 2, 2, 2, 2, 2, 1, ...]
+complete permutation, cycle type: [7, 6, 3, 2, 1, ...]
+
+# N5E_group.py
+orbits of <complete perms>: [107, 1, 1, 1, 1, 1] ... 44 orbits
+big orbit size 107; minimal block sizes containing {a,b}: min 107, all equal m: True  -> primitive: True
+perm 0: g^1320 has nontrivial cycles [13] (a 13-cycle), inside big orbit: True
+perm 1: g^30 has nontrivial cycles [41] (a 41-cycle), inside big orbit: True
+perm 2: g^12 has nontrivial cycles [7, 7, 7, 7] (a 7-cycle), inside big orbit: True
+perm 3: g^6 has nontrivial cycles [7] (a 7-cycle), inside big orbit: True
+perm 0: cycle type [15, 13, 11, 8, 5, 5, 3, 2, 2, 2, 2], odd
+perm 1: cycle type [41, 15, 2, 2, 2], odd
+perm 2: cycle type [21, 12, 7, 4, 4, 3, 3, 2, 2, 2, 2, 2, 2, 2], even
+perm 3: cycle type [7, 6, 3, 2], even

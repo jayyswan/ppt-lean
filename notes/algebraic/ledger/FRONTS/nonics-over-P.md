@@ -30,7 +30,14 @@
 - **No rank-2 member `[proof]`:** every member has rank $\ge3$ ($=3$ iff $T(w^4/v)=0$). The §5 trick (rank 2 gives 6 + 6) has no line-first analogue.
 - **Twisted-cubic locus $Z'$ `[proof-review]`:** if the base quartic contains a line, then 12 = 3 + 9 and a cubic gives an $F$-plane. $Z'$ is exactly $V_4=hF[g]_{\le3}$ (extension-field Vosper), and by the residue theorem the cubic on $V_4$ has Waring rank 2. Normal form: $g f_g'(g)\in F^\times K^{\times3}$ plus two trace conditions on the cube root, a Kummer (cube-class) condition.
 - **Tests `[numerical]`:** fibre over generic $g$ = **2916** ($=2^2 3^6$, full Bézout; homotopy with 0 failures), monodromy orbit of one solution $\ge 200$. Real-type solutions with good real conics ($p_4$ sign change) **exist** for signature $(5,2)$, so there is no S45.1-type sign obstruction. Verdict: real-feasible, but an $F$-point on a 2916-sheeted cover, which is the same wall as §5 and D3P.
-- **Untested codim-1 leads:** "coplanar four" (12 = 4 + 8 on the base elliptic quartic, a quartic and an octic step), and Eckardt points on $S_{x,L}$ (one Eckardt point forces line group $\ne\mathrm{PSp}_4(3)$, hence 1).
+- **Codim-1 leads:** "coplanar four" (12 = 4 + 8 on the base elliptic quartic, a quartic and an octic step) is untested. Eckardt points on $S_{x,L}$ are **done** (§2.1b).
+
+### 2.1b Eckardt Divisor (`Nonic-five-eckardt.md`, 2026-12-15)
+- **Mechanism `[proof]`:** an $F$-surface $S_{x,L}$ with a unique Eckardt point has an $F$-line through it (real binary cubic over $F$). This needs no 27 real lines and no $\mathrm{PSp}_4(3)$ argument.
+- **Degree `[proof]` + `[numerical]`:** the Eckardt divisor in $\mathbb P^{19}$ has degree 100 (calibrated), with weight 75, so at fixed $x$ it is a surface $D_x\subset\mathbb P^3_{\rm spinor}$ of degree **150**. Along the certificate's spinor line there are exactly 150 distinct nonsingular points. 20 are real, and 15 of those have a good real line.
+- **Monodromy:** **$S_{150}$** (transitive, primitive 107-suborbit, 41-cycle, odd element; Jordan).
+- **v-first form `[proof]`:** Eckardt at $v$ $\iff$ the pencil $\langle B_x, T(v\,w^2)\rangle$ on a 4-space $U_v$ has a line in its base quartic, the $Z'$ condition again.
+- **Verdict:** real-feasible, but an $F$-point is needed on an irreducible degree-150 surface. Same wall.
 
 ### 2.2 Other $A_9\ r = 5$ Routes & Scoped Kills
 - **Trace-form obstruction on $V_3$-lines (`S45.1` `[proof-review]`):** For $r = 5$ ($s = 2$), $p_4 > 0$ strictly on every real line in $V_3$ (isotropy/radical sign lemma; numerically $\ge 0.12 |y|^4$). **Lines in $V_3$ are dead for $r = 5$.**
@@ -66,5 +73,5 @@ Hardest non-totally-real nonic signature: the trace quadric $\{p_1 = p_2 = 0\}$ 
 ## 4. Next Concrete Moves
 
 1. **Test the singular-surface $(2,2,3,4)$ target of `Nonic-five-cubic.md` §5** for any $P$-rational curve / fibration structure, or check whether $\mathrm{PSp}_4(3)$ is easier to rule out / attack than $A_9$ itself.
-1a. **Codim-1 splittings (`Nonic-five-twisted-cubic.md` §5):** compute the degree of the "coplanar four" divisor $Z_4$, or of the Eckardt divisor, along an $F$-rational curve of lines or of $L$'s. Only a count $\le 8$, or Galois splitting, would make either a route. The twisted-cubic locus $Z'$ is done (2916-sheeted).
+1a. **Codim-1 splittings (`Nonic-five-twisted-cubic.md` §5):** the Eckardt divisor is **done** (150 points per spinor line, monodromy $S_{150}$; `Nonic-five-eckardt.md`), and so is the twisted-cubic locus $Z'$ (2916-sheeted). Coplanar four $Z_4$ remains, but it has the same shape (a divisor in the 8-dimensional family of lines $M$). Do not start it without a structural reason to expect a degree-$\le 8$ restriction.
 2. **Note on strategic priority:** By `S81.1`/`S91.1`, closing totally real nonics (or degree-18 $r = 2$ in `(MS-2)`) implies both $r = 5$ and $r = 7$; treat $r = 5, 7$ as specialized laboratories (especially `Nonic-five-cubic`) rather than independent blockers of the full goal.
