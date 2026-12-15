@@ -66,7 +66,7 @@
   - At $S = 2/3$: two explicit totally real $\mathrm{P\Gamma L}(2,8)$ nonics over $\mathbb{Q}$ (`S119.5` `[exact]`), with real normal form $Z_{2/3}: \ell' = X \tilde B(X)^2 / \tilde A(X)^2$ certified **exact** over $F = \mathbb{Q}(\sqrt{169971})$ (`S122.2` `[exact]`, correcting `S121.2`'s double-precision float slip).
 - **Containment kills (`S120`–`S123`):**
   - Direct crossing $y = \tilde A/\tilde B$ vs $x = \lambda y^2$ (`S120.2`) **closed** by Jason (Dec 10): rational-function graphs of degree $> 1/1$ are not drawable.
-  - Polynomial-curve pencils (`S120.4`), uniform containment in $D_K$ / fact 5 (`S121.4`), $Q_4$-lines (`S122.3`: forced imprimitive $\chi_z = g(x^3)$ by Cauchy–Schwarz), and **all closing-row linear-space / cubic-type mechanisms** (`S123.2`–`S123.3` `[exact mod p]`: $\deg G3_{T_6} > 43$, $D_K$ weights $4,5$) are **closed**.
+  - Polynomial-curve pencils (`S120.4`), uniform containment in $D_K$ / fact 5 (`S121.4`), $Q_4$-lines (`S122.3`: forced imprimitive $\chi_z = g(x^3)$ by Cauchy–Schwarz; now `[proof-review]`, with an independent proof in `Collab-nonic-rowE.md` §4), and **all closing-row linear-space / cubic-type mechanisms** (`S123.2`–`S123.3` `[exact mod p]`: $\deg G3_{T_6} > 43$, $D_K$ weights $4,5$) are **closed**.
   - **What survives in Phase C2:** $P$-lines on $Q_{5,K}$ (6-dim family, $Q_4|_\ell$ real-rooted on ~92%) or 4-secant $P$-lines of $D_K$ (8-dim family, `S122.4`), or trying **B5 / PH-offset** on small-discriminant $\mathrm{PSL}(2,8)$ fields!
 
 ### 3.5 Simultaneous Squares (`two-squares.md` + `R1`–`R3`)
@@ -74,7 +74,12 @@
 - Codex `two-squares.md` `[proof-review][exact]` improved this to **6 simultaneous squares** + 2 open rank tests (spending one real octic on the line parameter) and constructed **2 fixed positive-definite forms with dense simultaneous squares** over a degree-$\le 3$ field $B$ for **every** totally real nonic (via $q = r^2 - (t-1)f(t)$ elliptic curve + Kronecker density). **Gap: 4 forms missing** (a 3rd fixed form jumps to genus 5).
 
 ### 3.6 Other Classic Nonic Targets (Status Summary)
-- **Row E (`D1E.md`):** Centred $25 p_3 p_7 = 21 p_5^2$ (degree 10 hypersurface, normal form $\sigma(t)E(t^2) + r(t)$); locally soluble everywhere on $q_3$; height-2 box search null (195k directions); **open** (versality).
+- **Row E (`D1E.md`, `Collab-nonic-rowE.md`):** Centred $25 p_3 p_7 = 21 p_5^2$ (degree 10 hypersurface, normal form $\sigma(t)E(t^2) + r(t)$). The height-2 box search on $q_3$ was null (195k directions), and so was the collaborator's search. **2026-12-15 (collaborator notes):**
+  - rational Row E generators for all 11 Voight nonics `[exact]`: the first non-planted points, but no new fields;
+  - no local obstruction for **any** nonic étale algebra `[proof-review]`, which closes `D1E` §6's kill test. This mostly follows from B5-Local already, since B5 points are the zeros with $c_1=c_2=0$;
+  - infinitely many $S_9$ fields in $P$ with prescribed local completions `[proof-review]`.
+
+  Still **open** (versality, global). Row E is general type, so B5 stays the preferred conditional route.
 - **Surface $S$ of good lines in $L_{135}$ (`D5.md`, `Z8`, `B3`):** One $P$-line off pairing $\mathbb{P}^3$'s closes totally real nonics via T2 (septic cut $p_7$). `D5.md` found $\deg S \ge 1466$ `[numerical, 45 digits]` and corrected $K_S = 13H - 3R$ (`S` meets all 945 pairing components along curves $J'_\pi$, $\deg J'_\pi \ge 52$), reopening whether a pencil of degree $d \le 8$ with $R \cdot D \ge d(16-d)/3$ exists (**open**).
 - **Degree-20 auxiliary (`independent-auxiliaries.md` §3):** For any totally real nonic $K$, an irreducible degree-20 $S_{20}$ polynomial with 2 real roots (explicit for $q_3$ in `q3-auxiliary20.txt` `[exact]`), either real root giving $K \subset P$ via $D_K$ (`Bézier × y = x^3`). **Gap:** obtaining either root of the degree-20 auxiliary.
 
