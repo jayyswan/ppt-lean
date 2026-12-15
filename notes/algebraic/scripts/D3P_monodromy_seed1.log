@@ -1,0 +1,36 @@
+[11:16:04 +      0s] seed 1, 60 loops max; start residual 5.94e-14, cond 5.19e+03
+[11:16:05 +      1s] loop 0: 2 solutions (+1, 0 failed paths), stable 0, 1s
+[11:16:09 +      5s] loop 1: 3 solutions (+1, 0 failed paths), stable 0, 4s
+[11:16:12 +      8s] loop 2: 6 solutions (+3, 0 failed paths), stable 0, 3s
+[11:16:21 +     18s] loop 3: 12 solutions (+6, 0 failed paths), stable 0, 10s
+[11:16:37 +     33s] loop 4: 20 solutions (+8, 1 failed paths), stable 0, 15s
+[11:16:53 +     50s] loop 5: 35 solutions (+15, 4 failed paths), stable 0, 16s
+[11:17:15 +     72s] loop 6: 58 solutions (+23, 3 failed paths), stable 0, 22s
+[11:17:57 +    113s] loop 7: 105 solutions (+47, 3 failed paths), stable 0, 41s
+[11:18:57 +    173s]   loop 8: tracked 88/105, +70 new, 4 failed, total 175, 1.46 paths/s, ~12s left
+[11:19:04 +    180s] loop 8: 188 solutions (+83, 5 failed paths), stable 0, 67s
+[11:20:42 +    278s]   loop 9: tracked 39/188, +27 new, 3 failed, total 215, 0.40 paths/s, ~374s left
+[11:21:45 +    341s]   loop 9: tracked 49/188, +31 new, 4 failed, total 219, 0.30 paths/s, ~456s left
+[11:23:43 +    460s]   loop 9: tracked 66/188, +44 new, 6 failed, total 232, 0.24 paths/s, ~516s left
+[11:24:45 +    521s]   loop 9: tracked 163/188, +118 new, 11 failed, total 306, 0.48 paths/s, ~52s left
+[11:24:59 +    536s] loop 9: 326 solutions (+138, 11 failed paths), stable 0, 355s
+[11:25:59 +    596s]   loop 10: tracked 57/326, +40 new, 4 failed, total 366, 0.95 paths/s, ~283s left
+[11:27:00 +    656s]   loop 10: tracked 121/326, +89 new, 12 failed, total 415, 1.01 paths/s, ~204s left
+[11:28:00 +    717s]   loop 10: tracked 186/326, +140 new, 15 failed, total 466, 1.03 paths/s, ~136s left
+[11:29:15 +    792s]   loop 10: tracked 212/326, +159 new, 20 failed, total 485, 0.83 paths/s, ~138s left
+[11:30:17 +    853s]   loop 10: tracked 246/326, +185 new, 25 failed, total 511, 0.77 paths/s, ~103s left
+[11:31:19 +    916s]   loop 10: tracked 262/326, +200 new, 25 failed, total 526, 0.69 paths/s, ~93s left
+[11:32:23 +    979s]   loop 10: tracked 278/326, +214 new, 26 failed, total 540, 0.63 paths/s, ~77s left
+[11:33:26 +   1042s]   loop 10: tracked 290/326, +225 new, 27 failed, total 551, 0.57 paths/s, ~63s left
+[11:34:30 +   1106s]   loop 10: tracked 304/326, +236 new, 27 failed, total 562, 0.53 paths/s, ~41s left
+[11:35:33 +   1169s]   loop 10: tracked 318/326, +248 new, 29 failed, total 574, 0.50 paths/s, ~16s left
+[11:36:01 +   1197s] loop 10: 579 solutions (+253, 30 failed paths), stable 0, 662s
+[11:37:27 +   1284s]   loop 11: tracked 18/579, +9 new, 0 failed, total 588, 0.21 paths/s, ~2689s left
+[11:39:26 +   1402s]   loop 11: tracked 43/579, +22 new, 2 failed, total 601, 0.21 paths/s, ~2551s left
+[11:40:32 +   1468s]   loop 11: tracked 66/579, +34 new, 5 failed, total 613, 0.24 paths/s, ~2104s left
+[11:41:32 +   1528s]   loop 11: tracked 93/579, +52 new, 6 failed, total 631, 0.28 paths/s, ~1729s left
+[11:42:33 +   1589s]   loop 11: tracked 122/579, +74 new, 8 failed, total 653, 0.31 paths/s, ~1469s left
+[11:43:33 +   1650s]   loop 11: tracked 144/579, +90 new, 10 failed, total 669, 0.32 paths/s, ~1367s left
+[11:44:34 +   1711s]   loop 11: tracked 171/579, +111 new, 10 failed, total 690, 0.33 paths/s, ~1225s left
+[11:45:37 +   1774s]   loop 11: tracked 200/579, +129 new, 10 failed, total 708, 0.35 paths/s, ~1092s left
+[12:04:17 +   2894s]   loop 11: tracked 210/579, +135 new, 10 failed, total 714, 0.12 paths/s, ~2981s left
