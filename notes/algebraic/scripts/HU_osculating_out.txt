@@ -1,0 +1,31 @@
+f = x^5 - 5x^3 + x^2 + 3x - 1, theta = [-2.174425 -0.878095  0.36968   0.722813  1.960027]
+psi arc: -0.4717698271969253 0.4310485032210951
+real-fibre counts over the tau grid: {0: 1, 1: 523, 3: 77}
+  from tau = -1000 : 1 real points
+  from tau = -1.782 : 3 real points
+  from tau = -0.2031 : 1 real points
+  from tau = +0 : 0 real points
+  from tau = +0.001 : 1 real points
+  from tau = +1.023 : 3 real points
+  from tau = +1.782 : 1 real points
+  from tau = +2.047 : 3 real points
+  from tau = +4.702 : 1 real points
+
+f = x^5 - 5x^3 + x^2 + 5x - 1, theta = [-2.043141 -1.130127  0.199933  1.27684   1.696495]
+psi arc: -0.5326256184896132 0.45516336843005023
+real-fibre counts over the tau grid: {1: 19, 2: 4, 3: 564, 5: 14}
+  from tau = -1000 : 3 real points
+  from tau = -6.804 : 2 real points
+  from tau = -6.497 : 3 real points
+  from tau = -3.732 : 1 real points
+  from tau = -1.551 : 3 real points
+  from tau = -0.4062 : 2 real points
+  from tau = -0.3878 : 3 real points
+  from tau = +0 : 2 real points
+  from tau = +0.001 : 3 real points
+  from tau = +0.2127 : 5 real points
+  from tau = +0.3224 : 3 real points
+  from tau = +1.122 : 5 real points
+  from tau = +1.414 : 3 real points
+  from tau = +7.816 : 2 real points
+  from tau = +8.185 : 3 real points
