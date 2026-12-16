@@ -77,7 +77,7 @@ Prioritized across both Claude and Codex proofs:
 
 ## 3. Open Questions for Jason
 
-1. **MathOverflow 518307 replies:** Did the MathOverflow thread (posted Nov 30) receive any replies or literature pointers? (Agents cannot fetch MO directly.)
+1. ~~**MathOverflow 518307 replies:** Did the MathOverflow thread (posted Nov 30) receive any replies or literature pointers?~~ **Answered 2026-12-15:** no answers or comments (+6, 269 views), read through the Stack Exchange API, which agents can use with approval. MO 214693 is still unanswered after 11 years, and our MO-214693 result answers it. Outreach plan and decisions: `notes/algebraic/Outreach-and-next-steps.md`.
 2. **Additional MO posts (optional from Claude S100/S110):** Do you want to post either (a) the PRC equivalence ($F \subset \mathbb{R}_{\mathrm{alg}}$ closed under real roots of $x^n + ax + b$ is real closed $\iff$ PRC) or (b) the $2\cos(2\pi/23)$ question?
 3. **Priority split across fronts:** In Codex turn [171] you asked to shift away from spending all budget on nonics toward all-degree methods (unrestricted trinomials), while Claude Line P8 is at its Session 124 checkpoint on totally real $\mathrm{PSL}(2,8)$ nonics. Confirm whether future agent sessions should prioritize:
    - **(i) All-degree unrestricted trinomials** (turn-[179]–[180] $F(t, t^N)$ now closed, not relevant — see Lead A; next: audit `sparse-degrees.md` + genus-5 Humbert exception / Lead F),
