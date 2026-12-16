@@ -1,0 +1,77 @@
+### u=prod:0,3
+# survivors: 0
+q2 # survivors: 0
+q3 # survivors: 0
+q5 # survivors: 0
+q6 # survivors: 0
+q7 # survivors: 0
+q10 # survivors: 0
+q11 # survivors: 0
+q13 # survivors: 0
+c2 # survivors: 0
+c3 # survivors: 0
+c5 # survivors: 0
+c6 # survivors: 0
+c7 # survivors: 0
+### u=prod:-3,1
+# survivors: 0
+q2 # survivors: 0
+q3 # survivors: 0
+q5 # survivors: 0
+q6 # survivors: 0
+q7 # survivors: 0
+q10 # survivors: 0
+q11 # survivors: 0
+q13 # survivors: 0
+c2 # survivors: 0
+c3 # survivors: 0
+c5 # survivors: 0
+c6 # survivors: 0
+c7 # survivors: 0
+### u=prod:1/2,3
+# survivors: 0
+q2 # survivors: 0
+q3 # survivors: 0
+q5 # survivors: 0
+q6 # survivors: 0
+q7 # survivors: 0
+q10 # survivors: 0
+q11 # survivors: 0
+q13 # survivors: 0
+c2 # survivors: 0
+c3 # survivors: 0
+c5 # survivors: 0
+c6 # survivors: 0
+c7 # survivors: 0
+### u=conj
+# survivors: 0
+q2 # survivors: 0
+q3 # survivors: 0
+q5 # survivors: 0
+q6 # survivors: 0
+q7 # survivors: 0
+q10 # survivors: 0
+q11 # survivors: 0
+q13 # survivors: 0
+c2 # survivors: 0
+c3 # survivors: 0
+c5 # survivors: 0
+c6 # survivors: 0
+c7 # survivors: 0
+### u=ctrl
+# survivors: 2
+-1 1
+-9 5
+q2 # survivors: 0
+q3 # survivors: 0
+q5 # survivors: 0
+q6 # survivors: 0
+q7 # survivors: 0
+q10 # survivors: 0
+q11 # survivors: 0
+q13 # survivors: 0
+c2 # survivors: 0
+c3 # survivors: 0
+c5 # survivors: 0
+c6 # survivors: 0
+c7 # survivors: 0

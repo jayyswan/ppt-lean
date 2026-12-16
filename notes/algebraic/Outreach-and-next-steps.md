@@ -157,7 +157,9 @@ gets one task with a clear pass/fail result.
    queued. Gate for the Humbert parts of §3.2.
 3. **The $F(i)$-PAC question (§3.3):** a literature search first, then a proof attempt. If the
    literature settles it, that is itself worth citing or posting.
-4. **The Humbert class question as a finite computation.**
+4. **The Humbert class question as a finite computation.** *Done 2026-12-16
+   (`Humbert-class-search.md`): no hits. The premise below fails, because bounded-degree misses are
+   expected for any genus-5 curve.*
    - Set-up: for $x^5 - 5x^3 + x^2 + 3x - 1$ and a non-square class $u$, search small solvable number
      fields $F \subset L$ (quadratic, cubic, radical) for $s$ with
      $u(s - \theta) \in F^\times (FK)^{\times 2}$. Whether a given $s$ works is decidable in PARI.

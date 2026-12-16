@@ -1,0 +1,6 @@
+2-theta trivial: 1
+-1-theta trivial: 0   (-1-theta)(-9/5-theta) trivial: 1
+[-1]+[3]=[-2]: 1   [-1]+[3] trivial: 0
+[3]+[1/3]=[-2/11]: 1   [3]+[1/3] trivial: 0
+targets nontrivial: [0]+[3] 1  [-3]+[1] 1  [1/2]+[3] 1  theta^2+1 1
+(12:10) gp > 

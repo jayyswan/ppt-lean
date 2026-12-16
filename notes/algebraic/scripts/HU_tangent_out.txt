@@ -1,0 +1,19 @@
+== s1=-1 w1=1 s2=2 w2=1 eps=1   u trivial over Q: 0
+   factor deg 8 mult 1 real roots 4 gal S8  
+== s1=-1 w1=1 s2=2 w2=-1 eps=1   u trivial over Q: 0
+   factor deg 8 mult 1 real roots 4 gal S8  
+== s1=0 w1=1 s2=1 w2=1 eps=-1   u trivial over Q: 0
+   factor deg 8 mult 1 real roots 0 gal [S(4)^2]2  
+== s1=0 w1=1 s2=1 w2=-1 eps=-1   u trivial over Q: 0
+   factor deg 8 mult 1 real roots 0 gal S8  
+== s1=-9/4 w1=59/32 s2=0 w2=1 eps=-1   u trivial over Q: 0
+   factor deg 1 mult 1 real roots 1  2*t + 1
+   factor deg 7 mult 1 real roots 3 gal S7  
+== s1=-9/4 w1=59/32 s2=0 w2=-1 eps=-1   u trivial over Q: 0
+   factor deg 8 mult 1 real roots 4 gal S8  
+== s1=-9/4 w1=59/32 s2=1 w2=1 eps=-1   u trivial over Q: 0
+   factor deg 8 mult 1 real roots 4 gal S8  
+== s1=-9/4 w1=59/32 s2=1 w2=-1 eps=-1   u trivial over Q: 0
+   factor deg 1 mult 1 real roots 1  2*t + 1
+   factor deg 7 mult 1 real roots 3 gal S7  
+(12:11) gp > 
