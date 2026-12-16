@@ -23,3 +23,17 @@ Backend: Python (numpy, mpmath), user-approved because the Wolfram MCP times out
     R.D >= d(16-d)/3, which upper bounds do not exclude;
   - deg J'_pi >= 52.
 - D5 still open; needs NS(S) or the components of R (Macaulay2/Singular, not installed).
+- Third pass (2026-12-16, Claude Code; recommendation "finish D5"):
+  - [Proof] Hodge index: at most one fibration with fibre Pluecker degree <= 8 once deg > 128, since
+    D1.D2 <= 2 d1 d2 / h < 1. So it is invariant under the full stabiliser. A9 (or PSL(2,8)) then
+    fixes every fibre. Hurwitz (A9: genus <= 21) / span + Castelnuovo (PSL(2,8): genus <= 2) leave no
+    invariant curve of degree <= 8. **D5 closed negatively**; no NS(S) needed.
+  - Numerical monodromy (scripts/D5_monodromy.py, D5_monodromy_verify.py):
+    - S is irreducible (clean graph: 13,922 of 13,946 lines in one component after 5 loops);
+    - deg S >= 13,946 (2432 real).
+  - New components of F_1(X) [proof]:
+    - 12,960 zeta7-planes <L_s, e_i - e_j>;
+    - the Laurent component <t, 1/t>, sum t^{+-1,+-3,+-5} = 0. It is non-reduced in Z; degree >= 4222,
+      one orbit (scripts/D5_laurent.py);
+    - 36 three-dimensional cones through the singular points e_i - e_j of X.
+  - Gap left: Serrano on a possibly singular S (nef-and-big version not checked).

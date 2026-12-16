@@ -80,7 +80,13 @@
   - infinitely many $S_9$ fields in $P$ with prescribed local completions `[proof-review]`.
 
   Still **open** (versality, global). Row E is general type, so B5 stays the preferred conditional route.
-- **Surface $S$ of good lines in $L_{135}$ (`D5.md`, `Z8`, `B3`):** One $P$-line off pairing $\mathbb{P}^3$'s closes totally real nonics via T2 (septic cut $p_7$). `D5.md` found $\deg S \ge 1466$ `[numerical, 45 digits]` and corrected $K_S = 13H - 3R$ (`S` meets all 945 pairing components along curves $J'_\pi$, $\deg J'_\pi \ge 52$), reopening whether a pencil of degree $d \le 8$ with $R \cdot D \ge d(16-d)/3$ exists (**open**).
+- **Surface $S$ of good lines in $L_{135}$ (`D5.md`, `Z8`, `B3`):** One $P$-line off pairing $\mathbb{P}^3$'s closes totally real nonics via T2 (septic cut $p_7$). `D5.md` found $\deg S \ge 1466$ `[numerical, 45 digits]` and corrected $K_S = 13H - 3R$ (`S` meets all 945 pairing components along curves $J'_\pi$, $\deg J'_\pi \ge 52$), reopening whether a pencil of degree $d \le 8$ with $R \cdot D \ge d(16-d)/3$ exists. **Closed negatively 2026-12-16 (`D5.md` §9):**
+  - **Uniqueness `[proof]`.** Hodge index allows at most one fibration with fibre degree $\le 8$ once $\deg > 128$, because $D_1\cdot D_2 \le 128/h < 1$. So any such fibration is $S_9$-invariant.
+  - **Fibres `[proof]`.** An $A_9$- or $\mathrm{PSL}(2,8)$-invariant curve of degree $\le 8$ cannot exist (Hurwitz, or span plus Castelnuovo). So no such pencil exists, with no $\mathrm{NS}(S)$ needed.
+  - **Numerics.** $S$ is irreducible, with $\deg S \ge 13{,}946$ (clean monodromy).
+  - **New components of $F_1(X)$ `[proof]`.** 12,960 $\zeta_7$-planes; a non-reduced Laurent component $\langle t, t^{-1}\rangle$ of degree $\ge 4222$; 36 three-dimensional cones through $e_i - e_j$.
+  - **Gap.** Serrano on a possibly singular $S$.
+  - **Open on this route.** F-curves of gonality $\le 8$ that are not in $|mH|$.
 - **Degree-20 auxiliary (`independent-auxiliaries.md` §3):** For any totally real nonic $K$, an irreducible degree-20 $S_{20}$ polynomial with 2 real roots (explicit for $q_3$ in `q3-auxiliary20.txt` `[exact]`), either real root giving $K \subset P$ via $D_K$ (`Bézier × y = x^3`). **Gap:** obtaining either root of the degree-20 auxiliary.
 
 ---
