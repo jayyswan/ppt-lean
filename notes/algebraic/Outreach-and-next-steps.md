@@ -176,4 +176,5 @@ arc-length differential that is holomorphic on a non-CM curve. This does not hel
 - Start the MO-214693 audit (§4.1)?
 - Draft the revised 518307 text, the spin-off question and the 214693 answer?
 - Comment on lefttosolve #257775?
-- Unpark the arc-length division triage?
+- ~~Unpark the arc-length division triage?~~ Done 2026-12-16: negative, stays parked
+  (`Triage-arc-length-division.md`).
