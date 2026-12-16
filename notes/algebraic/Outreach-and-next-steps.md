@@ -97,6 +97,11 @@ Then add a bounty once there is enough reputation.
 
 ### 3.3 One narrow spin-off question (new, not elsewhere in the ledger)
 
+*Triaged 2026-12-16 (`Triage-Fi-PAC.md`): same wall. $F(i)$ PAC gives only conjugate pairs. Turning
+them into points on a genus-$g$ curve costs `(MS-2)` in degree about $g+1$. The
+$\mathbb{Z}/2 * \hat{\mathbb{Z}}$ remark below is wrong, because PRC is not a property of the Galois
+group. What remains is the trinomial-free question (Q-a) of that note, to ask experts.*
+
 > **Question.** Let $F \subset \mathbb{R}$ be closed under real roots of $x^n + ax + b$, and suppose
 > $F(i)$ is PAC. Must $F$ be real closed?
 
@@ -155,7 +160,9 @@ gets one task with a clear pass/fail result.
    computation. Gate for §3.1.
 2. **Audit of `real-points.md` §§2–4** (genus 2–5 density over $M$, the Humbert exception). Already
    queued. Gate for the Humbert parts of §3.2.
-3. **The $F(i)$-PAC question (§3.3):** a literature search first, then a proof attempt. If the
+3. ~~**The $F(i)$-PAC question (§3.3)**~~ *Done 2026-12-16 (`Triage-Fi-PAC.md`): the literature
+   does not settle it, and it is the same wall.* Original item: a literature search first, then a
+   proof attempt. If the
    literature settles it, that is itself worth citing or posting.
 4. **The Humbert class question as a finite computation.** *Done 2026-12-16
    (`Humbert-class-search.md`): no hits. The premise below fails, because bounded-degree misses are
