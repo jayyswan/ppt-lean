@@ -164,7 +164,8 @@ gets one task with a clear pass/fail result.
    - A hit would be the first positive evidence in the hard case. Systematic misses would justify a
      focused MO question.
 
-**Option for $P$ only (Jason to decide; parked 2026-12-01).** Arc length is $P$'s one non-algebraic
+**Option for $P$ only (parked 2026-12-01; triaged 2026-12-16, negative, see
+`Triage-arc-length-division.md`).** Arc length is $P$'s one non-algebraic
 tool. Dividing a period of a non-CM elliptic curve or Jacobian gives fields with groups such as
 $\mathrm{GL}_2(\mathbb{F}_\ell) \supseteq \mathrm{PSL}_2(\ell)$, nonsolvable in every degree. The
 "arc-length elliptic division" line was parked, and `Jacobi.lean` records why first-kind integrals
