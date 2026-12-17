@@ -1,0 +1,171 @@
+jobs 8462
+bez|pw1,3:yg {'dimR': 7, 'fixed': '1', 't': {4: 1, 5: 1}}  CANDIDATE-t
+bez|pw1,3:xy {'dimR': 7, 'fixed': '1', 't': {4: 1, 5: 1}}  CANDIDATE-t
+bez|pw1,3:gy {'dimR': 7, 'fixed': '1', 't': {4: 1, 5: 1}}  CANDIDATE-t
+bez|pw1,3:xg {'dimR': 7, 'fixed': '1', 't': {4: 1, 5: 1}}  CANDIDATE-t
+bez|pw1,3:gg {'dimR': 7, 'fixed': '1', 't': {4: 1, 5: 1}}  CANDIDATE-t
+bez|pw1,3:gx {'dimR': 7, 'fixed': '1', 't': {4: 1, 5: 1}}  CANDIDATE-t
+bez|pw1,3:yx {'dimR': 7, 'fixed': '1', 't': {4: 1, 5: 1}}  CANDIDATE-t
+bez|pw2,3:gg {'dimR': 7, 'fixed': '1', 't': {}} 
+bez|pw2,3:gx {'dimR': 7, 'fixed': '1', 't': {}} 
+bez|pw2,3:gy {'dimR': 7, 'fixed': '1', 't': {}} 
+bez|pw2,3:xg {'dimR': 7, 'fixed': '1', 't': {}} 
+bez|pw2,3:yg {'dimR': 7, 'fixed': '1', 't': {}} 
+qgr|pw-5,1:xg {'dimR': 5, 'fixed': '1'} 
+qgr|pw-5,1:xy {'dimR': 5, 'fixed': '1'} 
+bez|pw2,3:xy {'dimR': 7, 'fixed': '1', 't': {}} 
+bez|pw2,3:yx {'dimR': 7, 'fixed': '1', 't': {}} 
+qgr|pw9,1:xy {'dimR': 6, 'fixed': '1', 't': {2: 1, 3: 1, 4: 1}}  CANDIDATE-t
+qgr|pw9,1:xg {'dimR': 6, 'fixed': '1', 't': {2: 1, 3: 1, 4: 1}}  CANDIDATE-t
+qgr|pw-1,5:gx {'dimR': 5, 'fixed': '1'} 
+qgr|pw-1,5:yx {'dimR': 5, 'fixed': '1'} 
+qgr|pw9,2:xg {'dimR': 6, 'fixed': '1', 't': {}} 
+qgr|pw9,2:xy {'dimR': 6, 'fixed': '1', 't': {}} 
+qgr|pw1,9:yx {'dimR': 6, 'fixed': '1', 't': {2: 1, 3: 1, 4: 1}}  CANDIDATE-t
+qgr|pw1,9:gx {'dimR': 6, 'fixed': '1', 't': {2: 1, 3: 1, 4: 1}}  CANDIDATE-t
+qgr|pw2,9:gx {'dimR': 6, 'fixed': '1', 't': {}} 
+qgr|pw2,9:yx {'dimR': 6, 'fixed': '1', 't': {}} 
+g5|pw-4,1:xy {'dimR': 2, 'fixed': '1'} 
+g5|pw-4,1:xg {'dimR': 3, 'fixed': '1'} 
+g5|pw9,1:xg {'dimR': 4, 'fixed': '1'} 
+g5|pw9,1:xy {'dimR': 3, 'fixed': '1'} 
+g5|pw-1,4:gx {'dimR': 3, 'fixed': '1'} 
+g5|pw-1,4:yx {'dimR': 2, 'fixed': '1'} 
+g5|pw1,9:gx {'dimR': 4, 'fixed': '1'} 
+g5|pw1,9:yx {'dimR': 3, 'fixed': '1'} 
+g6|pw-3,1:xy {'dimR': 2, 'fixed': '1'} 
+g6|pw-3,1:xg {'dimR': 3, 'fixed': '1'} 
+g6|pw9,1:xg {'dimR': 4, 'fixed': '1'} 
+g6|pw9,1:xy {'dimR': 3, 'fixed': '1'} 
+g6|pw-1,3:yx {'dimR': 2, 'fixed': '1'} 
+g6|pw-1,3:gx {'dimR': 3, 'fixed': '1'} 
+g6|pw1,9:gx {'dimR': 4, 'fixed': '1'} 
+g6|pw1,9:yx {'dimR': 3, 'fixed': '1'} 
+pho|conic:():thru {'dimR': 5, 'fixed': 't'} 
+pho|conic:('y**2',):thru {'dimR': 4, 'fixed': 't'} 
+pho|conic:('x**2',) {'dimR': 5, 'fixed': '1'} 
+pho|conic:('x*y',):thru {'dimR': 4, 'fixed': 't'} 
+pho|conic:('x**2', 'y**2') {'dimR': 4, 'fixed': '1'} 
+pho|conic:('x*y', 'y**2'):thru {'dimR': 3, 'fixed': 't'} 
+pho|pw-1,1:gx:thru {'dimR': 4, 'fixed': 't'} 
+pho|pw-1,1:gy {'dimR': 4, 'fixed': '1'} 
+pho|pw-1,1:gg:thru {'dimR': 5, 'fixed': 't'} 
+pho|pw-1,1:xg:thru {'dimR': 4, 'fixed': 't'} 
+pho|pw-1,1:yg {'dimR': 4, 'fixed': '1'} 
+pho|pw-1,1:xy {'dimR': 3, 'fixed': '1'} 
+pho|pw-1,1:yx {'dimR': 3, 'fixed': '1'} 
+pho|pw2,1:xy:thru {'dimR': 3, 'fixed': 't'} 
+pho|pw2,1:gy:thru {'dimR': 4, 'fixed': 't'} 
+pho|pw2,1:xg:thru {'dimR': 3, 'fixed': 't'} 
+pho|pw2,1:gg:thru {'dimR': 4, 'fixed': 't'} 
+pho|pw2,1:gx:thru {'dimR': 4, 'fixed': 't'} 
+pho|pw1,2:xg:thru {'dimR': 4, 'fixed': 't'} 
+pho|pw1,2:gg:thru {'dimR': 4, 'fixed': 't'} 
+pho|pw1,2:gx:thru {'dimR': 3, 'fixed': 't'} 
+pho|pw1,2:yg:thru {'dimR': 4, 'fixed': 't'} 
+pho|pw1,2:yx:thru {'dimR': 3, 'fixed': 't'} 
+paro|conic:('y**2',):thru {'dimR': 4, 'fixed': 't - 1'} 
+paro|conic:('x**2', 'y**2'):thru {'dimR': 3, 'fixed': 't - 1'} 
+paro|pw-1,1:gx:thru {'dimR': 4, 'fixed': 't - 1'} 
+paro|pw-1,1:xg:thru {'dimR': 4, 'fixed': 't - 1'} 
+paro|pw-1,1:xy:thru {'dimR': 3, 'fixed': 't - 1'} 
+paro|pw-1,1:yx:thru {'dimR': 3, 'fixed': 't - 1'} 
+circ|q5:gy:thru {'dimR': 3, 'fixed': 't'} 
+circ|q5:xg:thru {'dimR': 3, 'fixed': 't'} 
+circ|q5:gg:thru {'dimR': 4, 'fixed': 't'} 
+circ|q5:gx:thru {'dimR': 3, 'fixed': 't'} 
+circ|q5:yx:thru {'dimR': 2, 'fixed': 't'} 
+circ|q5:yg:thru {'dimR': 3, 'fixed': 't'} 
+circ|q5:xy:thru {'dimR': 2, 'fixed': 't'} 
+circ|pho:gy:thru {'dimR': 4, 'fixed': 't'} 
+circ|pho:xg:thru {'dimR': 4, 'fixed': 't'} 
+circ|pho:yx:thru {'dimR': 3, 'fixed': 't'} 
+circ|pho:yg:thru {'dimR': 4, 'fixed': 't'} 
+circ|pho:xy:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw-4,1:yx:thru {'dimR': 2, 'fixed': 't'} 
+circ|pw-4,1:yg:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw-4,1:xy:thru {'dimR': 2, 'fixed': 't'} 
+circ|pw-4,1:gy:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw-4,1:xg:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw-4,1:gg:thru {'dimR': 4, 'fixed': 't'} 
+circ|pw-4,1:gx:thru {'dimR': 3, 'fixed': 't'} 
+circ|pho:gg:thru {'dimR': 5, 'fixed': 't'} 
+circ|pho:gx:thru {'dimR': 4, 'fixed': 't'} 
+circ|pw5,1:gg:thru {'dimR': 4, 'fixed': 't'} 
+circ|pw5,1:xg:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw5,1:yg:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw5,1:xy:thru {'dimR': 2, 'fixed': 't'} 
+circ|pw5,1:yx:thru {'dimR': 2, 'fixed': 't'} 
+circ|pw5,1:gx:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw5,1:gy:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw-3,2:yx:thru {'dimR': 2, 'fixed': 't'} 
+circ|pw-3,2:yg:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw-3,2:xy:thru {'dimR': 2, 'fixed': 't'} 
+circ|pw-3,2:gy:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw-3,2:xg:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw-3,2:gg:thru {'dimR': 4, 'fixed': 't'} 
+circ|pw-3,2:gx:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw5,2:yx:thru {'dimR': 2, 'fixed': 't'} 
+circ|pw5,2:yg:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw5,2:xy:thru {'dimR': 2, 'fixed': 't'} 
+circ|pw5,2:gy:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw5,2:xg:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw5,2:gg:thru {'dimR': 4, 'fixed': 't'} 
+circ|pw5,2:gx:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw-2,3:xy:thru {'dimR': 2, 'fixed': 't'} 
+circ|pw-2,3:yx:thru {'dimR': 2, 'fixed': 't'} 
+circ|pw-2,3:gg:thru {'dimR': 4, 'fixed': 't'} 
+circ|pw-2,3:gx:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw-2,3:gy:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw-2,3:xg:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw-2,3:yg:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw5,3:yx:thru {'dimR': 2, 'fixed': 't'} 
+circ|pw5,3:yg:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw5,3:xy:thru {'dimR': 2, 'fixed': 't'} 
+circ|pw5,3:gy:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw5,3:xg:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw5,3:gg:thru {'dimR': 4, 'fixed': 't'} 
+circ|pw5,3:gx:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw-1,4:xy:thru {'dimR': 2, 'fixed': 't'} 
+circ|pw-1,4:yx:thru {'dimR': 2, 'fixed': 't'} 
+circ|pw-1,4:gx:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw-1,4:gy:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw-1,4:gg:thru {'dimR': 4, 'fixed': 't'} 
+circ|pw5,4:yx:thru {'dimR': 2, 'fixed': 't'} 
+circ|pw-1,4:xg:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw-1,4:yg:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw5,4:yg:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw5,4:xy:thru {'dimR': 2, 'fixed': 't'} 
+circ|pw5,4:gy:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw5,4:xg:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw5,4:gg:thru {'dimR': 4, 'fixed': 't'} 
+circ|pw5,4:gx:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw1,5:gg:thru {'dimR': 4, 'fixed': 't'} 
+circ|pw1,5:gx:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw1,5:gy:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw1,5:xy:thru {'dimR': 2, 'fixed': 't'} 
+circ|pw1,5:yx:thru {'dimR': 2, 'fixed': 't'} 
+circ|pw1,5:xg:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw1,5:yg:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw2,5:gg:thru {'dimR': 4, 'fixed': 't'} 
+circ|pw2,5:gx:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw2,5:yg:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw2,5:xy:thru {'dimR': 2, 'fixed': 't'} 
+circ|pw2,5:gy:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw2,5:xg:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw2,5:yx:thru {'dimR': 2, 'fixed': 't'} 
+circ|pw3,5:gg:thru {'dimR': 4, 'fixed': 't'} 
+circ|pw3,5:gx:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw3,5:gy:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw3,5:xg:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw3,5:yg:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw3,5:xy:thru {'dimR': 2, 'fixed': 't'} 
+circ|pw3,5:yx:thru {'dimR': 2, 'fixed': 't'} 
+circ|pw4,5:yx:thru {'dimR': 2, 'fixed': 't'} 
+circ|pw4,5:gy:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw4,5:xg:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw4,5:yg:thru {'dimR': 3, 'fixed': 't'} 
+circ|pw4,5:xy:thru {'dimR': 2, 'fixed': 't'} 
+circ|pw4,5:gg:thru {'dimR': 4, 'fixed': 't'} 
+circ|pw4,5:gx:thru {'dimR': 3, 'fixed': 't'} 
+done 1796s

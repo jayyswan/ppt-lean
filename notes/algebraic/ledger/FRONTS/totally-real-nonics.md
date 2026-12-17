@@ -67,6 +67,7 @@
 - **Containment kills (`S120`–`S123`):**
   - Direct crossing $y = \tilde A/\tilde B$ vs $x = \lambda y^2$ (`S120.2`) **closed** by Jason (Dec 10): rational-function graphs of degree $> 1/1$ are not drawable.
   - Polynomial-curve pencils (`S120.4`), uniform containment in $D_K$ / fact 5 (`S121.4`), $Q_4$-lines (`S122.3`: forced imprimitive $\chi_z = g(x^3)$ by Cauchy–Schwarz; now `[proof-review]`, with an independent proof in `Collab-nonic-rowE.md` §4), and **all closing-row linear-space / cubic-type mechanisms** (`S123.2`–`S123.3` `[exact mod p]`: $\deg G3_{T_6} > 43$, $D_K$ weights $4,5$) are **closed**.
+  - **Row census 2 (2026-12-16, `Row-census-2.md`):** the families the cubic-type census omitted (offsets, $\mathbb Q$-graphs, conic readouts, marked points) are negative too. With the gap lemma and $\dim R\le r+p-6$, the linear-space mechanism is closed for every one-readout toolkit crossing.
   - **What survives in Phase C2:** $P$-lines on $Q_{5,K}$ (6-dim family, $Q_4|_\ell$ real-rooted on ~92%) or 4-secant $P$-lines of $D_K$ (8-dim family, `S122.4`), or trying **B5 / PH-offset** on small-discriminant $\mathrm{PSL}(2,8)$ fields!
 
 ### 3.5 Simultaneous Squares (`two-squares.md` + `R1`–`R3`)
