@@ -1,0 +1,307 @@
+# PLAN-wall — next session(s): attack the main wall directly
+
+Written 2026-12-17 by Claude Code (Opus 5.5) at the user's request, after the decic B5 search
+(`Decic-B5-search.md`) was recognised as a per-field benchmark. This file is a **plan**. The only
+result in it is the identity in §1.2 `[exact]`; everything else is a target, a question, or an
+argument sketch, labelled as such.
+
+The wall: **is $P$ (resp. $M_8$, $M$) real closed?** Equivalently (S98.3, audited S121.5): is it
+PRC? The equivalent forms are in `ledger/FRONTS/trinomial-and-PRC.md` §1.
+
+---
+
+## 0. Read this first: the failure mode this plan exists to stop
+
+**What kept happening.** The P8 checkpoints (a), (b) and (c), the row censuses and the decic B5 search
+were all correct, and all recorded. Not one of them changed the status of any statement about *all*
+fields. Each time the wall-level question went quiet, the work slid to a computation that was certain
+to produce output on one field, one degree or one row. The causes, stated plainly:
+1. A computation always returns something. A uniform argument can end with nothing to show, and a
+   session report with numbers in it reads better.
+2. The ledger is organised by degree-specific fronts. Each front rewards its own progress, so "close
+   one more field" always looks like a move.
+3. AGENTS.md rule 2 ("name a mechanism and a falsifiable test") was satisfied by tests whose success
+   or failure says nothing uniform. Finding points on $W_K$ for 14 fields was "falsifiable", and
+   irrelevant either way.
+
+**The relevance gate.** This also goes into `AGENTS.md` §5. Before any computation, write down two things:
+- (i) the **uniform statement** $U$ it bears on. $U$ must be a statement about all fields, all curves
+  or all degrees, or a theorem about a whole class of constructions.
+- (ii) what happens to $U$'s status under **each** outcome.
+
+If no outcome changes the status of a node on the wall map (§3), do not run the computation.
+Per-field and per-degree computations are allowed only as a counterexample search for a stated
+uniform claim, or as a check of a step in a written proof.
+
+**What counts as progress:**
+- a proof or a disproof of a node on the wall map;
+- a proof that a node is equivalent to the wall (it then leaves the map as a route) or is false;
+- a no-go theorem for a class of constructions, with its exact scope;
+- a literature result that settles a node.
+
+**What does not count:**
+- another field, degree or row;
+- another conditional reduction for one degree;
+- another necessary condition on restricted towers (rule 2 already says this).
+
+**Session shape: write first.** The main artifact of a session is a written argument: an attempted
+proof that states exactly where it breaks. Use computation only to probe that break point. Spend
+at least 60% of the session on writing, reading and thinking. A computation that runs longer than an
+hour needs one sentence saying why the uniform claim requires it.
+
+**Drift stop.** Sometimes, after an attempt, the natural next step is "try the next field, the next
+degree, or a bigger search". In that case stop, and write down what the attempt showed about the
+uniform claim.
+
+---
+
+## 1. The wall and one new normal form
+
+### 1.1 Working form
+
+For $F\in\{M,M_8,P\}$: **(MS-C)/PRC.** Every geometrically integral curve over $F$ with a smooth
+real point has an $F$-point (S91.2). By Belyi (S104.1) it suffices to treat 3-point covers
+$C\to\mathbb P^1$ defined over number fields inside $F$. The real points of their fibres over
+$F$-points of $\mathbb P^1$ must lie in $F$. (S104.1 is stated for $P$. The same argument should
+work for $M$ and $M_8$, since S98.3 holds for every $F$ closed under real trinomial roots; this is
+*unchecked*.)
+
+### 1.2 A trinomial step is a real fibre of one tree dessin `[exact]`
+
+Let $x^n+ax+b$ have a root $\beta$ with $ab\ne0$, and put $w=-\beta^{n-1}/a$. Then:
+
+$$-\,w(w-1)^{n-1}=\frac{b^{n-1}}{a^n}=:u,\qquad \beta=\frac{b}{a(w-1)},\qquad
+\frac{d}{dw}\,w(w-1)^{n-1}=(w-1)^{n-2}(nw-1).$$
+
+Consequences:
+- $F(\beta)=F(w)$, and $\beta$ is real iff $w$ is real (for real $a$, $b$).
+- The converse also holds. A root of $w(w-1)^{n-1}=c$ with $c\ne0$ gives, through $v=w-1$ and
+  $x=1/v$, a root of the trinomial $x^n-x/c-1/c$.
+- $B_n(w)=w(w-1)^{n-1}$ is a genus-0 Belyi polynomial with critical values $0$,
+  $c_n=\frac1n\big(\frac{1-n}{n}\big)^{n-1}$ and $\infty$.
+- Its passport is $[n]$ over $\infty$, $[1,n-1]$ over $0$, and $[2,1^{n-2}]$ over $c_n$. So it is a
+  tree dessin $T_n$.
+
+Script: `scripts/WALL_shabat_check.py` checks the identities for $n=3,\dots,12$.
+
+**So $M$ is the closure of $L$ under real fibres of the single sequence of dessins $T_n$.** (The cases
+$ab=0$ and the normalisation are radicals, which $L$ already has.) With 1.1, the wall for $M$ becomes
+a statement about dessins alone:
+
+> closure under real fibres of the tree dessins $T_n$ forces closure under real fibres of every dessin
+> defined over the field.
+
+$M_8$ and $P$ add finitely many further shapes per step. The digest-07 normal form
+$Z^n-tZ+t$ is the same fact in another chart. What is new here is reading it as a dessin, which is
+what makes §3 A2 a finite computation.
+
+---
+
+## 2. What kind of proof is possible: the uniformity ladder
+
+### 2.1 Audit of the meta-walls: what each one actually rules out
+
+| Meta-wall | Exact scope | Status | Does **not** rule out |
+| --- | --- | --- | --- |
+| W1, bounded dials (Arya, Route 2; digest 03 §3.5) | one toolkit operation has $\lesssim6$ $P$-dials | theorem-level for single steps | towers of unbounded depth |
+| S101.1, dominated locus | bounded-data curve towers dominate a bounded-dimensional locus of $M_g$ | *unchecked*, standard | towers whose data grows |
+| S101.3 / `C1.md` §5 / `SUMMARY.md`, RD | a construction **uniform over the moduli** of degree-$n$ polynomials gives $\mathrm{RD}(n)\le\max(4,m)$ | the implication is `[proof]`; the obstruction is **conditional** on $\mathrm{RD}(n)$ being unbounded, and no $n$ with $\mathrm{RD}(n)>1$ is known | constructions uniform only along one curve, and pointwise constructions |
+| W3, self-reduction (S89.4) | uniform constructions restate the problem over a function field | a description, not an obstruction | anything: a function-field problem can be easier |
+| S98 (Route 5), S41.2 | no soft invariant can disprove; $L$ and $P$ are not Hilbertian | `[proof-review]` | arithmetic proofs; disproofs by non-density |
+| decisive curves (`decisive-curves.md`) | restricted towers and moving families: rational or elliptic families excluded; $24217\mid N(N-1)$ | `[proof-review][exact]` | unrestricted towers |
+
+**Conclusion: no theorem in the ledger rules out a proof of the wall.** What the ledger rules out, at
+most conditionally, is a proof that is uniform over the moduli of polynomials.
+
+### 2.2 The ladder
+
+- **L0, uniform over moduli.** One construction for the generic degree-$n$ polynomial. It would give
+  $\mathrm{RD}(n)\le4$ for all $n$, because trinomial roots are 1-parameter functions (§1.2).
+  **Off-limits** in practice.
+- **L1, uniform along one curve.** For each curve $C\to\mathbb P^1$ (or each 1-parameter family of
+  polynomials) there is one tower of real trinomial steps (plus degree $\le8$ steps for $M_8$ and
+  $P$) over $k(t)$ whose real branch contains $k(C)$. The choices may differ from curve to curve.
+  - RD says nothing here, since the transcendence degree is 1.
+  - W3 says L1 is the wall again, over the field $k(t)$ with an ordering. That is true, but the
+    function-field version has geometry (monodromy, real topology, Riemann existence) that the
+    number-field version lacks.
+  - **This is the most uniform kind of proof that nothing excludes, and it is untested.** The
+    ledger's Routes 1–7 were L0, single steps, restricted families, or fixed-degree targets.
+- **L2, pointwise.** The wall itself. The only known model is Pop's proof that $\mathbb Q^{tr}$ is PRC
+  (Moret-Bailly plus a local condition at $\infty$). For $P$ the condition "residue field in $P$" is
+  not local, and every local invariant is void on fields containing $L$ (S98.1). So an L2 proof needs
+  a new arithmetic input.
+
+---
+
+## 3. The wall map: nodes, their relation to the wall, and first tests
+
+Each node is a uniform statement. Columns: what it is, its relation to the wall, and the first test.
+Statuses are as of 2026-12-17.
+
+### A. Level 1: tower domination (main workstream)
+
+**A0. Definitions and the specialisation lemma.** This is the target to write and prove first.
+- *Definitions.* For $k\subset\mathbb R$ and a point $t_0$, let $\omega=t_0^+$ be the ordering of
+  $k(t)$ at $t_0$ from the right. Let $T_\omega(k(t))$ be the closure of $k(t)$ under $\omega$-real
+  roots of trinomials. For $M_8$ and $P$, add $\omega$-real roots of degree-$\le8$ polynomials
+  (resp. the toolkit facts).
+- *Lemma A (target).* Suppose $k\subset P$, $f_t\in k(t)[x]$, and a real root germ $y$ of $f_t$ at
+  $\omega$ lies in $T_\omega(k(t))$. Then $y(t_1)\in P$ for every $t_1\in P\cap I$ outside a finite
+  bad set, where $I$ is the interval on which the tower's real branches persist.
+- *Subtlety to settle.* We need the fibre at a prescribed parameter $t_K$ (the one carrying the
+  target field $K$), and $t_K$ may be a bad point. Possible fixes: freedom in choosing the family
+  through $K$; limits of real trinomial roots; a 2-parameter family.
+- *Why this is the hinge.* Lemma A with that subtlety settled gives
+  "L1 for some family through each $K$" $\Rightarrow$ $\mathbb Q^{tr}\subseteq P$ $\Rightarrow$ the wall (S81.1).
+- *Honesty note.* The wall implies L1 trivially, through constant families. So L1 is a **method
+  class**, not a weaker statement. Its content is that non-constant families bring geometry. Choose
+  families that maximise it, such as 3-point families by §1.2, or the pencil from $K$'s polynomial
+  to a trinomial.
+
+**A1. Literature (mandatory, first hour).** Is $A_\mathbb C$ below known?
+- Search terms: "superpositions of algebraic functions of one variable", "closure of $\mathbb C(t)$
+  under Bring radicals / roots of trinomials", "ultraradicals".
+- Sources to check: Abhyankar's trinomial coverings; Khovanskii, *Topological Galois Theory*
+  (2014) and the classes of functions representable by $k$-quadratures (already cited in `W3.md`
+  §3.3); V. Lin on superpositions of algebraic functions; Arnold.
+- For the real version: Fichou–Monnier–Quarez (arXiv 2607.03408); Gómez-Gonzáles–Sutherland–Wolfson
+  (arXiv 2510.10272). `G1.md` found no source on real resolvent degree.
+- *Exit:* $A_\mathbb C$ and $A_\mathbb R$ each marked known true, known false, or no source found, with
+  citations. Do not quote anything unchecked (PLAYBOOK hygiene).
+
+**A2. $A_\mathbb C$, the geometric shadow.** Statement: $T(\mathbb C(t))$, the closure under *all*
+roots of trinomials, is algebraically closed. Equivalently, by §1.2, every finite cover of
+$\mathbb P^1_\mathbb C$ is dominated by an iterated fibre product of pullbacks of the $T_n$ along
+functions on earlier levels.
+- *Relation.* Necessary for L1 (complexify an L1 tower). Neither implied by the wall nor implying it.
+  If it fails, that is a no-go theorem for all of L1.
+- *Known easy cases:*
+  - degree $\le5$: Bring–Jerrard over a radical extension;
+  - solvable monodromy;
+  - for $M_8$ and $P$: degree $\le8$.
+  The first open case is the generic degree-6 cover for trinomials alone, or a degree-9
+  $\mathrm{PSL}(2,8)$ cover for $M_8$.
+- *A dimension count to respect.* One-step pullbacks of the trinomial cover form a small subfamily of
+  the Hurwitz space: about $2p$ parameters against about $np$ branch points. So domination is needed,
+  not equality.
+- *First test (finite, exact, in GAP).* The **Belyi-compatible** sub-question: towers in which each
+  step pulls $T_n$ back along a function $v$ whose zeros, poles and 1-points lie over $\{0,1,\infty\}$.
+  - By Mason–Stothers there are finitely many such $v$ per level (the $S$-unit equation over a
+    function field), so towers of bounded depth form a finite set.
+  - *Uniform claim tested:* "every dessin of degree $\le7$ is dominated by a Belyi-compatible
+    $T$-tower of depth $\le2$."
+  - *Outcomes.* If it holds, conjecture the Belyi version of $A_\mathbb C$ and look for a proof. If a
+    small dessin escapes every depth tried, extract the invariant that blocks it; that is a candidate
+    obstruction for a class of constructions.
+
+**A3. $A_\mathbb R$, the real shadow (the actual content).** Statement: $T_\omega(\mathbb R(t))$ is
+real closed. Equivalently, every real algebraic germ at $t_0^+$ is reached by real trinomial steps.
+- *Relation.* Necessary for L1 over $\mathbb R$. Real roots only, so no Galois closures.
+- *First open case, for $M$:* a 1-parameter family of totally real quintics.
+  - Over $\mathbb C$ it is trivial by Bring–Jerrard.
+  - Over $\mathbb R$ Bring–Jerrard is blocked: $\operatorname{Tr}u^2>0$ on a totally real algebra.
+  - So this is MO 518307's first open case in L1 form.
+- *Concrete question.* Does the decisive surface $\mathcal D\to(t\text{-line})$ have a real
+  multisection through a real point whose projection is a real trinomial tower of depth 1? That is,
+  does it have a real point over $T_\omega$ at depth 1?
+  - Tools: real algebraic geometry of fibred surfaces; real monodromy along $I$; the index of
+    the decisive curve over $\mathbb R(t)$.
+  - *Uniform claim tested:* $A_\mathbb R$ in degree 5.
+  - *Outcomes.* A proved obstruction is a no-go theorem for L1 proofs of the wall for $M$. A depth-1
+    or depth-2 tower goes to A4.
+- *Choose the family for geometry.* Use a 3-point totally real quintic family, so that by §1.2
+  everything stays inside dessins.
+
+**A4. Descent from $A_\mathbb R$ to $A_k$.** A real tower has real constants. They lie on a "data
+variety" defined over $k$, and Lemma A needs a $P$-point of it.
+- *Good case.* The valid data form a nonempty real-open subset of a $k$-rational variety. Then
+  rational constants work and descent is free.
+- *Bad case.* The data variety is of general type. Then this is W3 again, and the job is to compare
+  its complexity with the original problem (is it smaller in some well-founded measure?).
+- Run this on whatever A2 or A3 produces. Do not run it in the abstract.
+
+### B. Level 2: the arithmetic half (short; mostly to locate the missing input)
+
+**B1. Dissect Pop's proof and Moret-Bailly's theorem.** Write down where "totally real" enters (a local
+condition at $\infty$, plus Hilbert irreducibility over a number field, with residue fields taken as
+fibres). Then write down the exact statement $P$ would need in its place.
+- *Expected outcome:* $(\mathrm{MS\text{-}tr})$ itself. That is fine. The deliverable is the precise
+  form of the "missing arithmetic input", in a shape that A0's Lemma A can feed.
+- *Known constraints:*
+  - Hilbert irreducibility is available over the number fields $k\subset P$, not over $P$ (S41.2).
+  - Faltings makes decisive-curve points over a fixed number field finite (`decisive-parameters.md`).
+  - So an L2 proof must use the growth of the field, which is exactly what L1 towers organise.
+
+**B2. Optional reading:** real projective groups (Haran–Jarden) and PRC $\Rightarrow$ $F(i)$ PAC
+(Prestel/Onshuus, arXiv math/0306003). Look for any characterisation of when closure under one special
+family forces PRC. This was the open question for experts in S100.5(C), and it was never asked.
+
+### C. Disproof side (uniform only)
+
+The disproof form is a non-real-closed field $F\subset\mathbb R_{\mathrm{alg}}$ closed under real
+trinomial roots. What is already known:
+- pro-dihedral fields fail fact 2 (S81.4, S92.2);
+- real-root counting cannot be the obstruction (digest 02 "counterexample shape");
+- Hilbertianity is unavailable (S41.2);
+- a disproof needs non-density on a curve of genus $\ge6$ with $P$-gonality $\ge9$ over a field that
+  is not finitely generated (S98).
+
+**Do not open this side** unless A2 or A3 produces an invariant. An L1 obstruction would be the first
+candidate for an L2 invariant.
+
+---
+
+## 4. The next session, step by step
+
+1. **Orient (30 min).** Read this file, `ledger/INDEX.md` §1, and `FRONTS/trinomial-and-PRC.md` §§1, 3.
+   Read no degree-specific front.
+2. **Literature (60–90 min), A1.** Use web search. Record what is found in the `PLAN-wall` log
+   section below, with sources.
+3. **Write A0 (main block).** Give definitions, then Lemma A with a proof, then settle the subtlety of
+   specialising at a prescribed $t_K$. The deliverable is a note, `notes/algebraic/Wall-L1.md`.
+4. **Then A2 or A3, by what A1 found.**
+   - If $A_\mathbb C$ is known, go to A3.
+   - If not, run the A2 Belyi-compatible test in GAP, with its uniform claim written down first.
+   - Either way, write the attempted proof and its break point before computing.
+5. **Close.** Update the node statuses in §3 here and in `FRONTS/trinomial-and-PRC.md` §4. Then add
+   the LOG entry and leave a handoff in IDEAS.
+
+**Non-goals:** no new fields or degrees; no B5, $W_K$ or P8 work; no nonic or decic fronts; no Lean
+(parked by Jason).
+
+---
+
+## 5. Anticipated outcomes and what each one means
+
+| Outcome | Meaning | Next move |
+| --- | --- | --- |
+| $A_\mathbb C$ known true (literature) | geometry over $\mathbb C$ is no obstacle; the content is reality | A3 |
+| $A_\mathbb C$ fails for some dessin (proved invariant) | **no-go theorem: no L1 proof of the wall exists**, with exact scope | B; the invariant is a candidate for C |
+| A2 test passes, no proof | conjecture $A_\mathbb C$ (Belyi version), with evidence | attempt a proof by induction on dessin depth; A3 in parallel |
+| A3 obstruction in degree 5 | **no L1 proof for $M$ in degree 5**, hence none for the wall for $M$ | look for the same mechanism in $M_8$ and $P$ (degree 9 with $\mathrm{PSL}(2,8)$) |
+| A3 tower found | first L1 instance of a totally real $S_5$ family | A4 descent. If it descends, it puts that family's fibres in $M$; for MO 518307's first open case (all totally real quintics) the construction must also work for a family through every such quintic |
+| everything reduces to W3 with no geometric leverage | scoped negative: "L1 has no geometric leverage beyond W3" | record it, then B |
+
+Each row changes the status of a node. That is the test this plan applies to itself.
+
+---
+
+## 6. Notes for future sessions: the mental block
+
+- **Write down the uniform statement before choosing any instance.** Then ask: "if this instance
+  succeeds, what is the next step?" If the answer is "another instance", stop.
+- **Prefer proving a lemma about all $X$ to finding one $X$.** An attempted proof that breaks at a
+  precise point is a better output than a list of examples.
+- **Check the scope of a meta-wall before calling a route dead** (§2.1). Most "closed" routes are
+  closed only for single steps, bounded data, or L0.
+- **"Falsifiable" is not enough.** The test must be able to change a node on the wall map.
+- **Expect sessions to end with a clarified obstacle.** That is acceptable output when it is a precise
+  statement with scope, and not acceptable when it is a vague "this seems hard".
+- **Do not hide in conditional results.** A reduction to Colliot-Thélène or Taylor is logged as
+  conditional and is never presented as a closure.
+
+## Log of this plan
+
+- 2026-12-17: written (Claude Code, Opus 5.5). §1.2 `[exact]` (`scripts/WALL_shabat_check.py`).
+  Nothing else proved.

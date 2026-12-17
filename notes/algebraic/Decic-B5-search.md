@@ -1,5 +1,16 @@
 # Re-target (c): rational points on $W_K$ for totally real decics (2026-12-17)
 
+> **Assessment (added 2026-12-17, same session, after review with the user).** This note is a
+> **per-field benchmark, not progress on the wall or on the decic row.**
+> - Each point closes one field. The search cost grows like $\mathrm{disc}^4$ (§2), so it cannot reach a positive
+>   proportion of fields.
+> - The 14 fields were chosen by root discriminant, which is a search-cost proxy with no structural meaning.
+> - The only uniform continuation (§5 step 1) is degree-specific, and its payoff is conditional on Colliot-Thélène.
+>
+> The facts below stay `[exact]` with the scope stated. The "positive outcome" and "what this moves" language
+> has been corrected in place. Degree-specific fronts are paused (`ledger/INDEX.md` §3 note); next session:
+> `PLAN-wall.md`.
+
 P8 re-target, option (c) of the Session-124 checkpoint (`ledger/IDEAS.md` Lead D). Options (a) and (b)
 are closed (`Q5-fano-scheme.md`, `Cubic-type-rows.md`, `Row-census-2.md`). The original wording of (c)
 named "$A_9/S_9$, or decics". This note takes the decic branch over $\mathbb Q$, because it has a
@@ -14,7 +25,7 @@ by one crossing of a rational quintic graph with a cubic Bézier (§1).
 on the smallest totally real $S_{10}$ decics. The test fails if the points are too sparse to find.
 A heuristic count (§2) predicted the first point near trace norm $\sqrt{\operatorname{Tr}u^2}\approx 50$.
 
-**Outcome: positive.** $W_K$ has small rational points on most of the smallest totally real $S_{10}$ decics.
+**Outcome: the search finds points (per-field only).** $W_K$ has small rational points on most of the smallest totally real $S_{10}$ decics. That puts those fields in $P$ and says nothing beyond them.
 - **14 of the 18** totally real $S_{10}$ fields in LMFDB with root discriminant $\le16$ now have an
   exactly verified point of $W_K(\mathbb Q)$, so **these 14 fields lie in $P$** (§3) `[exact]`. One
   example: for `10.10.653113904957.1`, $\operatorname{Tr}u^2=64$ and $R(T)=T^3-4T$.
@@ -25,7 +36,8 @@ A heuristic count (§2) predicted the first point near trace norm $\sqrt{\operat
   by the Lean octic theorem (Lemma 3) `[Lean]`. Subfield degrees: `scripts/DB5_imprimitive_rd16_out.txt`.
 - So 32 of the 36 totally real decic fields with $\mathrm{rd}\le16$ in LMFDB are in $P$. Before this note,
   the ledger recorded no closed member of the row "$\mathbb Q$, totally real, $A_{10}/S_{10}$" of
-  `INDEX` §2 apart from the Engine S specials of `C1`.
+  `INDEX` §2 apart from the Engine S specials of `C1`. (The row's status is unchanged: individual members
+  were never the obstacle.)
 - No $A_{10}$ field was reached: the smallest totally real $A_{10}$ decic in LMFDB has a lattice
   covolume about 114 times larger, beyond this search (§5).
 
@@ -210,13 +222,13 @@ Lemma 3, every totally real decic field in the LMFDB table with $\mathrm{rd}\le1
 $\mathrm{rd}=16$ (its completeness page sat behind a browser check). So the statement is about the
 LMFDB list, not about all such fields.
 
-**What this moves.**
-- `INDEX` §2, row "10 | $\mathbb Q$, totally real, $A_{10}/S_{10}$": still **OPEN** in general, but the
-  first small-discriminant members are now in $P$. This is the decic counterpart of the
-  Voight-14 nonic result (`CLAIMS` Voight-14), and the first real test of row B5 for decics (`S63.4`):
-  the row works on actual fields.
-- P8 re-target (c): the decic branch gives the analogue of milestone M-P0 ("one totally real exotic
-  field over $\mathbb Q$ in $P$") for $S_{10}$ decics. It does not touch PSL(2,8) or $A_9$.
+**What this moves (corrected).** Nothing structural.
+- `INDEX` §2, row "10 | $\mathbb Q$, totally real, $A_{10}/S_{10}$" stays **OPEN**. Individual members were
+  never in doubt as a matter of principle; the row asks for all of them. The search confirms that row B5
+  is drawable and that $W_K$ has small points on small fields. Both were expected, because $W_K$ is a
+  Fano 6-fold of index 1.
+- P8 re-target (c) was spent here. The result is a decic counterpart of the Voight benchmark, not M-P0
+  (no exotic group), and it does not touch PSL(2,8) or $A_9$. P8 is paused.
 
 **What it does not do.**
 - Nothing for $M$ or $M_8$: the construction uses a rational quintic graph and a cubic Bézier.
@@ -228,7 +240,8 @@ LMFDB list, not about all such fields.
   this search (cost $\sim R^8$). Not run.
 - Nothing for decics over $P$ ($A_{10}$ $r=2,6,10$; $S_{10}$ $r=4,8$).
 
-**Next steps.**
+**Next steps (demoted 2026-12-17: none of these is a wall item; do not pick them up except as a test of a
+uniform claim in `PLAN-wall.md`).**
 1. **Local solubility of $W_K$ for every decic.** This is the decic analogue of `B5-Local`, which is
    proved for the nonic $V_A$. With it, Colliot-Thélène's conjecture would give *every* totally real
    primitive decic in $P$ `[conditional]`, matching the nonic picture. The densities of §3.2 suggest

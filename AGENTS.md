@@ -6,6 +6,8 @@ This repository is the **single shared workspace** for all agents (OpenCode, Cod
 
 Read these two files first (~15 KB total), **not** the raw archives:
 
+0. **`notes/algebraic/PLAN-wall.md` §0 and §5 below (Wall Discipline)** — the current plan, which works on the main wall directly. Degree-specific fronts are paused (2026-12-17).
+
 1. `notes/algebraic/ledger/INDEX.md` — current frontier, status table across $M / M_8 / P$, active fronts, and cross-agent notes.
 2. One relevant front file in `notes/algebraic/ledger/FRONTS/`:
    - `totally-real-nonics.md` — $A_9, S_9, \mathrm{PSL}(2,8), \mathrm{P\Gamma L}(2,8)$ totally real nonics (B5, Voight, $A_9$, P8, offsets, levels, two-squares)
@@ -57,3 +59,14 @@ Before ending a research or formalization session:
 - Use `lean-lsp` MCP tools (`lean_diagnostic_messages`, `lean_goal`, `lean_hover_info`, `lean_multi_attempt`) while iterating; run `lake build <Module>` as the final verification step.
 - Keep `Pptc/` sorry-free outside `Pptc/Scratch/`.
 - Never push commits authored with a personal email address; verify git author/committer before pushing.
+
+## 5. Wall Discipline (Relevance Gate) — added 2026-12-17 at the user's direction
+
+The project's goal is the **main wall**: is $P$ (resp. $M_8$, $M$) real closed, equivalently PRC (`FRONTS/trinomial-and-PRC.md` §1). Sessions have repeatedly drifted into per-field and per-degree work that cannot change its status. Examples: P8 checkpoints, row censuses, and the decic B5 search. The plan for wall work is `notes/algebraic/PLAN-wall.md`.
+
+1. **Relevance gate.** Before any computation, write down (i) the *uniform* statement it bears on, meaning one about all fields, all curves or all degrees, or a theorem about a class of constructions, and (ii) what happens to that statement's status under each outcome. If no outcome changes a node on the wall map (`PLAN-wall.md` §3), do not run it.
+2. **Per-instance work is a tool, not a result.** One more field, degree or row, or one more conditional reduction for one degree, is not progress. Such computations are allowed only as a counterexample search for a stated uniform claim, or as a check of a step in a written proof.
+3. **Write first.** A session's main output is a written argument (an attempted proof with its exact break point, a no-go theorem with scope, or a settled node). Computation probes the break point; it does not replace the argument.
+4. **Check the scope of a meta-wall before calling a route dead** (`PLAN-wall.md` §2.1). Most closures hold only for single steps, bounded data, or constructions uniform over moduli.
+5. **Drift stop.** If the next step after an attempt is "the next field / degree / bigger search", stop and record what the attempt showed about the uniform claim.
+6. Degree-specific fronts (`totally-real-nonics`, `nonics-over-P`, `decics-over-Q`) are **paused** as of 2026-12-17. Reopen one only when a uniform claim on the wall map needs it as a test.
