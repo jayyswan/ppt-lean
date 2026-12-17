@@ -1,0 +1,6 @@
+Q(P) mod p (must be 0):
+0
+p=32003: affine dim 3 (projective dim of lines through P = this - 2), degree 120
+Q(P) mod p (must be 0):
+0
+p=1000003: affine dim 3 (projective dim of lines through P = this - 2), degree 120

@@ -1,0 +1,24 @@
+// Q5 along a block line: multiplicity, and the cone of lines of Q5 through a point of it.
+// Split form on C^9 restricted to sum z = 0 (z9 eliminated). p = blocks {1,2,3}->1, {4,5,6}->2, {7,8,9}->-3.
+ring r = 0,(v(1..8),s),dp;
+proc pk(list zz, int k) { poly t; for (int i=1;i<=9;i++){ t = t + zz[i]^k; } return(t); }
+list P = 1,1,1,2,2,2,-3,-3,-3;
+// direction v with v9 = -(v1+...+v8); point P + s v
+list Z; poly v9 = -(v(1)+v(2)+v(3)+v(4)+v(5)+v(6)+v(7)+v(8));
+for (int i=1;i<=8;i++){ Z[i] = P[i] + s*v(i); } Z[9] = P[9] + s*v9;
+poly Q = 18*pk(Z,5) - 5*pk(Z,2)*pk(Z,3);
+matrix C = coeffs(Q, s);
+// C[j+1,1] = coefficient of s^j = j-th Taylor term Q_j(p; v)
+"order of vanishing at p (multiplicity along the block line):";
+int j; for (j=0;j<=5;j++) { if (C[j+1,1] != 0) { j; break; } }
+ring r2 = 0,(v(1..8)),dp;
+map f = r, v(1),v(2),v(3),v(4),v(5),v(6),v(7),v(8),0;
+matrix C2 = f(C);
+ideal T = C2[3,1], C2[4,1], C2[5,1], C2[6,1];   // Q_2..Q_5 (Q_0 = Q_1 = 0 at a singular point)
+T = std(T);
+"cone of lines through p, as an affine cone in the 8-dim direction space (contains the line direction):";
+"  affine dim (proj dim of cone in P^7 of directions = this - 1):"; dim(T);
+"  degree:"; mult(T);
+"rank of Hessian Q_2:";
+matrix H = jacob(jacob(C2[3,1])); rank(H);
+quit;

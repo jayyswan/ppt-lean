@@ -1,0 +1,32 @@
+=== Q5 = 18 p5 - 5 p2 p3 ===
+  m=9: projective dim -2, degree 0; ideal: 1
+  m=8,1: projective dim -2, degree 0; ideal: 1
+  m=7,2: projective dim -2, degree 0; ideal: 1
+  m=6,3: projective dim 0, degree 1; ideal: 2*a(1)+a(2)
+  m=5,4: projective dim -2, degree 0; ideal: 1
+  m=7,1,1: projective dim -2, degree 0; ideal: 1
+  m=6,2,1: projective dim -2, degree 0; ideal: 1
+  m=5,3,1: projective dim -2, degree 0; ideal: 1
+  m=5,2,2: projective dim -2, degree 0; ideal: 1
+  m=4,4,1: projective dim -2, degree 0; ideal: 1
+  m=4,3,2: projective dim -2, degree 0; ideal: 1
+  m=3,3,3: projective dim 1, degree 1; ideal: a(1)+a(2)+a(3)
+  m=6,1,1,1: projective dim -2, degree 0; ideal: 1
+  m=5,2,1,1: projective dim -2, degree 0; ideal: 1
+  m=4,3,1,1: projective dim -2, degree 0; ideal: 1
+  m=4,2,2,1: projective dim -2, degree 0; ideal: 1
+  m=3,3,2,1: projective dim -2, degree 0; ideal: 1
+  m=3,2,2,2: projective dim -2, degree 0; ideal: 1
+=== Q4 = 6 p4 - p2^2 (k <= 3) ===
+  m=9: projective dim -2, degree 0; ideal: 1
+  m=8,1: projective dim -2, degree 0; ideal: 1
+  m=7,2: projective dim -2, degree 0; ideal: 1
+  m=6,3: projective dim 0, degree 1; ideal: 2*a(1)+a(2)
+  m=5,4: projective dim -2, degree 0; ideal: 1
+  m=7,1,1: projective dim -2, degree 0; ideal: 1
+  m=6,2,1: projective dim -2, degree 0; ideal: 1
+  m=5,3,1: projective dim -2, degree 0; ideal: 1
+  m=5,2,2: projective dim -2, degree 0; ideal: 1
+  m=4,4,1: projective dim -2, degree 0; ideal: 1
+  m=4,3,2: projective dim -2, degree 0; ideal: 1
+  m=3,3,3: projective dim 1, degree 1; ideal: a(1)+a(2)+a(3)

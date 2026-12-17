@@ -1,0 +1,38 @@
+// Cone of lines of Q5 through a random F_p-point of Q5 (expected: projective dim 1, degree 120).
+// Note: point coordinates are made polys before powering (Singular int overflows at 1000^5).
+// Used for the pure-dimension argument in Q5F-fano-scheme.md §3.
+proc runp(int pr, int seed)
+{
+  ring r = pr,(v(1..8),s,c),dp;
+  system("random", seed);
+  int i; int found = 0; list P; poly z9;
+  // random point: first 7 coords random, solve the univariate equation in the 8th over F_p
+  while (found == 0)
+  {
+    for (i=1;i<=7;i++) { P[i] = random(-1000,1000); }
+    poly tail = c;
+    list Z0; for (i=1;i<=7;i++) { Z0[i] = P[i] + 0*c; } Z0[8] = c;
+    poly zz9 = 0; for (i=1;i<=8;i++) { zz9 = zz9 - Z0[i]; }
+    poly q2 = zz9^2; poly q3 = zz9^3; poly q5 = zz9^5;
+    for (i=1;i<=8;i++) { q2 = q2 + Z0[i]^2; q3 = q3 + Z0[i]^3; q5 = q5 + Z0[i]^5; }
+    poly f = 18*q5 - 5*q2*q3;
+    // find a root mod p by brute force over a few thousand values
+    int cc;
+    for (cc=0; cc<pr && cc < 200000; cc++) { if (subst(f, c, cc) == 0) { found = 1; P[8] = cc; break; } }
+    kill tail, Z0, zz9, q2, q3, q5, f, cc;
+  }
+  list Z; for (i=1;i<=8;i++) { Z[i] = P[i] + s*v(i); }
+  z9 = 0; for (i=1;i<=8;i++) { z9 = z9 - Z[i]; }
+  poly p2 = z9^2; poly p3 = z9^3; poly p5 = z9^5;
+  for (i=1;i<=8;i++) { p2 = p2 + Z[i]^2; p3 = p3 + Z[i]^3; p5 = p5 + Z[i]^5; }
+  poly Q = 18*p5 - 5*p2*p3;
+  matrix C = coeffs(Q, s);
+  ring r2 = pr,(v(1..8)),dp;
+  setring r; ideal T; for (i=2;i<=nrows(C);i++) { T = T, C[i,1]; }
+  "Q(P) mod p (must be 0):"; C[1,1];
+  setring r2; ideal T2 = imap(r, T); T2 = std(T2);
+  print("p=" + string(pr) + ": affine dim " + string(dim(T2)) + " (projective dim of lines through P = this - 2), degree " + string(mult(T2)));
+}
+runp(32003, 2);
+runp(1000003, 9);
+quit;

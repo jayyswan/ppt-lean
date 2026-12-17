@@ -1,0 +1,29 @@
+// Pure dimension of F = F_1(Q5) (lines on Q5 = 18 p5 - 5 p2 p3, trace-zero P^7).
+// Every component of F has dim >= 6 (zero scheme of a section of the rank-6 bundle Sym^5 S^* on the
+// 12-dim G(2,8)). By Kleiman, a general translate of the codim-7 Schubert cycle sigma_{4,3}
+// (lines in a P^4 meeting a plane of that P^4) meets a component Z in dim Z - 7.
+// So: no line on Q5 in a general P^4 meets a general plane of it  <=>  F has pure dimension 6.
+// Chart: q = (1,u1,u2,0,0) in the plane {w4=w5=0}, direction v = (0,v2,v3,1,v5); line q + s v.
+proc runp(int pr, int seed)
+{
+  ring r = pr,(u(1..2),v(2..3),v5,s),dp;
+  system("random", seed);
+  matrix M[8][5]; int i; int j;
+  for (i=1;i<=8;i++) { for (j=1;j<=5;j++) { M[i,j] = random(-50,50); } }
+  matrix w[5][1] = 1, u(1)+s*v(2), u(2)+s*v(3), s, s*v5;
+  matrix z = M*w;
+  poly z9 = 0; for (i=1;i<=8;i++) { z9 = z9 - z[i,1]; }
+  poly p2 = z9^2; poly p3 = z9^3; poly p5 = z9^5;
+  for (i=1;i<=8;i++) { p2 = p2 + z[i,1]^2; p3 = p3 + z[i,1]^3; p5 = p5 + z[i,1]^5; }
+  poly Q = 18*p5 - 5*p2*p3;
+  matrix C = coeffs(Q, s);
+  ideal E; for (j=1;j<=nrows(C);j++) { E[j] = C[j,1]; }
+  ring r2 = pr,(u(1..2),v(2..3),v5),dp;
+  ideal E2 = imap(r, E);
+  ideal G = std(E2);
+  print("p=" + string(pr) + " seed=" + string(seed) + ": #eqs " + string(size(E2)) + ", std = " + string(G[1]) + " (1 means empty), dim " + string(dim(G)));
+}
+runp(32003, 1);
+runp(1000003, 7);
+runp(32003, 11);
+quit;

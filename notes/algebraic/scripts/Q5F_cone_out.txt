@@ -1,0 +1,9 @@
+order of vanishing at p (multiplicity along the block line):
+2
+cone of lines through p, as an affine cone in the 8-dim direction space (contains the line direction):
+  affine dim (proj dim of cone in P^7 of directions = this - 1):
+4
+  degree:
+120
+rank of Hessian Q_2:
+6

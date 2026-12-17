@@ -1,0 +1,1 @@
+identities ok on 5 random trace-zero vectors; Q4, Q5 vanish identically on the block line

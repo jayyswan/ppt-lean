@@ -1,0 +1,42 @@
+// Singular locus of Q5 = 18 p5 - 5 p2 p3 and of Q4 = 6 p4 - p2^2 on the trace-zero P^7 (split form, over Q).
+// At a singular point dQ/dz_i = g(z_i) is the same for all i (Lagrange for sum z = 0), with
+//   Q5: g(x) = 90 x^4 - 15 p2 x^2 - 10 p3 x,     Q4: g(x) = 24 x^3 - 4 p2 x,
+// so z takes k <= 4 (resp. 3) distinct values a_j with multiplicities m_j.
+// For each pattern: ideal < sum m_j a_j, g(a_1)-g(a_j) >, saturated by prod (a_i-a_j) and by a_1..a_k
+// (projective point), report projective dimension and degree of what is left.
+LIB "elim.lib";
+proc run(intvec m, int which)
+{
+  int k = size(m);
+  ring r = 0,(a(1..k)),dp;
+  poly p2, p3; int j; int i;
+  for (j=1;j<=k;j++) { p2 = p2 + m[j]*a(j)^2; p3 = p3 + m[j]*a(j)^3; }
+  poly p1; for (j=1;j<=k;j++) { p1 = p1 + m[j]*a(j); }
+  ideal I = p1;
+  poly ga1;
+  if (which == 5) { ga1 = 90*a(1)^4 - 15*p2*a(1)^2 - 10*p3*a(1); }
+  else            { ga1 = 24*a(1)^3 - 4*p2*a(1); }
+  for (j=2;j<=k;j++)
+  {
+    if (which == 5) { I = I, ga1 - (90*a(j)^4 - 15*p2*a(j)^2 - 10*p3*a(j)); }
+    else            { I = I, ga1 - (24*a(j)^3 - 4*p2*a(j)); }
+  }
+  poly vd = 1;
+  for (i=1;i<=k;i++) { for (j=i+1;j<=k;j++) { vd = vd*(a(i)-a(j)); } }
+  ideal S = sat(I, vd)[1];
+  ideal irr = maxideal(1);
+  S = sat(S, irr)[1];
+  S = std(S);
+  int d = dim(S);
+  if (d == 0) { print("  m=" + string(m) + ": none"); }
+  else { print("  m=" + string(m) + ": projective dim " + string(d-1) + ", degree " + string(mult(S)) + "; ideal: " + string(S)); }
+}
+list pats5 = intvec(9), intvec(8,1), intvec(7,2), intvec(6,3), intvec(5,4),
+  intvec(7,1,1), intvec(6,2,1), intvec(5,3,1), intvec(5,2,2), intvec(4,4,1), intvec(4,3,2), intvec(3,3,3),
+  intvec(6,1,1,1), intvec(5,2,1,1), intvec(4,3,1,1), intvec(4,2,2,1), intvec(3,3,2,1), intvec(3,2,2,2);
+int q;
+"=== Q5 = 18 p5 - 5 p2 p3 ===";
+for (q=1;q<=size(pats5);q++) { run(pats5[q], 5); }
+"=== Q4 = 6 p4 - p2^2 (k <= 3) ===";
+for (q=1;q<=12;q++) { run(pats5[q], 4); }
+quit;

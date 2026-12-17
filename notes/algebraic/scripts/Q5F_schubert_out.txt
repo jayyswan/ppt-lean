@@ -1,0 +1,4 @@
+controls ok: 27 lines on cubic surface, 2875 on quintic threefold
+F_1(quintic in P^7): dim 6, Plucker degree 46625
+omega_F = O(7)
+K_F^6 = 5485384625
