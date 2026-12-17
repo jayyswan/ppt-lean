@@ -73,6 +73,7 @@
     - $F$ has pure dimension 6: lci, $\omega_F=\mathcal O(7)$, $\deg F=46{,}625$ `[exact mod p]`+`[proof]`.
     - Every cone of lines has degree 120. $\mathrm{Sec}_4$ forces one double point on $Q_5+LQ_4$, also degree 120.
     - Only option (c) is left.
+  - **Checkpoint (c), re-target (2026-12-17, `Decic-B5-search.md`): decic branch taken.** Row B5 for decics closes 14 of the 18 totally real $S_{10}$ fields in LMFDB with $\mathrm{rd}\le16$ by explicit $W_K(\mathbb Q)$ points `[exact]`. This is the decic analogue of M-P0. PSL(2,8) and $A_9$ are untouched. Details on front 3 (`decics-over-Q.md` §2).
   - **What survives in Phase C2:** $P$-lines on $Q_{5,K}$ (6-dim family, $Q_4|_\ell$ real-rooted on ~92%) or 4-secant $P$-lines of $D_K$ (8-dim family, `S122.4`), or trying **B5 / PH-offset** on small-discriminant $\mathrm{PSL}(2,8)$ fields!
 
 ### 3.5 Simultaneous Squares (`two-squares.md` + `R1`–`R3`)
@@ -107,7 +108,7 @@
 
 ## 5. Next Concrete Tests
 
-1. **P8 Session 124 checkpoint:** The cheap B5 search for M-P0 is **closed as infeasible** (2026-12-14, `notes/algebraic/LeadDF-triage.md` §2: the smallest totally real 9T27/9T32 fields have root disc $\ge 1.36\cdot10^4$; the expected search radius is about $5\cdot10^{13}$). Decide between $F(Q_{5,K})$, a moving-family B5 on the `S119` family, or pivoting P8 to all-degree methods. **Option (a), $F(Q_{5,K})$, closed 2026-12-17** (`notes/algebraic/Q5-fano-scheme.md`): no structured source of $P$-lines (singular lines don't descend, cones have degree 120, $F$ is lci with $\omega_F=\mathcal O(7)$). **Checkpoint option (b), a cubic-type row search, closed negatively 2026-12-16** (`notes/algebraic/Cubic-type-rows.md`):
+1. **P8 Session 124 checkpoint:** The cheap B5 search for M-P0 is **closed as infeasible** (2026-12-14, `notes/algebraic/LeadDF-triage.md` §2: the smallest totally real 9T27/9T32 fields have root disc $\ge 1.36\cdot10^4$; the expected search radius is about $5\cdot10^{13}$). Decide between $F(Q_{5,K})$, a moving-family B5 on the `S119` family, or pivoting P8 to all-degree methods. **Option (c) taken 2026-12-17** (`notes/algebraic/Decic-B5-search.md`): re-targeted to totally real decics over $\mathbb Q$; 14 $S_{10}$ fields with $\mathrm{rd}\le16$ closed by row B5. **Option (a), $F(Q_{5,K})$, closed 2026-12-17** (`notes/algebraic/Q5-fano-scheme.md`): no structured source of $P$-lines (singular lines don't descend, cones have degree 120, $F$ is lci with $\omega_F=\mathcal O(7)$). **Checkpoint option (b), a cubic-type row search, closed negatively 2026-12-16** (`notes/algebraic/Cubic-type-rows.md`):
    - Lemma T `[proof]`: relative translation moves $a_3$ in every cubic-parameter row;
    - census of 373 degree-9 power-curve, Bézier and quartic-graph rows `[exact mod p]`: every row with $\dim R \ge 6$ has $a_3$ free, and every row with a weight-3 generator has codimension $\ge 4$;
    - nearest miss: $y^2=x^5$ × rational graph $y=-A_4/B_2$ realises exactly $\{p_1=p_3=0\}$ in the chart $1/t$, which would close every nonic over $P$. It is blocked only by the Dec 10 rational-graph ruling.
