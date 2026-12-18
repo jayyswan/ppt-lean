@@ -105,7 +105,7 @@ what makes §3 A2 a finite computation.
 | --- | --- | --- | --- |
 | W1, bounded dials (Arya, Route 2; digest 03 §3.5) | one toolkit operation has $\lesssim6$ $P$-dials | theorem-level for single steps | towers of unbounded depth |
 | S101.1, dominated locus | bounded-data curve towers dominate a bounded-dimensional locus of $M_g$ | *unchecked*, standard | towers whose data grows |
-| S101.3 / `C1.md` §5 / `SUMMARY.md`, RD | a construction **uniform over the moduli** of degree-$n$ polynomials gives $\mathrm{RD}(n)\le\max(4,m)$ | the implication is `[proof]`; the obstruction is **conditional** on $\mathrm{RD}(n)$ being unbounded, and no $n$ with $\mathrm{RD}(n)>1$ is known | constructions uniform only along one curve, and pointwise constructions |
+| S101.3 / `C1.md` §5 / `SUMMARY.md`, RD | a construction **uniform over the moduli** of degree-$n$ polynomials gives $\mathrm{RD}(n)\le\max(4,m)$ | the implication is `[proof]`; the obstruction is **conditional** on $\mathrm{RD}(n)$ being unbounded, and no $n$ with $\mathrm{RD}(n)>1$ is known | constructions uniform only along one curve; pointwise proofs that use number-field arithmetic. **Update 2026-12-18 (`Wall-Arith.md`):** by generic-point transfer it *does* rule out, conditionally, every pointwise proof that also works over purely transcendental bases (L2-agnostic) |
 | W3, self-reduction (S89.4) | uniform constructions restate the problem over a function field | a description, not an obstruction | anything: a function-field problem can be easier |
 | S98 (Route 5), S41.2 | no soft invariant can disprove; $L$ and $P$ are not Hilbertian | `[proof-review]` | arithmetic proofs; disproofs by non-density |
 | decisive curves (`decisive-curves.md`) | restricted towers and moving families: rational or elliptic families excluded; $24217\mid N(N-1)$ | `[proof-review][exact]` | unrestricted towers |
@@ -165,6 +165,18 @@ Statuses are as of 2026-12-17.
 > - Hence L1 = path 1 (P-tame maps, `FRONTS/trinomial-and-PRC.md` §4.4) on data sets, plus **H**$(\mathbb R)$. This is the §5
 >   row "reduces to W3", scoped to fixed-shape first-order towers and with special families not excluded.
 > - B1 is already covered by `P5prime.md` §§0–1.
+
+> **Status update 2026-12-18, latest (`Wall-Arith.md`).** The RD meta-wall reaches into L2 `[proof-review]`.
+> - **Theorem 1 (generic-point transfer):** a real root of $f_{c^0}$ in $\mathcal T(F_0(c^0))$, with $c^0$ generic, is a
+>   local L0 construction on a neighbourhood of $c^0$.
+> - **Theorem 3:** the wall over $F_0(c^0)$ implies $\mathrm{RD}(n)\le1$ ($M$), resp. $\le4$ ($M_8$). Conditionally on RD
+>   unbounded, every **base-agnostic** proof is excluded, including first-order proofs from the closure axioms and the
+>   whole L1 apparatus.
+> - **L2 splits.** L2-agnostic proofs are excluded conditionally. L2-arithmetic proofs, which must use isolated real
+>   places, Belyi, or global-field existence theorems, are the only class left.
+> - **New node N1** (real casus irreducibilis for trinomials over function fields) would make this unconditional for $M$.
+>   It reduces to (N1-key), the decisive curves over real function fields.
+> - **Next:** N1-key, or the L2-arithmetic inventory.
 
 ### A. Level 1: tower domination (main workstream)
 
@@ -339,3 +351,5 @@ Each row changes the status of a node. That is the test this plan applies to its
   next B1") is withdrawn in the merged `Wall-L1.md`. Next: A5, then B1.
 - 2026-12-18 (later): A5 recast by compactness (Theorem C, C1, C2) `[proof-review]`; L1 merges into path 1 / W3
   (`Wall-A5.md`). No computation.
+- 2026-12-18 (latest): generic-point transfer (Theorem 1) and the conditional exclusion of base-agnostic proofs
+  (Theorem 3) `[proof-review]`; L2 splits into agnostic and arithmetic; new node N1 (`Wall-Arith.md`). No computation.
