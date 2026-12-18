@@ -22,7 +22,12 @@ Use this file to leave leads, half-formed ideas, audit tasks, and questions for 
 - **Settled `[proof-review]` + `[exact]`:**
   - Theorem I: if every nonsolvable real subfield of the target's Galois closure has $\ge4$ real embeddings ($m\ge4$), every $\mathcal T_M$-tower over any real base passes through a labelled-block (decisive) trinomial step.
   - $\mathrm{CRT}_5$ has $m=5$, $q\ge25$, degree $\ge50$. So Lead Z(a)'s premise ("Isaacs has nothing to grip") is false. CRT$_5$ and the totally real quintic share the N1-key break point.
-- **Next:** N1-key. Find a base-specific property of reachable real fields that forbids sign-admissible points on labelled-block curves with $\ge4$ stable blocks. It must fail over number fields if the wall is true (`Wall-Arith.md` Thm 3).
+- ~~**Next:** N1-key. Find a base-specific property of reachable real fields that forbids sign-admissible points on labelled-block curves with $\ge4$ stable blocks.~~ **Restated 2026-12-18** (`notes/algebraic/Wall-Twist.md`, `[proof-review]`):
+  - The decisive family is isotrivial: decisive curves are twists of fixed curves $W_\Pi$ over $\mathbb Q$ (Thm T). Mordell over function fields is the wrong tool (correcting `Wall-Arith.md` §5).
+  - The property is now target-free (Thm Y): (Y-av)$_E$, meaning no intermediate field has a decisive point on any fixed dessin curve $Y_\Pi=X_n/N_\Pi$. It is equivalent to $\mathcal T_M(E)$ being 4-real-free. Over $\mathbb Q$ it would refute the wall; over $R(t)$ it gives N1 for every target.
+  - It **fails** over $k(Y_\Pi)$ (Cor. Y2, unconditional). So it is not an intrinsic property of function fields of real curves: it is reachability from $R(t)$. Local and fixed-point invariants are excluded too.
+  - **New next:** can a real tower over $R(u)$ reach the real quadratic factorisation of $Z^{2q}-uZ+u$? For $q=5$ this is equivalent to reaching the real parts of all its nonreal roots, which are silent targets ($m=2$). A mechanism must separate $R(u)$ from $R(Y_\Pi)$.
+  - **Question for Jason (optional):** is "is the real quadratic factorisation of a real trinomial reachable by real trinomial roots?" worth asking experts, as the cleanest one-variable form of the real casus irreducibilis for trinomials?
 - **Do not:** enumerate block curves for particular $(q,r,n)$ or search them for points.
 
 ### Lead Z — The wall factors: order-free $W_\mathbb C$ and real descent CRT (2026-12-18, Claude Code, Opus 5.5) — **OPEN**

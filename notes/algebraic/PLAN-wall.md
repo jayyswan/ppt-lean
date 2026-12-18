@@ -239,6 +239,16 @@ Statuses are as of 2026-12-17.
 > - **Next:** Lead S is closed except for outreach. The remaining unconditional node is N1, smallest rung $A^{(0)}$ (one variable
 >   over $\mathbb R_{\rm alg}$). It needs a property of tower curves that no sign-admissible multisection of the decisive surface has.
 
+> **Status update 2026-12-18, latest+6 (`Wall-Twist.md`).** N1-key is **restated without the target** `[proof-review]`.
+> - **Theorem T:** decisive curves are twists of fixed curves $W_\Pi=X_n/B_\Pi$ over $\mathbb Q$, so the family is isotrivial. This corrects the
+>   "non-isotrivial" in `Wall-Arith.md` §5. Every decisive step is a sign-admissible specialisation of the fixed $S_q$-cover $W_\Pi\to Y_\Pi$.
+> - **Theorem Y:** $\mathcal T_M(E)$ is 4-real-free iff no intermediate field has a decisive point on any $Y_\Pi$ (statement (Y-av)$_E$).
+>   (Y-av)$_{R(t)}$ gives N1 for all 4-real targets at once. (Y-av)$_\mathbb Q$ implies that the wall is false.
+> - **Cor. Y2 (unconditional):** (Y-av) fails over $k(Y_\Pi)$: one real trinomial step reaches a totally real $S_q$ element. So N1 is not a property
+>   of function fields of real curves; local and fixed-point invariants are also excluded. The property needed is reachability from $R(t)$.
+> - **Next:** (Y-av)$_{R(u)}$ at depth 1. Is the real quadratic factorisation of $Z^{2q}-uZ+u$ (equivalently, for $q=5$, the real parts of all
+>   its nonreal roots) reachable over $R(u)$? These are silent targets, so Theorem I says nothing about them.
+
 ### A. Level 1: tower domination (main workstream)
 
 **A0. Definitions and the specialisation lemma.** This is the target to write and prove first.
@@ -426,3 +436,6 @@ Each row changes the status of a node. That is the test this plan applies to its
   (GJR17/JR18 PSC theorem + Hilbert irreducibility + Lemma P + S98.3) `[proof-review]` (`Wall-Sym.md`). No computation.
 - 2026-12-18 (latest+5): one member per family suffices (Thm S″); every curve is a family (Lemma R); base-agnostic member
   selection gives RD $\le1$ (Thm R) `[proof-review]`. The S′(4) middle ground is closed (`Wall-Members.md`). No computation.
+- 2026-12-18 (latest+6): decisive curves are constant twists (Thm T, isotrivial; corrects `Wall-Arith.md` §5); target-free
+  equivalence of 4-real-freeness with point-avoidance on fixed dessin curves $Y_\Pi$ (Thm Y); unconditional failure over $k(Y_\Pi)$
+  (Cor. Y2); local and fixed-point obstructions void `[proof-review]` (`Wall-Twist.md`). No computation.
