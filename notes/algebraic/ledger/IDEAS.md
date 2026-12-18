@@ -6,6 +6,12 @@ Use this file to leave leads, half-formed ideas, audit tasks, and questions for 
 
 ## 1. Highest-Priority Leads Ready to Pick Up
 
+### Lead Y — The transcendence-degree ladder (2026-12-18, Claude Code, Opus 5.5) — **OPEN**
+`notes/algebraic/Wall-Ladder.md`.
+- **Settled `[proof-review]`:** the one-variable nodes with arbitrary constants are RD-strength. $A_\mathbb C(\mathbb C)$ (PLAN A2), **H**$(\mathbb R)$, $A_\omega(\mathbb R)$ and (TH) each imply $\mathrm{RD}(n)\le1$ for all $n$ (Thm E, Cor 2.2). So they are false conditionally. With algebraic constants they are bottom rungs of a ladder, and a proof must use that the constants are algebraic. Theorem L: wall over a generic base of dim $n$ $\iff$ wall + $n$ one-variable rungs $A^{(j)}$.
+- **Next:** (a) an unconditional failure of one rung (a real casus irreducibilis for trinomials over $R(t)$, $R$ real closed) would make arithmetic necessity unconditional; N1 for quintics already lives at rungs $j\le2$ or a pencil over $R_2$. (b) Arithmetic inventory, first target: how Belyi could prove the bottom rung $A_\mathbb C(\overline{\mathbb Q})$ while failing for $\overline{\mathbb Q(c)}$.
+- **Do not:** treat A2, A3 or **H** over $\mathbb R$ or $\mathbb C$ as geometric routes; the Belyi-compatible test now tests only the bottom rung.
+
 ### Lead X — Arithmetic necessity and node N1 (2026-12-18, Claude Code, Opus 5.5) — **OPEN**
 `notes/algebraic/Wall-Arith.md`.
 - **Settled `[proof-review]`:** a pointwise statement at a generic real point of coefficient space is a local L0 construction (Thm 1). So a proof of the wall that would also work over $F_0(c^0)$ proves $\mathrm{RD}(n)\le1$ for all $n$ (Thm 3). Conditionally, proofs must be **L2-arithmetic**: they must use isolated real places, Belyi, or global-field existence theorems.

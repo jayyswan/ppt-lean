@@ -178,6 +178,18 @@ Statuses are as of 2026-12-17.
 >   It reduces to (N1-key), the decisive curves over real function fields.
 > - **Next:** N1-key, or the L2-arithmetic inventory.
 
+> **Status update 2026-12-18, latest+1 (`Wall-Ladder.md`).** The one-variable nodes are **not** untouched by RD `[proof-review]`.
+> - **Theorem E:** $A_\mathbb C(\mathbb C)$ (A2 as stated) $\Rightarrow\mathrm{RD}\equiv1$. Step-up: $\overline{K(c_{\le j})}\cong\mathbb C$ by Steinitz, so
+>   one-variable completeness climbs one variable at a time. **H**$(\mathbb R)$, $A_\omega(\mathbb R)$ and (TH) imply $A_\mathbb C(\mathbb C)$.
+>   Conditionally on RD unbounded, all of them are false.
+> - The versions with algebraic constants ($A_\mathbb C(\overline{\mathbb Q})$, **H**$(\mathbb R_{\rm alg})$, **H**$(M)$) are bottom rungs. Some rung
+>   below $n_0$ fails (conditionally), so a proof of a bottom rung must be arithmetic. **No geometric node is left on the map.**
+> - **Theorem L:** $W^{(n)}\iff W^{(0)}\wedge A^{(0)}\wedge\dots\wedge A^{(n-1)}$. Here $W^{(n)}$ is the wall over a generic base of dim $n$, and
+>   $A^{(j)}$ is the one-variable wall over an archimedean real closed field of tr.deg $j$. N1 for quintics forces a failure
+>   at rung $\le2$, or for a pencil over $R_2$.
+> - **Next:** one unconditionally failing rung (a real casus irreducibilis over $R(t)$), or Belyi as the arithmetic input
+>   for the bottom rung $A_\mathbb C(\overline{\mathbb Q})$.
+
 ### A. Level 1: tower domination (main workstream)
 
 **A0. Definitions and the specialisation lemma.** This is the target to write and prove first.
@@ -353,3 +365,6 @@ Each row changes the status of a node. That is the test this plan applies to its
   (`Wall-A5.md`). No computation.
 - 2026-12-18 (latest): generic-point transfer (Theorem 1) and the conditional exclusion of base-agnostic proofs
   (Theorem 3) `[proof-review]`; L2 splits into agnostic and arithmetic; new node N1 (`Wall-Arith.md`). No computation.
+- 2026-12-18 (latest+1): one-variable completeness is RD-strength (Theorem E: $A_\mathbb C(\mathbb C)$, **H**$(\mathbb R)$, (TH) $\Rightarrow$
+  RD $\equiv1$); transcendence-degree ladder (Theorem L) `[proof-review]`; A2/A3 over $\mathbb C$, $\mathbb R$ demoted to conditionally false;
+  `Wall-Arith.md` §3.2 corrected (`Wall-Ladder.md`). No computation.
