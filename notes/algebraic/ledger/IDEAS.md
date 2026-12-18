@@ -6,6 +6,13 @@ Use this file to leave leads, half-formed ideas, audit tasks, and questions for 
 
 ## 1. Highest-Priority Leads Ready to Pick Up
 
+### Lead S — The wall is about totally real $S_d$-polynomials over $\mathbb Q$ (2026-12-18, Claude Code, Opus 5.5) — **OPEN**
+`notes/algebraic/Wall-Sym.md`.
+- **Settled `[proof-review]` (on cited GJR17/JR18 theorems):** $F$ (closed under real trinomial roots) is real closed $\iff$ one root of every totally real $S_d$-polynomial over $\mathbb Q$ lies in $F$, for $d\ge m$ with any $m$ (Thm S′, Cor S3). Equivalently, every $\mathbb Q$-family with $S_d$ monodromy and a totally real fibre has infinitely many rational members with a root in $F$.
+- **Next:** use the freedom in S′(4). A proof need not handle every member of a family; infinitely many per family suffice. This is untested middle ground between L1 (uniform, conditionally excluded by RD) and pointwise. Test question: does the RD argument of `Wall-Arith.md` Thm 1 still exclude "infinitely many rational specialisations" constructions? If not, it is a live proof shape.
+- **Question for Jason (outreach):** $\mathbb Q^{\rm tr}_{\rm symm}$ is PRC (GJR). Is $\mathbb Q^{\rm tr}\cap\mathbb Q^{\rm solv}$ PRC (Taylor's question, $S=\{\infty\}$)? The wall for $M$ sits between them: $L\subseteq M$, and the question is whether $M\supseteq\mathbb Q^{\rm tr}_{\rm symm}$.
+- **Do not:** enumerate $S_d$ fields or families, or test the first degrees. Cor S3 says no degree is first.
+
 ### Lead I — Four real embeddings force a decisive step (2026-12-18, Claude Code, Opus 5.5) — **OPEN**
 `notes/algebraic/Wall-Isaacs.md`.
 - **Settled `[proof-review]` + `[exact]`:**

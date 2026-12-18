@@ -214,6 +214,20 @@ Statuses are as of 2026-12-17.
 > - **Next:** N1-key, which is now the common break point of both first cases. Look for a base-specific invariant that forbids
 >   sign-admissible block points with $\ge4$ stable blocks.
 
+> **Status update 2026-12-18, latest+4 (`Wall-Sym.md`).** The target class of the wall shrinks to **totally real
+> $S_d$-polynomials over $\mathbb Q$** `[proof-review]`, using cited published theorems (GJR17 Props 12.4, 13.3; JR18 Lemma 3.3).
+> - **Theorem S:** every field between $\mathbb Q^{\rm tr}_{\rm symm}$ (compositum of totally real $S_d$-Galois extensions of
+>   $\mathbb Q$) and $\mathbb Q^{\rm tr}$ is PRC. Hilbert irreducibility plus archimedean density supplies the GJR hypothesis.
+> - **Theorem S′:** for $F$ closed under real trinomial roots, $F=\mathbb R_{\rm alg}\iff$ every totally real $S_d$-polynomial
+>   over $\mathbb Q$ has one root in $F$ $\iff$ every $\mathbb Q$-family with $S_d$ monodromy and a totally real fibre has
+>   infinitely many rational members with a root in $F$. Lemma P (algebraic extensions of PRC fields are PRC) is now proved.
+> - **Cor. S3:** for any $m$, degrees $d\ge m$ suffice. The wall has no first open degree. Cor. S2: the same holds for $W_\mathbb C$
+>   with all $S_d$-polynomials over $\mathbb Q$.
+> - Consequences: non-symmetric targets ($A_n$, $\mathrm{PSL}_2(8)$, $\mathrm{PSp}_4(3)$) and number-field bases are off the
+>   critical path. Disproof shape: a $\mathbb Q$-family of totally real $S_d$-fields cofinitely missed on an interval. The L2
+>   inventory item of `Wall-Arith.md` §6 is done: the global-field existence theorem gives a target reduction, not a construction.
+> - **Next:** exploit the freedom in S′(4), "infinitely many members", which sits between L1 and pointwise. N1-key is unchanged.
+
 ### A. Level 1: tower domination (main workstream)
 
 **A0. Definitions and the specialisation lemma.** This is the target to write and prove first.
@@ -397,3 +411,5 @@ Each row changes the status of a node. That is the test this plan applies to its
 - 2026-12-18 (latest+3): fixed-point Isaacs criterion (Theorem I): $m(\theta)\ge4$ forces a decisive imprimitive trinomial step for
   every real target. $\mathrm{CRT}_5$ has $m=5$, $q\ge25$, so it is decisive-hard. This corrects `Wall-Complex.md` Remark 4.2
   `[proof-review]`. The group checks are `[exact]` (`scripts/WALL_isaacs_fixedpoints.py`, about 6 s) (`Wall-Isaacs.md`).
+- 2026-12-18 (latest+4): target class reduced to totally real $S_d$-polynomials over $\mathbb Q$ in any degree $\ge m$
+  (GJR17/JR18 PSC theorem + Hilbert irreducibility + Lemma P + S98.3) `[proof-review]` (`Wall-Sym.md`). No computation.
