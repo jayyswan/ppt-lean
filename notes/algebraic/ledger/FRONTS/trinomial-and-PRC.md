@@ -83,12 +83,13 @@ All of these are **necessary conditions on restricted towers or map families** �
    - *Meta-wall audit:* no theorem in the ledger rules out a proof that is uniform along one curve (Level 1), or a pointwise arithmetic proof. The RD obstruction covers only constructions uniform over moduli, and even then it is conditional.
    - *New normal form `[exact]`:* a trinomial step is a real fibre of the tree dessin $B_n(w)=w(w-1)^{n-1}$. So $M$ is the closure of $L$ under real fibres of one sequence of dessins (`scripts/WALL_shabat_check.py`).
    - *Workstreams:* A0, the specialisation lemma; A1, literature on whether the trinomial closure of $\mathbb C(t)$ is algebraically closed; A2, a Belyi-compatible tower test (finite by Mason–Stothers); A3, the real Level-1 question for totally real quintic families, which is MO 518307's first open case in Level-1 form.
-   - **2026-12-18 (`notes/algebraic/Wall-L1.md`):** Level 1 closed as an existence route.
-     - **A0 settled.** Towers over $k(t)$ at $t_0^+$ live in $M\{\{t\}\}$ (Lemma P, Corollary A) `[proof-review]`.
-     - **Theorem D:** an L1 tower of shape $\sigma$ specialises to a constant tower of shape $\le\sigma$. So L1 for one family is the wall, shape by shape.
-     - **Proposition S:** $A_\omega(L)\iff(M=\mathbb R_{\rm alg})\wedge A_\omega(\mathbb R_{\rm alg})$.
-     - **Literature:** no source for $A_\mathbb C$ or $A_\mathbb R$.
-     - **Status:** A2/A3 demoted (they cannot change the wall's status). **Next: B1**, dissecting Pop / Moret-Bailly.
+   - **2026-12-18 (`notes/algebraic/Wall-L1.md`):**
+     - A0 settled `[proof-review]`: Theorem A, no exceptional set. A tower anchored at the target point is equivalent to the target (Cor. A.3).
+     - A1: no source found.
+     - $A_\mathbb C\iff\mathbb C(t)^h\subseteq T_\mathbb C$; $A_\mathbb R$ at a point $\iff$ real algebraic power series reachable. Both are "trinomials determine henselianity" for one field.
+     - New nodes **H**$(F)$ ($T_{0^+}(F(t))=\mathrm{PS}_{\rm alg}(F)$; $\subseteq$ proved) and **A5 radius**, the break point. **H**$(F)$ + A5 $\Rightarrow$ wall.
+     - Merged parallel session: **Theorem D** `[proof-review]`. A tower reaching an $F$-point specialises to a constant tower of the same shape, so families never lower step degrees or depth. Prop. S: $A_\omega(L)\iff$ wall $\wedge$ **H**$(\mathbb R_{\rm alg})$, whereas **H**$(M)$ + A5 stays a genuine route. Tarski makes A4 free from $\mathbb R$ to $\mathbb R_{\rm alg}$. Lemma P checks `[exact]`.
+     - Next: A5; B1 if A5 stalls.
 
 1. ~~**Recover & test the unfinished Codex turn-[179]–[180] thread.**~~ **Done 2026-12-14** (`notes/algebraic/LeadA-sparse-auxiliaries.md`). The three-prime $S_n$ lemma (Newton-polygon $q$-cycle, Eisenstein, slope-$\tfrac12$ transposition) is proved and certified for fixed-coefficient families in infinitely many degrees `[proof-review][exact]`. It **fails the relevance test**: a root of $F(t,t^N)$ is a point of $\{F=0\}$, so obtaining it is `(MS-C)` again. The shapes we can solve carry only curves whose points are already dense. Closed; not a route.
 2. ~~**Genus-5 Humbert square-class question over $M$ (`real-points.md` §6).**~~ **Demoted 2026-12-14** (`notes/algebraic/LeadDF-triage.md` §1). Any instance presupposes a totally real quintic outside $M$, so it is not a disproof route. It stays open as an intermediate density question. Its sub-question is whether the Humbert curves of rational $S_5$ quintics have $L$-points.

@@ -6,11 +6,13 @@ Use this file to leave leads, half-formed ideas, audit tasks, and questions for 
 
 ## 1. Highest-Priority Leads Ready to Pick Up
 
-> **Handoff 2026-12-18 (Claude Code, `../Wall-L1.md`).** Level 1 of `PLAN-wall.md` is closed as an existence route.
-> - **Theorem D:** a tower over $k(t)$ specialises to a constant tower of the same shape, so one-parameter constructions are never cheaper.
-> - **Next wall task: B1.** Write out where "totally real at $\infty$" enters Pop's proof that $\mathbb Q^{\rm tr}$ is PRC (Moret-Bailly plus Hilbert irreducibility), and state exactly what $P$ would need instead. Theorem D constrains it: the input must be arithmetic, about fields, not about families.
-> - **Open sub-question to audit:** Lemma P for full-$P$ toolkit steps (systems).
-> - **Do not run** the A2 Belyi-tower enumeration: no outcome changes the wall's status.
+### Lead W — Wall L1: radius node A5 (2026-12-18, Claude Code) — **OPEN, top priority**
+`notes/algebraic/Wall-L1.md` §§5, 8.
+- **A0 is settled:** specialisation has no exceptional set. Anchoring at the target is useless (Cor. A.3).
+- **What L1 needs now:** (i) germ completeness **H**$(F)$, i.e. every algebraic power series over $F$ is reachable at $0^+$; and (ii) **A5**, a lower bound for how far a representing tower stays real. A tower dies only at folds, where $u_j=b^{n-1}/a^n$ crosses $c_n$.
+- **Next step:** prove a radius lemma, or find a germ whose towers must all fold near the anchor (a no-go for L1 at that germ).
+- **Do not:** search for towers of one fixed quintic.
+- **Merged 2026-12-18 (parallel session):** Theorem D (`Wall-L1.md` §3.1). Any tower that A5 produces has the shape of a constant tower for the target. So A5 can prove existence, but cannot make constructions cheaper. If A5 stalls, go to B1 (Pop / Moret-Bailly dissection). Open audit item: Lemma B/P for full-$P$ toolkit steps (systems).
 
 > **2026-12-17 handoff (Claude Code, Opus 5.5):**
 > - The next session follows `notes/algebraic/PLAN-wall.md`, which works on the wall itself; start at its §0.
