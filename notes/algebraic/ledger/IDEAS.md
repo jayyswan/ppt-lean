@@ -6,6 +6,12 @@ Use this file to leave leads, half-formed ideas, audit tasks, and questions for 
 
 ## 1. Highest-Priority Leads Ready to Pick Up
 
+> **Handoff 2026-12-18 (Claude Code, `../Wall-L1.md`).** Level 1 of `PLAN-wall.md` is closed as an existence route.
+> - **Theorem D:** a tower over $k(t)$ specialises to a constant tower of the same shape, so one-parameter constructions are never cheaper.
+> - **Next wall task: B1.** Write out where "totally real at $\infty$" enters Pop's proof that $\mathbb Q^{\rm tr}$ is PRC (Moret-Bailly plus Hilbert irreducibility), and state exactly what $P$ would need instead. Theorem D constrains it: the input must be arithmetic, about fields, not about families.
+> - **Open sub-question to audit:** Lemma P for full-$P$ toolkit steps (systems).
+> - **Do not run** the A2 Belyi-tower enumeration: no outcome changes the wall's status.
+
 > **2026-12-17 handoff (Claude Code, Opus 5.5):**
 > - The next session follows `notes/algebraic/PLAN-wall.md`, which works on the wall itself; start at its §0.
 > - Leads D and I are closed or demoted, and degree-specific fronts are paused. New rules are in `AGENTS.md` §5 (relevance gate).

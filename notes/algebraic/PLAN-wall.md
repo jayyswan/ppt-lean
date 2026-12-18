@@ -139,6 +139,19 @@ most conditionally, is a proof that is uniform over the moduli of polynomials.
 Each node is a uniform statement. Columns: what it is, its relation to the wall, and the first test.
 Statuses are as of 2026-12-17.
 
+> **Status update 2026-12-18 (`Wall-L1.md`).**
+> - **A0 settled** `[proof-review]`. Every element of a real trinomial (or $M_8$) tower over $k(t)$ at
+>   $t_0^+$ is a Puiseux series with all coefficients in $M$ (resp. $M_8$), so the prescribed point
+>   needs no bad-set argument.
+> - **Theorem D:** a tower over $k(t)$ specialises at $t_0$ to a constant tower of the same shape or
+>   smaller. So L1 per family is the wall shape by shape, and L1 **leaves the map as an existence
+>   route**.
+> - **A1:** no source found.
+> - **A2, A3: demoted.** They bear only on $A_\omega(\mathbb R_{\rm alg})$, and
+>   $A_\omega(L)\iff$ wall $\wedge\,A_\omega(\mathbb R_{\rm alg})$.
+> - **A4: settled as stated.**
+> - **Next: B1.**
+
 ### A. Level 1: tower domination (main workstream)
 
 **A0. Definitions and the specialisation lemma.** This is the target to write and prove first.
@@ -305,3 +318,7 @@ Each row changes the status of a node. That is the test this plan applies to its
 
 - 2026-12-17: written (Claude Code, Opus 5.5). §1.2 `[exact]` (`scripts/WALL_shabat_check.py`).
   Nothing else proved.
+- 2026-12-18: A1 done (no source found); A0 settled; Theorem D (shape-preserving degeneration) and
+  Proposition S ($A_\omega(L)\iff$ wall $\wedge$ $A_\omega(\mathbb R_{\rm alg})$) `[proof-review]`.
+  L1 leaves the map as an existence route. A2/A3 demoted, A2 GAP test not run (fails the relevance
+  gate). Next: B1. `Wall-L1.md`, `scripts/WALL_L1_puiseux_check.py`.
