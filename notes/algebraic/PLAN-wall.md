@@ -228,6 +228,17 @@ Statuses are as of 2026-12-17.
 >   inventory item of `Wall-Arith.md` §6 is done: the global-field existence theorem gives a target reduction, not a construction.
 > - **Next:** exploit the freedom in S′(4), "infinitely many members", which sits between L1 and pointwise. N1-key is unchanged.
 
+> **Status update 2026-12-18, latest+5 (`Wall-Members.md`).** The S′(4) freedom is **not** a middle ground `[proof-review]`.
+> - **Theorem S″:** "infinitely many members" is equivalent to "one member" per family. The reparametrisation $T=t_0+\varepsilon s^2$
+>   turns a family with finitely many hit members into one with none. Disproof shape: a $\mathbb Q$-family **entirely** missed.
+> - **Lemma R:** every curve over $K\subseteq\mathbb R$ with a real oval is the root curve of a family in $\mathcal H_K$ with its zero fibre on
+>   that oval. So choosing members is choosing $F$-points of curves, which is the freedom (MS-C) already has.
+> - **Theorem R:** over $K=\mathbb Q(c^0)$ with $c^0$ generic, "every family has a hit member" puts the root of $f_{c^0}$ in $\mathcal T_M(K)$, through
+>   the twisted trinomial curve. Hence $\mathrm{RD}(n)\le1$. Base-agnostic member-selection proofs are excluded conditionally,
+>   even when the members depend on the base. Linear-in-$T$ families do not transfer, but they are hit for free.
+> - **Next:** Lead S is closed except for outreach. The remaining unconditional node is N1, smallest rung $A^{(0)}$ (one variable
+>   over $\mathbb R_{\rm alg}$). It needs a property of tower curves that no sign-admissible multisection of the decisive surface has.
+
 ### A. Level 1: tower domination (main workstream)
 
 **A0. Definitions and the specialisation lemma.** This is the target to write and prove first.
@@ -413,3 +424,5 @@ Each row changes the status of a node. That is the test this plan applies to its
   `[proof-review]`. The group checks are `[exact]` (`scripts/WALL_isaacs_fixedpoints.py`, about 6 s) (`Wall-Isaacs.md`).
 - 2026-12-18 (latest+4): target class reduced to totally real $S_d$-polynomials over $\mathbb Q$ in any degree $\ge m$
   (GJR17/JR18 PSC theorem + Hilbert irreducibility + Lemma P + S98.3) `[proof-review]` (`Wall-Sym.md`). No computation.
+- 2026-12-18 (latest+5): one member per family suffices (Thm S″); every curve is a family (Lemma R); base-agnostic member
+  selection gives RD $\le1$ (Thm R) `[proof-review]`. The S′(4) middle ground is closed (`Wall-Members.md`). No computation.
