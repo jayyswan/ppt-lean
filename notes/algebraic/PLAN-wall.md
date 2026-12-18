@@ -157,6 +157,15 @@ Statuses are as of 2026-12-17.
 >   **H**$(M)$ does not contain the wall. **Next: A5; B1 if A5 stalls.** (A first draft that closed L1 and demoted
 >   A2/A3 is withdrawn; see `Wall-L1.md` §6.)
 
+> **Status update 2026-12-18, later (`Wall-A5.md`).** A5 is **recast** `[proof-review]`. The orderings of $F(t)$ over
+> $[a,b]$ form a compact space of cuts, and the reachable set of a branch is open. So radius $\iff$ a finite cover by towers
+> $\iff$ an $F$-point on a semialgebraic tower-data set $W_\sigma(y)$ (Theorem C).
+> - Over real closed constants, radius follows from **H**$(\mathbb R)$ by compactness (C1).
+> - Over $F$ the residue is arithmetic: W3 made explicit (C2).
+> - Hence L1 = path 1 (P-tame maps, `FRONTS/trinomial-and-PRC.md` §4.4) on data sets, plus **H**$(\mathbb R)$. This is the §5
+>   row "reduces to W3", scoped to fixed-shape first-order towers and with special families not excluded.
+> - B1 is already covered by `P5prime.md` §§0–1.
+
 ### A. Level 1: tower domination (main workstream)
 
 **A0. Definitions and the specialisation lemma.** This is the target to write and prove first.
@@ -328,3 +337,5 @@ Each row changes the status of a node. That is the test this plan applies to its
 - 2026-12-18 (parallel session, merged): Theorem D (shape-preserving degeneration), Prop. S, Tarski descent for A4
   `[proof-review]`; Lemma P checks `[exact]` (`scripts/WALL_L1_puiseux_check.py`). Its first-draft verdict ("L1 closed,
   next B1") is withdrawn in the merged `Wall-L1.md`. Next: A5, then B1.
+- 2026-12-18 (later): A5 recast by compactness (Theorem C, C1, C2) `[proof-review]`; L1 merges into path 1 / W3
+  (`Wall-A5.md`). No computation.
