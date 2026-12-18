@@ -190,6 +190,16 @@ Statuses are as of 2026-12-17.
 > - **Next:** one unconditionally failing rung (a real casus irreducibilis over $R(t)$), or Belyi as the arithmetic input
 >   for the bottom rung $A_\mathbb C(\overline{\mathbb Q})$.
 
+> **Status update 2026-12-18, latest+2 (`Wall-Complex.md`).** The wall **factors** `[proof-review]`:
+> $M=\mathbb R_{\rm alg}\iff W_\mathbb C\wedge\mathrm{CRT}(M)$.
+> - $W_\mathbb C$: the iterated complex trinomial closure of $\mathbb Q$ is $\overline{\mathbb Q}$. It is order-free and necessary,
+>   implied by "$\mathbb Q^{\rm solv}$ PAC", and RD-excluded over generic bases, so it is arithmetic. First open case:
+>   $A_6/S_6$ sextics.
+> - $\mathrm{CRT}(M)$: $M(i)$ is closed under complex trinomial roots. It is a single-step closure node, **not excluded by RD or
+>   the ladder**. $\mathrm{CRT}_5$ contains the totally real quintic case. Base-agnostic CRT $\Rightarrow\neg$N1$_5$.
+> - Disproof filter: an order-free obstruction would refute $\mathbb Q^{\rm solv}$ PAC, so a disproof must refute $\mathrm{CRT}(M)$.
+> - **Next:** $\mathrm{CRT}_5$ over a generic real closed base; outreach on $W_\mathbb C$.
+
 ### A. Level 1: tower domination (main workstream)
 
 **A0. Definitions and the specialisation lemma.** This is the target to write and prove first.
@@ -368,3 +378,5 @@ Each row changes the status of a node. That is the test this plan applies to its
 - 2026-12-18 (latest+1): one-variable completeness is RD-strength (Theorem E: $A_\mathbb C(\mathbb C)$, **H**$(\mathbb R)$, (TH) $\Rightarrow$
   RD $\equiv1$); transcendence-degree ladder (Theorem L) `[proof-review]`; A2/A3 over $\mathbb C$, $\mathbb R$ demoted to conditionally false;
   `Wall-Arith.md` §3.2 corrected (`Wall-Ladder.md`). No computation.
+- 2026-12-18 (latest+2): complex PAC criterion; the wall factors as $W_\mathbb C\wedge\mathrm{CRT}(M)$ (order-free arithmetic half and
+  real-descent half); disproof filter via $\mathbb Q^{\rm solv}$ PAC `[proof-review]` (`Wall-Complex.md`). No computation.
