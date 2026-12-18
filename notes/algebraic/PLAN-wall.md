@@ -200,6 +200,20 @@ Statuses are as of 2026-12-17.
 > - Disproof filter: an order-free obstruction would refute $\mathbb Q^{\rm solv}$ PAC, so a disproof must refute $\mathrm{CRT}(M)$.
 > - **Next:** $\mathrm{CRT}_5$ over a generic real closed base; outreach on $W_\mathbb C$.
 
+> **Status update 2026-12-18, latest+3 (`Wall-Isaacs.md`).** The decisive-curve theorem extends from totally real targets to
+> **every** real target $\theta$ in which every nonsolvable real subfield has $\ge4$ real embeddings ($m(\theta)\ge4$:
+> complex conjugation has $\ge4$ fixed cosets) `[proof-review]`.
+> - **Theorem I:** then every $\mathcal T_M$-tower reaching $\theta$, over any real base, contains an imprimitive trinomial step of the
+>   labelled-block form $h\cdot N_{E'/E_j}(g_0)$, with $r$ even and exactly one block holding real roots (two of them).
+> - **Lemma 2:** for $\mathrm{CRT}_n$ data, $m\ge5$ and $q_{\min}=n^2$. For $n=5$: $m=5$, $q\ge25$, decisive degree $\ge50$ `[exact]`
+>   (`scripts/WALL_isaacs_fixedpoints.py`).
+> - **This corrects `Wall-Complex.md` Remark 4.2.** $\mathrm{CRT}_5$ is decisive-hard in a single step and has the same break point
+>   (N1-key) as the totally real quintic. CRT is not RD-excluded, but it is Isaacs-structured.
+> - Targets with $m\le3$ (sextics with 2 or 4 real roots, real-data $\mathrm{CRT}_6$) need no decisive step. Their difficulty is
+>   arithmetic (W3).
+> - **Next:** N1-key, which is now the common break point of both first cases. Look for a base-specific invariant that forbids
+>   sign-admissible block points with $\ge4$ stable blocks.
+
 ### A. Level 1: tower domination (main workstream)
 
 **A0. Definitions and the specialisation lemma.** This is the target to write and prove first.
@@ -380,3 +394,6 @@ Each row changes the status of a node. That is the test this plan applies to its
   `Wall-Arith.md` §3.2 corrected (`Wall-Ladder.md`). No computation.
 - 2026-12-18 (latest+2): complex PAC criterion; the wall factors as $W_\mathbb C\wedge\mathrm{CRT}(M)$ (order-free arithmetic half and
   real-descent half); disproof filter via $\mathbb Q^{\rm solv}$ PAC `[proof-review]` (`Wall-Complex.md`). No computation.
+- 2026-12-18 (latest+3): fixed-point Isaacs criterion (Theorem I): $m(\theta)\ge4$ forces a decisive imprimitive trinomial step for
+  every real target. $\mathrm{CRT}_5$ has $m=5$, $q\ge25$, so it is decisive-hard. This corrects `Wall-Complex.md` Remark 4.2
+  `[proof-review]`. The group checks are `[exact]` (`scripts/WALL_isaacs_fixedpoints.py`, about 6 s) (`Wall-Isaacs.md`).

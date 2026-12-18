@@ -1,0 +1,14 @@
+(1) CRT_5: c-stable subgroups K0 of A5xA5 (Goursat): 319
+    min fix(K) over proper K containing c: 5
+    min index [G*:K] over proper K containing c: 25
+    (index, fix) pairs with fix<=6 or index<=36: [(Fraction(25, 1), Fraction(5, 1)), (Fraction(36, 1), Fraction(6, 1)), (Fraction(75, 1), Fraction(5, 1))]
+    formula fix = [A5:H]*b verified on all 318 proper K
+    direct coset count agrees on 50 sampled K
+(2a) S5, c=[(0, 1), (2, 3)]: |G*|=60, #subgroups of G* containing c = 8; min (fix, index) over K containing c, K not containing A5: (1, 5); witness |K|=12, orbits on points [4, 1]
+(2b) S5, c=[(0, 1)]: |G*|=120, #subgroups of G* containing c = 19; min (fix, index) over K containing c, K not containing A5: (2, 20); witness |K|=6, orbits on points [2, 3]
+(3a) S6, c=[(0, 1), (2, 3), (4, 5)]: |G*|=720, #subgroups of G* containing c = 99; min (fix, index) over K containing c, K not containing A6: (2, 30); witness |K|=24, orbits on points [6]
+(3b) S6, c=[(0, 1)]: |G*|=720, #subgroups of G* containing c = 99; min (fix, index) over K containing c, K not containing A6: (2, 30); witness |K|=24, orbits on points [2, 4]
+(3c) S6, c=[(0, 1), (2, 3)]: |G*|=360, #subgroups of G* containing c = 38; min (fix, index) over K containing c, K not containing A6: (2, 6); witness |K|=60, orbits on points [5, 1]
+(4a) S5, c=[]: |G*|=60, #subgroups of G* containing c = 59; min (fix, index) over K containing c, K not containing A5: (5, 5); witness |K|=12, orbits on points [4, 1]
+(4b) S6, c=[]: |G*|=360, #subgroups of G* containing c = 501; min (fix, index) over K containing c, K not containing A6: (6, 6); witness |K|=60, orbits on points [6]
+all checks passed

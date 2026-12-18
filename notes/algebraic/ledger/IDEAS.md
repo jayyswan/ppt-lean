@@ -6,10 +6,18 @@ Use this file to leave leads, half-formed ideas, audit tasks, and questions for 
 
 ## 1. Highest-Priority Leads Ready to Pick Up
 
+### Lead I — Four real embeddings force a decisive step (2026-12-18, Claude Code, Opus 5.5) — **OPEN**
+`notes/algebraic/Wall-Isaacs.md`.
+- **Settled `[proof-review]` + `[exact]`:**
+  - Theorem I: if every nonsolvable real subfield of the target's Galois closure has $\ge4$ real embeddings ($m\ge4$), every $\mathcal T_M$-tower over any real base passes through a labelled-block (decisive) trinomial step.
+  - $\mathrm{CRT}_5$ has $m=5$, $q\ge25$, degree $\ge50$. So Lead Z(a)'s premise ("Isaacs has nothing to grip") is false. CRT$_5$ and the totally real quintic share the N1-key break point.
+- **Next:** N1-key. Find a base-specific property of reachable real fields that forbids sign-admissible points on labelled-block curves with $\ge4$ stable blocks. It must fail over number fields if the wall is true (`Wall-Arith.md` Thm 3).
+- **Do not:** enumerate block curves for particular $(q,r,n)$ or search them for points.
+
 ### Lead Z — The wall factors: order-free $W_\mathbb C$ and real descent CRT (2026-12-18, Claude Code, Opus 5.5) — **OPEN**
 `notes/algebraic/Wall-Complex.md`.
 - **Settled `[proof-review]`:** $M=\mathbb R_{\rm alg}\iff W_\mathbb C\wedge\mathrm{CRT}(M)$. $W_\mathbb C$ ($T_\mathbb C(\mathbb Q)=\overline{\mathbb Q}$) is order-free, implied by $\mathbb Q^{\rm solv}$ PAC, RD-excluded over generic bases, and first open at $A_6/S_6$ sextics. CRT ($M(i)$ closed under complex trinomial roots) is the only place the ordering enters. It is not excluded by RD or the ladder, and $\mathrm{CRT}_5$ contains the totally real quintic case.
-- **Next:** (a) $\mathrm{CRT}_5$ over a generic real closed base. Is $\operatorname{Re}z$, for $z$ a root of $x^5+\alpha x+\beta$ with generic $\alpha,\beta\in R(i)$, in the real trinomial closure of $\mathbb Q(\operatorname{Re}\alpha,\dots)$? A proof is the first instance of dichotomy branch (a); an obstruction is N1$_5$ unconditionally. At the first step the Isaacs reduction has nothing to grip (`Wall-Complex.md` Remark 4.2); the totally real constraint enters only through the Bring composite. (b) **Question for Jason:** post the order-free half to experts? "Is the smallest subfield of $\mathbb C$ closed under all roots of all trinomials over it equal to $\overline{\mathbb Q}$ (equivalently, PAC)?" It is the iterated version of MO 214693 and is implied by $\mathbb Q^{\rm solv}$ PAC.
+- **Next:** (a) $\mathrm{CRT}_5$ over a generic real closed base. Is $\operatorname{Re}z$, for $z$ a root of $x^5+\alpha x+\beta$ with generic $\alpha,\beta\in R(i)$, in the real trinomial closure of $\mathbb Q(\operatorname{Re}\alpha,\dots)$? A proof is the first instance of dichotomy branch (a); an obstruction is N1$_5$ unconditionally. ~~At the first step the Isaacs reduction has nothing to grip (`Wall-Complex.md` Remark 4.2).~~ **Corrected 2026-12-18 (Lead I, `Wall-Isaacs.md`):** it does. The first nonsolvable step is decisive, with $q\ge25$. (b) **Question for Jason:** post the order-free half to experts? "Is the smallest subfield of $\mathbb C$ closed under all roots of all trinomials over it equal to $\overline{\mathbb Q}$ (equivalently, PAC)?" It is the iterated version of MO 214693 and is implied by $\mathbb Q^{\rm solv}$ PAC.
 - **Do not:** test sextics or quintics numerically; search for towers of particular fields.
 
 ### Lead Y — The transcendence-degree ladder (2026-12-18, Claude Code, Opus 5.5) — **OPEN**
