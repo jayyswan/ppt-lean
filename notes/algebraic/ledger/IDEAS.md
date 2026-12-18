@@ -27,7 +27,7 @@ Use this file to leave leads, half-formed ideas, audit tasks, and questions for 
   - The property is now target-free (Thm Y): (Y-av)$_E$, meaning no intermediate field has a decisive point on any fixed dessin curve $Y_\Pi=X_n/N_\Pi$. It is equivalent to $\mathcal T_M(E)$ being 4-real-free. Over $\mathbb Q$ it would refute the wall; over $R(t)$ it gives N1 for every target.
   - It **fails** over $k(Y_\Pi)$ (Cor. Y2, unconditional). So it is not an intrinsic property of function fields of real curves: it is reachability from $R(t)$. Local and fixed-point invariants are excluded too.
   - **New next:** can a real tower over $R(u)$ reach the real quadratic factorisation of $Z^{2q}-uZ+u$? For $q=5$ this is equivalent to reaching the real parts of all its nonreal roots, which are silent targets ($m=2$). A mechanism must separate $R(u)$ from $R(Y_\Pi)$.
-  - **Question for Jason (optional):** is "is the real quadratic factorisation of a real trinomial reachable by real trinomial roots?" worth asking experts, as the cleanest one-variable form of the real casus irreducibilis for trinomials?
+  - **Outreach (optional):** MO draft written 2026-12-18 at the user's request: `notes/algebraic/MO-draft-real-quadratic-factors.md` (over $\mathbb R(u)$, $x^{10}-ux+u$; elementary claims only; it has a checklist). Post it after the 214693 answer and the 518307 revision (`Outreach-and-next-steps.md` §3).
 - **Do not:** enumerate block curves for particular $(q,r,n)$ or search them for points.
 
 ### Lead Z — The wall factors: order-free $W_\mathbb C$ and real descent CRT (2026-12-18, Claude Code, Opus 5.5) — **OPEN**
