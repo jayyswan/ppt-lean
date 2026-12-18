@@ -139,6 +139,19 @@ most conditionally, is a proof that is uniform over the moduli of polynomials.
 Each node is a uniform statement. Columns: what it is, its relation to the wall, and the first test.
 Statuses are as of 2026-12-17.
 
+> **Status update 2026-12-18 (`Wall-L1.md`).**
+> - **A0 settled** `[proof-review]`. Specialisation has no exceptional set: Lemma B shows that the Puiseux coefficients of a
+>   real tower at any $F$-point lie in $F$. The prescribed-$t_K$ subtlety is gone.
+> - **Scoped negative:** a tower anchored at $t_K^\pm$ is exactly as hard as $\theta$ itself (Cor. A.3).
+> - **A1 done:** no source found.
+> - **A2 and A3 recast** as henselianity:
+>   - $A_\mathbb C\iff\mathbb C(t)^h\subseteq T_\mathbb C$;
+>   - $A_\mathbb R$ at a point $\iff$ every real algebraic power series is reachable;
+>   - new node **H**$(F)$: $T_{0^+}(F(t))=\mathrm{PS}_{\rm alg}(F)$. The inclusion $\subseteq$ is proved.
+> - The A2 GAP test is not GAP-only (it needs explicit models), so it was not run.
+> - **New node A5 (radius)**, the break point of L1: a lower bound for the interval on which a tower representing a germ
+>   stays real. **H**$(F)$ + A5 $\Rightarrow$ the wall for $F$.
+
 ### A. Level 1: tower domination (main workstream)
 
 **A0. Definitions and the specialisation lemma.** This is the target to write and prove first.
@@ -305,3 +318,5 @@ Each row changes the status of a node. That is the test this plan applies to its
 
 - 2026-12-17: written (Claude Code, Opus 5.5). §1.2 `[exact]` (`scripts/WALL_shabat_check.py`).
   Nothing else proved.
+- 2026-12-18: A0 settled, A1 done, A2/A3 recast as henselianity, A5 (radius) added (Claude Code, Opus 5.5;
+  `Wall-L1.md`). All `[proof-review]`; no computation.

@@ -6,6 +6,13 @@ Use this file to leave leads, half-formed ideas, audit tasks, and questions for 
 
 ## 1. Highest-Priority Leads Ready to Pick Up
 
+### Lead W — Wall L1: radius node A5 (2026-12-18, Claude Code) — **OPEN, top priority**
+`notes/algebraic/Wall-L1.md` §§5, 8.
+- **A0 is settled:** specialisation has no exceptional set. Anchoring at the target is useless (Cor. A.3).
+- **What L1 needs now:** (i) germ completeness **H**$(F)$, i.e. every algebraic power series over $F$ is reachable at $0^+$; and (ii) **A5**, a lower bound for how far a representing tower stays real. A tower dies only at folds, where $u_j=b^{n-1}/a^n$ crosses $c_n$.
+- **Next step:** prove a radius lemma, or find a germ whose towers must all fold near the anchor (a no-go for L1 at that germ).
+- **Do not:** search for towers of one fixed quintic.
+
 > **2026-12-17 handoff (Claude Code, Opus 5.5):**
 > - The next session follows `notes/algebraic/PLAN-wall.md`, which works on the wall itself; start at its §0.
 > - Leads D and I are closed or demoted, and degree-specific fronts are paused. New rules are in `AGENTS.md` §5 (relevance gate).
