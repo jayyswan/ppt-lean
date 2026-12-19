@@ -53,6 +53,20 @@ hour needs one sentence saying why the uniform claim requires it.
 degree, or a bigger search". In that case stop, and write down what the attempt showed about the
 uniform claim.
 
+
+### 0.1 Reformulation gate (added 2026-12-19, `Wall-Review-2026-12-19.md`)
+
+The per-instance drift above has a uniform-level twin: **reformulation drift**. Five sessions in a row (latest+3 to latest+7)
+named the same break point as "Next" and then produced an equivalent restatement of it instead of an attack. The map is
+frozen. Every live route ends at (B-ord) (Y-av)$_{R(t)}$ or at (B-ar) L2-arithmetic points on twists of $W_\Pi$ over fields in $M$.
+- An equivalent restatement of a break point is **not** a session result. That includes target-free, base-changed,
+  member-free and RD-catalogued forms.
+- A new exclusion conditional on "RD unbounded" is not a session result either. No $\mathrm{RD}(n)>1$ is known.
+- A session that touches a break point must end in one of two ways:
+  - an attempted proof whose break is at a **new, strictly smaller** point, written down;
+  - or a decided, unconditional statement that is strictly weaker than the wall.
+- Positive (membership) claims must use $\mathcal T_M^{L}$ (solvable steps only adjoin elements of $L$), not $\mathcal T_M$
+  (`Wall-Review` §2.4).
 ---
 
 ## 1. The wall and one new normal form
@@ -262,6 +276,15 @@ Statuses are as of 2026-12-17.
 > - **Next:** unchanged break point, (Y-av)$_{R(t)}$. Open uniform question (IDEAS Lead I): is the silent core ($m^*\le3$)
 >   exactly what is reachable without a decisive step?
 
+> **Status update 2026-12-19, latest+8 (`Wall-Review-2026-12-19.md`).** A review of the eleven Wall sessions, plus an audit.
+> - **Audit:** Theorem I, Theorem B ($k\ge7$) and Cor. Y2 are sound (`[proof-audited]`, independent session of the same model family).
+> - **Gap:** $\mathcal T_M(\mathbb Q)=M$ (`Wall-Arith.md` §0) is unproved. Exclusions are unaffected; membership claims must use
+>   $\mathcal T_M^{L}$.
+> - **Verdict:** four unconditional gains (Thm I, Wall-Sym, Cor. Y2, Thm W). About half of the output is RD-conditional. Since
+>   latest+3, reformulation drift (§0.1). The map is frozen.
+> - **Next, in order:** (R2) outreach, Jason's call; (R3) a consolidated, audited write-up of the unconditional results; (R4) a
+>   constructive attack on (B-ord) with a 2-session budget and a pre-registered stop. No further restatements.
+
 ### A. Level 1: tower domination (main workstream)
 
 **A0. Definitions and the specialisation lemma.** This is the target to write and prove first.
@@ -455,3 +478,6 @@ Each row changes the status of a node. That is the test this plan applies to its
 - 2026-12-19 (latest+7): base-change form of Theorem I (Lemma 1); $(S_{2k},\text{fpf})$ 4-real for $k\ge4$ (Thm B, `[exact]` $k\le6$ via
   `scripts/WALL_basechange_fpf.g`, paper proof $k\ge7$); one real part of $Z^{10}-uZ+u$ refutes (Y-av)$_{R(u)}$, correcting the "silent"
   label of latest+6 (`Wall-BaseChange.md`). RD-conditional results catalogued, Theorem W (Zariski-wildness) added (`Wall-RD.md`).
+- 2026-12-19 (latest+8): review of the eleven Wall sessions. Audit: Thm I, Thm B ($k\ge7$) and Cor. Y2 are sound; gap: $\mathcal T_M(\mathbb Q)=M$
+  is unproved. Reformulation gate §0.1 added; map frozen; next: outreach, consolidation, constructive (B-ord) attack with a budget
+  (`Wall-Review-2026-12-19.md`). No computation.
