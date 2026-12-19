@@ -7,6 +7,12 @@ Use this file to leave leads, half-formed ideas, audit tasks, and questions for 
 ## 1. Highest-Priority Leads Ready to Pick Up
 
 ### Lead K — R5 main line: the W3 loop, the Klein boundary, and non-stable solvable pencils (2026-12-19, Claude Code, Opus 5.5) — **OPEN**
+- **Update 2026-12-19, session 3 (`notes/algebraic/Wall-Loop3.md`) `[proof-review]`, full toolkit:**
+  - The §0.2 upgrade is done: Lemma O, Lemma A, Thm F hold for the section class $\mathfrak S_D$ (no section $\cong A_D$), which is sharp and contains every $P$-auxiliary below $A_D$.
+  - Prop. B replaced by Neftin–Zieve (arXiv 2403.17167 Thm 1.1): branch (β) closed. Lemma T: fixed-point-free branch cycles $\Rightarrow$ rigid.
+  - Break point (GP$_0''$): $A_D$-stable, generically free, isotrivial Hurwitz families of free primitive $\mathfrak S_D$-pencils on finitely many fixed $Y$.
+  - $P$-escape: points on non-$A_D$-stable curves inside the Tschirnhaus surface/3-fold ($x^D=$ quadratic/cubic). Thm K$_\delta$ covers only stable maps.
+  - **Next:** (1) prove $t^*_*:H^0(Y,2K_Y)\to H^0(\mathbb P^1,2K(B))$ surjective for free primitive pencils on faithful $A_D$-curves (Lemma T), or find the corank that survives; (2) a uniform gonality bound gon$(C)\ge D$ for curves of genus $\ge2$ on $V_{D-4}$, $D\ge8$. Write first; no searches on $X_7$ or $V_4$.
 - **Update 2026-12-19, session 2 (`notes/algebraic/Wall-Loop2.md`) `[proof-review]`:**
   - Lemma O: descending pencils are stable or **free**. The (GP$_6$) GAP test below is void and was not run.
   - (GP) needs solvable *arithmetic* monodromy (correction).

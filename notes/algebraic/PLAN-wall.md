@@ -99,7 +99,7 @@ None of the loop measures (Wall-Loop §2) or the pencil analysis (Wall-Loop, Wal
 - **Obstructions:** state the largest toolkit class they cover, in the CLAIMS scope column. A no-go for $M$ alone must say "$M$ only; open
   for $M_8$ and $P$".
 
-**R5 rescoped (next session).**
+**R5 rescoped (next session).** *(Done 2026-12-19 in `Wall-Loop3.md`: (b) fully; (a) for the silent turn; (c) as an attempt with break point.)*
 - (a) Redo the loop (Wall-Loop §1–2) with $P$-engines. The silent turn needs a point on $V_{D-4}$ (via $x^D=$ cubic) or on Engine S's
   $M_{n,K}$, not on the curve $T_f$. Recheck which measures drop when auxiliary fields may use degree-$\le8$ and Engine S steps.
 - (b) Upgrade Lemma O, Theorem F and Prop. B (`Wall-Loop2.md`) from "solvable" to "monodromy with composition factors of degree
@@ -350,6 +350,21 @@ Statuses are as of 2026-12-17.
 > - **New break point (GP$_0'$):** a positive-dimensional family of free primitive affine pencils on one of finitely many fixed curves (or $p\le167$,
 >   $k$ unbounded). **Next:** a rigidity attempt for primitive affine families with fixed source, and a small-$p$ literature check.
 
+> **Status update 2026-12-19, latest+11 (`Wall-Loop3.md`), R5 session 3 (full toolkit, §0.2).** Results `[proof-review]`.
+> - **§0.2(b) done.** Lemma O, Lemma A and Theorem F hold verbatim for the **section class** $\mathfrak S_D$ (no section $\cong A_D$; a
+>   composition-factor class does not work, because Theorem K yields a *subgroup* mapping onto $A_D$). $\mathfrak S_D$ holds every auxiliary the
+>   $P$-toolkit builds without $A_D$: degree-$\le8$ engines for $D\ge9$, $S_m$ for $m<D$, Lie type without $A_D$. It is sharp: general $S_n$-pencils
+>   ($n\ge D$) always give points. First-$A_D$-step lemma: every $P$-tower meets $A_D$ first in an engine of degree $\ge D$ over an $\mathfrak S_D$-base.
+> - Solvability was genuinely used only in Prop. B. **Theorem N:** Neftin–Zieve (arXiv 2403.17167, Thm 1.1) bounds the degree of the free primitive
+>   $\mathfrak S_D$-pencil ($D\le n<N_{g(Y)}$, $D\ge7$). **Branch (β) is closed.**
+> - Lemma Π + Lemma T: the remaining families are $A_D$-stable, generically free, isotrivial Hurwitz families; fixed-point-free branch cycles force
+>   rigidity. New break point **(GP$_0''$)**.
+> - **§0.2(a)/(c):** Theorem K$_\delta$ (Cremona finite simple subgroups) extends the Klein boundary to $x^D=$ quadratic ($D\ge7$) and cubic ($D\ge8$).
+>   The $P$-escape is points on **non-$A_D$-stable curves** in the Tschirnhaus surface/3-fold, which no Loop-type no-go covers. The 3-fold is Fano iff
+>   $D\le7$ and has $K>0$ for $D\ge8$ `[exact]`, so the linear-subspace route works in expected dimension only for $D\le7$.
+> - **Next:** (1) the Lemma-T rigidity attempt for (GP$_0''$) using the $A_D$-module $H^0(2K_Y)$; (2) gonality $\ge D$ for curves of genus $\ge2$ on
+>   $V_{D-4}$, $D\ge8$ (would extend the no-go to the 3-fold engine).
+
 ### A. Level 1: tower domination (main workstream)
 
 **A0. Definitions and the specialisation lemma.** This is the target to write and prove first.
@@ -553,3 +568,6 @@ Each row changes the status of a node. That is the test this plan applies to its
   Lemma E / Cor. E2 (stable segment: pullback type, degree $\le42\chi_D$), Prop. B / Cor. B1 `[proof-review]`; module-type exclusion `[exact]`
   (`scripts/WALL_loop2_module_type.g`); table `[exact]` (`scripts/WALL_loop2_numbers.py`); break point (GP$_0'$) (`Wall-Loop2.md`).
 - 2026-12-19: §0.2 toolkit scope added (Wall sessions had dropped $P$ by inheriting W1's one-step verdict); R5 rescoped to the full toolkit.
+- 2026-12-19 (latest+11): R5 session 3 over $P$. Section class $\mathfrak S_D$; first-$A_D$-step lemma; Thm F$_\mathfrak S$ (Lemma O/A/Thm F for $\mathfrak S_D$, sharp);
+  Thm N (Neftin–Zieve replaces Prop. B, branch (β) closed); Lemma Π, Lemma T (trace rigidity criterion); Thm K$_\delta$ (Cremona) `[proof-review]`; degree and
+  adjunction tables `[exact]` (`scripts/WALL_loop3_numbers.py`); break point (GP$_0''$) and the non-stable-curve escape for $m\ge2$ engines (`Wall-Loop3.md`).
