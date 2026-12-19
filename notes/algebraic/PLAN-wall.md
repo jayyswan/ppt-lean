@@ -249,6 +249,19 @@ Statuses are as of 2026-12-17.
 > - **Next:** (Y-av)$_{R(u)}$ at depth 1. Is the real quadratic factorisation of $Z^{2q}-uZ+u$ (equivalently, for $q=5$, the real parts of all
 >   its nonreal roots) reachable over $R(u)$? These are silent targets, so Theorem I says nothing about them.
 
+> **Status update 2026-12-19, latest+7 (`Wall-BaseChange.md`, `Wall-RD.md`).** Silentness is **base-dependent** `[proof-review]`.
+> - **Lemma 1:** Theorem I applies over any reachable base $E_*\subseteq\mathcal T_M(E)$, so silentness is measured by $m^*=\sup_{E_*}m(\theta/E_*)$.
+> - **Theorem B:** $(S_{2k},c)$ with $c$ fixed-point-free is 4-real for all $k\ge4$. This is `[exact]` for $k=4,5,6$ (GAP; $m=4$,
+>   $q_{\min}=15$ at $k=4$) and a paper proof for $k\ge7$. It fails at $k=3$.
+> - Hence real-data CRT for $S_n$ trinomials with $\ge8$ nonreal roots is decisive-hard. For $Z^{10}-uZ+u$ over $R(u)$, **one**
+>   $\operatorname{Re}z_k$ in $\mathcal T_M(R(u))$ refutes (Y-av)$_{R(u)}$. The latest+6 label "silent target, RD type" is superseded. The
+>   MO-draft question sits on the (Y-av) break point, not on an RD residue.
+> - **Wall-RD (Jason's question):** RD-unbounded hypotheses give no membership statement over $\mathbb Q$. They give non-closure
+>   over transcendental bases, method exclusions, the ladder dichotomy, and **Theorem W**: a single construction valid on a
+>   Zariski-dense set of rational degree-$n$ polynomials gives $\mathrm{RD}(n)\le1$ unconditionally. So a true wall is Zariski-wild.
+> - **Next:** unchanged break point, (Y-av)$_{R(t)}$. Open uniform question (IDEAS Lead I): is the silent core ($m^*\le3$)
+>   exactly what is reachable without a decisive step?
+
 ### A. Level 1: tower domination (main workstream)
 
 **A0. Definitions and the specialisation lemma.** This is the target to write and prove first.
@@ -439,3 +452,6 @@ Each row changes the status of a node. That is the test this plan applies to its
 - 2026-12-18 (latest+6): decisive curves are constant twists (Thm T, isotrivial; corrects `Wall-Arith.md` §5); target-free
   equivalence of 4-real-freeness with point-avoidance on fixed dessin curves $Y_\Pi$ (Thm Y); unconditional failure over $k(Y_\Pi)$
   (Cor. Y2); local and fixed-point obstructions void `[proof-review]` (`Wall-Twist.md`). No computation.
+- 2026-12-19 (latest+7): base-change form of Theorem I (Lemma 1); $(S_{2k},\text{fpf})$ 4-real for $k\ge4$ (Thm B, `[exact]` $k\le6$ via
+  `scripts/WALL_basechange_fpf.g`, paper proof $k\ge7$); one real part of $Z^{10}-uZ+u$ refutes (Y-av)$_{R(u)}$, correcting the "silent"
+  label of latest+6 (`Wall-BaseChange.md`). RD-conditional results catalogued, Theorem W (Zariski-wildness) added (`Wall-RD.md`).

@@ -96,5 +96,7 @@ trinomials).
    - Yes: refutes (Y-av)$_{\mathbb R(u)}$, so $\mathcal T_M(\mathbb R(u))$ is not 4-real-free (`Wall-Twist.md` §4).
    - No: an unconditional real casus irreducibilis over $R(t)$, which is the failing rung that `PLAN-wall.md`
      latest+1 asks for.
+   - **Update 2026-12-19 (`Wall-BaseChange.md` Cor. B2):** for the project, a yes for **one** $a_k$ already refutes
+     (Y-av)$_{\mathbb R(u)}$. After adjoining $r_1,r_2$ each $a_k$ is 4-real, so it is not RD-type. The post can still ask for all four.
    - Realistic outcome: no solution, because by our own assessment the target is silent and of RD type. The likely
      gain is references or expert opinion.
