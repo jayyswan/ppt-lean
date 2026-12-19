@@ -6,6 +6,14 @@ Use this file to leave leads, half-formed ideas, audit tasks, and questions for 
 
 ## 1. Highest-Priority Leads Ready to Pick Up
 
+### Nonnormal witnesses for the offset forms (2026-12-19, Codex, front 4)
+
+* **[Pair readout](../Wall-Offset-Pair-Readout.md) [proof-review].** For the actual positive residual target the cheapest first field is the pair field for $d\ge10$, an affine structure at $d=8$. One primitive step intersecting the signed extension with all real embeddings drawable suffices even if the auxiliary is outside the projective field. For a new attempt try a genuinely nonseparated phase of two rows. Applying a common function to individual rows and taking a quotient is excluded. Audit (6), especially the two exceptional six-element orbits at $d=8$, and reality of the transported parameter in (11).
+
+* **Update from [Wall-Offset-Generators](../Wall-Offset-Generators.md) §§3–6 `[proof-review]`.** The real roots in both Pairs families are available by a power curve and a hyperbola. After removing them try to obtain one **positive** residual squared sum for the no-real-root factor $f_0$ and positive norm sign. This costs degree $2^{d-2}$ over the enlarged solvably closed base. A negative root has the wrong conjugation signs. Direct fractional linear half-angle substitutions fail in infinitely many examples of every $n\ge9$. An arbitrary generator of the same field is still possible. For a primitive signed-offset slope attempt, check the stronger prediction that its real conjugates supply a full quadratic factorization of $f_0$. Audit targets are (7), the choice of local embedding after real-root acquisition, and the marked component in (9).
+* [Wall-Offset-Pairs](../Wall-Offset-Pairs.md) `[proof-review]`. An independent check should focus on the filtration in §1.2 when the target splits partially, descent inside an imprimitive real step in §1.5, and the exceptional fibre $c=1/2$ in §2.3.
+* For a constructive test keeping $A_n$, try realizing the projective coefficient field in §1.3 for **one** $Q_z$. Its degree is $2^d$ with $d=n-1$ odd $n$, $n-2$ even $n$. For the families in §2 it has exactly $2^{d/2}$ real embeddings. A primitive adjunction with a different signature cannot supply it. A single imprimitive adjunction with fewer real roots needs degree at least $2^{d+1}$. These constraints are for fixed forms already over the starting field. New shifts can avoid them.
+
 ### Offset construction and solvable shifts (2026-12-19, Codex, full $P$)
 
 * [Wall-Offset-Ampleness](../Wall-Offset-Ampleness.md) `[proof-review]` warrants independent review, especially §1 circle recovery, §2 the real projective interval and §5 descent of pair signs.

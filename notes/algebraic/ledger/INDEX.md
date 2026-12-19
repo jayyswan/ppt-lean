@@ -15,6 +15,12 @@
 
 **2026-12-19 · [Offset audit](../Wall-Offset-Audit.md) and [single-orbit test](../Wall-Offset-Sweeps.md) `[proof-review]`.** The author recheck passed. Forcing a square product over $4n$ constructible shifts fails to force a square at even one shift, in two infinite families. Fixed-cut finiteness also has a precise scope. Other shifts and the general construction remain open.
 
+**2026-12-19 · [Pair products and nonnormal fields](../Wall-Offset-Pairs.md) `[proof-review]`.** In every degree $n\ge5$ there are Chebyshev auxiliary orbits with only the full-product relation among $4n$ shifts. A nonnormal field can supply the square witnesses. With unchanged target group $A_n$, the smallest field degree for the $n-2$ offset forms before solvable closure is $2^{d(n-2)}$, $d=n-1$ in odd degree and $n-2$ in even degree. Real generators exist. Their construction in $P$ remains open.
+
+**2026-12-19 · [One offset generator](../Wall-Offset-Generators.md) `[proof-review]`.** Both Chebyshev families above admit a direct drawing of every real target root in every degree. The real generator of a single projective field can then be drawn if at most six nonreal roots remain. For $n\ge9$ one positive residual value of degree $2^{d-2}$ suffices. On infinite subfamilies neither proposed scalar admits a direct fractional linear Engine S readout. The general generator question and real closedness are open.
+
+**2026-12-19 · [Positive sum via pair labels](../Wall-Offset-Pair-Readout.md) [proof-review].** In the preceding setting, for $d\ge8$ nonreal rows the minimum largest step for one positive sum in an unrestricted real algebraic tower is 15 at $d=8$ and $\binom d2$ thereafter. The smaller tower leaves the projective field. A first primitive decrease of the signed group with all real embeddings drawable gives full splitting. Direct Engine S attempts on separated pair phases and a new family of generators of the projective field fail. Drawing the first label in $P$ remains open.
+
 We track **three nested questions** — keep them strictly separate:
 - **(Q1) $M = \mathbb{R}_{\mathrm{alg}}$?** (MathOverflow 518307: closure of $L = \mathbb{R} \cap \mathbb{Q}^{\mathrm{solv}}$ under real roots of $x^n + ax + b$).
 - **(Q2) $M_8 = \mathbb{R}_{\mathrm{alg}}$?** ($M$ plus real roots of all degree-$\le 8$ polynomials over $M_8$).
