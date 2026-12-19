@@ -11,6 +11,10 @@
 
 ## 1. Where Things Stand (Executive Summary)
 
+**2026-12-19 · Full $P$ only.** [Offset construction](../Wall-Offset-Ampleness.md) `[proof-review]`. In degree $D\ge5$ one sufficiently high-degree solvable point parameter on a specified intersection of $D-2$ quadrics over $\mathbb Q$ gives all real roots. The curve already has a rational point. Thus ampleness of $\mathbb Q^{\rm solv}$ suffices `[conditional]`. No unconditional closure, and no transfer to $M$ or $M_8$. The remaining arithmetic test is in §5 and [front 4](FRONTS/trinomial-and-PRC.md) §4.
+
+**2026-12-19 · [Offset audit](../Wall-Offset-Audit.md) and [single-orbit test](../Wall-Offset-Sweeps.md) `[proof-review]`.** The author recheck passed. Forcing a square product over $4n$ constructible shifts fails to force a square at even one shift, in two infinite families. Fixed-cut finiteness also has a precise scope. Other shifts and the general construction remain open.
+
 We track **three nested questions** — keep them strictly separate:
 - **(Q1) $M = \mathbb{R}_{\mathrm{alg}}$?** (MathOverflow 518307: closure of $L = \mathbb{R} \cap \mathbb{Q}^{\mathrm{solv}}$ under real roots of $x^n + ax + b$).
 - **(Q2) $M_8 = \mathbb{R}_{\mathrm{alg}}$?** ($M$ plus real roots of all degree-$\le 8$ polynomials over $M_8$).

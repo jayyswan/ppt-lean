@@ -80,6 +80,18 @@ All of these are **necessary conditions on restricted towers or map families** �
 
 ## 4. Immediate Next Actions (Top Priority)
 
+### 2026-12-19 · Full $P$ via offsets and solvable points
+
+* **Construction [proof-review]** in [Wall-Offset-Ampleness](../../Wall-Offset-Ampleness.md) §§1–3. Add a large circle offset, draw the desired signed ellipse offsets, subtract the circle offset and intersect horizontally. A circle about the crossing retrieves the previous point and hence the target slope even at a singular final point. This removes both extra hypotheses of `notes/algebraic/Y1a.md` Theorem R for this construction. The cubic Bézier base needs only $n-2$ positive definite forms square at the target in its degree-$n$ field.
+* **Bound [proof-review].** For $E=\mathbb Q^{\rm solv}$ and a missing real $s$ of degree $n$ over $L$, at most $3n-7$ parameters $z\in\mathbb P^1(E)$ belong to any one square class of $s-z$ over $E(s)$, counting $\infty$ in the trivial class. Complex parameters give norms. Real ones give positive forms after sending the neighbors of $s$ to $0,\infty$.
+* **Consequence [conditional].** $E$ ample implies $P=\mathbb R_{\rm alg}$. The curve $v^2\in\langle1,x\rangle$ in the projective root algebra has the point $[1]$ over $\mathbb Q$. No analogue for $M$ or $M_8$ follows. One solvable parameter of degree $>3D-8$ suffices in degree $D$. Section 5 gives a finite square test for $A_D,S_D$ and proves that there are also maximal-degree failures in every shift degree $\ge2$. The existence of an exceptional shift remains open. `[exact]` identities and singular endpoint in `notes/algebraic/scripts/WALL_offset_ampleness.py`.
+
+* **[Author audit](../../Wall-Offset-Audit.md) `[proof-review]`.** A–C pass after making explicit the standing real algebraic assumption and the monic normalization for norms. Independent audit still pending. Existing Lean inputs built. Both scripts passed their exact checks.
+* **[Fixed sweeps](../../Wall-Offset-Sweeps.md) §§1–5 `[proof-review]`.** Five regular levels with odd contact force genus at least two on every component parametrizing lifts of selected subsets of sheets. Over a fixed number field this leaves finitely many successful inputs even for reducible fibres. This applies to generic cuts on the indicated offset towers, including arbitrary fixed rational expressions in the coordinates under the nonsolvable-root hypothesis. Separate polynomial result for simple critical points with distinct values. A single exceptional input remains possible.
+* **[Forcing a norm](../../Wall-Offset-Sweeps.md) §§6–8 `[proof-review]`.** In two infinite progressions of degrees we can draw an entire degree-$4n$ orbit and force its monic polynomial square modulo the target. Even so, every individual lift fails over the solvable closure of that orbit. At $7$ the opposite norm fails in even degree and a pair product fails in odd degree. The local test follows descent to the shift field. This only excludes the proposed norm shortcut. `notes/algebraic/scripts/WALL_offset_sweeps.py` `[exact]`.
+
+### Earlier work on pencils and trinomials
+
 0. **Next session: `notes/algebraic/PLAN-wall.md` (written 2026-12-17).**
    - *Meta-wall audit:* no theorem in the ledger rules out a proof that is uniform along one curve (Level 1), or a pointwise arithmetic proof. The RD obstruction covers only constructions uniform over moduli, and even then it is conditional. (Extended 2026-12-18 by `Wall-Arith.md` to every pointwise proof that also works over transcendental bases.)
    - *New normal form `[exact]`:* a trinomial step is a real fibre of the tree dessin $B_n(w)=w(w-1)^{n-1}$. So $M$ is the closure of $L$ under real fibres of one sequence of dessins (`scripts/WALL_shabat_check.py`).
