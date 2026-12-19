@@ -150,19 +150,22 @@ session that touches a break point must do one of two things:
 - end with an attempted proof that breaks at a **new, smaller** point, written down;
 - or produce an unconditional statement that is strictly weaker than the wall and is decided.
 
-**R2. Outreach is now the highest-value move.** This is Jason's call. The questions are now crisp and self-contained, and an
-expert in real algebraic functions or field arithmetic could answer one in days:
-- `MO-draft-real-quadratic-factors.md`: is one $\operatorname{Re}z_k$ of $x^{10}-ux+u$ reachable over $\mathbb R(u)$? This
-  is exactly (B-ord), by Cor. B2.
-- The order-free question $W_\mathbb C$ (IDEAS Lead Z(b)).
-- (Q-a): $K\subset\mathbb R$ with $K(i)$ PAC $\Rightarrow$ $K$ PRC?
+**R2. ~~Outreach~~: withdrawn (Jason, 2026-12-19).** Posting the questions hands the work to someone else. It is not a
+research step for this project. The MO drafts stay on file and are not on the plan.
 
 **R3. Cash in what exists: a consolidated write-up of the unconditional results.** Contents: Theorem I, Theorem B, Theorems T and Y,
 Cor. Y2, Theorem W, the Wall-Sym reduction, the MO 214693 answer, and quintics with 1 or 3 real roots in $M$. Write it as one
 paper-style note in which every proof is audited. This turns eleven `[proof-review]` notes into something an outside reader can
 check. Writing it will also surface any further gaps like §2.4.
 
-**R4. If attack sessions continue, attack (B-ord) from the constructive side, with a budget.** All five recent sessions came at it
+**Correction to R4 (added later the same day): (B-ord) does not decide the wall.**
+- If (Y-av)$_{R(t)}$ holds, N1 follows, so the wall fails over generic bases. That makes `Wall-Arith` Thm 3 unconditional:
+  every proof must be arithmetic.
+- If (Y-av)$_{R(t)}$ fails, a 4-real element is reachable over $R(t)$. That says nothing about $\mathbb Q$.
+- So (B-ord) is a **methods** node. The wall over $\mathbb Q$ sits at **(B-ar)**, and the main line is R5 below. Keep R4 only
+  as a side line.
+
+**R4 (side line). Attack (B-ord) from the constructive side, with a budget.** All five recent sessions came at it
 from the obstruction side. Cor. Y2 has already ruled out intrinsic invariants there. The constructive side has never been tried.
 - **Goal:** a real tower curve $C\to\mathbb P^1_u$ with a nonconstant, label-generic map to $Y_\Pi$ (for some $\Pi$) at a $\Lambda$-point.
   Equivalently, a reachable real field $E$ and $u'\in E$ such that $\mathrm{Gal}(Z^{2q}-u'Z+u'/E)\le S_2\wr S_q$, with nonsolvable
@@ -174,6 +177,29 @@ from the obstruction side. Cor. Y2 has already ruled out intrinsic invariants th
 - **Outcomes.**
   - Success refutes (Y-av)$_{R(u)}$. That is the first evidence of either kind at the break point.
   - Failure at a written step gives the smaller break point that R1 asks for.
+
+**R5 (main line). Attack (B-ar) directly: find a measure that decreases around the W3 loop.** Every positive route goes
+around the same loop:
+1. A 4-real target of degree $d$ needs a decisive point on a twisted decisive curve. Choosing that point in a fibre with one
+   real point makes it silent, but its residue degree $D$ is at least the curve's gonality, so $D\gg d$.
+2. A silent field of degree $D$ needs a point on its trinomial Tschirnhaus curve $\{p_1=\dots=p_{D-2}=0\}\subset\mathbb P^{D-1}$,
+   which has degree $(D-2)!$. Its points are silent again, of larger degree.
+
+The degree grows at every turn, so no induction closes. A proof needs a measure that strictly drops somewhere on this loop.
+The other option is a step whose auxiliary point lies over a field already known to be inside $M$ and big enough to carry it,
+in the way GJR's PRC theorem uses totally real $S_D$-fields. The first session writes the loop with exact degrees and then
+tests candidate measures against it. Candidates: the real fixed-point count $m$ together with the 2-part of the index (see
+below), and the height or discriminant of the auxiliary field relative to the target.
+
+**Scoped no-go found this session (do not retry).** Closure under elements with exactly one real conjugate does not give
+(MS-C), even with real points. Let $F_2$ be the fixed field of a 2-Sylow subgroup of $G_\mathbb Q$ containing $c$. Then:
+- $F_2$ contains every element with exactly one real $F_2$-conjugate. Such an element has odd degree over $F_2$, and $F_2$ has
+  only 2-power extensions.
+- The Lind–Reichardt curve $2y^2=1-17x^4$ has real points but index 2: it lies in Sha[2], where period equals index
+  (Cassels). So it has no closed point of odd degree, and hence no $F_2$-point.
+
+The obstruction is the 2-part of the index. So (MS-2) cannot be cut down to its odd-degree half. `[proof-review]`; the
+standard facts are cited, not re-proved. Scope: fields not assumed trinomial-closed.
 
 **Not recommended:**
 - more RD-conditional exclusions;

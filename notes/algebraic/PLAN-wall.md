@@ -282,8 +282,11 @@ Statuses are as of 2026-12-17.
 >   $\mathcal T_M^{L}$.
 > - **Verdict:** four unconditional gains (Thm I, Wall-Sym, Cor. Y2, Thm W). About half of the output is RD-conditional. Since
 >   latest+3, reformulation drift (§0.1). The map is frozen.
-> - **Next, in order:** (R2) outreach, Jason's call; (R3) a consolidated, audited write-up of the unconditional results; (R4) a
->   constructive attack on (B-ord) with a 2-session budget and a pre-registered stop. No further restatements.
+> - **Next (revised the same day after Jason's reply):**
+>   - Outreach is **withdrawn**: it hands the work to someone else.
+>   - (B-ord) (Y-av)$_{R(t)}$ is a **methods** node. Neither outcome decides the wall over $\mathbb Q$.
+>   - **Main line R5:** attack (B-ar) directly by finding a measure that strictly drops around the W3 loop (`Wall-Review` §3 R5).
+>   - Companions: R3, the consolidated audited write-up. R4, the constructive (B-ord) attack, is a side line only.
 
 ### A. Level 1: tower domination (main workstream)
 
