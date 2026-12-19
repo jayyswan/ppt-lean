@@ -1,0 +1,11 @@
+GL(2,2) order 6  divisible by 360: false
+GL(3,2) order 168  divisible by 360: false
+GL(2,3) order 48  divisible by 360: false
+GL(4,2) order 20160  divisible by 360: true
+GL(2,5) order 480  divisible by 360: false
+GL(3,3) order 11232  divisible by 360: false
+GL(5,2) order 9999360  divisible by 360: true
+candidates: [ [ 4, 2 ], [ 5, 2 ] ]
+GL(4,2): module-type configuration found: false
+Singer element order: 31
+|N_GL(5,2)(Singer)| = 155  solvable: true

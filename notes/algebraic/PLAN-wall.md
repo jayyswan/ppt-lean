@@ -300,6 +300,16 @@ Statuses are as of 2026-12-17.
 > - **New, strictly smaller break point (GP):** non-stable solvable pencils over $kL$ with a real arc. **Next:** the (GP$_6$) GAP test
 >   (one session, pre-registered stop), then the uniform Riemann–Hurwitz attempt on primitive solvable pencils (`Wall-Loop.md` §6).
 
+> **Status update 2026-12-19, latest+10 (`Wall-Loop2.md`), R5 session 2.** (GP) is shrunk by decided exclusions `[proof-review]`.
+> - **Lemma O:** a pencil, or any subfield, descending to $k^{\rm solv}$ is stable or **free** (its stabiliser meets $A_D$ trivially). This strengthens
+>   K.3, and the (GP$_6$) test becomes void.
+> - **Correction:** (GP) needs solvable *arithmetic* monodromy. Then every intermediate curve descends (Lemma A).
+> - **Theorem F:** if the maximal free intermediate curve has genus $\ge1$, then $N_f\subseteq\hat\kappa_Dk^{\rm solv}$. Over $\mathbb Q$ this leaves finitely many targets.
+> - **Cor. E2:** the stable segment is pullback type of degree $\le\lfloor42\chi_D\rfloor$. Module type is excluded `[exact]`.
+> - **Prop. B / Cor. B1:** the free step is a primitive affine pencil of degree $1+\sqrt{g(Y)}\le n\le168(g(Y)-1)$ for $p\ge173$. Rigid such pencils serve finitely many targets.
+> - **New break point (GP$_0'$):** a positive-dimensional family of free primitive affine pencils on one of finitely many fixed curves (or $p\le167$,
+>   $k$ unbounded). **Next:** a rigidity attempt for primitive affine families with fixed source, and a small-$p$ literature check.
+
 ### A. Level 1: tower domination (main workstream)
 
 **A0. Definitions and the specialisation lemma.** This is the target to write and prove first.
@@ -499,3 +509,6 @@ Each row changes the status of a node. That is the test this plan applies to its
 - 2026-12-19 (latest+9): R5 session 1. W3 loop with exact degrees `[exact]` (`scripts/WALL_loop_numbers.py`); degree, $m$, 2-part are not
   decreasing measures; Theorem K (Klein boundary: stable pencils nonsolvable for $D\ge6$, equivariant genus floor $1+D!/168$) and Lemma K.4
   `[proof-review]`; new break point (GP), non-stable solvable pencils (`Wall-Loop.md`).
+- 2026-12-19 (latest+10): R5 session 2. Lemma O (stable or free), Lemma A, Theorem F (free curves of genus $\ge1$ serve finitely many targets),
+  Lemma E / Cor. E2 (stable segment: pullback type, degree $\le42\chi_D$), Prop. B / Cor. B1 `[proof-review]`; module-type exclusion `[exact]`
+  (`scripts/WALL_loop2_module_type.g`); table `[exact]` (`scripts/WALL_loop2_numbers.py`); break point (GP$_0'$) (`Wall-Loop2.md`).

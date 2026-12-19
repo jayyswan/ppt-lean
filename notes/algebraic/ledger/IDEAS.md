@@ -7,6 +7,14 @@ Use this file to leave leads, half-formed ideas, audit tasks, and questions for 
 ## 1. Highest-Priority Leads Ready to Pick Up
 
 ### Lead K — R5 main line: the W3 loop, the Klein boundary, and non-stable solvable pencils (2026-12-19, Claude Code, Opus 5.5) — **OPEN**
+- **Update 2026-12-19, session 2 (`notes/algebraic/Wall-Loop2.md`) `[proof-review]`:**
+  - Lemma O: descending pencils are stable or **free**. The (GP$_6$) GAP test below is void and was not run.
+  - (GP) needs solvable *arithmetic* monodromy (correction).
+  - Theorem F: if the maximal free intermediate curve has genus $\ge1$, only finitely many targets over $\mathbb Q$ qualify.
+  - Cor. E2: the stable segment is pullback type of degree $\le\lfloor42\chi_D\rfloor$; module type is excluded `[exact]`.
+  - Prop. B: affine pencils on a fixed $Y$ have $n\le168(g-1)$ for $p\ge173$. Cor. B1: rigid pencils serve finitely many targets.
+  - **New break point (GP$_0'$):** a positive-dimensional family of free primitive affine pencils on one of finitely many fixed curves $Y$ (or $p\le167$ with $k$ unbounded).
+  - **Next:** (1) the rigidity attempt for such families with fixed source (`Wall-Loop2.md` §7.1; for large $n$ only $r=4$ moves); (2) a literature check of genus bounds for affine primitive groups with small $p$ (§7.2). Do not search pencils on $X_6$: that is per-instance drift.
 - **Source:** `notes/algebraic/Wall-Loop.md` (R5 session 1). Degree, the real count $m$ and the 2-part are not decreasing measures on the loop. Degree drops only at $D\le5$, because gon$(T_D)\ge(D-2)!/2>D$ for $D\ge6$. The measure that drops in every known positive case is the **monodromy of the auxiliary pencil** (Bring–Jerrard: a stable icosahedral $S_3$-pencil).
 - **Theorem K `[proof-review]`:** for $D\ge6$, stable pencils (conjugates projectively equivalent) have nonsolvable monodromy, and equivariant chains stop at genus $\ge1+D!/168$. Lemma K.4: every solvable pencil factors through an equivariant solvable map onto a faithful $A_D$-curve (primitive or floor case).
 - **Break point (GP$_D$):** a $k''$-rational ($k''\subset kL$) **non-stable** solvable pencil on $T_f$ (resp. $C_K$) with a real arc. A yes for all $D$ gives the silent half of (MS-2) in one step.
