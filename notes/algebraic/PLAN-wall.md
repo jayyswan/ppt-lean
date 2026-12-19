@@ -288,6 +288,18 @@ Statuses are as of 2026-12-17.
 >   - **Main line R5:** attack (B-ar) directly by finding a measure that strictly drops around the W3 loop (`Wall-Review` §3 R5).
 >   - Companions: R3, the consolidated audited write-up. R4, the constructive (B-ord) attack, is a side line only.
 
+> **Status update 2026-12-19, latest+9 (`Wall-Loop.md`), R5 session 1.** The W3 loop is written with exact degrees
+> (`scripts/WALL_loop_numbers.py` `[exact]`). Results are `[proof-review]`.
+> - **Measures:** degree, $m$ and the 2-part do not decrease. Degree drops only at $D\le5$, since gon$(T_D)\ge(D-2)!/2>D$ for $D\ge6$
+>   (Lazarsfeld), and decisive gonality is $\ge6$ unlabelled and $\ge630$ labelled at $d=5$. What drops in every known case is the
+>   monodromy of the auxiliary pencil.
+> - **Theorem K (Klein boundary, unconditional):** for $D\ge6$, a Galois-stable pencil on $T_f$ over $kL$ has nonsolvable monodromy, and
+>   an $A_D$-equivariant descent stops at genus $\ge1+D!/168$. Bring–Jerrard is the $D=5$ stable icosahedral pencil, so it has no analogue
+>   for $D\ge6$. Lemma K.4: every solvable pencil factors equivariantly (primitive or floor case). The same holds for decisive curves with
+>   labels $A_d$, $d\ge6$.
+> - **New, strictly smaller break point (GP):** non-stable solvable pencils over $kL$ with a real arc. **Next:** the (GP$_6$) GAP test
+>   (one session, pre-registered stop), then the uniform Riemann–Hurwitz attempt on primitive solvable pencils (`Wall-Loop.md` §6).
+
 ### A. Level 1: tower domination (main workstream)
 
 **A0. Definitions and the specialisation lemma.** This is the target to write and prove first.
@@ -484,3 +496,6 @@ Each row changes the status of a node. That is the test this plan applies to its
 - 2026-12-19 (latest+8): review of the eleven Wall sessions. Audit: Thm I, Thm B ($k\ge7$) and Cor. Y2 are sound; gap: $\mathcal T_M(\mathbb Q)=M$
   is unproved. Reformulation gate §0.1 added; map frozen; next: outreach, consolidation, constructive (B-ord) attack with a budget
   (`Wall-Review-2026-12-19.md`). No computation.
+- 2026-12-19 (latest+9): R5 session 1. W3 loop with exact degrees `[exact]` (`scripts/WALL_loop_numbers.py`); degree, $m$, 2-part are not
+  decreasing measures; Theorem K (Klein boundary: stable pencils nonsolvable for $D\ge6$, equivariant genus floor $1+D!/168$) and Lemma K.4
+  `[proof-review]`; new break point (GP), non-stable solvable pencils (`Wall-Loop.md`).
