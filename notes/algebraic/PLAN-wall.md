@@ -67,6 +67,46 @@ frozen. Every live route ends at (B-ord) (Y-av)$_{R(t)}$ or at (B-ar) L2-arithme
   - or a decided, unconditional statement that is strictly weaker than the wall.
 - Positive (membership) claims must use $\mathcal T_M^{L}$ (solvable steps only adjoin elements of $L$), not $\mathcal T_M$
   (`Wall-Review` §2.4).
+
+### 0.2 Toolkit scope (added 2026-12-19 at Jason's prompt: "are we using all the powerful tools?")
+
+**What happened.** Every Wall session since 2026-12-17 has worked with trinomials, i.e. on $M$. A few cover $M_8$. Only Wall-Sym,
+Wall-Arith and Wall-RD reach $P$. Wall-Loop and Wall-Loop2 are narrower still: their auxiliary fields are solvable (in $L$).
+
+**Why.** Three inherited reasons. Each was reasonable when made; together they quietly dropped $P$.
+1. **W1 (Nov–Dec 5, S87–S111, digest 03 §3.3–3.4).** Every toolkit engine has a bounded number of $P$-dials ($\lesssim5$; Engine S
+   has 4). So a *single* step of any engine needs a point on a general-type Tschirnhaus variety of codimension $\approx n-N$. Route 1
+   (S93–S94.4) found that one step of induction cannot help for $n=11$ and $n\ge13$. The verdict was "the only unbounded resource is
+   **towers**", and the extra engines were filed as "finitely many further shapes per step" (§1.2 above). Caveat: the gonality census
+   S94.4 is partly unchecked, and its audit S118.4 found a gap for Engine S and $M_{n,K}$.
+2. **Cleanliness.** $M$ has the one-dessin normal form (§1.2) and MO 518307 is about $M$. The RD exclusions and Theorems I, T, K are
+   cleanest there. A positive result for $M$ transfers to $P$ for free.
+3. **Drift from the asymmetry.** In the obstruction direction, a result for $M$ does **not** transfer to $M_8$ or $P$: a step that fails with
+   trinomials may succeed with a richer engine. In the construction direction, every extra engine only helps. The Wall sessions
+   produced mostly obstructions, scoped to $M$, so the stronger tools never entered.
+
+**What W1 does not cover.** W1 is a statement about **one step**. The wall's live question is about towers: R5's loop, where the
+auxiliary fields of each turn are themselves built by earlier steps. In a $P$-tower those auxiliary fields can come from:
+- degree-$\le8$ roots (monodromy factors $A_5,\dots,A_8$, $\mathrm{PSL}_2(7)$, $\mathrm{PSL}_2(8)$, ...);
+- $x^D=$ cubic (Tschirnhaus 3-fold $V_{D-4}$ in place of the curve $V_{D-2}$);
+- Chebyshev and Engine S steps (all degrees, all signatures), Bézier crossings, and offsets.
+
+None of the loop measures (Wall-Loop §2) or the pencil analysis (Wall-Loop, Wall-Loop2) has been checked against these.
+
+**Rule from now on.**
+- **Constructions and loop measures:** work over $P$ with the full toolkit (`FRONTS/engines-and-ppt-primitives.md`). Use $M$ only as a
+  stated special case.
+- **Obstructions:** state the largest toolkit class they cover, in the CLAIMS scope column. A no-go for $M$ alone must say "$M$ only; open
+  for $M_8$ and $P$".
+
+**R5 rescoped (next session).**
+- (a) Redo the loop (Wall-Loop §1–2) with $P$-engines. The silent turn needs a point on $V_{D-4}$ (via $x^D=$ cubic) or on Engine S's
+  $M_{n,K}$, not on the curve $T_f$. Recheck which measures drop when auxiliary fields may use degree-$\le8$ and Engine S steps.
+- (b) Upgrade Lemma O, Theorem F and Prop. B (`Wall-Loop2.md`) from "solvable" to "monodromy with composition factors of degree
+  $\le8$, plus trinomial/Engine-S factors where reachable", and record exactly where solvability was used. Lemma A is the step that
+  needs it.
+- (c) Write the attempt for rational points on the 3-fold $V_{D-4}$ over fields in $P$ via linear subspaces (Hilbert–Wiman /
+  Sutherland–Wolfson polar cones). Restate S93–S94.4's one-step closure precisely, and say where a *tower* evades it.
 ---
 
 ## 1. The wall and one new normal form
@@ -512,3 +552,4 @@ Each row changes the status of a node. That is the test this plan applies to its
 - 2026-12-19 (latest+10): R5 session 2. Lemma O (stable or free), Lemma A, Theorem F (free curves of genus $\ge1$ serve finitely many targets),
   Lemma E / Cor. E2 (stable segment: pullback type, degree $\le42\chi_D$), Prop. B / Cor. B1 `[proof-review]`; module-type exclusion `[exact]`
   (`scripts/WALL_loop2_module_type.g`); table `[exact]` (`scripts/WALL_loop2_numbers.py`); break point (GP$_0'$) (`Wall-Loop2.md`).
+- 2026-12-19: §0.2 toolkit scope added (Wall sessions had dropped $P$ by inheriting W1's one-step verdict); R5 rescoped to the full toolkit.
