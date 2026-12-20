@@ -1,0 +1,101 @@
+== 1-2. Euler number and p_g of S_f vs the Kummer decomposition ==
+D= 5: c2=8, 2+b2=8, h0(K)=0, sum binom(g_I,2)=0  OK
+D= 6: c2=24, 2+b2=24, h0(K)=1, sum binom(g_I,2)=1  OK
+D= 7: c2=80, 2+b2=80, h0(K)=7, sum binom(g_I,2)=7  OK
+D= 8: c2=256, 2+b2=256, h0(K)=31, sum binom(g_I,2)=31  OK
+D= 9: c2=768, 2+b2=768, h0(K)=111, sum binom(g_I,2)=111  OK
+D=10: c2=2176, 2+b2=2176, h0(K)=351, sum binom(g_I,2)=351  OK
+D=11: c2=5888, 2+b2=5888, h0(K)=1023, sum binom(g_I,2)=1023  OK
+D=12: c2=15360, 2+b2=15360, h0(K)=2815, sum binom(g_I,2)=2815  OK
+D=13: c2=38912, 2+b2=38912, h0(K)=7423, sum binom(g_I,2)=7423  OK
+D=14: c2=96256, 2+b2=96256, h0(K)=18943, sum binom(g_I,2)=18943  OK
+D=15: c2=233472, 2+b2=233472, h0(K)=47103, sum binom(g_I,2)=47103  OK
+D=16: c2=557056, 2+b2=557056, h0(K)=114687, sum binom(g_I,2)=114687  OK
+D=17: c2=1310720, 2+b2=1310720, h0(K)=274431, sum binom(g_I,2)=274431  OK
+D=18: c2=3047424, 2+b2=3047424, h0(K)=647167, sum binom(g_I,2)=647167  OK
+D=19: c2=7012352, 2+b2=7012352, h0(K)=1507327, sum binom(g_I,2)=1507327  OK
+D=20: c2=15990784, 2+b2=15990784, h0(K)=3473407, sum binom(g_I,2)=3473407  OK
+
+== 3. Gram matrix of the 2^{D-1} lines ==
+D= 5: eigenvector check OK; rank = 2^(D-1)-C(D,2) = 6; numpy rank 6
+D= 6: eigenvector check OK; rank = 2^(D-1)-C(D,2) = 17; numpy rank 17
+D= 7: eigenvector check OK; rank = 2^(D-1)-C(D,2) = 43; numpy rank 43
+D= 8: eigenvector check OK; rank = 2^(D-1)-C(D,2) = 100; numpy rank 100
+D= 9: eigenvector check OK; rank = 2^(D-1)-C(D,2) = 220; numpy rank 220
+D=10: eigenvector check OK; rank = 2^(D-1)-C(D,2) = 467; numpy rank 467
+D=11: eigenvector check OK; rank = 2^(D-1)-C(D,2) = 969
+
+== 4. D=5: the 16 lines of a quartic del Pezzo ==
+Gram matrix of dP4 lines = (4-D)I + Cayley(V,{e_j}) (Clebsch graph): OK
+sum_eps chi_ij(eps) eps*l0 = 0 in Pic(dP4) for all 10 pairs: OK
+
+== 5. Orbit sums of characters ==
+D=5: sum over weight-w orbit of chi_I = N_w K_k(w)/C(D,k): OK
+D=6: sum over weight-w orbit of chi_I = N_w K_k(w)/C(D,k): OK
+D=7: sum over weight-w orbit of chi_I = N_w K_k(w)/C(D,k): OK
+D=8: sum over weight-w orbit of chi_I = N_w K_k(w)/C(D,k): OK
+D=9: sum over weight-w orbit of chi_I = N_w K_k(w)/C(D,k): OK
+D=10: sum over weight-w orbit of chi_I = N_w K_k(w)/C(D,k): OK
+
+== 6. Weight relation: minimal degree of an A_D-stable curve other than a line ==
+   N_w = orbit size, c_w = N_w((D-2w)^2-D); need sum c_w m_w = 0, 4d = sum N_w m_w.
+D= 5: lower bound ceil(min_(c_w<=0) N_w /4) = 3; exact min d = 3 (profile {0: 2, 2: 1}); hyperplane d = 2^(D-3) = 4; old Thm L bound: D
+D= 6: lower bound ceil(min_(c_w<=0) N_w /4) = 3; exact min d = 3 (profile {0: 2, 3: 1}); hyperplane d = 2^(D-3) = 8; old Thm L bound: D
+D= 7: lower bound ceil(min_(c_w<=0) N_w /4) = 9; exact min d = 10 (profile {0: 5, 3: 1}); hyperplane d = 2^(D-3) = 16; old Thm L bound: D
+D= 8: lower bound ceil(min_(c_w<=0) N_w /4) = 9; exact min d = 10 (profile {0: 5, 4: 1}); hyperplane d = 2^(D-3) = 32; old Thm L bound: D
+D= 9: lower bound ceil(min_(c_w<=0) N_w /4) = 21; exact min d = 21 (profile {3: 1}); hyperplane d = 2^(D-3) = 64; old Thm L bound: D
+D=10: lower bound ceil(min_(c_w<=0) N_w /4) = 32; exact min d = 35 (profile {0: 14, 5: 1}); hyperplane d = 2^(D-3) = 128; old Thm L bound: D
+D=11: lower bound ceil(min_(c_w<=0) N_w /4) = 83; exact min d = 84 (profile {0: 6, 4: 1}); hyperplane d = 2^(D-3) = 256; old Thm L bound: D
+D=12: lower bound ceil(min_(c_w<=0) N_w /4) = 116; exact min d = 126 (profile {0: 42, 6: 1}); hyperplane d = 2^(D-3) = 512; old Thm L bound: D
+D=13: lower bound ceil(min_(c_w<=0) N_w /4) = 322; exact min d = 330 (profile {0: 33, 5: 1}); hyperplane d = 2^(D-3) = 1024; old Thm L bound: D
+D=14: lower bound ceil(min_(c_w<=0) N_w /4) = 429; exact min d = 462 (profile {0: 132, 7: 1}); hyperplane d = 2^(D-3) = 2048; old Thm L bound: D
+D=15: lower bound ceil(min_(c_w<=0) N_w /4) = 1252; exact min d = 1287 (profile {0: 143, 6: 1}); hyperplane d = 2^(D-3) = 4096; old Thm L bound: D
+D=16: lower bound ceil(min_(c_w<=0) N_w /4) = 1609; hyperplane d = 8192
+D=17: lower bound ceil(min_(c_w<=0) N_w /4) = 4862; hyperplane d = 16384
+D=18: lower bound ceil(min_(c_w<=0) N_w /4) = 6078; hyperplane d = 32768
+D=19: lower bound ceil(min_(c_w<=0) N_w /4) = 18896; hyperplane d = 65536
+D=20: lower bound ceil(min_(c_w<=0) N_w /4) = 23095; hyperplane d = 131072
+D=21: lower bound ceil(min_(c_w<=0) N_w /4) = 73483; hyperplane d = 262144
+D=22: lower bound ceil(min_(c_w<=0) N_w /4) = 88179; hyperplane d = 524288
+D=23: lower bound ceil(min_(c_w<=0) N_w /4) = 286017; hyperplane d = 1048576
+D=24: lower bound ceil(min_(c_w<=0) N_w /4) = 338020; hyperplane d = 2097152
+D=25: lower bound ceil(min_(c_w<=0) N_w /4) = 817190; hyperplane d = 4194304
+D=26: lower bound ceil(min_(c_w<=0) N_w /4) = 1300075; hyperplane d = 8388608
+D=27: lower bound ceil(min_(c_w<=0) N_w /4) = 3259474; hyperplane d = 16777216
+D=28: lower bound ceil(min_(c_w<=0) N_w /4) = 5014575; hyperplane d = 33554432
+D=29: lower bound ceil(min_(c_w<=0) N_w /4) = 12973984; hyperplane d = 67108864
+D=30: lower bound ceil(min_(c_w<=0) N_w /4) = 19389690; hyperplane d = 134217728
+D=31: lower bound ceil(min_(c_w<=0) N_w /4) = 51563269; hyperplane d = 268435456
+D=32: lower bound ceil(min_(c_w<=0) N_w /4) = 75135049; hyperplane d = 536870912
+D=33: lower bound ceil(min_(c_w<=0) N_w /4) = 204702300; hyperplane d = 1073741824
+D=34: lower bound ceil(min_(c_w<=0) N_w /4) = 291700778; hyperplane d = 2147483648
+D=35: lower bound ceil(min_(c_w<=0) N_w /4) = 811985790; hyperplane d = 4294967296
+D=36: lower bound ceil(min_(c_w<=0) N_w /4) = 1134391913; hyperplane d = 8589934592
+D=37: lower bound ceil(min_(c_w<=0) N_w /4) = 3218943668; hyperplane d = 17179869184
+D=38: lower bound ceil(min_(c_w<=0) N_w /4) = 4418157975; hyperplane d = 34359738368
+D=39: lower bound ceil(min_(c_w<=0) N_w /4) = 12755279453; hyperplane d = 68719476736
+D=40: lower bound ceil(min_(c_w<=0) N_w /4) = 17230816103; hyperplane d = 137438953472
+
+== 7. Exact Gamma^2 (Zarhin: NS spanned by lines) — sanity and small profiles ==
+D=7: hyperplane profile m=1: d=16, Gamma^2=16 (expect 16), p_a=17
+D=7: line profile (m_0=4-D, m_1=1): d=1, Gamma^2=-3 (expect -3), p_a=0
+D=9: hyperplane profile m=1: d=64, Gamma^2=64 (expect 64), p_a=129
+D=9: line profile (m_0=4-D, m_1=1): d=1, Gamma^2=-5 (expect -5), p_a=0
+D=10: hyperplane profile m=1: d=128, Gamma^2=128 (expect 128), p_a=321
+D=10: line profile (m_0=4-D, m_1=1): d=1, Gamma^2=-6 (expect -6), p_a=0
+D=11: hyperplane profile m=1: d=256, Gamma^2=256 (expect 256), p_a=769
+D=11: line profile (m_0=4-D, m_1=1): d=1, Gamma^2=-7 (expect -7), p_a=0
+
+   Small A_D-stable profiles satisfying: weight relation, Gamma^2 in Z, Gamma^2 = (D-6)d mod 2,
+   Gamma.eps(Gamma) in Z_{>=0} for eps != 0 (sign-free), p_a >= 1 + d(D-8)/4 (G0).
+D=9: 2 admissible profiles with d <= 64; smallest:
+     d=63, Gamma^2=57, p_a=124, m={0: 6, 2: 1, 3: 1, 4: 1}
+     d=64, Gamma^2=64, p_a=129, m={0: 1, 1: 1, 2: 1, 3: 1, 4: 1}
+D=10: 24 admissible profiles with d <= 128; smallest:
+     d=63, Gamma^2=18, p_a=136, m={0: 6, 3: 1, 5: 1}
+     d=64, Gamma^2=24, p_a=141, m={1: 1, 3: 1, 5: 1}
+     d=64, Gamma^2=24, p_a=141, m={0: 1, 2: 1, 4: 1}
+     d=106, Gamma^2=-300, p_a=63, m={0: 36, 1: 1, 5: 3}
+     d=107, Gamma^2=-234, p_a=98, m={0: 30, 1: 2, 5: 3}
+     d=108, Gamma^2=-180, p_a=127, m={0: 24, 1: 3, 5: 3}
+D=11: 0 admissible profiles with d <= 160; smallest:

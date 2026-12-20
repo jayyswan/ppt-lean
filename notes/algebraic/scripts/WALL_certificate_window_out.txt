@@ -1,0 +1,55 @@
+D  survivors (d, r, g_min, pi) with d <= D-1
+9 [(7, 4, 3, 3), (8, 4, 3, 5), (8, 5, 3, 3)]
+10 [(8, 4, 5, 5)]
+11 none
+12 none
+13 none
+14 none
+15 none
+16 none
+17 none
+18 none
+19 none
+20 none
+21 none
+22 none
+23 none
+24 none
+25 none
+26 none
+27 none
+28 none
+29 none
+30 none
+31 none
+32 none
+33 none
+34 none
+35 none
+36 none
+37 none
+38 none
+39 none
+40 none
+41 none
+42 none
+43 none
+44 none
+45 none
+46 none
+47 none
+48 none
+49 none
+50 none
+51 none
+52 none
+53 none
+54 none
+55 none
+56 none
+57 none
+58 none
+59 none
+60 none
+degree < D window empty for every D in [11, 60]
+hand inequalities for D >= 21 checked up to D, d < 400

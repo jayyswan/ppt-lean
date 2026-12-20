@@ -81,6 +81,26 @@ All of these are **necessary conditions on restricted towers or map families** �
 
 ## 4. Immediate Next Actions (Top Priority)
 
+### 2026-12-20 · From a polynomial to an offset drawing
+
+* [Reciprocal Sections](../../Wall-Reciprocal-Sections.md) §§1–2 [proof-review]. Full $P$ draws every isolated real zero of a weighted sum of reciprocals of square roots of positive affine functions. The number of terms is unbounded. For rational data (4), weight derivatives give simultaneous square identities in the input algebra before drawing.
+* §§3–5 [proof-review]. The real-point conclusion of (MS-C) holds for smooth curves (6), including every real point above an available line. Gonality grows at least as $(m-1)2^{m-4}$. For each $m\ge4$ there is a symmetric projection with a totally real interval giving infinitely many linearly disjoint totally real $S_N$ splitting fields in $P$. [Drawings](../../scripts/WALL_reciprocal_sections.py) and [smoothness and group checks](../../scripts/WALL_reciprocal_curves.py) [exact] include the genus-101 curve with $N=80$.
+* §6 [proof-review]. On a nonempty Zariski open of the $2k$-dimensional family (4) with $c=1$ and $k\ge5$, recover the shifts and squared weights up to permutation by arithmetic from the polynomial alone. A Wronskian argument makes the shifts real for totally real simple input, so the remaining equation has degree $k$ and is solvable in $P$ through $k=8$. [Rank and inverse checks](../../scripts/WALL_reciprocal_inverse.py) [exact] include the induction base. General implicit elimination is on paper.
+* §6.4 [exact]. The [coefficient-only test](../../scripts/WALL_reciprocal_input.py) on [this input](../../scripts/WALL_reciprocal_input.json) uses the fixed family rule to recover an irreducible quintic, verifies the entire norm by rational traces and reaches all 80 real roots with full $S_{80}$. This construction supplies the shifts without adjoining any target root. Producing a presentation for an arbitrary input remains open.
+
+### 2026-12-20 · Factoring the witness map into smaller steps
+
+* [Offset Towers](../../Wall-Offset-Towers.md) §§1–5 [proof-review]. Assume the root action still contains $A_D$. Every nonbirational map from the linear-shift curve to a curve over the base has degree at least $2^{D-3}$ for $D\ge7$. This includes every line in the plane of forms. For the whole quadratic surface the corresponding minimum is at least $2+(D-6)\max(3,\lfloor D/4\rfloor)$ for $D\ge9$. These bounds exclude **direct** factorizations through any number of steps of degree $<D$.
+* §§1, 4–5, 7 [proof-review]. For an auxiliary space mapping to the witnesses with degree $e$, a tower to rational parameters needs $e(d-1)\ge L_D$ on the curve and $e(d-1)>M_2$ on the surface. Galois steps over the base can have arbitrary degrees, with $d=2$ if all steps are Galois. This includes arbitrary orders of radicals after adding roots of unity.
+* §§6–8 [proof-review]. A finite linear shift on a generic unordered input in a quadratic tower forces coefficient degree $\ge2^{D-2}L_{D-1}$ for every polynomial relation. For nonlinear curves the extra obstruction (8) assumes an individual geometric lift. General hyperplane sections fail that assumption. [Exact checks](../../scripts/WALL_offset_towers.py) [exact]. No conclusion on isolated choices or full real closedness.
+
+### 2026-12-20 · Can one produce the simultaneous squares by degree descent?
+
+* [Offset Gonality](../../Wall-Offset-Gonality.md) §§1–4 [proof-review]. For any $D\ge28$, every curve on $S_f$ outside the sign lines has geometric gonality $>D$. This closes the proposed curve induction in large degree, including individual curves of low self-intersection. It uses a genus estimate for square values of binary forms, interpolation at isolated points of intersections of quadrics and linear Kneser.
+* §§5–6 [proof-review]. For $D\ge96$ a parameter curve of gonality $<D$ cannot vary the shift $r$ in the first-square construction while retaining a second distinct positive form. Varying the input one slot at a time also excludes any finite list of algebraic formulas of total degree $<D$ for this second witness on a dense set of inputs for $D\ge97$. [Exact checks](../../scripts/WALL_offset_gonality.py) [exact].
+* §6.2 [proof-review]. The original finite linear-shift witness has exact minimum field degree $2^{D-4}$ over independent ordered slots. The lower bound applies to witnesses over the generic coefficients. The upper bound already uses the ordered roots.
+* The remaining construction problem includes isolated arithmetic choices and towers of large total degree. A lower bound on total degree does not bound the degree of each step. No acquisition or nonmembership follows.
+
 ### 2026-12-20 · Constructing the slope with one fewer square
 
 * [Moving Line](../../Wall-Offset-Moving-Line.md) §§1–3 [proof-review]. With lower-degree roots available, $n-3$ square forms at one slope suffice in every even degree. In odd degrees a computable gcd of degree $<n$ suffices with the same square count. A missing slope requires odd content degree $n\le h\le2n-9$ in (1), with the diagonal restriction in Theorem B. Theorem A gives the actual drawing, including singular outputs. This sharpens the $n-2$ requirement **under degree descent**.

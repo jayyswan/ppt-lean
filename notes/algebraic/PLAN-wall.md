@@ -165,6 +165,22 @@ shift (Sweeps §§6–8, Pairs §2); a fixed sweep over a number field has finit
 - Break point shrinks to (CI$^{\flat\flat}$). Gonality is untouched.
 - **Next:** the low-$\Gamma^2$ regime of (CI$^{\flat\flat}$) (Kummer §7.1); Reider in the explicit lattice for high $\Gamma^2$ (§7.2).
 
+**Status 2026-12-20, [Offset Gonality](Wall-Offset-Gonality.md) [proof-review].**
+- The proposed low- and high-self-intersection analyses above are superseded for $D\ge28$. Theorem 1 excludes every curve of gonality $\le D$ on $S_f$ except sign lines, for every separable $f$ in this range. This rules out the general curve induction. Lowering the cutoff alone would not repair it.
+- [Moving Line](Wall-Offset-Moving-Line.md) §3 always supplies a first square at $s=((x+r)^2-1)/(2(x+r))$. For $D\ge96$, moving $r$ along a pencil of degree $<D$ cannot give a second distinct positive form. For $D\ge97$, even a single such tuple over the generic input requires total algebraic degree at least $D$ (Offset Gonality §§5–6). [Proof checks](scripts/WALL_offset_gonality.py) [exact].
+- The arithmetic certificate remains open. Individual choices and towers whose **product** of degrees exceeds this bound are outside the generic exclusion.
+- For the original finite linear shift the full witness has minimum field degree $2^{D-4}$ over independent ordered roots (Offset Gonality §6.2 [proof-review]). The same lower bound holds over generic coefficients. The matching upper bound uses the ordered roots.
+
+**Status 2026-12-20, [Offset Towers](Wall-Offset-Towers.md) [proof-review].**
+- Suppose the constants retain $A_D$ on the slots. The direct tower proposed after Gonality fails for the original linear-shift curve and the inverse image of **any line** in the plane of quadratic forms ($D\ge7$), and for a dominant parametrization of **the whole surface** ($D\ge9$). In each case an individual step must have degree $\ge D$ even with no bound on the product. Galois steps over the base of arbitrary degrees are allowed in the exclusion, including radicals after cyclotomic preparation.
+- An auxiliary cover changes the result. If $e$ is its degree **over the witness variety**, (2)–(3) bound $e(d-1)$ where $d$ bounds only the other step degrees. The generic coefficient obstruction (6)–(7) is different from the earlier bound on extension degree. [Exact controls](scripts/WALL_offset_towers.py) [exact].
+- **Still open.** Isolated arithmetic choices, high-degree auxiliary covers, and towers on nonlinear curves of forms. For the last route, §8 separates the two cases after ordering the roots of the form. A geometric lift to the linear-shift curve forces (8). Otherwise the lift has at least $2^{D-2}$ sheets, and general hyperplane sections realize the full sign group. This geometry alone gives no tower or point on such a section.
+
+**Positive result 2026-12-20, [Reciprocal Sections](Wall-Reciprocal-Sections.md) [proof-review].**
+- On the (MS-C) route in §1, full $P$ supplies every real point over every available line on the smooth curves (6). Their gonality is unbounded. For each $m\ge4$ a rational example gives a symmetric projection of degree $(m-1)2^{m-2}$ and a totally real interval.
+- Theorem 4 goes from coefficients to drawings. For $k\ge5$ the general monic polynomial in the image of (4) determines its $k$ shifts and squared weights up to permutation. If all $k2^{k-1}$ roots are distinct and real, the equation for the shifts is also totally real. This supplies the preparation through $k=8$. The [coefficient-only control](scripts/WALL_reciprocal_input.py) [exact] recovers an irreducible quintic for a degree-80 input and verifies all 80 signed crossings.
+- Scope for §0.3. The square identity and reciprocal relation are built together. The coefficient image has dimension $2k$. This settles the real-point construction for a class of curves in §1. It leaves the exceptional shift for arbitrary $f$ open. For a larger positive target, try descending the drawing on (6) when the individual forms are conjugate over $P$ and only their unordered system is available. This would apply to the evaluation slots of $S_f$ itself.
+
 **Housekeeping, at most 15 minutes.** Rerun the three checks of `Wall-Dependent-Crossings.md` §9
 (`scripts/WALL_dependent_crossings.py`, `scripts/WALL_dependent_crossings.gp`, `scripts/WALL_recover_crossing.gp`). The
 interrupted session patched the Python script last and never reran them. Record the result in front 4 and CLAIMS. Do not
