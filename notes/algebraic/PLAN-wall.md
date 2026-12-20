@@ -107,6 +107,68 @@ None of the loop measures (Wall-Loop §2) or the pencil analysis (Wall-Loop, Wal
   needs it.
 - (c) Write the attempt for rational points on the 3-fold $V_{D-4}$ over fields in $P$ via linear subspaces (Hilbert–Wiman /
   Sutherland–Wolfson polar cones). Restate S93–S94.4's one-step closure precisely, and say where a *tower* evades it.
+
+### 0.3 Offset line: the general certificate, not test families (added 2026-12-19 at Jason's direction)
+
+**What happened.** The offset line on front 4 started with a general reduction. `Wall-Offset-Ampleness.md` Theorem A: for
+an irreducible $f\in\mathbb Q[X]$ of degree $D\ge5$, one **square certificate** puts every real root of $f$ in $P$. A
+certificate is $z\in\mathbb Q^{\rm solv}$ of degree $>3D-8$, $b\in\mathbb Q(z)^\times$ and $v\in\mathbb Q(z)[X]$ with
+$v^2\equiv b(X-z)\pmod f$. By `(MS-Sym/Q)` (front 4 §1, item 8a), certificates for all totally real $S_D$-polynomials over
+$\mathbb Q$, in any degrees $D\ge m$, would give $P=\mathbb R_{\rm alg}$. That is a route to the wall.
+
+Sweeps §§6–8 and Pairs then built two Chebyshev families of $S_n$ targets as hard cases for forcing a certificate.
+Generators §1 showed that the real roots of every member of both families are **already in $P$**, by a power curve and a
+hyperbola. After that, Generators §§2–6, Pair-Readout, Pair-Ramification and Affine-Readout worked inside those families on
+drawing the nonreal part of the certificate: the residual $f_0$, its rows, and the "first label". That is the per-family
+drift of §0:
+- success puts no new number in $P$, because the targets are already in $P$;
+- the setup draws the real roots first by the family-specific trick, so nothing in it transfers to a general $f$;
+- the label step asks for all real roots of another, larger polynomial (degree $\binom d2$, or 15 at $d=8$). For a
+  general target that is the original problem again.
+
+`Wall-Dependent-Crossings.md` (written by a session that stopped at its usage limit) counts rounds of crossings in
+special families. It is a complexity result and does not move a node of the wall either.
+
+**Rule from now on.**
+- The label sub-line is **parked**. No further work on the Pairs/Chebyshev families, the residual $f_0$, pair labels or
+  the degree-15 affine label. The one exception is a session that first writes a uniform statement about all $f$ in the
+  target class, or about a class of constructions covering it, and shows that its argument uses no family-specific step.
+- The existing family results are obstructions to named methods. Keep them, with that scope, and do not extend them.
+- Do not produce further conditional versions of the corollary (other ampleness or PAC hypotheses). They are logged once.
+
+**Main target for the offset line.** The open step is the one stated at the end of Ampleness §5: **produce an exceptional
+shift without first solving $f$.** For a totally real irreducible $f\in\mathbb Q[X]$ with group $S_D$ (any fixed $D\ge m$,
+by Cor. S3), produce $z\in\mathbb Q^{\rm solv}$ of degree $>3D-8$ such that $(-1)^Df(z)(X-z)$ is a square modulo $f$ over
+$\mathbb Q(z)$. Theorem C gives the finite test for one $z$. What counts as a session result (§§0–0.1 still apply):
+- a construction of such $z$ for every $f$ in the target class, or for a class with infinitely many targets in every
+  degree $D\ge m$, with a stated uniform mechanism;
+- a no-go theorem for a named class of certificate constructions, whose scope covers general $f$ and not one family;
+- a proof that Theorem A still holds with $\mathbb Q^{\rm solv}$ replaced by a larger field whose real part is known to lie
+  in $P$. This is an open question, not a claim. A yes enlarges the search space for every $f$;
+- an equivalence with an existing node, only if it gives a strictly smaller break point (§0.1).
+
+Known obstructions that any attempt must get past, all scoped to particular methods: arbitrarily high solvable degree
+alone does not force a certificate (Ampleness §5); a square product over a whole constructible orbit can fail at every
+shift (Sweeps §§6–8, Pairs §2); a fixed sweep over a number field has finitely many successes (Sweeps §§1–5).
+
+**Status 2026-12-19 (`Wall-Offset-Certificate.md`).**
+- The third bullet is answered yes (Theorem P): over $P$ itself, $\deg_P(s)-2$ points of the form surface $S_f$ suffice; over $\tilde E$, one totally real form with $\ge D-2$ conjugates suffices.
+- No-go theorems over $\tilde E$ for all $f$ (G0, L, BDELU): certificates do not come from rational or elliptic curves, from curves of degree $<D$, or from covering families of gonality $\le D-5$.
+- The curve induction breaks at (CI$^\flat$).
+- Housekeeping done: all three checks pass.
+- ~~Next: very general $S_f$ … (Serrano/Reider plus BDELU).~~ Withdrawn 2026-12-19 (`Wall-Offset-Kummer.md` §1). Reider needs $\Gamma^2>4k$, but G0 allows $\Gamma^2<0$. "Very general" covers no target over $\mathbb Q$. Cayley–Bacharach bounds only covering families. Do not search curves on specific $S_f$.
+
+**Status 2026-12-19, second session (`Wall-Offset-Kummer.md`), `[proof-review]`.**
+- Theorem K: $S_f\cong\mathrm{Sym}^2(C_f)/V$ (generalised Kummer; Klein's Kummer model at $D=6$). Theorem A points are the untwisted case of Theorem P points.
+- $H^2(S_f)=\mathbb Q\oplus\bigoplus_{|I|\ge4}\Lambda^2H^1(H_I)$. Line relation (R) for every $f$. For group $\supseteq A_D$ (Zarhin): lines span NS, $\rho=2^{D-1}-\binom D2$, and $\Gamma^2$ is exact in the line profile.
+- Theorem W: $A_D$-stable divisors without lines have degree $\ge\frac14\min_{|D-2w|\le\sqrt D}\binom Dw$ (21 at $D=9$, 1287 at $D=15$), against $D$ in Theorem L.
+- Break point shrinks to (CI$^{\flat\flat}$). Gonality is untouched.
+- **Next:** the low-$\Gamma^2$ regime of (CI$^{\flat\flat}$) (Kummer §7.1); Reider in the explicit lattice for high $\Gamma^2$ (§7.2).
+
+**Housekeeping, at most 15 minutes.** Rerun the three checks of `Wall-Dependent-Crossings.md` §9
+(`scripts/WALL_dependent_crossings.py`, `scripts/WALL_dependent_crossings.gp`, `scripts/WALL_recover_crossing.gp`). The
+interrupted session patched the Python script last and never reran them. Record the result in front 4 and CLAIMS. Do not
+extend the note.
 ---
 
 ## 1. The wall and one new normal form
@@ -480,6 +542,9 @@ candidate for an L2 invariant.
 
 ## 4. The next session, step by step
 
+> **2026-12-19.** On the offset line the next session follows §0.3: the general square certificate, after the short
+> housekeeping step there. The steps below are the original 2026-12-17 plan; A0, A1 and A5 are done (see the log).
+
 1. **Orient (30 min).** Read this file, `ledger/INDEX.md` §1, and `FRONTS/trinomial-and-PRC.md` §§1, 3.
    Read no degree-specific front.
 2. **Literature (60–90 min), A1.** Use web search. Record what is found in the `PLAN-wall` log
@@ -571,3 +636,14 @@ Each row changes the status of a node. That is the test this plan applies to its
 - 2026-12-19 (latest+11): R5 session 3 over $P$. Section class $\mathfrak S_D$; first-$A_D$-step lemma; Thm F$_\mathfrak S$ (Lemma O/A/Thm F for $\mathfrak S_D$, sharp);
   Thm N (Neftin–Zieve replaces Prop. B, branch (β) closed); Lemma Π, Lemma T (trace rigidity criterion); Thm K$_\delta$ (Cremona) `[proof-review]`; degree and
   adjunction tables `[exact]` (`scripts/WALL_loop3_numbers.py`); break point (GP$_0''$) and the non-stable-curve escape for $m\ge2$ engines (`Wall-Loop3.md`).
+- 2026-12-19 (Claude Code, Opus 5.5, at Jason's direction): §0.3 added. The offset line's Chebyshev-family label sub-line
+  (Generators §§2–6, Pair-Readout, Pair-Ramification, Affine-Readout) is parked because its targets are already in $P$;
+  the next target is the general square certificate of `Wall-Offset-Ampleness.md` §5. No new mathematics.
+- 2026-12-19 (Claude Code, Opus 5.5): first §0.3 session (`Wall-Offset-Certificate.md`), all `[proof-review]`.
+  - Results: Theorem P (larger field: $P$ and $\tilde E$), the geometry of the form surface $S_f$, the no-go theorems G0 and L, BDELU covering gonality, and curve induction with break point (CI$^\flat$).
+  - `[exact]` degree window (`scripts/WALL_certificate_window.py`).
+  - Dependent-crossings checks rerun: pass.
+- 2026-12-19 (Claude Code, Opus 5.5): second §0.3 session (`Wall-Offset-Kummer.md`), all `[proof-review]`. Withdrew the Reider
+  "very general" next step (scope). Theorem K ($S_f=\mathrm{Sym}^2C_f/V$), cohomology and line relation (R), NS spanned by lines
+  (Zarhin), Theorem W (exponential degree bound for $A_D$-stable curves). Checks `[exact]` in `scripts/WALL_form_surface_kummer.py`.
+  Break point (CI$^{\flat\flat}$).
