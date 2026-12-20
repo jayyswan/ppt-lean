@@ -11,6 +11,8 @@
 
 ## 1. Where Things Stand (Executive Summary)
 
+**2026-12-20 · [Reciprocal extensions](../Wall-Reciprocal-Extensions.md) [proof-review].** The reciprocal construction extends to the full Ampleness Lemma 1 class: $S_N$ norms of degree $(k+3)2^k$ with all real roots in $P$ ([controls](../scripts/WALL_reciprocal_towers.py) [exact]). Iterating it produces no new symmetric fields without special members (Prop. I). Descent to conjugate slots on $S_f$ is equivalent to the wall target (Theorem D), so it is not a smaller step. New open node (RD$_f$): reciprocal domination of curves of gonality $>D$ on $S_f$. No new root.
+
 **2026-12-20 · [Reciprocal sections](../Wall-Reciprocal-Sections.md) [proof-review].** Full $P$ draws the real fibres of (6), a class of curves of unbounded gonality with symmetric projections and totally real intervals. For $k\ge5$, a general totally real input of the $2k$-dimensional family (4) reduces from degree $k2^{k-1}$ to degree $k$ by reconstructing the shifts. The [explicit test](../scripts/WALL_reciprocal_input.py) [exact] starts with 81 coefficients, recovers a quintic and certifies all 80 real roots with group $S_{80}$. This leaves arbitrary totally real input open.
 
 **2026-12-20 · [Offset towers](../Wall-Offset-Towers.md) [proof-review].** With $A_D$ retained on the roots, direct factorizations into steps of degree $<D$ fail on the linear-shift curve and every line of quadratic forms ($D\ge7$), and on the full witness surface ($D\ge9$). The obstruction allows Galois steps over the base of arbitrary degrees. Auxiliary covers can escape at the costs in (2)–(3). Nonlinear curves and isolated arithmetic choices remain open. [Exact controls](../scripts/WALL_offset_towers.py) [exact]. No new root acquired.
