@@ -81,6 +81,12 @@ All of these are **necessary conditions on restricted towers or map families** �
 
 ## 4. Immediate Next Actions (Top Priority)
 
+### 2026-12-21 · The joint generator–helper variety is of general type (Claude Code)
+
+* [Joint Variety §§1–3](../../Wall-Joint-Variety.md) [proof-review]. The simultaneous squares $w_{ij}^2=Y_i+z_j$ form a Kummer cover $X_{n,m}$ of the $K_{n,m}$ graphic arrangement. Its wonderful model has canonical singularities, and the discrepancy over the flat $L_{A,B}$ is $(a-2)(b-2)-1$. **Theorem B:** $X_{n,m}$ is of general type iff $\min(n,m)\ge4$. The proof is an exact certificate for $X_{4,4}$ plus induction by curve fibrations (Viehweg/Kollár). Projective witnesses (helper columns up to scalar, $X/N_h$): general type iff $n\ge5$. So with a fixed helper field the abelian-fibration mechanism of Elliptic Shifts Theorem 1 does not extend to a fourth form.
+* [§4](../../Wall-Joint-Variety.md) [proof-review; base cases exact]. With the helper field varying, the quotients $X/S_k$ and $X/(N_h\rtimes S_k)$ are of general type for $n\ge n_0$. In the tables $n_0^{\rm proj}=2k+3$ for $k\le12$, and $n_0\le13$ for honest squares with $k\le8$. They are uniruled for $k>g(C_Y)$ resp. $g(D_Y)$. [Script](../../scripts/WALL_joint_variety.py) [exact].
+* Scope: no covering families only (Cor. 5.1 unconditional; Cor. 5.2 under Bombieri–Lang). Sporadic points and special subvarieties are untouched. **The open step itself, projective with $k=n-5$, is not certified:** the LP optimum is $<1$ for $9\le n\le20$. Break point: a relative-theta certificate on ${\rm Sym}^kD_Y$ (§6). The §6 route of Elliptic Shifts (row scalars) and the $S_n$ quotient are not treated.
+
 ### 2026-12-21 · Cusp engines and power-class transfer (Codex proposals, assessed)
 
 * [Cusp Engines](../../Wall-Cusp-Engines.md) §1 [proof-review]. Theorem C: sign changes of $\sum_j\lambda_j((t-p_j)^2+q_j^2)^{-3/2}$ are in $P$, read by `box_ymax` and the Reciprocal Sections circle readout. The exp, sine, power and parabola slope bases add $1/t$, $-1/\sqrt{1-t^2}$, $t^{r}$ and a constant.

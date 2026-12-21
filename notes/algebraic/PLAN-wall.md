@@ -231,6 +231,11 @@ shift (Sweeps §§6–8, Pairs §2); a fixed sweep over a number field has finit
 - Theorem T (power-class transfer): every radical-type single-point engine over $P$ imposes only power-class coincidences on its radicand values. So cusp extraction and the exp, sine and power bases do **not** weaken the simultaneous-square demand above. Multiplicative dependence is (B-ar). The $P_4$ common-kernel case is proved, but it is a bottom rung; gonality $\ge2^{k-1}$ blocks octic fibrations for $k\ge5$. Auxiliary covers reduce to the R5 tower loop.
 - No change to the next positive target above.
 
+**2026-12-21, [Joint Variety](Wall-Joint-Variety.md) [proof-review], on the §4 target.**
+- The solutions are rational points of one fixed variety per input field: $X_{n,m}:\ w_{ij}^2=Y_i+z_j$, a Kummer cover of the $K_{n,m}$ arrangement. Projective witnesses give $X/N_h$; a varying helper field gives the quotient by $S_k$. Theorem B: $X_{n,m}$ is of general type iff $\min(n,m)\ge4$, and $X/N_h$ iff $n\ge5$. The proof is an exact $X_{4,4}$ certificate plus Viehweg/Kollár induction. Theorem C: the $S_k$ quotients are of general type for $n\ge n_0$ (projective $n_0=2k+3$, $k\le12$) and uniruled for $k>g$. [Checks](scripts/WALL_joint_variety.py) [exact].
+- Decided, unconditional, weaker than the wall (§0.1): no covering family of rational, genus-$\le1$ or abelian solutions. So Theorem 1's abelian-fibration mechanism does not give a fourth form, rational or helper, honest or projective, with a fixed helper field, nor with the helper varying in the certified range. Points stay possible.
+- **Not decided:** the open step itself, projective with $k=n-5$. It lies in the window $(n-3)/2<k\le g(D_Y)$, where polynomial test divisors fail (LP optimum $<1$ for $9\le n\le20$). The new break point is geometric: is $X_{n,n-2}/(N_h\rtimes S_{n-5})$ of general type? Try a relative-theta divisor on ${\rm Sym}^kD_Y$. The other option is a G0-type classification of genus-$\le1$ curves on $X_{n,4}$ off the degenerate locus.
+
 **Housekeeping, at most 15 minutes.** Rerun the three checks of `Wall-Dependent-Crossings.md` §9
 (`scripts/WALL_dependent_crossings.py`, `scripts/WALL_dependent_crossings.gp`, `scripts/WALL_recover_crossing.gp`). The
 interrupted session patched the Python script last and never reran them. Record the result in front 4 and CLAIMS. Do not
@@ -616,6 +621,7 @@ candidate for an L2 invariant.
 >   - A helper of degree $>8$ still needs a smaller totally real readout.
 > - **Write first** (§0, §0.1). End with an attempt whose break point is strictly smaller, or with a decided unconditional statement.
 > - **Do not re-propose** the Cusp Engines follow-ups (IDEAS, 2026-12-21). Theorem T confirms that every radical-type engine needs these squares, so this step is the bottleneck for the whole offset line.
+> - **Status 2026-12-21 ([Joint Variety](Wall-Joint-Variety.md)).** Family constructions are excluded in the certified ranges: the joint varieties are of general type. The step itself (projective, $k=n-5$) remains open at a geometric break point (§0.3 entry). A session continuing here should take the relative-theta certificate or the G0-type curve classification, and should not extend the LP.
 
 > **2026-12-19.** On the offset line the next session follows §0.3: the general square certificate, after the short
 > housekeeping step there. The steps below are the original 2026-12-17 plan; A0, A1 and A5 are done (see the log).
@@ -722,3 +728,6 @@ Each row changes the status of a node. That is the test this plan applies to its
   "very general" next step (scope). Theorem K ($S_f=\mathrm{Sym}^2C_f/V$), cohomology and line relation (R), NS spanned by lines
   (Zarhin), Theorem W (exponential degree bound for $A_D$-stable curves). Checks `[exact]` in `scripts/WALL_form_surface_kummer.py`.
   Break point (CI$^{\flat\flat}$).
+- 2026-12-21 (Claude Code): §4 target attempted as a geometry question (`Wall-Joint-Variety.md`, `[proof-review]`; base
+  certificates `[exact]` in `scripts/WALL_joint_variety.py`). Theorem B (general type iff $\min(n,m)\ge4$; projective iff $n\ge5$),
+  Theorem C (helper varying, $n\ge2k+3$ projective). The step itself ($k=n-5$) is not certified; break point: relative theta on ${\rm Sym}^kD_Y$.
