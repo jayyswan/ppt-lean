@@ -137,9 +137,12 @@ special families. It is a complexity result and does not move a node of the wall
 - Do not produce further conditional versions of the corollary (other ampleness or PAC hypotheses). They are logged once.
 
 **Main target for the offset line.** The open step is the one stated at the end of Ampleness §5: **produce an exceptional
-shift without first solving $f$.** For a totally real irreducible $f\in\mathbb Q[X]$ with group $S_D$ (any fixed $D\ge m$,
-by Cor. S3), produce $z\in\mathbb Q^{\rm solv}$ of degree $>3D-8$ such that $(-1)^Df(z)(X-z)$ is a square modulo $f$ over
-$\mathbb Q(z)$. Theorem C gives the finite test for one $z$. What counts as a session result (§§0–0.1 still apply):
+shift without first solving $f$.** For a totally real monic irreducible $f\in\mathbb Q[X]$ with group $S_D$ (any fixed $D\ge m$,
+by Cor. S3), produce $z\in\mathbb Q^{\rm solv}$ of degree $\ge3D-10$ ([Nearby Poles §4](Wall-Nearby-Poles.md), [proof-review])
+such that $b(X-z)$ is a square modulo $f$ over $\mathbb Q(z)$ for some $b\in\mathbb Q(z)^\times$.
+In odd degree take $b=(-1)^Df(z)$. In even degree keep the multiplier free.
+[Ampleness §5](Wall-Offset-Ampleness.md) [proof-review] gives the finite test in both parities.
+What counts as a session result (§§0–0.1 still apply):
 - a construction of such $z$ for every $f$ in the target class, or for a class with infinitely many targets in every
   degree $D\ge m$, with a stated uniform mechanism;
 - a no-go theorem for a named class of certificate constructions, whose scope covers general $f$ and not one family;
@@ -186,6 +189,29 @@ shift (Sweeps §§6–8, Pairs §2); a fixed sweep over a number field has finit
 - Iteration (Prop. I): towers of generic steps reach a totally real $S_d$ field only as a step field up to multiquadratic twist, and only in step degrees. New symmetric targets enter only through special members, which is the (B-ar) arithmetic point. Prop. Q: no curves of positive genus come from reciprocal varieties of dimension $\ge2$.
 - **Correction to the line above.** "Descending the drawing on (6) when the forms are conjugate" is **equivalent to the wall target** (Theorem D: for totally real $f$ it holds iff all roots of $f$ are in $P$). Do not schedule it as an intermediate step (§0.1). Prop. K: towers cannot draw the conjugate sum as a function.
 - **Remaining wall-relevant use of RS:** node (RD$_f$). It asks for curves on $S_f$, over constants retaining $A_D$, dominated by split reciprocal curves. Their unbounded gonality is what Offset Gonality Theorem 1 requires. A first session should try to prove a no-go for (RD$_f$). Nothing in the ledger excludes it.
+
+**Positive construction 2026-12-20, [Square Sections](Wall-Square-Sections.md) [proof-review].**
+- §§1–3, 8. From a polynomial and fixed rational shifts, recover a conic crossing even when there is no linear relation among the radicals and their inverses. Totally positive $S_N$ families occur for $N=k2^k$. Tilting the ellipse and adding $s^2=x$ gives degree $2N$ and a necessary three-index term in the unique relation for the specified poles. [64 crossings](scripts/WALL_square_sections.py) and [128 crossings](scripts/WALL_square_tilt.py) [exact].
+- §§4–5. There is a second use of reciprocal drawings besides (RD$_f$). From any totally real $f$ of degree $D$, construct totally positive $S_N$ auxiliary polynomials with the same prescribed squares and degree $N=k2^k$ at $k=2^{D-1}$. A root $x$ carries $v(T)^2=x-T\bmod f$ over its own field after translation. Obtaining $D$ distinct such $x$ in $P$ draws the input by RS. Their unique relation in (1) can be forced to involve the product of all $k$ radicals, beyond the ellipse test on these data. The degree increases to $2^{264}$ already at $D=9$. The auxiliary roots are **not** acquired by this reduction.
+- The unbounded product target of §9 is answered below. Acquiring the auxiliary roots for the supplied $f$ is still open.
+
+**2026-12-20, [Double Offsets](Wall-Double-Offsets.md) [proof-review].**
+- §§1–3. For $3\le k\le e=m2^m<k2^k$ two guarded offsets give totally positive $S_N$ inputs with $N=k2^k e$. In the prescribed pole space the unique relation requires **all $k+1$ radicals** together. Recover both drawings from the polynomial and the fixed first shifts. [512 signed crossings](scripts/WALL_double_offsets_out.json) [exact], including the rank after dropping the full product.
+- §§4–5. In the ordinary trace norm with the hidden roots translated left of all poles, one pole excludes every matching-degree plane partner on these lifts ($k\ge3$ and all visible terms present). Moving the certificate to a plane ordinate $V$ gives a genuine partner with $v(T)^2=V-T\bmod f$, but its only direction at infinity is real. Rational-base offsets cannot draw that positive-genus plane curve.
+- §6. Every rational-base offset image field itself has an elementary abelian 2-group of individually available deck transformations with rational quotient. An orbit of size $\ge9$ on the branch values excludes such a quotient on either square-witness curve. Thus **no birational model** of the trace curve or $C_f$ can be drawn this way while a root is missing, even without $A_D$.
+- The proposed higher-cover test of §8 is decided below for the indicated toolkit bases.
+
+**2026-12-21, [Nearby Poles](Wall-Nearby-Poles.md) [proof-review].**
+- §§1–4. Two offset curves with nearby cubic poles acquire any real degree-$n$ generator from **$n-3$ simultaneous positive definite square forms**. This removes the lower-degree hypothesis and the odd-degree exception in Moving Line. The placement needs at most one real quadratic after linear algebra. A positive definite orbit in Certificate P(b) now needs $D-3$ conjugates. The sufficient counts of finite solvable linear shifts are $3D-10$ in general and $D-2$ for all-real shifts.
+- §5. [Exact tests](scripts/WALL_nearby_poles.py) [exact] include a crossing where neither pole admits any real line direction, a totally real control and two failed placements before the successful closer one. These test the construction in known degrees.
+- §6. A single offset curve cannot cover either square curve of a totally real input while a root is missing, at **any** map degree, for rational bases with slope of degree at most five or monomial up to projective changes. This includes the sextic graph. Isolated intersections and other curves on $S_f$ remain available.
+- **Next positive target.** Supply the simultaneous forms for the input. After the first square of Moving Line §3, $n-4$ further forms at that generator would suffice. Seek individual arithmetic points or use (RD$_f$) on a nonlinear form curve. A separate way to reduce the demand by one more form is the two projective plane tests in Nearby Poles §7. Choosing the poles and coordinate directions to satisfy both is open. Do not replace either task with a field census.
+
+**2026-12-21, [Reciprocal Lift](Wall-Reciprocal-Lift.md) [proof-review].**
+- For every totally real input of degree $n\ge9$, §4 constructs a generator with the first square and a single orbit of $k=n-4$ further forms $s^2+t_j$ in odd degree, $k=n-3$ in even degree. The shifts are positive roots of a smaller totally real equation with group $S_k$ even over the target splitting field. The product of the forms at $s$ is a square up to a scalar, and all individual norms have the required square class. This does **not** give the individual squares.
+- A single nonempty proper subproduct square up to scalar over the joint field gives every witness by permutation and odd parity. For $A_n$ or $S_n$, §6 tests this by one factorization over the ground field. [Preparation](scripts/WALL_reciprocal_lift.py) and [test and witness recovery](scripts/WALL_orbit_test.py) [exact] passed their controls. §5 proves dense failures for every fixed input, even with all the norm conditions.
+- **Next positive target.** Force the two equal-degree factors of §6 for the given input. In (10) vary $u$ in its algebra and the constant of $R$, keeping $H=Z^{n\bmod2}h^2$. The inverse construction uses a monic cubic or quartic $L$, with the constraint that $D$ still come from this input. A successful rule for totally real $S_n$ inputs would recurse only on the smaller $S_k$ polynomial. No general success yet.
+- §§1–3 exclude smooth (RD$_f$) for $n\ge26$ and splitting group other than a 2-group, for any number of slots and any map degree. The same holds for morphisms on a whole geometrically integral singular section. A map on the normalization that separates branches needs (4). Reducible components and isolated arithmetic choices have separate scope.
 
 **Housekeeping, at most 15 minutes.** Rerun the three checks of `Wall-Dependent-Crossings.md` §9
 (`scripts/WALL_dependent_crossings.py`, `scripts/WALL_dependent_crossings.gp`, `scripts/WALL_recover_crossing.gp`). The

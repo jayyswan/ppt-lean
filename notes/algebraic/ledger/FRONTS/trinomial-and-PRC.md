@@ -81,6 +81,30 @@ All of these are **necessary conditions on restricted towers or map families** �
 
 ## 4. Immediate Next Actions (Top Priority)
 
+### 2026-12-21 · Prescribed norms and one missing product
+
+* [Reciprocal Lift §§4–6](../../Wall-Reciprocal-Lift.md) [proof-review]. Choose $u$ anywhere in the presented algebra and $s=(u-u^{-1})/2$. In every $n\ge9$ one can obtain $k=n-4$ (odd $n$) or $k=n-3$ (even $n$) positive shifts in a single $S_k$ orbit independent of the target. Equation (10) witnesses the product up to scalar and simultaneously enforces the individual norms. A proper nonempty subproduct square as in (8) gives all $k$ witnesses. The only smaller-degree readout is the totally real helper equation.
+* For $A_n,S_n$ the test is the split of $P_*(U^2)$ into equal degrees. [Preparation](../../scripts/WALL_reciprocal_lift.py) and [recovery](../../scripts/WALL_orbit_test.py) [exact] check the identities. The real box contains dense failures for each input [proof-review]. Force an exceptional split with $D$ still the norm polynomial of the given $s^2$. Acquiring the general input remains open.
+* [§§1–3](../../Wall-Reciprocal-Lift.md) [proof-review]. Smooth (RD$_f$) is excluded for $n\ge26$ when the target group is not a 2-group. The square equations extend to the split ambient surface, contradicting its Galois action. Branch separation on a normalization requires (4), with different bounds for ample components. Full $P$ only.
+
+### 2026-12-21 · Two nearby poles
+
+* [Nearby Poles](../../Wall-Nearby-Poles.md) §§1–4 [proof-review]. Full $P$ acquires the real generator from $n-3$ positive definite quadratic square witnesses at one slope. The change of pole has rank at most two and first derivative of rank one with nonzero trace after normalization. A real quadratic supplies a crossing even in the exceptional odd-degree case of Moving Line, without assuming lower degrees. The sufficient mixed shift count is $3D-10$ finite conjugates. [Exact placements](../../scripts/WALL_nearby_poles.py) [exact] include a case with no real line direction at either pole.
+* §6 [proof-review]. Higher covers proposed in Double Offsets are excluded at every degree for a single offset source with rational base of slope degree $\le5$ or monomial slope up to projective changes, while any root of the totally real input is missing. The four-subset character spaces detect the root action. No $A_D$ hypothesis.
+* §§4, 7 [proof-review]. The first square is available from the given algebra. Producing $n-4$ others at that same generator remains open. Isolated choices or a nonlinear form curve in (RD$_f$) escape §6. With just $n-4$ total forms, matching both pairs of projected lines as in §7 would suffice.
+
+### 2026-12-20 · Unbounded products and the two square-witness curves
+
+* [Double Offsets](../../Wall-Double-Offsets.md) §§1–3 [proof-review]. Two independent offset curves of degrees $k2^k$ and $e=m2^m$ give totally real symmetric inputs needing all $k+1$ radicals in one term when $k\le e<k2^k$, $k\ge3$. Reconstruct the first weights at one pole and the second drawing from the tangent equation. [Exact control](../../scripts/WALL_double_offsets.py) [exact] recovered both drawings, certified $S_{512}$ and all 512 crossings.
+* §§4–5 [proof-review]. Translating the hidden roots left of all shifts makes the ordinary norm incompatible with every partner of the matching degree for those lifts. Moving the certificate to $V$ gives the plane equation (8) for all $f$, with totally real sections. All its points at infinity are real, excluding offsets from rational bases in this embedding.
+* §§6, 8 [proof-review]. With even one branch orbit of size at least nine, rational-base offsets cannot draw any birational model of either (8) or $C_f$. The image field calculation forces a rational quotient by an elementary abelian 2-group defined elementwise over the available constants. For a higher cover, look for two distinct target subfields related by a deck transformation. This leaves (RD$_f$), other curves on $S_f$ and individual arithmetic hits open.
+
+### 2026-12-20 · From prescribed squares to a conic crossing
+
+* [Square Sections](../../Wall-Square-Sections.md) §§1–3, 7–8 [proof-review]. Full $P$ recovers weights, origin and ellipse from the unique relation in a fixed pole space. At $N=k2^k$ there is no linear relation even using ordinary radicals and reciprocals together. With $s^2=x$ the tilted conic gives $2N$ and requires a product of three radicals in this space. Symmetric, totally positive specializations in every $k\ge2$. The [two 64-degree controls](../../scripts/WALL_square_sections.py) and [128-degree tilt](../../scripts/WALL_square_tilt.py) passed [exact].
+* §§4–5 [proof-review]. For arbitrary translated totally real $f$ of degree $D$, $k=2^{D-1}$ matches the same fixed shifts and degrees with a hyperplane on the cover adding $v(T)^2=x-T\bmod f$. Its $S_N$ field can be disjoint from the input splitting field. Obtaining $D$ distinct $x$ in $P$ supplies the final signed reciprocal drawing. One can force a term using every radical in the unique relation, excluding the conic representation with these poles. The construction of the polynomials alone leaves those roots unavailable by this argument.
+* The positive target of §9 on unbounded products is answered in Double Offsets above. Acquiring the specific auxiliary roots is still open.
+
 ### 2026-12-20 · Extending the reciprocal drawing (Jason's question)
 
 * [Reciprocal Extensions](../../Wall-Reciprocal-Extensions.md) §2 [proof-review]. Theorem G: the design-first norms extend to the full Ampleness Lemma 1 class (general positive definite forms, cubic Bézier base). Every real root is in $P$, witnesses come from weight derivatives, the group is $S_N$ with $N=(k+3)2^k$, and the image has dimension $3k+2$. [Controls](../../scripts/WALL_reciprocal_towers.py) [exact]. Still a thin class.
