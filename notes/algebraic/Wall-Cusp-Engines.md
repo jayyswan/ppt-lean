@@ -14,7 +14,7 @@ engine with essentially identical arithmetic requirements". This note decides th
 - §2, (1)–(2) bring no new arithmetic. Theorem T (power-class transfer) covers every engine whose equation lives
   in a radical extension $P(t)(Q_1^{1/e_1},\dots,Q_k^{1/e_k})$. At an output $t_*$ the equation splits class by class.
   All the engine contributes beyond the bare polynomial problem is a set of power-class coincidences among the
-  values $Q_j(t_*)$ in $P(t_*)$. For square roots, these are the simultaneous squares that Reciprocal Sections and
+  values $Q_j(t_*)$ in $F(t_*)$, $F$ the data field of the step. For square roots, these are the simultaneous squares that Reciprocal Sections and
   Nearby Poles already require.
   - Theorem C gives no relaxation: three-halves powers impose the same square classes as reciprocal square roots.
   - The exponential and parabola bases add a rational term.
@@ -22,9 +22,9 @@ engine with essentially identical arithmetic requirements". This note decides th
     either slope).
   - The power-curve base adds odd-order Kummer classes, which is idea (4).
 - §3, (4) reduces to the (B-ar) point problem. For $\gcd(m,n)=1$ the condition is a single $\gamma\in K$ with
-  $\gamma^m$ and $\gamma^n$ in $P^\times\langle1,t,t^2,t^3\rangle$.
+  $\gamma^m$ and $\gamma^n$ in $F^\times\langle1,t,t^2,t^3\rangle$.
   - For each $(m,n)$ this is a bounded-dial step, in the scope of W1.
-  - The valuation tools Codex suggests do not exist over $P$: its value groups are divisible.
+  - Valuation tools apply over the data field, but only per $(m,n)$ and per generator (corrected in §3).
 - §4, (3): Lemma Q4 and Lemma K prove the common-kernel case of $P_4$ over $P$. This does not move a node.
   - $P_4$ is the bottom rung of a ladder with $P_k\Rightarrow P_{k-1}$.
   - Lazarsfeld's bound gives gonality $\ge2^{k-1}$ for smooth complete intersections of $k$ quadrics. So for every
@@ -98,10 +98,13 @@ must dominate $\varphi$ on $[u,v]$, which is possible on any compact interval av
 
 ## 2. Power-class transfer: why no engine of this kind weakens the arithmetic [proof-review]
 
-**Setting.** Let $Q_1,\dots,Q_k\in P(t)$ and $e_1,\dots,e_k\ge2$. Let
-$\Phi\in P(t)[u_1,\dots,u_k]$ be reduced, i.e. of degree $<e_j$ in each $u_j$. Let $t_*$ be real with
-$Q_j(t_*)>0$, and let $u_j(t_*)$ be the positive real root $Q_j(t_*)^{1/e_j}$. Put
-- $K=P(t_*)$;
+**Setting.** Let $F\subset\mathbb R$ be a field containing all the data of the step: the coefficients of the
+$Q_j$ and of $\Phi$, for instance the number field they generate, or the field built by earlier steps of a tower.
+*Correction 2026-12-21 (same session): the first version took $F=P$. That is vacuous, since every output of a
+construction already lies in $P$. The content of T is over the data field.* Let $Q_1,\dots,Q_k\in F(t)$ and
+$e_1,\dots,e_k\ge2$. Let $\Phi\in F(t)[u_1,\dots,u_k]$ be reduced, i.e. of degree $<e_j$ in each $u_j$. Let $t_*$
+be real with $Q_j(t_*)>0$, and let $u_j(t_*)$ be the positive real root $Q_j(t_*)^{1/e_j}$. Put
+- $K=F(t_*)$;
 - $e=\operatorname{lcm}e_j$;
 - $K'=K(\mu_e)$.
 
@@ -127,9 +130,9 @@ $K^\times/K^{\times e}\to K'^\times/K'^{\times e}$ is injective, and the classes
 [proof-review; standard Kummer theory]. Script part (3) is a control over $\mathbb Q(\sqrt2)$: the weight of a
 radical in its own class is forced to vanish.
 
-**Consequence for target acquisition.** Let the engine output $t_*$ with $[K:P]=d$.
+**Consequence for target acquisition.** Let the step output $t_*$ with $[K:F]=d$.
 - Suppose every class except the trivial one is a singleton, and the trivial class contains only the monomial
-  $u^0$. Then (2) reads $\Phi_0(t_*)=0$, and the radicals contributed nothing: $t_*$ is a root of a $P$-rational
+  $u^0$. Then (2) reads $\Phi_0(t_*)=0$, and the radicals contributed nothing: $t_*$ is a root of an $F$-rational
   function, which is the input problem itself.
 - So any contribution from the radicals is a coincidence $u^a(t_*)/u^{a'}(t_*)\in K'$, i.e. a product of powers of
   the values $Q_j(t_*)$ that is an $e$-th power (for square roots, a square) in $K$.
@@ -141,8 +144,8 @@ curves add only terms $(t-p)^2+q^2$ under square roots.
 
 **Answers to Codex's first tests.**
 - (1): In Theorem C the $\lambda_j$ are constants and the terms are $u_j^3=u_j\cdot Q_j(t_*)^{-1}$, in the same class
-  as $u_j$. So the class structure, the number of class members needed for an automatic $P$-dependence (more than
-  the $P$-rank of the class span, at most $d$), and the square conditions are **identical** to those for
+  as $u_j$. So the class structure, the number of class members needed for an automatic $F$-dependence (more than
+  the $F$-rank of the class span, at most $d$), and the square conditions are **identical** to those for
   $\sum_j\lambda_ju_j=0$.
 - (2):
   - The exponential gives $1/t$ and the parabola a constant. Both lie in the trivial class, as the constants of
@@ -156,35 +159,38 @@ curves add only terms $(t-p)^2+q^2$ under square roots.
     coincidences, which is the arithmetic of idea (4) (§3).
 
 **Scope of Theorem T.**
-- *Covered:* any engine whose defining equation at the output is a polynomial over $P(t)$ in real radicals of
-  $P(t)$-rational functions, read at an isolated point.
+- *Covered:* any step whose defining equation at the output is a polynomial over $F(t)$ in real radicals of
+  $F(t)$-rational functions, read at an isolated point. The only lever is the choice of $F$: earlier steps of a
+  tower can enlarge it, which is what helper fields do (Elliptic Shifts).
 - *Not covered:*
   - equations involving transcendental functions of $t$ itself at the output;
   - crossings of two independently parametrised curves, i.e. equations in two parameters on a curve of positive
     genus;
-  - towers, where $P$ is replaced by a field built earlier in the same construction. There the theorem applies
-    step by step, but the base field changes.
+  - the choice of the base: T applies to each step of a tower over that step's own base $F$, and says nothing
+    about which bases a tower can reach.
 
 ## 3. Idea (4): multiplicative dependence
 
 The crossing of the Bézier $(A(t),B(t))$ with the curve $y^m=cx^n$ is the equation $B(t)^m=cA(t)^n$. Let $\gcd(m,n)=1$
 and $vm+un=1$, and put $\alpha=A(t_*)$, $\beta=B(t_*)\in K$ and $\gamma=\alpha^v\beta^u\in K$. Then
 $$\gamma^{m}=\alpha\,(\beta^m/\alpha^n)^u,\qquad \gamma^n=\beta\,(\alpha^n/\beta^m)^v .$$
-So the condition is a single $\gamma\in K$ with $\gamma^m,\gamma^n\in P^\times V_4(t_*)$, where
-$V_4(t)=P\langle1,t,t^2,t^3\rangle$ [proof-review, elementary].
+So the condition is a single $\gamma\in K=F(t_*)$ with $\gamma^m,\gamma^n\in F^\times V_4(t_*)$, where
+$V_4(t)=F\langle1,t,t^2,t^3\rangle$ and $F$ is the data field [proof-review, elementary].
 
 Changing the generator, as Codex proposes, means asking for $(t,\gamma)\in K^2$, modulo $\gamma\mapsto\lambda\gamma$
-and $t\mapsto at+b$, satisfying $2(d-4)$ linear conditions over $P$. The expected dimension is
+and $t\mapsto at+b$, satisfying $2(d-4)$ linear conditions over $F$. The expected dimension is
 $2d-3-2(d-4)=5$, independent of $(m,n)$. The degree grows with $m,n$.
 
 So each $(m,n)$ is an 8-dial single-step engine: W1 scope, with Tschirnhaus-type varieties of growing degree. The
 case $m=3$, $n=1$ is Row $D_K$, already in the inventory. Producing points on these varieties for every input is the
 (B-ar) arithmetic-point problem in another chart. It is not a smaller break point (PLAN-wall §0.1).
 
-The proposed arithmetic tools do not apply over $P$. $P$ contains every positive real radical of its elements, so
-$P^{>0}$ is divisible and every valuation on $P$ has divisible value group. "Valuations divisible by $m$" carry no
-information modulo $P^\times$. Such arguments work only over a number-field base, and there the target is a
-single-step point again.
+*Correction (same session).* The first version said that valuation tools do not apply, because $P$ has divisible
+value groups. That was the same error as in §2: the base is the data field $F$, a number field in a first step, and
+there valuations, units and $S$-unit methods do apply. The assessment stands for a different reason. For fixed
+$(m,n)$ these tools give finiteness, or a point on a fixed variety, for one generator. The open question is uniform:
+whether $\bigcup_{m,n}$ of these varieties has a point for **every** input field. No mechanism for that is in
+sight.
 
 ## 4. Idea (3): four quadrics
 
