@@ -608,6 +608,15 @@ candidate for an L2 invariant.
 
 ## 4. The next session, step by step
 
+> **NEXT SESSION (set 2026-12-21 by Jason): the open positive step of [Elliptic Shifts](Wall-Elliptic-Shifts.md)** (§0.3, entry "2026-12-21, Elliptic Shifts" above).
+> - **Target:** for a general totally real $S_n$ input, either force the unramified quadratic character $d=t^{n\bmod2}(Y+t)$ to vanish on the quotient (9), or construct the needed projective square directly. Elliptic Shifts §6 gives a second route: make the characters of two helper orbits agree after pullback.
+> - **Constraints:**
+>   - The split primes must be chosen **before** the helper field $J$ is known.
+>   - Vary the generator together with the helper. At a fixed generator only finitely many helpers succeed (Audit-Reciprocal-Lift-4, Joint Witness).
+>   - A helper of degree $>8$ still needs a smaller totally real readout.
+> - **Write first** (§0, §0.1). End with an attempt whose break point is strictly smaller, or with a decided unconditional statement.
+> - **Do not re-propose** the Cusp Engines follow-ups (IDEAS, 2026-12-21). Theorem T confirms that every radical-type engine needs these squares, so this step is the bottleneck for the whole offset line.
+
 > **2026-12-19.** On the offset line the next session follows §0.3: the general square certificate, after the short
 > housekeeping step there. The steps below are the original 2026-12-17 plan; A0, A1 and A5 are done (see the log).
 
