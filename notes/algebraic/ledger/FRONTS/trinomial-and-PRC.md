@@ -81,6 +81,17 @@ All of these are **necessary conditions on restricted towers or map families** �
 
 ## 4. Immediate Next Actions (Top Priority)
 
+### 2026-12-21 · Two simultaneous rational shifts and an unramified character
+
+* [Elliptic Shifts §§1–2](../../Wall-Elliptic-Shifts.md) [proof-review]. For every totally real $S_n$ input, $n\ge9$, twist at two primes of opposite Frobenius sign to obtain rational and relative rank on one split cubic. Doubling yields $Y=s^2,Y+A,Y+B$ squares in the presented field for fixed positive rational $A\ne B$ and dense primitive $Y$. This uses the December 19 number-field Sha finiteness preprint by citation. The remaining count at this slope is $n-5$.
+* [§§3–5, 7](../../Wall-Elliptic-Shifts.md) [proof-review]. With those two squares prepare a degree-$k$ shift, $k=n-5$ for $n\ge10$ and $5$ at $n=9$. In $F=K\mathbb Q(t)$ the character of $t^{n\bmod2}(Y+t)$ is unramified everywhere, split at any prescribed finite primes, and kills classes extended from both subfields. Construct the helper by congruences. Without the rank input the same proof works with one square and the previous $k=n-4$ or $n-3$. [Script](../../scripts/WALL_elliptic_shifts.py) [exact controls].
+* [§6](../../Wall-Elliptic-Shifts.md) [proof-review]. Even without a prior form, comparing two characters costs two equations of degree at most $\lceil n/2\rceil+1$. A common square class on the two orbits is sufficient by changing slope. Acquisition needs a successful comparison or the §5 witness, and the helper equations beyond eight are recursive tasks. For (9) it would suffice to force generation modulo 2 by the prescribed split primes and the two subfields while varying both the generator and the helper. No such choice has been proved.
+
+### 2026-12-21 · Joint variation of generator and helper
+
+* [Joint Witness](../../Wall-Joint-Witness.md) [proof-review]. For $n\ge15$ a rational choice of $u$ over generic coefficients requires joint degree $\ge2^{\lceil n/2\rceil-4}$ for one further shift and witness. This covers substitutions of arbitrary degree. Even a finite list of generically finite algebraic rules selecting $(u,G)$ in the input number field succeeds only on a thin set. Individual arithmetic choices remain open. Full $P$ only.
+* [Second audit](../../Audit-Reciprocal-Lift-Second.md) [proof-audited]. Reciprocal Lift Theorems 1, 4 and 5 and Nearby Poles Theorem 1 pass. The new proof [proof-review] descends (8) to (9) for all transitive targets and gives fixed-generator finiteness for even a single pair test. A line of constant $u$ needs admissible specializations before one can claim dense failures on it.
+
 ### 2026-12-21 · Prescribed norms and one missing product
 
 * [Reciprocal Lift §§4–6](../../Wall-Reciprocal-Lift.md) [proof-review]. Choose $u$ anywhere in the presented algebra and $s=(u-u^{-1})/2$. In every $n\ge9$ one can obtain $k=n-4$ (odd $n$) or $k=n-3$ (even $n$) positive shifts in a single $S_k$ orbit independent of the target. Equation (10) witnesses the product up to scalar and simultaneously enforces the individual norms. A proper nonempty subproduct square as in (8) gives all $k$ witnesses. The only smaller-degree readout is the totally real helper equation.
