@@ -98,6 +98,12 @@ must dominate $\varphi$ on $[u,v]$, which is possible on any compact interval av
 
 ## 2. Power-class transfer: why no engine of this kind weakens the arithmetic [proof-review]
 
+*Prior art (added after review with Jason, same day).* The radical-flipping argument behind T is already used in
+[Ampleness §1](Wall-Offset-Ampleness.md), [Moving Line](Wall-Offset-Moving-Line.md) and
+[Nearby Poles](Wall-Nearby-Poles.md). That is why the offset line states its demand as simultaneous squares. T only
+records the argument for arbitrary polynomial combinations and odd exponents. It is a bookkeeping generalisation,
+not a new idea. The transcendental-primitive side (power / Chebyshev / Lattès) was classified in W3 §2.
+
 **Setting.** Let $F\subset\mathbb R$ be a field containing all the data of the step: the coefficients of the
 $Q_j$ and of $\Phi$, for instance the number field they generate, or the field built by earlier steps of a tower.
 *Correction 2026-12-21 (same session): the first version took $F=P$. That is vacuous, since every output of a
