@@ -81,6 +81,13 @@ All of these are **necessary conditions on restricted towers or map families** �
 
 ## 4. Immediate Next Actions (Top Priority)
 
+### 2026-12-21 · The open step admits no rational or elliptic family (Claude Code)
+
+* [Joint Families §§1–3](../../Wall-Joint-Families.md) [proof-review]. Forgetting the helper columns fibres $X_{n,r_0+k}/(N_h\rtimes S_k)$ over $X_{n,r_0}$ with fibre ${\rm Sym}^kD_Y$. Lemma 1: $\kappa(X_{n,3})=1$ for $n\ge5$, by a $t=1$ certificate in the $z$-differences [exact]; its Iitaka fibration is the cross-ratio $\lambda$, with abelian fibres. **Theorem U:** for $r_0\ge3$ the helper-varying variety is uniruled iff $k\ge g(D_Y)+1$ (honest: $g(C_Y)+1$). So the open step ($r_0=3$, $k=n-5$) has no rational family of solutions.
+* [§4](../../Wall-Joint-Families.md) [proof-review]. **Theorem G:** with $r_0\ge4$ rational columns the helper-varying variety is of general type for every $k\le g-1$ (subadditivity over the general-type base).
+* [§5](../../Wall-Joint-Families.md) [proof-review]. **Theorem E:** for $r_0=3$ and $k\le\min(g(D_Y)-1,2^{n-2}-n)$ there is no covering family of genus-$\le1$ curves. The images lie in the abelian fibres of $\lambda$. Every pair of rows collides along such a curve, so the $K/\mathbb C$-trace of ${\rm Jac}\,D_Y$ has codimension $\ge2^{n-2}-n+1$; function-field Mordell–Lang then contradicts density. [Script](../../scripts/WALL_joint_families.py) [exact].
+* Scope: families only; $r_0\le2$ variants and $\kappa=0$ families without elliptic curves are open. Prop. K: $\kappa\ge k+1$; $\ge\dim-4$ under $C^+_{n,m}$ (citation to check). **Assessment:** the family side of the open step is closed. What remains is individual points: degree-$k$ points on $D_Y$ as $Y$ moves in a Mordell–Weil set, a (B-ar)-type demand. Do not continue Kodaira-dimension refinements here.
+
 ### 2026-12-21 · The joint generator–helper variety is of general type (Claude Code)
 
 * [Joint Variety §§1–3](../../Wall-Joint-Variety.md) [proof-review]. The simultaneous squares $w_{ij}^2=Y_i+z_j$ form a Kummer cover $X_{n,m}$ of the $K_{n,m}$ graphic arrangement. Its wonderful model has canonical singularities, and the discrepancy over the flat $L_{A,B}$ is $(a-2)(b-2)-1$. **Theorem B:** $X_{n,m}$ is of general type iff $\min(n,m)\ge4$. The proof is an exact certificate for $X_{4,4}$ plus induction by curve fibrations (Viehweg/Kollár). Projective witnesses (helper columns up to scalar, $X/N_h$): general type iff $n\ge5$. So with a fixed helper field the abelian-fibration mechanism of Elliptic Shifts Theorem 1 does not extend to a fourth form.

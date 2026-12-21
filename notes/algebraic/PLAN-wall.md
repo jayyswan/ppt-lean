@@ -236,6 +236,12 @@ shift (Sweeps §§6–8, Pairs §2); a fixed sweep over a number field has finit
 - Decided, unconditional, weaker than the wall (§0.1): no covering family of rational, genus-$\le1$ or abelian solutions. So Theorem 1's abelian-fibration mechanism does not give a fourth form, rational or helper, honest or projective, with a fixed helper field, nor with the helper varying in the certified range. Points stay possible.
 - **Not decided:** the open step itself, projective with $k=n-5$. It lies in the window $(n-3)/2<k\le g(D_Y)$, where polynomial test divisors fail (LP optimum $<1$ for $9\le n\le20$). The new break point is geometric: is $X_{n,n-2}/(N_h\rtimes S_{n-5})$ of general type? Try a relative-theta divisor on ${\rm Sym}^kD_Y$. The other option is a G0-type classification of genus-$\le1$ curves on $X_{n,4}$ off the degenerate locus.
 
+**2026-12-21, [Joint Families](Wall-Joint-Families.md) [proof-review], continuing Joint Variety at its break point.**
+- Fibre the helper-varying variety over the honest columns: $X_{n,r_0+k}/(N_h\rtimes S_k)\dashrightarrow X_{n,r_0}$, with fibre ${\rm Sym}^kD_Y$. Lemma 1: $\kappa(X_{n,3})=1$, with Iitaka fibration the cross-ratio $\lambda$ ($t=1$ certificate [exact]).
+- Theorem U: for $r_0\ge3$, uniruled iff $k\ge g(D_Y)+1$. Theorem E: for $r_0=3$, no covering family of genus-$\le1$ curves when $k\le\min(g-1,2^{n-2}-n)$. The proof uses the abelian fibres of $\lambda$, row collisions with a Picard–Lefschetz bound on the trace, and function-field Mordell–Lang. Theorem G: with $r_0\ge4$, general type for all $k\le g-1$. [Checks](scripts/WALL_joint_families.py) [exact].
+- Decided, unconditional, weaker than the wall (§0.1). The open step ($k=n-5$) has no rational, elliptic, or elliptic-containing abelian family of solutions. This is the family exclusion Joint Variety could not reach in the window. General type at $r_0=3$ is still open: $\kappa\ge k+1$, and $\ge\dim-4$ under $C^+_{n,m}$ (citation to check).
+- **Drift stop.** The family side of the step is closed except for $\kappa=0$ families without elliptic curves. Do not continue Kodaira-dimension refinements. What remains is individual degree-$k$ points on $D_Y$ as $Y$ moves in the Mordell–Weil set of Elliptic Shifts §2, a (B-ar)-type demand. A new attempt must name an arithmetic mechanism first.
+
 **Housekeeping, at most 15 minutes.** Rerun the three checks of `Wall-Dependent-Crossings.md` §9
 (`scripts/WALL_dependent_crossings.py`, `scripts/WALL_dependent_crossings.gp`, `scripts/WALL_recover_crossing.gp`). The
 interrupted session patched the Python script last and never reran them. Record the result in front 4 and CLAIMS. Do not
@@ -622,6 +628,7 @@ candidate for an L2 invariant.
 > - **Write first** (§0, §0.1). End with an attempt whose break point is strictly smaller, or with a decided unconditional statement.
 > - **Do not re-propose** the Cusp Engines follow-ups (IDEAS, 2026-12-21). Theorem T confirms that every radical-type engine needs these squares, so this step is the bottleneck for the whole offset line.
 > - **Status 2026-12-21 ([Joint Variety](Wall-Joint-Variety.md)).** Family constructions are excluded in the certified ranges: the joint varieties are of general type. The step itself (projective, $k=n-5$) remains open at a geometric break point (§0.3 entry). A session continuing here should take the relative-theta certificate or the G0-type curve classification, and should not extend the LP.
+> - **Status 2026-12-21, later ([Joint Families](Wall-Joint-Families.md)).** The family question is settled at the step's own parameters. There is no rational family (Theorem U) and no genus-one family (Theorem E), so the relative-theta and G0 targets above are superseded for the purpose of excluding families. Full general type at $r_0=3$ remains open but is no longer worth pursuing (drift stop). The step is now arithmetic: individual degree-$k$ points on $D_Y$ over the Mordell–Weil set. A session needs a named arithmetic mechanism before any computation.
 
 > **2026-12-19.** On the offset line the next session follows §0.3: the general square certificate, after the short
 > housekeeping step there. The steps below are the original 2026-12-17 plan; A0, A1 and A5 are done (see the log).
@@ -731,3 +738,6 @@ Each row changes the status of a node. That is the test this plan applies to its
 - 2026-12-21 (Claude Code): §4 target attempted as a geometry question (`Wall-Joint-Variety.md`, `[proof-review]`; base
   certificates `[exact]` in `scripts/WALL_joint_variety.py`). Theorem B (general type iff $\min(n,m)\ge4$; projective iff $n\ge5$),
   Theorem C (helper varying, $n\ge2k+3$ projective). The step itself ($k=n-5$) is not certified; break point: relative theta on ${\rm Sym}^kD_Y$.
+- 2026-12-21 (Claude Code, later): Joint Variety break point attacked by the helper-column fibration (`Wall-Joint-Families.md`,
+  `[proof-review]`; checks `[exact]` in `scripts/WALL_joint_families.py`). Theorem U (uniruled iff $k\ge g+1$, $r_0\ge3$), Theorem E (no genus-$\le1$
+  family, $r_0=3$, $k\le2^{n-2}-n$), Theorem G ($r_0\ge4$: general type for $k<g$). Family side of the open step closed; remaining demand arithmetic.
