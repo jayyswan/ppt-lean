@@ -226,6 +226,11 @@ shift (Sweeps §§6–8, Pairs §2); a fixed sweep over a number field has finit
 - §6 gives a second route independent of the preprint. Two separate equations of degree at most $\lceil n/2\rceil+1$ suffice if the two unramified characters agree after pullback. [Exact controls](scripts/WALL_elliptic_shifts.py) [exact] test the formulas.
 - **Open positive step.** Force the character to vanish or construct the needed projective square. The split primes must be chosen **before** the field $J$ is known. Vary the generator as well as the helper. A degree above eight for either helper still requires a smaller totally real readout. No general root acquired.
 
+**2026-12-21, [Cusp Engines](Wall-Cusp-Engines.md) [proof-review], Codex proposals assessed.**
+- Theorem C: a new derivative engine; the bounding box reads the sign changes of $\sum\lambda_j(\dots)^{-3/2}$.
+- Theorem T (power-class transfer): every radical-type single-point engine over $P$ imposes only power-class coincidences on its radicand values. So cusp extraction and the exp, sine and power bases do **not** weaken the simultaneous-square demand above. Multiplicative dependence is (B-ar). The $P_4$ common-kernel case is proved, but it is a bottom rung; gonality $\ge2^{k-1}$ blocks octic fibrations for $k\ge5$. Auxiliary covers reduce to the R5 tower loop.
+- No change to the next positive target above.
+
 **Housekeeping, at most 15 minutes.** Rerun the three checks of `Wall-Dependent-Crossings.md` §9
 (`scripts/WALL_dependent_crossings.py`, `scripts/WALL_dependent_crossings.gp`, `scripts/WALL_recover_crossing.gp`). The
 interrupted session patched the Python script last and never reran them. Record the result in front 4 and CLAIMS. Do not
