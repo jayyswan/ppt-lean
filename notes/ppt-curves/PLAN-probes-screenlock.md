@@ -126,9 +126,23 @@ are added. With screenlocking, nodes can be placed at P-positions.
 
 ### P5. The data-point drag (for the beyond-octics track; see §4)
 
-Check, in each available PowerPoint and Office version, whether a chart data marker can be dragged to change
-its value. In Excel ≤ 2003 and in Microsoft Graph (the chart engine of PowerPoint ≤ 2003) this was possible
-for 2-D line, column and XY charts (*to verify*). It was removed in Office 2007.
+Every statement here is *to verify*; none has been checked. Recalled: in Excel ≤ 2003 and in Microsoft Graph
+(the chart engine of PowerPoint ≤ 2003), a chart data marker could be dragged to change its value, for 2-D line,
+column and XY charts; this was removed in Office 2007.
+
+In each available PowerPoint version (current Microsoft 365 first, to confirm the removal; then 2003 in a
+virtual machine, if Jason rules older versions legal, IDEAS §3 Q7), check:
+1. **Drag.** Can a data marker be dragged, and does the data sheet value change? Read the value with COM
+   (`Chart.SeriesCollection(1).Values`).
+2. **Exactness.** With screenlocking, drag a value to a known closed-form target (e.g. √2). Does the stored
+   double match to floating-point precision? Is the drag quantized by the axis or by pixels?
+3. **Trendline.** Is an order-6 polynomial trendline available? With 7 points, is its fitted curve the exact
+   interpolant? Compare the trendline equation label at full precision with Lagrange interpolation.
+4. **Bake.** Does Paste Special as EMF followed by ungrouping turn the trendline into a vector drawing object?
+   Do its nodes lie on the polynomial to within quantization?
+5. **Transfer.** Open the saved file in current PowerPoint. Does the baked curve survive unchanged?
+
+All five must pass for the §4 route.
 
 ## 3. Screenlocking: where an exact drag could matter
 
@@ -177,12 +191,55 @@ behaviour. No slider was dragged and nothing was measured. If the recalled stora
 none of these sliders feeds a new curve operation: the fine-resolution ones drive affine copies or raster effects,
 and the chart ones store integers. Every row needs checking in PowerPoint (probe S0, plus a look at the output geometry).
 
-### 3.3 Probe S0: slider resolution
+### 3.3 Probes S0–S3: verify §3.1 and §3.2 in PowerPoint
 
-For each slider in §3.2: drag to about 10 positions, save a copy, and read the stored attribute (or the COM
-property: `Shadow.Size`, `Shadow.OffsetX`, `Reflection.Size`, `Glow.Radius`, `SoftEdge.Radius`,
-`ChartGroups(1).GapWidth`, `.FirstSliceAngle`, `.DoughnutHoleSize`). A slider whose stored values take
-only integers in its display unit is a design lattice; one that moves in EMU or 1/1000 steps is idealizable.
+§3.1 and §3.2 are hypotheses. These four probes replace them with measurements. Every row of both tables
+must end up marked *measured* (with the probe and the file), *corrected*, or *not reachable from the UI*.
+A row may not keep its recalled verdict.
+
+**S3. Discovery sweep (run first).** The catalogue came from memory, so it may miss controls.
+- Walk the UI with UI Automation (e.g. `pywinauto` or `uiautomation`), and list every `Slider`, `Spinner` and
+  draggable control. Cover every Format pane (Shape, Picture, Text, Chart elements: series, axis, plot area,
+  trendline, data labels), the SmartArt and Chart Design tabs, Animations, Transitions, the Draw tab (ruler,
+  pens) and the 3-D Model tab.
+- Also list the on-canvas handles of each object type: preset adjust handles, connector handles, chart
+  elements, SmartArt nodes, motion paths, crop handles.
+- Output: a CSV of control, pane, kind and the stored attribute it writes. Add every control not in §3.1/§3.2
+  to the tables, then put it through S0–S2.
+
+**S0. Stored resolution.** For each slider or spinner from S3:
+- drag it to about 10 positions, save a copy, and read the stored attribute from the XML, or the COM property:
+  `Shadow.Size`, `Shadow.OffsetX`, `Reflection.Size`, `Glow.Radius`, `SoftEdge.Radius`,
+  `ChartGroups(1).GapWidth`, `.FirstSliceAngle`, `.DoughnutHoleSize`, …;
+- also try the control's keyboard arrows and mouse wheel, which may step differently from a drag.
+
+A control whose stored values take only integers in its display unit is a design lattice. One that moves in
+EMU or 1/1000 steps is idealizable under screenlocking.
+
+**S1. Effect on geometry.** For each control that S0 finds idealizable, set it to 3 or more values, then
+answer three questions:
+- (i) **Vector or raster?** Paste the shape as EMF, ungroup twice, and parse the records (`Y1c.md` method).
+- (ii) **If vector,** fit the output against the input shape: is it an affine image (6-parameter fit,
+  residual at EMU level), an offset, or neither?
+- (iii) **If neither,** fit the map, and send it to the probe P-list as a candidate against claim (C).
+
+Expected (§3.2), still to be confirmed: shadow is affine (`ppt-curves/P5.md` found perspective shadows
+affine); reflection, glow and soft edges are raster.
+
+**S2. Drag targets (§3.1).**
+- For each row, drag with screenlocking to 3 or more P-positions and read back what is stored:
+  - adjust values (`Adjustments(i)`);
+  - node coordinates;
+  - rotation (`Rotation`; check whether it is stored in 1/60000°);
+  - crop values;
+  - SmartArt node offsets in the saved XML.
+- Confirm the "what PowerPoint does with it" column: for example, a rotation drag gives exactly atan2 of the
+  drag point, and Edit Points handles land exactly where dragged.
+- Note any drag that snaps, rounds coarsely or is clamped: screenlocking cannot fix a design lattice.
+
+**Screenlocking itself.** In every probe that relies on it, check exactness once. Drag to a target whose
+value is known in closed form (e.g. √2 from a constructed square) and compare the stored value with it. The
+difference should be at storage quantization (EMU) and no more.
 
 ## 4. The strong lead: P-coefficient sextic graphs via data-point drags
 
@@ -232,6 +289,9 @@ remain. It does not help the wall: the dials stay bounded, and totally real noni
   stroke width, together with an exact model of it.
 - For the separate tracks: SmartArt arc-length placement (elliptic), or a confirmed data-point drag (beyond
   octics, §4).
+
+Suggested order for the local session: S3 → S0 → S1 → S2 (verifies §3), then P1, P5 (current version),
+P4, P2, P3; P5 in an older version only after Jason's ruling.
 
 Record each probe's outcome in `notes/algebraic/ledger/LOG/` and in the "Open" list of
 `notes/ppt-curves/SUMMARY.md`.
