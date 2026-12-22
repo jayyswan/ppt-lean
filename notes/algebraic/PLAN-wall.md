@@ -662,6 +662,13 @@ candidate for an L2 invariant.
 >   - Not covered: weight $\ge b_{\min}$ (all of $9\le n\le27$); rigidly split helpers ($k_t=1$, Remark 3.1); (T3); non-uniruled bases; sporadic preparations.
 >   - **New break point:** high-weight or rigidly split families that also carry the Helper Nodes nodes. The density route is confined there but **not dead**.
 >   - Named next mechanism: extend Offset Gonality Thm 1 from fixed slots to a moving configuration (relative $\mathcal X_b\to M_{0,n}$). Pre-registered failure: low-gonality curves created at the collisions that Lemma Col forces.
+> - **Status 2026-12-22, fourth session ([Odd Narrow](Wall-Odd-Narrow.md)), positive direction.** Decided [proof-review]:
+>   - **Lemma S.** If $h^+(F)$ is odd and $F$ is totally real, every totally positive element with even valuations is a square. No 2-adic or $S$-adic test is needed.
+>   - **Theorem G.** Odd $h^+$ survives adjoining a real cyclic $2^r$-field ramified at one prime that has a single prime of odd ramification index in the current field (Chevalley).
+>   - **Prop. R.** For odd $h^+(K)$, rational shifts $Y+t\in K^{\times2}$ are exactly the points of $v^2=N(t+Y)$ (genus $\lfloor(n-1)/2\rfloor$) up to $p$-adic conditions at $p\mid\operatorname{disc}D$. Honest equals projective there.
+>   - **Theorem C.** If $h^+(K)$ is odd and an ES helper field lies in such a tower, then $\chi_d=0$ automatically, the 2-adic largeness condition is dropped, and the helper lies in $L$ (no drawing). Degrees: odd $n\ge11$ except $2^m+1$. Scope: even $h^+(K)$ cannot be repaired by disjoint base change (Lemma B).
+>   - **Break point (CYC):** a rational $u$ with $G_{u^{2k}}$ cyclic of degree $2^r$ and ramified at one prime inert in $K$. Heuristically finitely many $u$ (pre-registered). Not searched (per-instance).
+>   - Checks [numerical, GRH class groups]: `scripts/WALL_odd_helpers_genus.gp`, `scripts/WALL_odd_helpers_shifts.gp`.
 
 > **2026-12-19.** On the offset line the next session follows §0.3: the general square certificate, after the short
 > housekeeping step there. The steps below are the original 2026-12-17 plan; A0, A1 and A5 are done (see the log).

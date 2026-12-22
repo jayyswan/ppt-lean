@@ -1,0 +1,10 @@
+K = x^5 - 2*x^4 - 6*x^3 + 11*x^2 - 1  h+ = 1 | N-square hits: 39 | disc-coprime: square 7, NOT square 0 | disc-touching: 32 (of which square 6)
+K = x^5 - 2*x^4 - 8*x^3 + 15*x^2 - 3*x - 2  h+ = 1 | N-square hits: 36 | disc-coprime: square 12, NOT square 0 | disc-touching: 24 (of which square 5)
+   counterexample-type: Y = x^4 + 2*x^3 - 3*x^2 - 2*x, a = 4, N = Mat([197, 2])
+   counterexample-type: Y = x^4 + x^3 - 3*x^2 - x, a = 2, N = [5, 2; 11, 2]
+   counterexample-type: Y = -x, a = 7, N = Mat([113, 2])
+K = x^5 - 11*x^3 - 6*x^2 + 4*x + 1  h+ = 2 | N-square hits: 49 | disc-coprime: square 12, NOT square 12 | disc-touching: 25 (of which square 3)
+   counterexample-type: Y = 2*x^4 - 2*x^3 - x^2 - x, a = 38, N = Mat([54037, 2])
+   counterexample-type: Y = x^3 + 3*x^2 - x, a = -1, N = matrix(0,2)
+   counterexample-type: Y = 2*x^4 + 2*x^3, a = 5, N = Mat([2357, 2])
+K = x^5 - 11*x^3 - 6*x^2 + 6*x + 3  h+ = 2 | N-square hits: 69 | disc-coprime: square 7, NOT square 4 | disc-touching: 58 (of which square 11)

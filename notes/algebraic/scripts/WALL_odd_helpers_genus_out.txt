@@ -1,0 +1,17 @@
+K list (S5, totally real, h+ odd): [x^5 - 2*x^4 - 6*x^3 + 11*x^2 - 1, x^5 - 2*x^4 - 8*x^3 + 15*x^2 - 3*x - 2]
+K = x^5 - 2*x^4 - 6*x^3 + 11*x^2 - 1  disc = 2097297  h+(K) = 1
+  q = 5 split, #primes=2  J=Q(sqrt q): h+(KJ) = 2 EVEN
+  q = 13 split, #primes=2  J=Q(sqrt q): h+(KJ) = 2 EVEN
+  q = 17 split, #primes=2  J=Q(sqrt q): h+(KJ) = 2 EVEN
+  q = 61 inert  J=Q(sqrt q): h+(KJ) = 1 odd
+  q = 137 inert  J=Q(sqrt q): h+(KJ) = 1 odd
+  q = 269 inert  J=Q(sqrt q): h+(KJ) = 1 odd
+  q = 137 inert, J cyclic quartic x^4 + x^3 - 51*x^2 - 214*x - 236 totally real: 1  h+(KJ) = 1
+K = x^5 - 2*x^4 - 8*x^3 + 15*x^2 - 3*x - 2  disc = 9441893  h+(K) = 1
+  q = 5 split, #primes=2  J=Q(sqrt q): h+(KJ) = 2 EVEN
+  q = 13 split, #primes=2  J=Q(sqrt q): h+(KJ) = 2 EVEN
+  q = 17 inert  J=Q(sqrt q): h+(KJ) = 1 odd
+  q = 29 split, #primes=2  J=Q(sqrt q): h+(KJ) = 2 EVEN
+  q = 37 inert  J=Q(sqrt q): h+(KJ) = 1 odd
+  q = 53 inert  J=Q(sqrt q): h+(KJ) = 1 odd
+  q = 17 inert, J cyclic quartic x^4 + x^3 - 6*x^2 - x + 1 totally real: 1  h+(KJ) = 1
