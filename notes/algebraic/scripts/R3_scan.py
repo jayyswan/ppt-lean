@@ -8,9 +8,11 @@ We scan integer representatives [0,D,U,V] and [0,0,D,V] (common scaling is harml
 Usage: py -3 R3_scan.py n6 H Umax Vmax
 """
 
+import os
 import sys
 from fractions import Fraction
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from R3_experiments import classify
 from R3_search import NF, Q5, Q6, Q7
 

@@ -11,19 +11,27 @@ smallest (m, height(h)); then filter_h (primes to 2*10^5), blind certify
 (must return a field isomorphic to K) and the Trager check.
 
 Usage:  python3 F1_bring_run.py [construct|pipeline]   (Windows: py -3 ...)
-Writes F1_bring_constructions.csv and F1_bring_pipeline.csv (UTF-8, LF).
+Writes F1_bring_constructions.csv and F1_bring_pipeline.csv (UTF-8, LF); refuses to overwrite
+them unless --force is given.
 """
 
 import csv
+import os
 import sys
 import time
 
-sys.path.insert(0, ".")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from F1_bring import (construct, eliminate, numeric_choice, pick_factor,  # noqa: E402
                       height, fmpz_poly)
 from F1_core import (LONG_PRIMES, TableCache, certify, fields_isomorphic,  # noqa: E402
                      filter_h, galois_certificate, has_root_in, N_of,
                      signature, tri)
+
+from pptlib.outputs import guard_outputs, pop_force  # noqa: E402
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+CONSTRUCTIONS = os.path.join(HERE, "F1_bring_constructions.csv")
+PIPELINE = os.path.join(HERE, "F1_bring_pipeline.csv")
 
 FIELDS = [
     ("S5", [-1, -2, -2, 1, 2, 1]), ("S5", [-1, -1, -1, 0, 1, 1]),
@@ -98,7 +106,7 @@ def run_construct():
                      " ".join(str(int(c)) for c in h.coeffs()), b["point"][0],
                      ";".join("%s:%d" % t_ for t_ in b["tower"]), b["allreal"],
                      g[0] if g[1] == "proved" else "unproved", "%d,%d" % sig])
-    with open("F1_bring_constructions.csv", "w", encoding="utf-8", newline="\n") as fh:
+    with open(CONSTRUCTIONS, "w", encoding="utf-8", newline="\n") as fh:
         w = csv.writer(fh, lineterminator="\n")
         w.writerow(["class", "f_low_to_high", "m", "height_digits", "h_low_to_high", "point",
                     "tower", "real_choice", "gal_h", "sig_h"])
@@ -109,7 +117,7 @@ def run_pipeline(max_n=None):
     eng = tri(5)
     cache = TableCache(eng)
     out_rows = []
-    with open("F1_bring_constructions.csv", encoding="utf-8") as fh:
+    with open(CONSTRUCTIONS, encoding="utf-8") as fh:
         rows = list(csv.DictReader(fh))
     for row in rows:
         if not row["m"]:
@@ -135,7 +143,7 @@ def run_pipeline(max_n=None):
               % (row["class"], m, fv, t1, st, iso, t2, trag), flush=True)
         out_rows.append([row["class"], row["f_low_to_high"], m, fv[0], fv[1], st, iso, trag,
                          "%.1f" % t2, "%.1f" % t_trag])
-    with open("F1_bring_pipeline.csv", "w", encoding="utf-8", newline="\n") as fh:
+    with open(PIPELINE, "w", encoding="utf-8", newline="\n") as fh:
         w = csv.writer(fh, lineterminator="\n")
         w.writerow(["class", "f_low_to_high", "m", "filter", "filter_info", "certify",
                     "certified_K_iso_input", "trager_root_in_B_h", "certify_seconds", "trager_seconds"])
@@ -143,8 +151,11 @@ def run_pipeline(max_n=None):
 
 
 if __name__ == "__main__":
+    pop_force()
     mode = sys.argv[1] if len(sys.argv) > 1 else "construct"
     if mode == "construct":
+        guard_outputs(CONSTRUCTIONS)
         run_construct()
     else:
+        guard_outputs(PIPELINE)
         run_pipeline(int(sys.argv[2]) if len(sys.argv) > 2 else None)

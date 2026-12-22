@@ -22,8 +22,12 @@ Part 5 [exact]  the section budget of Theorem K_S and the bound q_p + 2 against 
 Run: python3 WALL_engine_s_conductor.py      (sympy + mpmath; about one minute)
 """
 import itertools, math, random
+import os, sys
 import sympy as sp
 import mpmath as mp
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pptlib.linalg import rank_mod
+from pptlib.numeric import elementary_symmetric as esym
 
 z, b1, b2, b3, b4, u = sp.symbols('z b1 b2 b3 b4 u')
 
@@ -58,24 +62,6 @@ def ci_hilbert(degs, nvars, kmax):
     return [int(ser.coeff(t, k)) for k in range(kmax + 1)]
 
 
-def rank_mod(rows, l):
-    M = [list(rw) for rw in rows]
-    rk = 0; ncol = len(M[0]) if M else 0
-    for c in range(ncol):
-        piv = next((i for i in range(rk, len(M)) if M[i][c] % l), None)
-        if piv is None:
-            continue
-        M[rk], M[piv] = M[piv], M[rk]
-        inv = pow(M[rk][c], l - 2, l)
-        M[rk] = [(x * inv) % l for x in M[rk]]
-        for i in range(len(M)):
-            if i != rk and M[i][c] % l:
-                f = M[i][c]
-                M[i] = [(a - f * b) % l for a, b in zip(M[i], M[rk])]
-        rk += 1
-    return rk
-
-
 def part2():
     print("Part 2: Lemma C, conductor along Sigma_0  [exact mod l]")
     ok = True
@@ -92,13 +78,7 @@ def part2():
             pts[key] = v
         pts = list(pts.values())
         # check e_1..e_{m-1} vanish at these points (mod l)
-        def esym(v, k):
-            e = [1] + [0] * len(v)
-            for x in v:
-                for j in range(len(v), 0, -1):
-                    e[j] = (e[j] + e[j - 1] * x) % l
-            return e[k]
-        ok &= all(esym(v, k) == 0 for v in pts for k in range(1, m))
+        ok &= all(esym(v, k) % l == 0 for v in pts for k in range(1, m))
         ok &= len(pts) == N
         cp = (p - 2) * (p - 3) // 2
         H_ci = ci_hilbert(list(range(1, p - 1)), m, cp + 1)
@@ -117,12 +97,6 @@ def part2():
 
 def jac_rank(y, p):
     S = [k for k in range(1, 2 * p) if k not in (p - 1, p, p + 1)]
-    def esym(vals, k):
-        e = [mp.mpc(1)] + [mp.mpc(0)] * len(vals)
-        for v in vals:
-            for j in range(len(vals), 0, -1):
-                e[j] += e[j - 1] * v
-        return e[k] if 0 <= k <= len(vals) else mp.mpc(0)
     M = mp.matrix(len(S), len(y))
     for r_, k in enumerate(S):
         for i in range(len(y)):

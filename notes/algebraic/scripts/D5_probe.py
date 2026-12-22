@@ -6,9 +6,11 @@ p7|_l is not identically 0 (pairing lines and the 9th-root cosine lines have p7|
 If l0 lies on S, good solutions appear at distance ~ eps for every eps.  If not, good solutions near l0 vanish
 as eps -> 0.
 """
-import sys
+import os, sys
 import numpy as np
 from math import comb
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pptlib.numeric import fd_jacobian
 
 rng = np.random.default_rng(int(sys.argv[1]) if len(sys.argv) > 1 else 0)
 
@@ -39,13 +41,8 @@ def p7(z, u0, v0, N):
     return max(abs(comb(7, j) * np.sum(u ** (7 - j) * v ** j)) for j in range(8))
 
 
-def nj(f, z, h=1e-8):
-    f0 = f(z)
-    J = np.zeros((len(f0), len(z)), complex)
-    for k in range(len(z)):
-        e = np.zeros(len(z), complex); e[k] = h
-        J[:, k] = (f(z + e) - f0) / h
-    return J
+def nj(f, z):
+    return fd_jacobian(f, z, h=1e-8)
 
 
 def probe(u0, v0, eps_list=(1e-1, 3e-2, 1e-2, 3e-3, 1e-3), nst=150):
@@ -84,11 +81,9 @@ if __name__ == "__main__":
     kind = sys.argv[2]
     if kind == "control-good":
         # a good line from the D5 sigma11 run
-        ns = {}
-        exec(open('D5_s11lines.py').read().split('sols = []')[0].replace('seed, nst = int(sys.argv[1]), int(sys.argv[2])', 'seed, nst = 0, 0'), ns)
+        from D5_s11lines import W as Wg
         import glob
         z = np.load(sorted(glob.glob('s11_seed*.npy'))[0])[0]
-        Wg = ns['W']
         u0 = Wg[0] + z[:5] @ Wg[2:]; v0 = Wg[1] + z[5:] @ Wg[2:]
     elif kind == "control-generic-Y":
         u0, v0 = pairing_line(rng.normal(size=4) + 1j * rng.normal(size=4), rng.normal(size=4) + 1j * rng.normal(size=4))

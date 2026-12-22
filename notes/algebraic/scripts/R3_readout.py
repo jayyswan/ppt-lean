@@ -12,6 +12,9 @@ import itertools
 import sys
 from fractions import Fraction
 
+from math import gcd as _gcd
+import os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from R3_search import NF, Q5, kernel
 
 # Y1a's four forms as (b11, b12, b22) and their rho.
@@ -25,12 +28,6 @@ FORMS4 = [
     ((Fraction(105, 16), Fraction(67, 16), Fraction(73, 16)),
      [Fraction(-9, 4), Fraction(11, 4), -2, -1, 1]),
 ]
-
-
-def _gcd(a, b):
-    while b:
-        a, b = b, a % b
-    return abs(a)
 
 
 class Field:

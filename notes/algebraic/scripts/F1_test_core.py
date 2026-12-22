@@ -9,11 +9,12 @@ root in B_h = Q[x]/N_h).  The degree-5 positive control is stage B.
 """
 
 import itertools
+import os
 import sys
 import time
 from math import gcd
 
-sys.path.insert(0, ".")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from F1_core import (TableCache, certify, cycle_table, fields_isomorphic,  # noqa: E402
                      filter_h, fmpq, fmpz_poly, galois_certificate,
                      has_root_in, nmod_poly, N_of, pp, signature, tri, X)

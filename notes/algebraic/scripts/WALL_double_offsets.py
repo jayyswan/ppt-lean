@@ -5,7 +5,9 @@ from math import prod, isqrt
 from pathlib import Path
 import hashlib
 import json
-import sys
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pptlib.galois import inverse_mod_poly
 
 import sympy as sp
 from flint import fmpz_poly as Z, nmod_poly, nmod_mat
@@ -95,9 +97,7 @@ def seek(g):
 
 
 def inverse(d,g):
-    e,a,_ = d.xgcd(g)
-    assert e==1
-    return a%g
+    return inverse_mod_poly(d,g)
 
 
 def recover(g,p):

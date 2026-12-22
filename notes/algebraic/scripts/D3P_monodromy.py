@@ -10,14 +10,20 @@ Equations: q(P_i) = 0 for i = 1..9, alpha.q = 1.   10 equations, 10 unknowns.
 
 N = number of isolated complex solutions for generic data, found by monodromy
 (parameter loops in (s, Q1, Q2, rho) with rho free off the base point).
-Floats are for discovery only.  Run: py -I D3P_monodromy.py [seed] [loops] [resume]
+Floats are for discovery only.  Run: py -I D3P_monodromy.py [seed] [loops] [resume] [--force]
 Progress goes to D3P_monodromy_seed<seed>.log (and stdout) as it runs; solutions are saved to
 D3P_sols_seed<seed>.npy after every loop and every minute inside a loop, with the loop state in
 D3P_state_seed<seed>.json.  Pass "resume" to continue a stopped run from its checkpoint.
+A fresh run refuses to overwrite existing output files unless --force is given.
 """
-import sys
+import json, os, sys, time
 import numpy as np
 
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from pptlib.outputs import guard_outputs, pop_force
+
+pop_force()
 rng = np.random.default_rng(int(sys.argv[1]) if len(sys.argv) > 1 else 1)
 NLOOPS = int(sys.argv[2]) if len(sys.argv) > 2 else 60
 alpha = rng.normal(size=6) + 1j * rng.normal(size=6)
@@ -161,105 +167,115 @@ R2 = np.array([w[2] for w in found[:9]])
 p0 = (S, Q1, Q2, R1, R2)
 x0, res, cnd = refine(x0, p0)
 print(f"start: residual {res:.2e}, cond(J) {cnd:.2e}  (finite cond => isolated: count 5 vs 4 holds)")
+START_RES, START_CND = res, cnd
 
-sols = [x0]
+
 # ---- monodromy loops, with logging and checkpoints ----
-# Everything above this line is re-executed by D3P_real.py; keep it unchanged.
-import json, os, time
+# D3P_degen.py and D3P_real.py import this module to rebuild the base point p0 for a seed;
+# everything above runs on import, so keep it deterministic in the seed.
+def main():
+    global sols
+    sols = [x0]
 
-SEED = int(sys.argv[1]) if len(sys.argv) > 1 else 1
-RESUME = len(sys.argv) > 3 and sys.argv[3] == "resume"
-SOLS_FILE = f"D3P_sols_seed{SEED}.npy"
-STATE_FILE = f"D3P_state_seed{SEED}.json"
-LOG_FILE = f"D3P_monodromy_seed{SEED}.log"
-PROGRESS_EVERY = 60.0     # seconds between in-loop progress lines and checkpoints
-logf = open(LOG_FILE, "a" if RESUME else "w", encoding="utf-8")
-T0 = time.time()
-
-
-def log(msg):
-    line = f"[{time.strftime('%H:%M:%S')} +{time.time() - T0:7.0f}s] {msg}"
-    print(line, flush=True)
-    logf.write(line + "\n")
-    logf.flush()
+    SEED = int(sys.argv[1]) if len(sys.argv) > 1 else 1
+    RESUME = len(sys.argv) > 3 and sys.argv[3] == "resume"
+    SOLS_FILE = os.path.join(HERE, f"D3P_sols_seed{SEED}.npy")
+    STATE_FILE = os.path.join(HERE, f"D3P_state_seed{SEED}.json")
+    LOG_FILE = os.path.join(HERE, f"D3P_monodromy_seed{SEED}.log")
+    if not RESUME:
+        guard_outputs(SOLS_FILE, STATE_FILE, LOG_FILE)
+    PROGRESS_EVERY = 60.0     # seconds between in-loop progress lines and checkpoints
+    logf = open(LOG_FILE, "a" if RESUME else "w", encoding="utf-8")
+    T0 = time.time()
 
 
-def checkpoint(loop_next, stable):
-    """write solutions and loop state atomically (tmp file + rename), so a kill never corrupts them"""
-    with open(SOLS_FILE + ".tmp", "wb") as fh:
-        np.save(fh, np.array(sols))
-    os.replace(SOLS_FILE + ".tmp", SOLS_FILE)
-    with open(STATE_FILE + ".tmp", "w") as fh:
-        json.dump({"seed": SEED, "n": len(sols), "loop_next": loop_next, "stable": stable}, fh)
-    os.replace(STATE_FILE + ".tmp", STATE_FILE)
+    def log(msg):
+        line = f"[{time.strftime('%H:%M:%S')} +{time.time() - T0:7.0f}s] {msg}"
+        print(line, flush=True)
+        logf.write(line + "\n")
+        logf.flush()
 
 
-def is_new(y):
-    return all(np.linalg.norm(y - w) > 1e-6 * (1 + np.linalg.norm(w)) for w in sols)
+    def checkpoint(loop_next, stable):
+        """write solutions and loop state atomically (tmp file + rename), so a kill never corrupts them"""
+        with open(SOLS_FILE + ".tmp", "wb") as fh:
+            np.save(fh, np.array(sols))
+        os.replace(SOLS_FILE + ".tmp", SOLS_FILE)
+        with open(STATE_FILE + ".tmp", "w") as fh:
+            json.dump({"seed": SEED, "n": len(sols), "loop_next": loop_next, "stable": stable}, fh)
+        os.replace(STATE_FILE + ".tmp", STATE_FILE)
 
 
-start_loop, stable = 0, 0
-if RESUME and os.path.exists(SOLS_FILE):
-    loaded = np.load(SOLS_FILE)
-    # the saved solutions live at this run's base point p0 (same seed); re-check that
-    bad = 0
-    sols = []
-    for y in loaded:
-        try:
-            y, res, _ = refine(y, p0)
-        except np.linalg.LinAlgError:
-            res = np.inf
-        if res < 1e-9 and is_new(y):
-            sols.append(y)
-        else:
-            bad += 1
-    if os.path.exists(STATE_FILE):
-        st = json.load(open(STATE_FILE))
-        start_loop, stable = st["loop_next"], st["stable"]
-    log(f"resumed: {len(sols)} solutions from {SOLS_FILE} ({bad} rejected), from loop {start_loop}")
-else:
-    log(f"seed {SEED}, {NLOOPS} loops max; start residual {res:.2e}, cond {cnd:.2e}")
-checkpoint(start_loop, stable)
+    def is_new(y):
+        return all(np.linalg.norm(y - w) > 1e-6 * (1 + np.linalg.norm(w)) for w in sols)
 
-for loop in range(start_loop, NLOOPS):
-    # per-loop generator: loops are reproducible and a resumed run picks up the same sequence
-    lr = np.random.default_rng([SEED, 7919, loop])
-    sc = 0.6
-    P1 = tuple(c + sc * (lr.normal(size=c.shape) + 1j * lr.normal(size=c.shape)) for c in p0)
-    P2 = tuple(c + sc * (lr.normal(size=c.shape) + 1j * lr.normal(size=c.shape)) for c in p0)
-    legs = [(p0, P1), (P1, P2), (P2, p0)]
-    batch = list(sols)
-    new = fails = 0
-    t_loop = t_last = time.time()
-    for i, x in enumerate(batch):
-        y = x
-        for leg in legs:
-            y = track(y, leg)
-            if y is None:
-                break
-        if y is None:
-            fails += 1
-        else:
+
+    start_loop, stable = 0, 0
+    if RESUME and os.path.exists(SOLS_FILE):
+        loaded = np.load(SOLS_FILE)
+        # the saved solutions live at this run's base point p0 (same seed); re-check that
+        bad = 0
+        sols = []
+        for y in loaded:
             try:
                 y, res, _ = refine(y, p0)
             except np.linalg.LinAlgError:
                 res = np.inf
             if res < 1e-9 and is_new(y):
                 sols.append(y)
-                new += 1
-            elif res >= 1e-9:
+            else:
+                bad += 1
+        if os.path.exists(STATE_FILE):
+            st = json.load(open(STATE_FILE))
+            start_loop, stable = st["loop_next"], st["stable"]
+        log(f"resumed: {len(sols)} solutions from {SOLS_FILE} ({bad} rejected), from loop {start_loop}")
+    else:
+        log(f"seed {SEED}, {NLOOPS} loops max; start residual {START_RES:.2e}, cond {START_CND:.2e}")
+    checkpoint(start_loop, stable)
+
+    for loop in range(start_loop, NLOOPS):
+        # per-loop generator: loops are reproducible and a resumed run picks up the same sequence
+        lr = np.random.default_rng([SEED, 7919, loop])
+        sc = 0.6
+        P1 = tuple(c + sc * (lr.normal(size=c.shape) + 1j * lr.normal(size=c.shape)) for c in p0)
+        P2 = tuple(c + sc * (lr.normal(size=c.shape) + 1j * lr.normal(size=c.shape)) for c in p0)
+        legs = [(p0, P1), (P1, P2), (P2, p0)]
+        batch = list(sols)
+        new = fails = 0
+        t_loop = t_last = time.time()
+        for i, x in enumerate(batch):
+            y = x
+            for leg in legs:
+                y = track(y, leg)
+                if y is None:
+                    break
+            if y is None:
                 fails += 1
-        now = time.time()
-        if now - t_last > PROGRESS_EVERY:
-            rate = (i + 1) / (now - t_loop)
-            log(f"  loop {loop}: tracked {i + 1}/{len(batch)}, +{new} new, {fails} failed, "
-                f"total {len(sols)}, {rate:.2f} paths/s, ~{(len(batch) - i - 1) / rate:.0f}s left")
-            checkpoint(loop, stable)      # mid-loop: keeps new solutions; loop restarts on resume
-            t_last = now
-    stable = 0 if new else stable + 1
-    checkpoint(loop + 1, stable)
-    log(f"loop {loop}: {len(sols)} solutions (+{new}, {fails} failed paths), stable {stable}, "
-        f"{time.time() - t_loop:.0f}s")
-    if stable >= 6:
-        break
-log(f"N (monodromy lower bound) = {len(sols)}; saved {SOLS_FILE}")
+            else:
+                try:
+                    y, res, _ = refine(y, p0)
+                except np.linalg.LinAlgError:
+                    res = np.inf
+                if res < 1e-9 and is_new(y):
+                    sols.append(y)
+                    new += 1
+                elif res >= 1e-9:
+                    fails += 1
+            now = time.time()
+            if now - t_last > PROGRESS_EVERY:
+                rate = (i + 1) / (now - t_loop)
+                log(f"  loop {loop}: tracked {i + 1}/{len(batch)}, +{new} new, {fails} failed, "
+                    f"total {len(sols)}, {rate:.2f} paths/s, ~{(len(batch) - i - 1) / rate:.0f}s left")
+                checkpoint(loop, stable)      # mid-loop: keeps new solutions; loop restarts on resume
+                t_last = now
+        stable = 0 if new else stable + 1
+        checkpoint(loop + 1, stable)
+        log(f"loop {loop}: {len(sols)} solutions (+{new}, {fails} failed paths), stable {stable}, "
+            f"{time.time() - t_loop:.0f}s")
+        if stable >= 6:
+            break
+    log(f"N (monodromy lower bound) = {len(sols)}; saved {SOLS_FILE}")
+
+
+if __name__ == "__main__":
+    main()

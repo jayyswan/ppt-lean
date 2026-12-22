@@ -25,6 +25,8 @@
 #
 # Usage: py -u CT_row_census2.py [prefix ...] > CT_row_census2_out.txt
 import sympy as sp, random, sys, os, time
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pptlib import linalg
 from math import gcd
 from multiprocessing import Pool
 
@@ -261,41 +263,13 @@ def analyse(args):
 
 # ---------------------------------------------------------------- mod-p linear algebra
 def rank_mod(rows):
-    A = [[v % P for v in r] for r in rows]
-    r = 0; ncol = len(A[0]) if A else 0
-    for c in range(ncol):
-        piv = next((i for i in range(r, len(A)) if A[i][c]), None)
-        if piv is None: continue
-        A[r], A[piv] = A[piv], A[r]
-        inv = pow(A[r][c], P - 2, P)
-        A[r] = [v * inv % P for v in A[r]]
-        for i in range(len(A)):
-            if i != r and A[i][c]:
-                f = A[i][c]; A[i] = [(vi - f * vr) % P for vi, vr in zip(A[i], A[r])]
-        r += 1
-    return r
+    return linalg.rank_mod(rows, P)
+
 
 def kernel_mod(rows, ncol):
-    A = [[v % P for v in r] for r in rows]
-    pivcols = []; r = 0
-    for c in range(ncol):
-        piv = next((i for i in range(r, len(A)) if A[i][c]), None)
-        if piv is None: continue
-        A[r], A[piv] = A[piv], A[r]
-        inv = pow(A[r][c], P - 2, P)
-        A[r] = [v * inv % P for v in A[r]]
-        for i in range(len(A)):
-            if i != r and A[i][c]:
-                f = A[i][c]; A[i] = [(vi - f * vr) % P for vi, vr in zip(A[i], A[r])]
-        pivcols.append(c); r += 1
-    free = [c for c in range(ncol) if c not in pivcols]
-    basis = []
-    for fc in free:
-        v = [0] * ncol; v[fc] = 1
-        for i, pc in enumerate(pivcols):
-            v[pc] = (-A[i][fc]) % P
-        basis.append(v)
-    return basis
+    """basis of {v : rows . v = 0} mod P."""
+    return linalg.kernel_mod(rows, ncol, P)
+
 
 def mons_upto(wmax, ks=range(1, 10)):
     out = []

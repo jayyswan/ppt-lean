@@ -25,50 +25,24 @@ import cmath
 import sys
 from fractions import Fraction as Fr
 from itertools import permutations
-from math import gcd
+from math import gcd, lcm
+import os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pptlib import perms
 
 # ----------------------------------------------------------------------------
 # permutations
 # ----------------------------------------------------------------------------
 
 
-def mul(a, b):  # (a b)(i) = a(b(i))
-    return tuple(a[i] for i in b)
-
-
-def inv(a):
-    r = [0] * len(a)
-    for i, j in enumerate(a):
-        r[j] = i
-    return tuple(r)
+mul = perms.compose      # (a b)(i) = a(b(i))
+inv = perms.inverse
+order = perms.order
+power = perms.power
 
 
 def cycle_type(a):
-    seen, out = set(), []
-    for i in range(len(a)):
-        if i in seen:
-            continue
-        k, j = 0, i
-        while j not in seen:
-            seen.add(j)
-            j = a[j]
-            k += 1
-        out.append(k)
-    return tuple(sorted(out, reverse=True))
-
-
-def order(a):
-    o = 1
-    for c in cycle_type(a):
-        o = o * c // gcd(o, c)
-    return o
-
-
-def power(a, k):
-    r = tuple(range(len(a)))
-    for _ in range(k % order(a)):
-        r = mul(a, r)
-    return r
+    return tuple(sorted(perms.cycle_type(a), reverse=True))
 
 
 def generated_size(gens, d):
@@ -311,10 +285,6 @@ def conj_diag(m, t):
     D = ("d", Fr(0), Fr(t))
     Di = ("d", Fr(0), Fr(-t))
     return m_mul(m_mul(D, m), Di)
-
-
-def lcm(a, b):
-    return a * b // gcd(a, b)
 
 
 def denom_lcm(vals):

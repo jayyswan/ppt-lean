@@ -1,7 +1,6 @@
-import sys, numpy as np
-exec(open('D5_jump.py').read().split('# 1. generic rank')[0].replace('seed, nst = int(sys.argv[1]), int(sys.argv[2])', 'seed, nst = 7, 0'))
-src = open('D5_jump.py').read()
-exec(src[src.index('def F('):src.index('r = rng.normal')])
+import os, sys, numpy as np
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from D5_jump import Mmat, F, numjac, solve
 rng = np.random.default_rng(int(sys.argv[1])); nst = int(sys.argv[2])
 r = rng.normal(size=8) + 1j * rng.normal(size=8)
 from collections import Counter

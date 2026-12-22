@@ -12,29 +12,10 @@ So g(Y) >= 2 as soon as  d! chi'/4 > I + sum_b ... + 2 ... .
 Exact rational arithmetic."""
 from fractions import Fraction as Fr
 from math import factorial, gcd, lcm
-from collections import Counter
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pptlib.perms import centralizer_order as centralizer, cycle_type, power
 
-def cycle_type(perm):
-    n, seen, ct = len(perm), [False] * len(perm), []
-    for i in range(n):
-        if not seen[i]:
-            l, j = 0, i
-            while not seen[j]:
-                seen[j] = True; j = perm[j]; l += 1
-            ct.append(l)
-    return tuple(sorted(ct))
-
-def power(perm, e):
-    out = list(range(len(perm)))
-    for _ in range(e):
-        out = [perm[x] for x in out]
-    return out
-
-def centralizer(ct):
-    c = 1
-    for l, m in Counter(ct).items():
-        c *= l ** m * factorial(m)
-    return c
 
 def order(ct):
     return lcm(*ct)

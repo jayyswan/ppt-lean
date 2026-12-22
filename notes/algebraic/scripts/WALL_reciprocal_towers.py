@@ -20,12 +20,15 @@ Checks (all exact, or exact mod p):
 Run:  python WALL_reciprocal_towers.py      (needs python-flint and sympy)
 """
 from fractions import Fraction as Fr
+import os
 import random
 import sys
 
 import flint
 from flint import fmpq_poly, fmpz_poly, nmod_poly, fmpq
 import sympy
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pptlib.galois import frobenius_cycle_type, symmetric_certificate
 
 
 # ---------- multiquadratic algebra over a polynomial ring -------------------------------------
@@ -169,34 +172,18 @@ def derivative_of_norm(params, k, base_ctor, tag):
 
 def cycle_type_mod_p(f_int, p):
     """Squarefree factorisation degrees of f mod p, or None if not squarefree mod p."""
-    g = nmod_poly([int(c) % p for c in f_int.coeffs()], p)
-    if g.degree() != f_int.degree():
-        return None
-    if g.gcd(g.derivative()).degree() > 0:
-        return None
-    _, facs = g.factor()
-    degs = sorted(fac.degree() for fac, e in facs)
-    return degs
+    ct = frobenius_cycle_type(f_int, p)
+    return None if ct is None else list(ct)
 
 
 def certify_SN(f_int, N, maxp=20000):
     """Find primes giving an N-cycle, an (N-1)-cycle with a fixed point, and a cycle type whose
     odd power is a transposition (one 2-cycle, all other cycles odd).  Together: 2-transitive group
     containing a transposition, hence S_N."""
-    found = {}
-    for p in sympy.primerange(3, maxp):
-        ct = cycle_type_mod_p(f_int, p)
-        if ct is None:
-            continue
-        if "N" not in found and ct == [N]:
-            found["N"] = (p, ct)
-        if "N-1" not in found and ct == [1, N - 1]:
-            found["N-1"] = (p, ct)
-        if "tr" not in found and ct.count(2) == 1 and all(e % 2 == 1 for e in ct if e != 2):
-            found["tr"] = (p, ct)
-        if len(found) == 3:
-            return found
-    return found
+    assert f_int.degree() == N
+    found = symmetric_certificate(f_int, sympy.primerange(3, maxp))
+    names = {"n": "N", "n-1": "N-1", "tr": "tr"}
+    return {names[k]: (p, list(ct)) for k, (p, ct) in found.items()}
 
 
 def to_int_poly(G):

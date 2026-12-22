@@ -2,12 +2,19 @@
 1. monodromy-solve a random family of the same shape (9 cubes, two constant + two linear basis
    vectors, constant weights) -> N_gen;
 2. straight-line parameter homotopy N_gen paths -> the actual family (weights 1);
-3. report finite nonsingular endpoints, distinct s, real s.  Saves N5E_sols.npy, N5E_G.npy.
+3. report finite nonsingular endpoints, distinct s, real s.  Saves N5E_sols.npy, N5E_G.npy
+   (refuses to overwrite them unless --force is given).
 [numerical]"""
-import sys
+import os, sys
 import numpy as np
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from pptlib.outputs import guard_outputs, pop_force
 from N5E_core import *
 from N5E_target import target_family
+OUT = {k: os.path.join(HERE, "N5E_%s.npy" % k) for k in ("sols", "G", "Sgen", "Vgen")}
+pop_force()
+guard_outputs(*OUT.values())
 seed = int(sys.argv[1]) if len(sys.argv) > 1 else 3
 rng = np.random.default_rng(seed)
 n = 9
@@ -38,4 +45,4 @@ print("distinct s values:", len(np.unique(np.round(svals, 7))))
 real = np.abs(svals.imag) < 1e-8 * (1 + np.abs(svals))
 print("real s values:", np.sort(svals[real].real))
 print("|s| range:", np.abs(svals).min(), np.abs(svals).max())
-np.save("N5E_sols.npy", keep); np.save("N5E_G.npy", G); np.save("N5E_Sgen.npy", S); np.save("N5E_Vgen.npy", Vg)
+np.save(OUT["sols"], keep); np.save(OUT["G"], G); np.save(OUT["Sgen"], S); np.save(OUT["Vgen"], Vg)

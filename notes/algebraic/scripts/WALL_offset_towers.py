@@ -2,21 +2,12 @@
 from fractions import Fraction
 from itertools import combinations, combinations_with_replacement
 from math import comb, prod
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pptlib.linalg import gf2_rank as rank_mod_two
 
 if not __debug__:
     raise RuntimeError("These checks require assertions.")
-
-
-def rank_mod_two(rows):
-    pivots = {}
-    for v in rows:
-        while v:
-            i = v.bit_length() - 1
-            if i not in pivots:
-                pivots[i] = v
-                break
-            v ^= pivots[i]
-    return len(pivots)
 
 
 def centralizer(n, symmetric):

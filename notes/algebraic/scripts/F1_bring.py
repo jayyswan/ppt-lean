@@ -23,13 +23,14 @@ Usage: python3 F1_bring.py [count]       (Windows: py -3 F1_bring.py)
 """
 
 import itertools
+import os
 import sys
 import time
 from fractions import Fraction as Fr
 
 from flint import (acb, ctx, fmpq, fmpq_mpoly_ctx, fmpz_poly, fmpq_poly)
 
-sys.path.insert(0, ".")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from F1_core import (TableCache, certify, fields_isomorphic, filter_h,  # noqa: E402
                      galois_certificate, has_root_in, N_of, signature, tri,
                      roots_balls, is_squarefree, _balls_disjoint)

@@ -6,7 +6,10 @@ not assume a Galois group for an individual numerical specialization.
 from collections import Counter
 from itertools import combinations, permutations, product
 from math import comb, factorial, lcm, prod
+import os, sys
 import sympy as sp
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pptlib.linalg import gf2_rank as binary_rank
 
 t, a, T, u, X = sp.symbols("t a T u X")
 cheb = sp.chebyshevt
@@ -258,18 +261,6 @@ print("PASS 8: incidence ramification and offset pencil threshold")
 # 9. Drop the real rows first. Check the perfect sign subgroup and
 # real embeddings in the residual projective orbit, including negative
 # real squares from sign choices reversed by conjugation.
-def binary_rank(rows):
-    basis = {}
-    for row in rows:
-        while row:
-            pivot = row.bit_length()-1
-            if pivot not in basis:
-                basis[pivot] = row
-                break
-            row ^= basis[pivot]
-    return len(basis)
-
-
 for m in range(4, 9):
     d = 2*m
     full = (1 << d)-1

@@ -15,11 +15,15 @@ Usage:
     py -3 R3_search.py n7        main search
 """
 
+import os
 import sys
 import itertools
 from fractions import Fraction
 
 import numpy as np
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pptlib import linalg
 
 # ----------------------------------------------------------------------------
 # number field arithmetic
@@ -122,85 +126,13 @@ class NF:
         return self.mul(v, v) if e == 2 else v
 
 
-def mat_rank(rows):
-    m = [[Fraction(x) for x in row] for row in rows]
-    if not m:
-        return 0
-    nr, nc = len(m), len(m[0])
-    r = 0
-    for c in range(nc):
-        p = None
-        for i in range(r, nr):
-            if m[i][c] != 0:
-                p = i
-                break
-        if p is None:
-            continue
-        m[r], m[p] = m[p], m[r]
-        pv = m[r][c]
-        m[r] = [x / pv for x in m[r]]
-        for i in range(nr):
-            if i != r and m[i][c] != 0:
-                f = m[i][c]
-                m[i] = [m[i][k] - f * m[r][k] for k in range(nc)]
-        r += 1
-        if r == nr:
-            break
-    return r
-
-
-def kernel(rows, ncols):
-    """Basis of the kernel of the matrix with given rows (over Q)."""
-    m = [[Fraction(x) for x in row] for row in rows]
-    piv = []
-    r = 0
-    nr = len(m)
-    for c in range(ncols):
-        p = None
-        for i in range(r, nr):
-            if m[i][c] != 0:
-                p = i
-                break
-        if p is None:
-            continue
-        m[r], m[p] = m[p], m[r]
-        pv = m[r][c]
-        m[r] = [x / pv for x in m[r]]
-        for i in range(nr):
-            if i != r and m[i][c] != 0:
-                f = m[i][c]
-                m[i] = [m[i][k] - f * m[r][k] for k in range(ncols)]
-        piv.append(c)
-        r += 1
-        if r == nr:
-            break
-    free = [c for c in range(ncols) if c not in piv]
-    basis = []
-    for f in free:
-        v = [Fraction(0)] * ncols
-        v[f] = Fraction(1)
-        for i, c in enumerate(piv):
-            v[c] = -m[i][f]
-        basis.append(v)
-    return basis
+mat_rank = linalg.rank_q        # rank over Q
+kernel = linalg.kernel_q        # kernel(rows, ncols): basis over Q
 
 
 def nullspace_int(rows, ncols):
     """Integer basis of the kernel (Fraction-free scaling)."""
-    bas = kernel(rows, ncols)
-    out = []
-    for v in bas:
-        den = 1
-        for x in v:
-            den = den * x.denominator // _gcd(den, x.denominator)
-        out.append([int(x * den) for x in v])
-    return out
-
-
-def _gcd(a, b):
-    while b:
-        a, b = b, a % b
-    return abs(a)
+    return [linalg.clear_denominators(v) for v in kernel(rows, ncols)]
 
 
 # ----------------------------------------------------------------------------
@@ -211,53 +143,18 @@ def _gcd(a, b):
 def quotient_rows(F, tau):
     """Rows of an integer matrix R with R x = 0 iff x in span{1,tau,tau^2}."""
     n = F.n
-    W = [F.one(), list(tau), F.square(tau)]
-    # row space basis of W with pivots
-    rows = [[Fraction(x) for x in w] for w in W]
-    piv = []
-    r = 0
-    for c in range(n):
-        p = None
-        for i in range(r, len(rows)):
-            if rows[i][c] != 0:
-                p = i
-                break
-        if p is None:
-            continue
-        rows[r], rows[p] = rows[p], rows[r]
-        pv = rows[r][c]
-        rows[r] = [x / pv for x in rows[r]]
-        for i in range(len(rows)):
-            if i != r and rows[i][c] != 0:
-                f = rows[i][c]
-                rows[i] = [rows[i][k] - f * rows[r][k] for k in range(n)]
-        piv.append(c)
-        r += 1
-    # now rows[:r] has pivots piv
+    rows, piv = linalg.rref_q([F.one(), list(tau), F.square(tau)], n)
     R = []
     for j in range(n):
         if j in piv:
             continue
-        # vector e_j - sum c_i rows[i] with zero pivot coordinates
-        v = [Fraction(0)] * n
-        v[j] = Fraction(1)
-        coeffs = []
-        for i, c in enumerate(piv):
-            coeffs.append(rows[i][j])
-        for i, c in enumerate(piv):
-            ci = coeffs[i]
-            if ci != 0:
-                for k in range(n):
-                    v[k] -= ci * rows[i][k]
-        R.append(v)
-    # clear denominators
-    Rint = []
-    for v in R:
-        den = 1
-        for x in v:
-            den = den * x.denominator // _gcd(den, x.denominator)
-        Rint.append([int(x * den) for x in v])
-    return Rint
+        # e_j minus its components along the pivot rows: zero in every pivot coordinate
+        v = [Fraction(int(k == j)) for k in range(n)]
+        for row in rows[:len(piv)]:
+            if row[j]:
+                v = [a - row[j] * b for a, b in zip(v, row)]
+        R.append(linalg.clear_denominators(v))
+    return R
 
 
 def quad_forms(F, R):

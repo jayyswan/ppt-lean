@@ -4,9 +4,12 @@ Run with Python 3 and python-flint. See Wall-Rational-Generators.md sections 1, 
 The search is sufficient only. Return None if the specified primes and bound fail.
 All accepted certificates are checked again over Q, independent of any finite field.
 """
+import os, sys
 from math import gcd, isqrt
 from flint import (fmpq, fmpz, fmpq_poly as Poly, fmpq_mat as Mat, fmpz_mod_poly_ctx,
                    fq_default_ctx, fq_default_poly_ctx, nmod_mat)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pptlib.galois import rational_reconstruction
 
 X = Poly([0, 1])
 
@@ -212,14 +215,8 @@ def residue_one_excluded(f, d, p, direct=False):
 
 def reconstruct(a, m):
     """Rational reconstruction with numerator and denominator below sqrt(m/2)."""
-    limit = isqrt((m-1)//2)
-    r, s, u, w = m, a, 0, 1
-    while s > limit:
-        q = r//s
-        r, s, u, w = s, r-q*s, w, u-q*w
-    if abs(w) > limit or not w or gcd(w, m) != 1:
-        return None
-    return fmpq(s, w)
+    r = rational_reconstruction(int(a), int(m))
+    return None if r is None else fmpq(r.numerator, r.denominator)
 
 
 def lift(f, d, p, z, digits, direct=False):

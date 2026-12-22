@@ -1,15 +1,9 @@
 """Takeuchi's arithmeticity criterion for triangle groups (a,b,c), checked
 against his published list for (2,3,n), then applied to the engine orbifolds
 (2, pq, d) of pp(p,q).  Numerics at 60 digits (mpmath)."""
-from math import gcd
+from math import gcd, lcm
 from mpmath import mp, cos, pi
 mp.dps = 60
-
-def lcm(*xs):
-    r = 1
-    for x in xs:
-        r = r * x // gcd(r, x)
-    return r
 
 def takeuchi(a, b, c):
     M = lcm(a, b, c)

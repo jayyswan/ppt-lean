@@ -5,17 +5,17 @@ homotopy, and count real solutions.  Floats for discovery only.
 Run: py -I D3P_real.py <seed> [realseed]   (needs D3P_sols_seed<seed>.npy from the monodromy run;
 the base point is rebuilt by re-running the start-system construction with the same seed).
 """
-import sys
+import os, sys
 import numpy as np
 
 seed = int(sys.argv[1]) if len(sys.argv) > 1 else 1
 rseed = int(sys.argv[2]) if len(sys.argv) > 2 else 5
 NLOOPS_SAVE = sys.argv[:]
-sys.argv = [sys.argv[0], str(seed), "0"]          # reuse the start construction, no loops
-src = open("D3P_monodromy.py", encoding="utf-8").read()
-src = src[: src.index("sols = [x0]")]
-exec(compile(src, "D3P_monodromy.py", "exec"))      # defines F, track, refine, p0, alpha, ...
-sols = np.load(f"D3P_sols_seed{seed}.npy")
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+sys.argv = [sys.argv[0], str(seed), "0"]          # D3P_monodromy reads the seed from argv on import
+from D3P_monodromy import *                       # noqa: F401,F403  start construction: F, track, refine, p0, alpha, ...
+sols = np.load(os.path.join(HERE, f"D3P_sols_seed{seed}.npy"))
 print("loaded", len(sols), "solutions at the complex base point")
 
 rr = np.random.default_rng(rseed)

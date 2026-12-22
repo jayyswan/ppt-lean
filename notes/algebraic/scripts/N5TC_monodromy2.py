@@ -1,15 +1,15 @@
 """N5TC_monodromy2.py -- circular loops g0 + R (e^{i th} - 1) d in g-space (8 chords each).
 Stage 1: for each loop, how many of 20 sample solutions move.  Stage 2: BFS orbit of solution 0
 under the loops that move something.  Uses N5TC_count.py's saved fibre.  [numerical]"""
-import sys
+import os, sys
 import numpy as np
-sys.path.insert(0, "notes/algebraic/scripts")
-from N5TC_count import coeffs, Fsys, Jsys, track, refine
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from N5TC_count import coeffs, Fsys, Jsys, track, refine, SOLS_FILE, G_FILE
 LIMIT = int(sys.argv[1]) if len(sys.argv) > 1 else 40
 rng = np.random.default_rng(5)
 n = 9
-gp = np.load("notes/algebraic/scripts/N5TC_g_seed.npy"); g0, patch = gp[:n], gp[n:]
-sols = np.load("notes/algebraic/scripts/N5TC_sols_seed.npy")
+gp = np.load(G_FILE); g0, patch = gp[:n], gp[n:]
+sols = np.load(SOLS_FILE)
 def circle(R, d, m=10):
     return [g0 + R * (np.exp(2j*np.pi*k/m) - 1) * d for k in range(m)] + [g0]
 def move(t, path):

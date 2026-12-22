@@ -21,17 +21,13 @@ Checks:
 """
 from itertools import permutations
 from fractions import Fraction
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pptlib import perms
 
 
-def mul(p, q):  # (p*q)(i) = p(q(i)): apply q first
-    return tuple(p[i] for i in q)
-
-
-def inv(p):
-    r = [0] * len(p)
-    for i, j in enumerate(p):
-        r[j] = i
-    return tuple(r)
+mul = perms.compose  # (p*q)(i) = p(q(i)): apply q first
+inv = perms.inverse
 
 
 def sign(p):
@@ -50,19 +46,7 @@ def sign(p):
 
 
 def closure(gens, ident):
-    elems = {ident}
-    frontier = [ident]
-    gens = list(gens)
-    while frontier:
-        new = []
-        for x in frontier:
-            for g in gens:
-                y = mul(x, g)
-                if y not in elems:
-                    elems.add(y)
-                    new.append(y)
-        frontier = new
-    return frozenset(elems)
+    return frozenset(perms.closure(gens, ident, mul))
 
 
 def subgroups_containing(G, c, ident):

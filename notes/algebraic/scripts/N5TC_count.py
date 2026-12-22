@@ -11,8 +11,16 @@ System in t in P^8 (split model, T = sum, c_i = 1/f'(g)_i):
    real roots).  Count real-type solutions and test goodness of the resulting conic.
 Backend: numpy, double precision, per-path adaptive predictor-corrector.  [numerical]
 """
-import sys
+import os, sys
 import numpy as np
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from pptlib.outputs import guard_outputs, pop_force
+SOLS_FILE = os.path.join(HERE, "N5TC_sols_seed.npy")
+G_FILE = os.path.join(HERE, "N5TC_g_seed.npy")
+if __name__ == "__main__":
+    pop_force()
+    guard_outputs(SOLS_FILE, G_FILE)
 
 n = 9
 DEG = [2, 2, 3, 3, 3, 3, 3, 3]
@@ -181,5 +189,5 @@ if __name__ == "__main__":
     good, sing, degen = classify(ends, g, patch)
     print(f"paths 2916: failed {fails}, endpoints {len(ends)}, singular {sing}, "
           f"zero-coordinate {degen}, distinct nondegenerate {len(good)}")
-    np.save(f"notes/algebraic/scripts/N5TC_sols_seed.npy", np.array(good))
-    np.save(f"notes/algebraic/scripts/N5TC_g_seed.npy", np.concatenate([g, patch]))
+    np.save(SOLS_FILE, np.array(good))
+    np.save(G_FILE, np.concatenate([g, patch]))
