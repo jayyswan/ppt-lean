@@ -1,5 +1,7 @@
 # Front 3: Decics ($\mathbb{Q}$ and $P$)
 
+> **Notation (2026-12-22, `AGENTS.md` §2.1):** text dated before 2026-12-22 writes $P$ for $P_{\mathrm{Alg}}$ (the algebraic PowerPoint-constructible numbers) and $P_{\mathrm{all}}$ for $P$ (all `PConstructible` reals). New entries use the new names.
+
 **Scope:** Degree-10 algebraic numbers over $\mathbb{Q}$ (Scope (i)) and over $P$ (Scope (ii)).
 - **Closed:** Imprimitive decics and primitive decics with $G \notin \{A_{10}, S_{10}\}$ close via towers of degree $\le 6$ steps (`notes/algebraic/H5.md`, group list from memory; needs verification if formalized).
 - **Open over $\mathbb{Q}$:** Nonreal-root $A_{10}/S_{10}$ decics (target $V_3$) and totally real $A_{10}/S_{10}$ decics (target $W_K$ or Engine C). On 2026-12-17 a $W_K(\mathbb Q)$ point search put 14 individual $S_{10}$ fields with $\mathrm{rd}\le16$ in $P$ (`Decic-B5-search.md`). That is a per-field benchmark: the row is exactly as open as before.

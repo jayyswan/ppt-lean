@@ -1,5 +1,7 @@
 # Claims, Aliases & Retractions Registry
 
+> **Notation (2026-12-22, `AGENTS.md` §2.1):** text dated before 2026-12-22 writes $P$ for $P_{\mathrm{Alg}}$ (the algebraic PowerPoint-constructible numbers) and $P_{\mathrm{all}}$ for $P$ (all `PConstructible` reals). New entries use the new names.
+
 **Check this file before citing any frozen session archive or older note.**  
 When a claim is audited, superseded, or retracted, record it here **first**, then update the affected `FRONTS/*.md` file.
 
@@ -48,7 +50,8 @@ The three historical silos sometimes used different names for the **same** mathe
 | **$L$** | $\mathbb{Q}^{\mathrm{solv}} \cap \mathbb{R}$, `SolvableReal` | $L$ | $L$ | Real algebraic numbers with solvable Galois closure over $\mathbb{Q}$ |
 | **$M$** | — | $M$ (MO draft) | $M$ | Closure of $L$ under real roots of $x^n + ax + b$ (MO 518307) |
 | **$M_8$** | — | $T$ (S110, slightly different: from $\mathbb{Q}$ w/o $L$) | $M_8$ | Closure of $L$ under real trinomial roots and real degree-$\le 8$ roots |
-| **$P$** | $F = P \cap \mathbb{R}_{\mathrm{alg}}$ | $P$ | $P$ (or $F$ in `Nonic-five-cubic`) | Real algebraic PowerPoint-constructible numbers (`Pptc/Defs.lean`) |
+| **$P_{\mathrm{Alg}}$** (from 2026-12-22; written $P$ before) | $F = P \cap \mathbb{R}_{\mathrm{alg}}$ | $P$ | $P$ (or $F$ in `Nonic-five-cubic`) | Real algebraic PowerPoint-constructible numbers (`Pptc/Defs.lean`) |
+| **$P$** (from 2026-12-22; written $P_{\mathrm{all}}$ before) | $P_{\mathrm{all}}$, `PConstructible` | — | $P_{\mathrm{all}}$ | All PowerPoint-constructible reals, `PConstructible` in `Pptc/Defs.lean` (transcendentals included). $P_{\mathrm{Alg}} = P\cap\overline{\mathbb Q}$ |
 | **$V_k$** | $V'_K$ (for $V_3$ at $n=10$), $V_k$ | $V_k$ | $p_1 = \dots = p_k = 0$ | $\{p_1 = \dots = p_k = 0\} \subset \mathbb{P}(K)$; feeds $x^n = (\text{deg } n-k-1)$ |
 | **$L_{135}$** | $\{p_1 = p_3 = p_5 = 0\} \subset \mathbb{P}^7$ | $L_{135}$ (CY 5-fold) | — | Odd power-sum locus inside trace-zero $\mathbb{P}^7$ of $K$ (nonics) |
 | **$V_A$ (or $V_K$)** | — | $V_K$ / $V_A$ (row B5) | $V_A$ (`nonic-b5.md`) | $\{p_1 = p_3 = p_5 = 0\} \subset \mathbb{P}(K \times \mathbb{Q})$: Fano 6-fold index 1, $\operatorname{Tr}(u^3) = (\operatorname{Tr} u)^3$, $\operatorname{Tr}(u^5) = (\operatorname{Tr} u)^5$ |

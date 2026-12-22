@@ -12,8 +12,8 @@ Read these two files first (~15 KB total), **not** the raw archives:
 2. One relevant front file in `notes/algebraic/ledger/FRONTS/`:
    - `totally-real-nonics.md` — $A_9, S_9, \mathrm{PSL}(2,8), \mathrm{P\Gamma L}(2,8)$ totally real nonics (B5, Voight, $A_9$, P8, offsets, levels, two-squares)
    - `nonics-over-P.md` — $A_9\ r=5$ ($\mathrm{PSp}_4(3)$, conics/$\Sigma$), $S_9\ r=7$ ($y^3=x^4$, M2), certified $r \le 3$
-   - `decics-over-Q.md` — decics over $\mathbb{Q}$ ($V_3$, $W_K$) and over $P$ ($A_{10}$, $S_{10}$, $V_4$ Laurent lines)
-   - `trinomial-and-PRC.md` — all-degree frontier: $M$ (MO 518307), $M_8$, $P$, `(MS-2)/(MS-C)/(MS-Sym)/(RG_S)`, decisive curves, G1, independent auxiliaries, sparse degrees, inverse trees, trace ladder
+   - `decics-over-Q.md` — decics over $\mathbb{Q}$ ($V_3$, $W_K$) and over $P_{\mathrm{Alg}}$ ($A_{10}$, $S_{10}$, $V_4$ Laurent lines)
+   - `trinomial-and-PRC.md` — all-degree frontier: $M$ (MO 518307), $M_8$, $P_{\mathrm{Alg}}$, `(MS-2)/(MS-C)/(MS-Sym)/(RG_S)`, decisive curves, G1, independent auxiliaries, sparse degrees, inverse trees, trace ladder
    - `engines-and-ppt-primitives.md` — verified `Pptc/Defs.lean` toolkit rules, allowed/disallowed primitives, degree ladder
    - `lean-queue.md` — exact Lean ground truth (`Pptc/*.lean`) vs formalization backlog (parked: no new formalization until there are real research results)
 
@@ -25,12 +25,15 @@ Consult on demand:
 
 ## 2. Core Research Rules
 
-1. **Always distinguish the four fields:**
-   - $L = \mathbb{R} \cap \mathbb{Q}^{\mathrm{solv}}$ (real solvable numbers; Lean-proved $\subseteq P$).
+1. **Always distinguish the five fields:**
+   - $L = \mathbb{R} \cap \mathbb{Q}^{\mathrm{solv}}$ (real solvable numbers; Lean-proved $\subseteq P_{\mathrm{Alg}}$).
    - $M$ = closure of $L$ under real roots of trinomials $x^n + ax + b$ (MathOverflow 518307).
    - $M_8$ = closure of $L$ under real trinomial roots and real roots of polynomials of degree $\le 8$.
-   - $P = P_{\mathrm{all}} \cap \overline{\mathbb{Q}}$ = full PowerPoint toolkit of `Pptc/Defs.lean`.
-   Never cite a full-toolkit ($P$) construction as solving $M$ or $M_8$, and never assume a primitive is drawable without checking `FRONTS/engines-and-ppt-primitives.md` and `Pptc/Defs.lean`.
+   - $P$ = the set of all PowerPoint-constructible reals, i.e. all $x$ with `PConstructible x` in `Pptc/Defs.lean` (contains transcendentals such as $\pi$; a field).
+   - $P_{\mathrm{Alg}} = P \cap \overline{\mathbb{Q}}$ = the algebraic numbers in $P$.
+   Never cite a full-toolkit ($P_{\mathrm{Alg}}$) construction as solving $M$ or $M_8$, and never assume a primitive is drawable without checking `FRONTS/engines-and-ppt-primitives.md` and `Pptc/Defs.lean`.
+
+   **Notation change (2026-12-22, at the user's direction).** Before this date the repo wrote $P$ for what is now $P_{\mathrm{Alg}}$, and $P_{\mathrm{all}}$ (or $P_{\rm all}$) for what is now $P$. Read every note, ledger line and archive dated before 2026-12-22 with the old names; new writing uses the new names. Frozen notes are not rewritten (§3.4). Lean is unaffected: a closure theorem with `PConstructible` hypotheses on the coefficients is a statement over the new $P$ (e.g. `root_Pconstructible_deg8_coeffs`: real roots of polynomials of degree $\le 8$ over $P$ lie in $P$).
 2. **Name a mechanism + falsifiable test before computing.** Every research session must name a candidate mechanism that would *acquire an actual missing root* (or prove a rigorous obstruction to a named mechanism) and run a test that can fail. Do not spend sessions producing more weak necessary conditions on restricted towers or reductions of unestablished difficulty unless explicitly requested.
 3. **Only unconditional results move the frontier.** Conditional results (e.g. Colliot–Thélène, Taylor's question) are logged as conditional reductions, never as closures.
 4. **Charpoly-endpoint check:** Before claiming a chain closes a case, print/verify the actual nonzero charpoly degrees of the endpoint and match it against a verified toolkit engine (in degree $n$, $V_k = \{p_1 = \dots = p_k = 0\}$ feeds $x^n = (\text{deg } n - k - 1)$).
@@ -62,7 +65,9 @@ Before ending a research or formalization session:
 
 ## 5. Wall Discipline (Relevance Gate) — added 2026-12-17 at the user's direction
 
-The project's goal is the **main wall**: is $P$ (resp. $M_8$, $M$) real closed, equivalently PRC (`FRONTS/trinomial-and-PRC.md` §1). Sessions have repeatedly drifted into per-field and per-degree work that cannot change its status. Examples: P8 checkpoints, row censuses, and the decic B5 search. The plan for wall work is `notes/algebraic/PLAN-wall.md`.
+**Scope (2026-12-22, user):** this section governs wall research only. Separate research tracks that the user has opened are not subject to it; they are listed in `notes/algebraic/ledger/INDEX.md` ("Separate tracks"). Current: `notes/beyond-octics/` (polynomials of degree $\ge 9$ over $P$).
+
+The project's goal is the **main wall**: is $P_{\mathrm{Alg}}$ (resp. $M_8$, $M$) real closed, equivalently PRC (`FRONTS/trinomial-and-PRC.md` §1). Sessions have repeatedly drifted into per-field and per-degree work that cannot change its status. Examples: P8 checkpoints, row censuses, and the decic B5 search. The plan for wall work is `notes/algebraic/PLAN-wall.md`.
 
 1. **Relevance gate.** Before any computation, write down (i) the *uniform* statement it bears on, meaning one about all fields, all curves or all degrees, or a theorem about a class of constructions, and (ii) what happens to that statement's status under each outcome. If no outcome changes a node on the wall map (`PLAN-wall.md` §3), do not run it. For the purposes in rule 2(a)–(c), the statement may instead be the heuristic, proof chain or family named there.
 2. **Per-instance work is a tool, not a result.** One more field, degree or row, or one more conditional reduction for one degree, is not progress, and benchmarks, censuses and "the next field / degree" stay banned. Per-instance computations are allowed (refined 2026-12-22 at the user's direction):

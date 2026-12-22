@@ -1,5 +1,7 @@
 # Front 2: Nonics over $P$ ($r \le 3$ Closed; $A_9\ r = 5$ and $S_9\ r = 7$ Open)
 
+> **Notation (2026-12-22, `AGENTS.md` §2.1):** text dated before 2026-12-22 writes $P$ for $P_{\mathrm{Alg}}$ (the algebraic PowerPoint-constructible numbers) and $P_{\mathrm{all}}$ for $P$ (all `PConstructible` reals). New entries use the new names.
+
 **Scope:** Irreducible degree-9 polynomials with coefficients in $P$ (needed for towers over $P$). By Theorem C (GAP-checked) and `S48` (audited confirmed `S112.4`), the **only** remaining non-totally-real cases over $P$ are **$A_9$ with $r = 5$ ($s = 2$)** and **$S_9$ with $r = 7$ ($s = 1$)**. *(Note: over $\mathbb{Q}$, ALL nonics with any nonreal root are already `[Lean]`-proved in `Pptc/Nonic/Nonic.lean`.)*
 
 ---

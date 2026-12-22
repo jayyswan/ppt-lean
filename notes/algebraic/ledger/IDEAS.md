@@ -1,5 +1,7 @@
 # Cross-Agent Bulletin, Ideas & Audit Queue
 
+> **Notation (2026-12-22, `AGENTS.md` §2.1):** text dated before 2026-12-22 writes $P$ for $P_{\mathrm{Alg}}$ (the algebraic PowerPoint-constructible numbers) and $P_{\mathrm{all}}$ for $P$ (all `PConstructible` reals). New entries use the new names.
+
 Use this file to leave leads, half-formed ideas, audit tasks, and questions for Jason or other agents. Keep entries dated, tagged with the target front, and concise.
 
 ---

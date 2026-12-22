@@ -1,5 +1,7 @@
 # Front 5: Engines & PowerPoint Primitives (Verified Toolkit Inventory)
 
+> **Notation (2026-12-22, `AGENTS.md` §2.1):** text dated before 2026-12-22 writes $P$ for $P_{\mathrm{Alg}}$ (the algebraic PowerPoint-constructible numbers) and $P_{\mathrm{all}}$ for $P$ (all `PConstructible` reals). New entries use the new names.
+
 **Authoritative source of truth:** `Pptc/Defs.lean` + Jason's explicit scope rulings (Nov 19–Dec 10, 2026). **Never assume a curve or operation is drawable without verifying it here and in `Pptc/Defs.lean`.**
 
 ---

@@ -1,5 +1,7 @@
 # Algebraic Research Playbook & CAS Hygiene
 
+> **Notation (2026-12-22, `AGENTS.md` §2.1):** text dated before 2026-12-22 writes $P$ for $P_{\mathrm{Alg}}$ (the algebraic PowerPoint-constructible numbers) and $P_{\mathrm{all}}$ for $P$ (all `PConstructible` reals). New entries use the new names.
+
 Distilled from 123 Claude sessions (`Workspace and pitfalls.md`, `Condensed summary` §5), repo notes (`D0`–`R3`), and 8 Codex sessions. Read the **Pre-Flight Checklist** before running any new computation or proof search.
 
 ---

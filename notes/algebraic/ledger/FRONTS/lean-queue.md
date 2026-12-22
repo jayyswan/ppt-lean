@@ -1,5 +1,7 @@
 # Front 6: Lean 4 Ground Truth & Formalization Queue (`Pptc/`)
 
+> **Notation (2026-12-22, `AGENTS.md` §2.1):** text dated before 2026-12-22 writes $P$ for $P_{\mathrm{Alg}}$ (the algebraic PowerPoint-constructible numbers) and $P_{\mathrm{all}}$ for $P$ (all `PConstructible` reals). New entries use the new names.
+
 **Verified repository state (2026-12-14):** **Zero live `sorry`s outside `Pptc/Scratch/`** across the entire algebraic library (all earlier grep matches were doc-comments).
 
 ---

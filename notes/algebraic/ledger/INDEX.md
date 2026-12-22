@@ -1,11 +1,16 @@
 # Algebraic World — Coordinated Research Ledger (`INDEX`)
 
+> **Notation (2026-12-22, `AGENTS.md` §2.1):** text dated before 2026-12-22 writes $P$ for $P_{\mathrm{Alg}}$ (the algebraic PowerPoint-constructible numbers) and $P_{\mathrm{all}}$ for $P$ (all `PConstructible` reals). New entries use the new names.
+
 **Last synthesized:** 2026-12-14  
 **Sources unified:**
 1. Repo notes `notes/algebraic/` (through 2026-12-11 `Nonic-five-cubic.md`) + Lean ground truth `Pptc/`
 2. Authoritative Claude Real Algebraics project `notes/imports/RealAlgebraicsProject/` (Sessions 25–123, through 2026-12-11)
 3. Codex research chain `notes/imports/codex-2026-12/` (8 sessions + 31 curated writeups, 2026-12-11 to 2026-12-13)
 4. Collaborator notes on Row E for nonics, `notes/imports/collaborator-2026-12-14/` (2 PDFs), checked in `notes/algebraic/Collab-nonic-rowE.md`. **Their $M$ is our $P$.**
+
+**Separate tracks** (opened by the user; not wall research, so `AGENTS.md` §5 does not apply):
+- [`notes/beyond-octics/`](../../beyond-octics/README.md) (2026-12-22): extend the degree-8 theorem over $P$ (`root_Pconstructible_deg8_coeffs`, already over all `PConstructible` coefficients `[Lean]`) to degree 9 and beyond.
 
 ---
 

@@ -1,5 +1,7 @@
 # Front 4: All-Degree Frontier — Trinomial Closure, PRC, Auxiliaries & Unbounded Towers
 
+> **Notation (2026-12-22, `AGENTS.md` §2.1):** text dated before 2026-12-22 writes $P$ for $P_{\mathrm{Alg}}$ (the algebraic PowerPoint-constructible numbers) and $P_{\mathrm{all}}$ for $P$ (all `PConstructible` reals). New entries use the new names.
+
 **Status:** **Highest-priority strategic front** (Jason's Dec 12 direction in Codex turn [171]: prioritize all-degree methods / unrestricted trinomials rather than spending all budget on degree-9-specific tricks that break above degree 10).
 
 **Three nested questions:**

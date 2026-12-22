@@ -1,5 +1,7 @@
 # Front 1: Totally Real Nonics ($A_9, S_9, \mathrm{PSL}(2,8), \mathrm{P\Gamma L}(2,8)$)
 
+> **Notation (2026-12-22, `AGENTS.md` §2.1):** text dated before 2026-12-22 writes $P$ for $P_{\mathrm{Alg}}$ (the algebraic PowerPoint-constructible numbers) and $P_{\mathrm{all}}$ for $P$ (all `PConstructible` reals). New entries use the new names.
+
 **Scope:** Totally real degree-9 fields ($r = 9$, $s = 0$) over $\mathbb{Q}$ and over $P$. Imprimitive nonics (cubic subfield) and solvable primitive nonics are already closed ($L \subseteq P$, `[Lean]` in `Pptc/Solvable/Main.lean`); nonics over $\mathbb{Q}$ with any nonreal root are closed (`[Lean]` in `Pptc/Nonic/Nonic.lean`). The remaining groups are $A_9, S_9, \mathrm{PSL}(2,8), \mathrm{P\Gamma L}(2,8)$ — equivalent over $P$ to `(\mathrm{RG}_{A_9})` and `(\mathrm{RG}_{\mathrm{PSL}(2,8)})` (`S82.4`).
 
 **Field distinction:** Every positive benchmark below (`voight-nonics`, `a9`, `offset-nonics`, `Engine O`, `Engine S`) uses the **full PowerPoint toolkit $P$** (rational quintic graphs, cubic Béziers, PH cubic offsets, sine curves). **Zero** totally real $A_9$ or $S_9$ fields are yet known in $M_8$ alone.

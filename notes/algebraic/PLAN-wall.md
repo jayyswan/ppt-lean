@@ -1,5 +1,7 @@
 # PLAN-wall — next session(s): attack the main wall directly
 
+> **Notation (2026-12-22, `AGENTS.md` §2.1):** text dated before 2026-12-22 writes $P$ for $P_{\mathrm{Alg}}$ (the algebraic PowerPoint-constructible numbers) and $P_{\mathrm{all}}$ for $P$ (all `PConstructible` reals). New entries use the new names.
+
 Written 2026-12-17 by Claude Code (Opus 5.5) at the user's request, after the decic B5 search
 (`Decic-B5-search.md`) was recognised as a per-field benchmark. This file is a **plan**. The only
 result in it is the identity in §1.2 `[exact]`; everything else is a target, a question, or an
