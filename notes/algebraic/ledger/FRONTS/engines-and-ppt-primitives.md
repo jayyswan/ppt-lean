@@ -62,7 +62,7 @@ Do **not** build a route assuming any of the following — each was explicitly r
 | **Row $D_K$** (`S77`, `S121.3`) | Cubic Bézier $\times$ $y = x^3$ | $P$ | $\{Q_4 = Q_5 = 0\}$ $(4,5)$ CI, deg **20** | Closes **every $r$**; norms from $w^3 = -A(t)$ |
 | **Row D4** (`D4`) | Two $P$-quartics (rotated) | $P$ ($F = 6$) | Hypersurface deg **$\ge 36$** | Killed for Lemma A |
 | **Row E3 / $G3_S$** (`S61`, `S123`) | General Bézier $\times$ fixed $\mathbb{Q}$-sextic $S$ | $P$ (gap-free) | Hypersurface deg **$> 43$** ($T_6$) | Not cubic-type (`S123`) |
-| **Fact 5 ($Z_K$)** | Bézier $\times$ Bézier | $P$ (8 dials) | Hypersurface deg **108** | Reaches $r \le 7$? |
+| **Fact 5 ($Z_K$)** | Bézier $\times$ Bézier | $P$ (8 dials) | Hypersurface deg **108**; node form (2026-12-22): quadric $3p_2-p_1^2=18$, octic $N(W-1)=N(W+1)$, node condition in $e_6,e_7,e_9$ `[exact]` | **Reaches every $r$, incl. 9** `[numerical]` (`notes/beyond-octics/D9-session-2.md`); was "$r \le 7$?" |
 | **Row EQ ($Z_{EQ}$ / $H_A$)** | Egg $\times$ $\mathbb{Q}$-quintic | $P$ (gap-free) | Deg **144** (nonics), **48** (decics $H_A$) | **Real reach 10** with genuine eggs (`S73.4`) |
 | **Row G ($Z_G$)** (`D0-G`) | Bézier $\times$ $P$-quartic | $P$ ($F = 7$) | Irreducible hypersurface deg **180** | Reaches every $r$ (incl. 7, 9); no line route |
 | **Row M2** (`S57`–`S58`) | Bézier $\times$ genuine egg | $P$ ($c_\tau = 0$) | Fixed generator $\ge 2638$ ($\ge 662$ $V$-orbits) | $r = 7$ only (nodal eggs disallowed) |

@@ -70,8 +70,26 @@ More generally **(Dn)** for degree $n$. (D9) would extend the current degree-8 t
   The cone variant ($\mathbb P^3$-sections of $H_4$ that are cones over plane quartics) has expected dimension $-1$;
   a numerical search found only degenerate solutions `[numerical]`.
 
+## Status after session 2 (2026-12-22, `D9-session-2.md`)
+
+- **Bézier × Bézier ($Z_K$) reaches every signature, including $r=9$** `[numerical]` (the ledger had "$r\le7$?").
+- **Node form** `[exact]`: with one Bézier normalised to $N:(W^2,W^3-W)$, the engine's nonics are
+  $g=s^4T(s)+L_q(T)(s)$, the image of an explicit polynomial map $\mathbb A^6\to\mathbb A^9$; $q$ is the node of the
+  second Bézier. Conditions on the Tschirnhaus element $W$: the quadric $3p_2-p_1^2=18$, the octic
+  $N(W-1)=N(W+1)$ (group law of $N$; free over $P$ by a real 9th root), and the node condition, which involves
+  $e_6,e_7,e_9$.
+- So $Z_K$ has lower codimension than D_K but its equations reach degree 9 in $W$ (it ties the *bottom*
+  coefficients). It is **not** a better target than (T-D_K). Correction of session 1 §5.2: D_K is best by
+  *degree*, not by codimension.
+- **Relaxation** `[proof-review]`, feasibility `[numerical]`: without the node condition the route closes by a $P$-line in
+  the quadric and an octic step, in every signature. The node condition is exactly "the Weierstrass partner is
+  singular, i.e. drawable". This locates the obstruction of the smooth-partner reduction (`nonic-levels.md` §5,
+  Lead C) as one explicit equation.
+
 ## Next steps
 
 1. Find any $P$-rational structure on $F(H_4)$ (7-dim, $K_F=\mathcal O(2)$ if smooth) that the symmetric
    form $6p_4-p_2^2$ provides and a general quartic lacks.
-2. Formalize T1 at exponent 9 when formalization is reopened.
+2. Partner search, seen from the node form: a drawable family with a free $P$-parameter whose crossings with
+   $N$ reproduce the 9 points of a *smooth* Weierstrass member of the pencil, plus known $P$-points (`D3.md` §5).
+3. Formalize T1 at exponent 9 when formalization is reopened.
