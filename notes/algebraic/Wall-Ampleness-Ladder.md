@@ -157,9 +157,8 @@ $A_i$, each with a field of degree $\ge\dim A_i$ in its endomorphism algebra.
   finite set of primes attached to $t$. This removes the obstacle "split primes must be chosen before $J$". Pre-registered failure:
   show that no field governs the character, because its Rédei-type matrix entries are not Frobenius conditions in any fixed field. That
   failure would be a decided no-go for the governing-field method on this step.
-- **Use the preprint-free version** (Elliptic Shifts "independent version", or the §6 two-orbit route). Elliptic Shifts Theorem 1 rests
-  on finiteness of Sha via an unaudited December 19 preprint. Under AGENTS rule 3 it should be treated as `[conditional]` until that
-  result is checked. The induction must not depend on it.
+- **Elliptic Shifts Theorem 1 is usable** (update 2026-12-22). The Sha input has an **external Lean proof**. In openai/math (commit 25d68c0), `lean/OAI/NumberTheory/ShaAV/Comparator.lean` proves `finite_tateShafarevich` for every abelian variety over every number field (full Sha). The definitions match the statement-only `lean/ComparatorChallenges/ShaAV.lean` word for word. A text audit of the 5,640-module import closure (only Lean and upstream Mathlib outside it) finds no `sorry`, no `axiom`, no `native_decide` and no kernel bypass (`scripts/EXT_lean_closure_audit.py`). Not yet kernel-checked here (`#print axioms` after a build). Jason's rule: an external result with a Lean proof
+  may be used. So the $k=n-5$ version is available, alongside the version that needs only the first square.
 
 **Cheap first test, already flagged open by Joint Families §7.** Do families exist at $r_0\le2$, where the base $X_{n,r_0}$ is rational
 and Theorems U and E say nothing? A rational or elliptic family of preparations with trivial character over a field in $P$ would settle
