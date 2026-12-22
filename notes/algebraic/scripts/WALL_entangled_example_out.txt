@@ -1,0 +1,10 @@
+n=3: deg = 8  irreducible: 1
+n=3: compositum factor degrees: [24]
+n=3: roots of f in J(s): 1
+n=3: sqrt(s_j^2+1) in J(s) for each root s_j of f in J(s): [1]
+n=3: f irreducible over J: 1
+n=3, t=56: prod(s_j^2+t) = 201601 square; theta_t factor degrees: [1, 1, 3, 3]
+n=5: galois group of f: [120, -1, 1, "S5"]
+n=5: real roots: 5
+n=5: deg = 32  irreducible: 1
+n=5: compositum factor degrees: [160]

@@ -1,0 +1,32 @@
+n=5  degrees 6..9  transitive groups with A_n quotient: [ [ 6, 12 ] ]
+n=6  degrees 7..11  transitive groups with A_n quotient: [ [ 10, 26 ] ]
+n=7  degrees 8..13  transitive groups with A_n quotient: [  ]
+n=8  degrees 9..15  transitive groups with A_n quotient: [ [ 15, 72 ] ]
+n=9  degrees 10..17  transitive groups with A_n quotient: [  ]
+n=10  degrees 11..19  transitive groups with A_n quotient: [  ]
+n=11  degrees 12..21  transitive groups with A_n quotient: [  ]
+n=12  degrees 13..23  transitive groups with A_n quotient: [  ]
+n=13  degrees 14..25  transitive groups with A_n quotient: [  ]
+n=14  degrees 15..27  transitive groups with A_n quotient: [  ]
+n=15  degrees 16..29  transitive groups with A_n quotient: [  ]
+n=5  degree 2n=10 attained: true
+n=6  degree 2n=12 attained: true
+n=7  degree 2n=14 attained: true
+n=8  degree 2n=16 attained: true
+n=9  degree 2n=18 attained: true
+n=10  degree 2n=20 attained: true
+n=11  degree 2n=22 attained: true
+n=12  degree 2n=24 attained: true
+n=13  degree 2n=26 attained: true
+n=14  degree 2n=28 attained: true
+n=15  degree 2n=30 attained: true
+n=5  minimal disjoint-entry degree (<=30): 
+[ 16, 1080 ]  group: (C2 x C2 x C2 x C2) : A5
+n=6  minimal disjoint-entry degree (<=30): 
+[ 16, 1654 ]  group: (C2 x C2 x C2 x C2) : A6
+n=7  minimal disjoint-entry degree (<=30): 
+[ 16, 1840 ]  group: (C2 x C2 x C2 x C2) : A7
+
+real	1m55.593s
+user	1m53.390s
+sys	0m0.687s

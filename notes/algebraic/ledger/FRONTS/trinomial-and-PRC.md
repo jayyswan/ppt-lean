@@ -81,6 +81,13 @@ All of these are **necessary conditions on restricted towers or map families** �
 
 ## 4. Immediate Next Actions (Top Priority)
 
+### 2026-12-22 · Witness collapse and entry steps (Claude Code)
+
+* [Entry Steps §2](../../Wall-Entry-Steps.md) [proof-review]. **Theorem A:** $n\ge5$, $G\in\{A_n,S_n\}$, $E$ any auxiliary field with $N\not\subseteq\hat E$, $x\in K$, $\sqrt x\in\hat EN$ $\Rightarrow$ $x\in c\{1,d\}K^{\times2}$, $c\in F$. Non-entangled auxiliary witness fields give only projective witnesses over the shift field (Cor. A2), so Joint Variety B / Joint Families / Helper Gonality cover them. **Example 2.3:** the entangled $J_t=F(\sum_j\sqrt{s_j^2+t})$ makes every generic rational shift honest (sharp; as hard as the target). [exact] `scripts/WALL_entangled_example.gp`.
+* [§3](../../Wall-Entry-Steps.md) [proof-review]. **Theorem C:** any tower, any base. The step at which $N$ enters has carrying constituent of degree $m\ge n$; $m=n$ ($n\ne6$) adjoins a root of $f$; root-free entries have $m\ge2n$ for $n\ge7$, $n\ne8$ (Prop. 3.2; [exact] GAP sweep `scripts/WALL_entry_degrees.g`).
+* [§4](../../Wall-Entry-Steps.md) **Cor. 4.1–4.3:** offset-line auxiliary freedom = root-free entry steps; Loop3 gap splits into (R5-dir) direct entries over non-$\mathfrak S_D$ bases and (R5-rf) root-free entries of degree $\ge2n$; engines of degree $<2n$ ($n\ge9$) never enter $N$ except by adjoining a root.
+* **Break point (NE):** root-free entry steps, engine equation of degree $\ge2n$ with a non-generic group having an $A_n$ quotient. Question (DE): disjoint entries of degree $\ge2^{n-2}$?
+
 ### 2026-12-22 · Chain check, and odd-tower helpers without the pencil (Claude Code)
 
 * [Chain Check](../../Wall-Chain-Check.md): rule (b) end-to-end validation of ES Thm 1 → Nearby Poles placement → drawing under `Pptc/Defs.lean`. Planted inputs $f=XR_1^2-(X+A)(X+B)$ with $(A,B)\in\{(1,3),(2,7),(1,8)\}$, every real embedding: unique crossing (independent 2-D root finding), Bézier and offset identities, guard readout and recovery all pass at $\le10^{-53}$ [numerical, 60 digits] `scripts/WALL_chain_e2e.py`. **F1:** the guard readout is a tangency of multiplicity 2 (legal: `inter_*` needs only a singleton); NP §3 should say so. **F2:** the readout is optional, because the placement point generates $F'(s)$.

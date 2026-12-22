@@ -600,6 +600,18 @@ Statuses are as of 2026-12-17.
 > - **New break point (ES-s)** ⊊ (ES-c): $A_n$-stable surfaces of $W_p$ (symmetric: preimages of curves in $\mathbb P(p-1,p,p+1,2p)$; or chiral). Both totally-real-capable
 >   engines (Chebyshev, Engine S) now carry one-step exclusions. Wall status unchanged; no root acquired.
 
+> **Status update 2026-12-22, latest+16 (`Wall-Entry-Steps.md`), offset line + R5 scope.** Results `[proof-review]`; checks `[exact]`
+> (`scripts/WALL_entry_degrees.g`, `scripts/WALL_entangled_example.gp`).
+> - **Theorem A (witness collapse):** $n\ge5$, $G\in\{A_n,S_n\}$, any auxiliary $E$ with $N\not\subseteq\hat E$: $\sqrt x\in\hat EN$ ($x\in K$) $\Rightarrow x\in c\{1,d\}K^{\times2}$, $c\in F$.
+>   Kummer module + $H^2(G,\mathbb F_2)\hookrightarrow H^2(G_1,\mathbb F_2)$; no parity condition. Non-entangled auxiliary witness fields give only base-field projective witnesses,
+>   so the fixed-field exclusions (Joint Variety B, Joint Families, Helper Gonality) cover all of them. **Example 2.3:** $J_t=F(\sum_j\sqrt{s_j^2+t})$ (degree $2^n$,
+>   $J_t\cap N=F$) makes every generic rational shift honest; sharp, but as hard as the target.
+> - **Theorem C (entry step), any tower, any base:** at the step where $N$ first enters the Galois closure, the carrying constituent has degree $m\ge n$; $m=n$ ($n\ne6$)
+>   $\Rightarrow$ the step adjoins a root of $f$; root-free $\Rightarrow m\ge2n$ for $n\ge7$, $n\ne8$ (Prop. 3.2; GAP sweep: no transitive group of degree in $(n,2n)$ with an
+>   $A_n$ quotient for $n=7,9..15$). Loop3's open item "first $A_D$-step producing another $A_D$-field" splits into (R5-dir) direct entries over non-$\mathfrak S_D$ bases
+>   and (R5-rf) root-free entries of degree $\ge2n$ with non-generic group.
+> - **New break point (NE):** root-free entry steps (engine equation of degree $\ge2n$, group with $A_n$ quotient, not $\supseteq A_m$). Wall status unchanged; no root acquired.
+
 ### A. Level 1: tower domination (main workstream)
 
 **A0. Definitions and the specialisation lemma.** This is the target to write and prove first.
@@ -887,3 +899,7 @@ Each row changes the status of a node. That is the test this plan applies to its
   (`[exact]` identities, Hilbert functions mod $\ell$, section budget; `[numerical]` ranks and eliminant roots). Lemma D (deficiency $\le4$ off $\Sigma_0\cup\{\mu_p\}$),
   Theorem 1 ($\operatorname{Sing}W_p$), Lemma C (conductor $\binom{p-2}2$: (ES-c) settled), Props 4.1–4.2 ($\Sigma_{00}$, $P_*$), Prop. O (ODPs), Theorem K$_S$
   (cov.gon $\ge q_p+2>2p$ for $p\ge8$; S118.4 Engine S row repaired), Theorem Ch$_S$ up to $A_n$-stable surfaces. Break point (ES-s).
+- 2026-12-22 (Claude Code, tenth session; offset line + R5 scope): `Wall-Entry-Steps.md` `[proof-review]`, checks `[exact]` in
+  `scripts/WALL_entry_degrees.g` (GAP transitive library) and `scripts/WALL_entangled_example.gp`. Theorem A (witness collapse for auxiliary fields with
+  $N\not\subseteq\hat E$), Example 2.3 (entangled $J_t$, sharpness), Theorem C (entry step: $m\ge n$; $m=n\Rightarrow$ root adjoined; root-free $\Rightarrow m\ge2n$),
+  Prop. 3.2, Cor. 4.1–4.3. Break point (NE).

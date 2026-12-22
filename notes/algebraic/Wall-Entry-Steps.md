@@ -1,0 +1,298 @@
+# Entry steps: auxiliary witness fields collapse, and the step where the splitting field enters
+
+2026-12-22 · Claude Code · Front 4 (offset line) and R5 (towers), `PLAN-wall.md` §0.3 and §4. Full $P$, $M_8$ and $M$ alike
+(§3 is a statement about arbitrary field towers). New proofs are **[proof-review]**. Scripts:
+`scripts/WALL_entry_degrees.g` (GAP, output `_out.txt`) **[exact]** and `scripts/WALL_entangled_example.gp` (PARI, output
+`_out.txt`) **[exact]**. No Lean. No per-degree work: all checks test a uniform statement (AGENTS §5, rule 2).
+
+## 0. Gate, summary, and what is new
+
+**Relevance gate (AGENTS §5).**
+- (i) *Uniform statements.*
+  - (a) Offset line. For every $f$ of degree $n\ge5$ with group $\supseteq A_n$: Nearby Poles Theorem 1 asks for $n-3$ forms
+    over the base $F$ that are honest at $s$. Can auxiliary fields $E\subseteq P$ supply honest witnesses that the base
+    cannot? Every existing exclusion (Joint Variety B, Joint Families, Odd Towers (HJ), Helper Gonality) was stated for
+    a *fixed* witness field.
+  - (b) R5 towers. In every $P$-construction of a root of $f$, what can the step look like at which the splitting field $N$
+    first enters the Galois closure? `Wall-Loop3.md` §2 proves its first-$A_D$-step lemma only over $\mathfrak S_D$-bases.
+    It leaves open "first $A_D$-steps that produce some other $A_D$-field" (Loop3 §7).
+- (ii) *Outcomes.* Either answer is a decided statement about all $f$ and all towers. "Auxiliary fields help in general"
+  would reopen every fixed-field exclusion. "They do not" extends all of them to arbitrary auxiliary fields, outside one
+  explicit class. Computations: one GAP sweep of the transitive-groups library testing Prop. 3.2 (counterexample search),
+  and one PARI check of Example 2.3 (a check of a proof step). Each took under two minutes.
+
+**Results.**
+1. **Theorem A (witness collapse)** (§2). Let $n\ge5$ and $G\in\{A_n,S_n\}$. Let $E/F$ be any algebraic extension whose Galois
+   closure $\hat E$ does not contain $N$. If $x\in K=F(s)$ is a square in $EK$, or merely $\sqrt x\in\hat EN$, then
+   $x\in c\,K^{\times2}$ or $x\in cd\,K^{\times2}$ for some $c\in F^\times$ ($d$ the discriminant).
+   - So a non-entangled auxiliary field yields exactly the **projective witnesses over the base** and nothing more.
+   - Proof: a Kummer-module argument, plus $H^2(G,\mathbb F_2)\hookrightarrow H^2(G_1,\mathbb F_2)$. No parity restriction.
+2. **Example 2.3 (sharpness).** For a generic shift $t\in F$, the field $J_t=F\big(\sum_j\sqrt{s_j^2+t}\big)$ has degree $2^n$. It
+   is totally real when $t>0$, has $J_t\cap N=F$, and $f$ stays irreducible over it. Yet $s^2+t$ is a square in $J_tK$.
+   So the hypothesis $N\not\subseteq\hat E$ cannot be dropped. Every rational shift becomes honest over an "entangled" field.
+3. **Theorem C (entry step)** (§3). Take any tower $F=E_0\subset\dots\subset E_s$ whose last Galois closure contains $N$, and let
+   $E_{j+1}=E_j(\beta_j)$ be the step at which $N$ first enters. Then:
+   - the constituent of $\beta_j$'s minimal polynomial carrying $N$ has degree $m\ge n$;
+   - if $m=n$ and $n\ne6$, then $E_{j+1}$ **contains a root of $f$**;
+   - if $n\ge7$ and $n\ne8$, then $m<2n$ already forces $m=n$ (Prop. 3.2).
+
+   Unlike Loop3's lemma, **the base is arbitrary**: it may contain any number of other $A_n$- or $A_D$-fields.
+4. **Consequences** (§4).
+   - (a) On the offset line, auxiliary fields add nothing beyond projective witnesses over the base unless the construction
+     contains a *root-free entry step* of degree $\ge2n$ (Cor. 4.1).
+   - (b) Loop3's open scope item ("first $A_D$-steps producing another $A_D$-field") narrows to two cases (Cor. 4.2): direct
+     entries over non-$\mathfrak S_D$ bases, and root-free entries by an engine equation of degree $\ge2n$ whose group is not
+     $A_m$ or $S_m$.
+5. **Break point (NE)** (§5): root-free entry steps of degree $\ge2n$.
+
+**What is not claimed.** No membership and no exclusion of the wall. Theorem C restricts the *shape* of an entry step; it
+does not show that none exists.
+
+## 1. Setting and notation
+
+- $F$ is a field of characteristic $0$ (in applications $F\subseteq P\cap\mathbb R$).
+- $f\in F[x]$ is irreducible of degree $n\ge5$ with roots $s=s_1,\dots,s_n$, splitting field $N$, group
+  $G=\mathrm{Gal}(N/F)\in\{A_n,S_n\}$, and discriminant $d$.
+- $K=F(s)$, $G_1=\mathrm{Stab}_G(1)$. For $x\in K^\times$ write $x_i$ for its conjugate with $s\mapsto s_i$ ($x_i\in N$).
+- $\Lambda=\ker\big(K^\times/K^{\times2}\to N^\times/N^{\times2}\big)\cong H^1(G_1,\mu_2)=\mathrm{Hom}(G_1,\mathbb Z/2)$. This is $\{1,[d]\}$
+  for $G=S_n$ and trivial for $G=A_n$.
+  - $[d]\ne1$ in $K$: $K/F$ is primitive, since $G$ is 2-transitive, so $K$ has no quadratic subfield.
+  - $\mathrm{Hom}(A_{n-1},\mathbb Z/2)=0$ for $n\ge5$; for $n=5$, $A_4^{\rm ab}=\mathbb Z/3$.
+- The *Kummer module* of $x$ is the subgroup $W_x\subseteq N^\times/N^{\times2}$ generated by $[x_1],\dots,[x_n]$. It is a $G$-quotient of the
+  permutation module $\mathbb F_2^n$ ($e_i\mapsto[x_i]$).
+  - For $G\supseteq A_n$, $n\ge5$, the submodules of $\mathbb F_2^n$ are $0$, $\langle\mathbf 1\rangle$, the sum-zero module $Z$, and
+    $\mathbb F_2^n$ (Mortimer; for $n$ odd $\mathbb F_2^n=\langle\mathbf 1\rangle\oplus Z$).
+  - So $\dim W_x\in\{0,1,n-1,n\}$:
+    - $0$: honest, $x\in\Lambda K^{\times2}$;
+    - $1$: all $[x_i]$ equal (projective);
+    - $n-1$: $N_{K/F}(x)$ a square, $x$ not projective;
+    - $n$: generic.
+  - $\Omega_x:=N(\sqrt{x_1},\dots,\sqrt{x_n})$ has degree $2^{\dim W_x}$ over $N$.
+
+## 2. Theorem A: witness collapse [proof-review]
+
+> **Theorem A.** Let $E/F$ be an algebraic extension with Galois closure $\hat E$, and assume $N\not\subseteq\hat E$. Let
+> $x\in K^\times$ with $\sqrt x\in\hat EN$ (for instance $x\in(EK)^{\times2}$). Then $\dim W_x\le1$, and $x\in c\,\Lambda\,K^{\times2}$ for some $c\in F^\times$.
+
+*Proof.*
+1. *Intersections.* $\hat E\cap N$ is Galois over $F$, so it is the fixed field of a normal subgroup of $G$. These subgroups are
+   $1$, $A_n$ and $G$. Since $N\not\subseteq\hat E$, $\hat E\cap N\subseteq F(\sqrt d)$, so $H:=\mathrm{Gal}(N/\hat E\cap N)\supseteq A_n$.
+2. *A centralising subgroup.* $\mathrm{Gal}(\hat EN/F)=\{(a,g)\in\mathrm{Gal}(\hat E/F)\times G:\ a|_{\hat E\cap N}=g|_{\hat E\cap N}\}$. Its normal
+   subgroup $\mathrm{Gal}(\hat EN/N)$ consists of the elements $(a,1)$. For $h\in H$, $(1,h)$ lies in the group and commutes with
+   every $(a,1)$.
+3. *Kummer.* All $\sqrt{x_i}$ lie in $\hat EN$, because $\hat EN/F$ is Galois. So $N(\sqrt{W_x})\subseteq\hat EN$, and
+   $\mathrm{Gal}(N(\sqrt{W_x})/N)$ is a quotient of $\mathrm{Gal}(\hat EN/N)$. The Kummer pairing
+   $\mathrm{Gal}(N(\sqrt{W_x})/N)\times W_x\to\mu_2$ is perfect and $\mathrm{Gal}(\hat EN/F)$-equivariant, with trivial action on $\mu_2$.
+   An element that centralises the left factor therefore fixes $W_x$ pointwise. By 2, $(1,h)$ fixes $W_x$. But $(1,h)$ acts on
+   $N$ as $h$, so $[x_i]=[x_{h(i)}]$. $H\supseteq A_n$ is transitive, so all $[x_i]$ are equal, to $\xi$ say, and $\dim W_x\le1$.
+4. *Invariance.* $\xi=[x_1]$ is fixed by $G_1$, since $x_1\in K$, and by $A_n$ by 3. Hence it is fixed by $\langle G_1,A_n\rangle=G$.
+5. *Descent.* The Hochschild–Serre sequences
+   $0\to H^1(G,\mu_2)\to H^1(F,\mu_2)\to H^1(N,\mu_2)^G\xrightarrow{\ \mathrm{tg}\ }H^2(G,\mu_2)$ and their analogues for $(K,G_1)$ are
+   compatible with restriction.
+   - $\xi$ is the image of $[x]\in H^1(K,\mu_2)$, so $\mathrm{res}^G_{G_1}\mathrm{tg}(\xi)=\mathrm{tg}_{G_1}(\xi)=0$.
+   - By Lemma A1 the restriction is injective, so $\mathrm{tg}(\xi)=0$ and $\xi=[c]$ with $c\in F^\times$.
+   - Then $x/c\in K^\times\cap N^{\times2}$ modulo $K^{\times2}$, which is $\Lambda$. $\square$
+
+**Lemma A1.** For $n\ge5$, restriction $H^2(G,\mathbb F_2)\to H^2(G_1,\mathbb F_2)$ is injective for $G=S_n$ and for $G=A_n$.
+
+*Proof.*
+- $G=S_n$. The universal-coefficient sequence $0\to\mathrm{Ext}(H_1,\mathbb F_2)\to H^2(-,\mathbb F_2)\to\mathrm{Hom}(H_2,\mathbb F_2)\to0$ is natural.
+  The inclusion $S_{n-1}\subset S_n$ is an isomorphism on $H_1=\mathbb Z/2$ (transpositions). It is an isomorphism on
+  $H_2=\mathbb Z/2$ for $n-1\ge4$ (Nakaoka stability, $H_k(S_m)\cong H_k(S_{m+1})$ for $m\ge2k$; cited). The five lemma finishes.
+- $G=A_n$. $H_1(A_n)=0$, so $H^2(A_n,\mathbb F_2)=\mathrm{Hom}(H_2(A_n),\mathbb F_2)=\mathbb F_2$, generated by the class of $2\cdot A_n$. Its restriction
+  to $A_{n-1}\supseteq A_4\ni(12)(34)$ is the preimage of $A_{n-1}$ in $2\cdot A_n$. That preimage is non-split, because
+  $(12)(34)$ lifts to an element of order 4 in $2\cdot A_n$. $\square$
+
+**Remarks.**
+- For $n$ odd there is a one-line alternative to step 5: $N_{K/F}(x)=\prod x_i\in x_1^n N^{\times2}=x_1N^{\times2}$, so $c=N_{K/F}(x)$.
+  Lemma A1 is what removes the parity condition. Without it, even $n$ would leave an exceptional $H^2$ class.
+- Theorem A needs nothing about $E$ beyond $N\not\subseteq\hat E$: no degree bound, no solvability, no reality. $E$ may be
+  infinite, for example the compositum of all fields in a class $\mathcal C$ of $P$-fields none of whose closures contains $N$.
+- *Positivity.* If $F\subseteq\mathbb R$ and $x$ is a square at a real place where $s$ is real, then $c$ (or $cd$) is positive there.
+  So $\sqrt c\in P$, and the witness is honest over $F(\sqrt c)\subseteq P$, as with Elliptic Shifts §5 projective witnesses.
+
+**Corollary A2 (witness field = shift field).** Let forms $T^2+bT+e$ have coefficients in a field $B\supseteq F$, with $N\not\subseteq\hat B$.
+- Any honest witness at $s$ over an auxiliary $E\supseteq B$ with $N\not\subseteq\hat E$ is a projective witness over $B(s)$, with
+  scalar in $B$. (Apply Theorem A over $B$; $f$ keeps group $\supseteq A_n$ over $B$ by step 1.)
+- So the rational points that matter are those of $X_{n,m}/N_h$ over the *shift field*. That is the object of
+  `Wall-Joint-Variety.md` Thm B and `Wall-Joint-Families.md`, whose fixed-field hypotheses now cover every non-entangled
+  auxiliary witness field.
+
+### Example 2.3 (sharpness) [proof-review; exact for $n=3,5$]
+
+Let $t\in F$ with $\dim W_x=n$ for $x=s^2+t$ (generic), and put $\theta_t=\sum_j\sqrt{s_j^2+t}$, $J_t=F(\theta_t)$. Then
+$\mathrm{Gal}(\Omega_x/F)=V\rtimes G$ with $V=\mathrm{Gal}(\Omega_x/N)\cong\mathbb F_2^n$ (sign changes). The claims:
+- $\mathrm{Stab}(\theta_t)\cap V=1$, since the $\sqrt{x_i}$ are $N$-linearly independent (distinct classes). Every $g\in G$ has a lift fixing
+  $\theta_t$. So $\mathrm{Stab}(\theta_t)$ is a complement $\cong G$, and $[J_t:F]=2^n$.
+- $J_t\cap N=F$, since the complement and $V$ generate. $f$ is irreducible over $J_t$, since the complement is transitive.
+- $\hat J_t=\Omega_x\supseteq N$: the core of a complement is the kernel of $G$ on $V$, which is trivial.
+- $\sqrt{s^2+t}\in J_tK$: the subgroup $\{(0,g):g(1)=1\}$ fixes $\sqrt{x_1}$.
+- $J_t$ is totally real if $t>0$ and $K$ is totally real.
+
+So the entangled field $J_t$ makes **every** generic rational shift honest, and Theorem A is sharp.
+
+$J_t$ is not offset-drawable: its branch data $-s_j^2$ are not in $P$. Under genericity, the compositum of $n-3$ such fields
+lies in $P$ only if $s\in P$ (Nearby Poles Thm 1 over the compositum). So entangled witness fields are as hard as the target.
+They are an obstacle class, not a route.
+
+`scripts/WALL_entangled_example.gp` `[exact]`:
+- $n=3$ ($f=x^3-4x+1$, $t=1$): $\deg\theta_t=8$; one compositum of degree $24$, so $f$ is irreducible over $J_t$; $\sqrt{s^2+1}\in J_t(s)$.
+- $n=5$ ($f=x^5-5x^3+4x-1$, group $S_5$, totally real, $t=1$): $\deg\theta_t=32$; one compositum of degree $160$.
+- Incidental: for $n=3$, $t=56$ gives $\theta_t$ factor degrees $[1,1,3,3]$, i.e. $\dim W_x=0$, an honest rational shift for this
+  cubic. (Degree 3 is outside the theorem's range; this only illustrates the module dichotomy.)
+
+## 3. Theorem C: the step at which $N$ enters [proof-review]
+
+Let $F=E_0\subset E_1\subset\dots\subset E_s$ with $E_{k+1}=E_k(\beta_k)$, and let $g_k\in E_k[x]$ be the minimal polynomial of $\beta_k$. This
+covers every $P$-, $M_8$- or $M$-construction, whatever the engine. Let $\tilde E_k$ be the Galois closure of $E_k$ over $F$. Assume
+$N\subseteq\tilde E_s$, for instance if some $s_i\in E_s$. The **entry index** is the least $j$ with $N\subseteq\tilde E_{j+1}$.
+
+Put $B=E_j$, $\hat B=\tilde E_j$, $\hat B'=\hat B(\sqrt d)$, and $g=g_j$.
+
+> **Theorem C.** With this notation:
+> 1. $\mathrm{Gal}(N\hat B'/\hat B')\cong A_n$. Every $\hat B'$-irreducible factor $h$ of $g$ satisfies $N\hat B'\subseteq N_h\hat B'$ ($N_h$ = splitting field).
+>    All these factors have a common degree $m$, and the transitive group $H=\mathrm{Gal}(N_h\hat B'/\hat B')\le S_m$ has $A_n$ as a quotient.
+>    Hence $\deg g_j\ge m\ge n$.
+> 2. If $m=n$ and $n\ne6$, then $E_{j+1}$ contains a root $s_i$ of $f$. If moreover $\deg g_j=n$, then $E_{j+1}=E_j(s_i)$.
+> 3. If $n\ge7$, $n\ne8$, and $E_{j+1}$ contains no root of $f$, then $m\ge2n$, and $H$ contains neither $A_m$ nor $S_m$.
+
+**Lemma 3.1 (standard).** Let $S\le\prod_iH_i$ be a subdirect product and $\pi:S\to T$ a surjection onto a nonabelian simple group.
+Then $\pi$ factors through the projection to some $H_i$.
+
+*Proof.* For two factors, $S_1=S\cap(H_1\times1)$ and $S_2=S\cap(1\times H_2)$ are normal and commute. If both $\pi(S_1)$ and $\pi(S_2)$ were
+nontrivial, each would be normal in $T$, hence equal to $T$, so $T$ would be abelian. So say $S_2\le\ker\pi$; then
+$\pi$ factors through $S/S_2\cong\mathrm{pr}_1(S)=H_1$. Induct on the number of factors. $\square$
+
+*Proof of Theorem C.*
+- (1) **The $A_n$ quotient.** $N\cap\hat B'$ is a normal subfield of $N$ different from $N$, by minimality of $j$ and
+  $[N:N\cap\hat B]\ge n!/2>2$. So $\mathrm{Gal}(N\hat B'/\hat B')\cong A_n$.
+- (1) **Localising it.** $\tilde E_{j+1}(\sqrt d)$ is the compositum over $\hat B'$ of the splitting fields of the conjugates $g^\tau\in\hat B[x]$. Its
+  group over $\hat B'$ is a subdirect product of the groups of these splitting fields. Lemma 3.1 puts the $A_n$ quotient on one
+  conjugate, $N\hat B'\subseteq N_{g^\tau}\hat B'$. Applying $\tau^{-1}$, which preserves $N$ and $\hat B'$, gives $N\hat B'\subseteq N_g\hat B'$.
+  Applying Lemma 3.1 again to the orbits of $\mathrm{Gal}(N_g\hat B'/\hat B')$ on the roots of $g$ gives one factor $h$ with $N\hat B'\subseteq N_h\hat B'$.
+- (1) **All factors.** $g$ is irreducible over $B$, so its $\hat B'$-factors are permuted transitively by $\mathrm{Gal}(\hat B'/B)$. Hence they
+  have one degree, and each satisfies the inclusion, since $N\hat B'$ is Galois over $F$.
+- (1) **The degree bound.** $|H|\ge n!/2>(n-1)!$ forces $m\ge n$ (Loop3 Lemma S(3)).
+- (2) **$H=A_n$.** $H\le S_n$ with an $A_n$ quotient has order $\ge n!/2$, so $H\supseteq A_n$. $S_n$ has no $A_n$ quotient, so $H=A_n$ and
+  $N_h\hat B'=N\hat B'$.
+- (2) **A root over $\hat B'$.** Take the factor $h$ with $h(\beta_j)=0$. Restriction maps $\mathrm{Gal}(N\hat B'/\hat B'(\beta_j))$ onto an index-$n$
+  subgroup $\bar U$ of $A_n$. For $n\ne6$, $\bar U$ is a point stabiliser $\mathrm{Stab}(i)\cong A_{n-1}$, so $s_i\in\hat B'(\beta_j)$.
+- (2) **Descent to $B(\beta_j)$.** Let $\Omega$ be a Galois closure over $F$ containing everything, $\Gamma=\mathrm{Gal}(\Omega/B(\beta_j))$ and
+  $\Delta=\mathrm{Gal}(\Omega/\hat B'(\beta_j))$. Then $\Delta\trianglelefteq\Gamma$, because $\hat B'(\beta_j)=\hat B'\cdot B(\beta_j)$ with $\hat B'/B$ Galois. $\Delta$ acts on
+  $\{s_1,\dots,s_n\}$ through $\bar U\cong A_{n-1}$, whose only fixed point is $i$ ($n-1\ge4$). $\Gamma$ normalises $\Delta$, so it preserves
+  $\mathrm{Fix}(\Delta)=\{i\}$. Hence $s_i\in B(\beta_j)=E_{j+1}$.
+- (2) **Equality.** $f$ is irreducible over $B$, since $\mathrm{Gal}(N\hat B/\hat B)\supseteq A_n$ is transitive, so $[B(s_i):B]=n$.
+- (3) By (2), $m\ne n$. By Prop. 3.2, $m\ge2n$. $A_m$ and $S_m$ ($m>n\ge5$) have no $A_n$ quotient. $\square$
+
+> **Proposition 3.2.** Let $n\ge9$ or $n=7$. A transitive group $H$ of degree $m$ with $A_n$ as a quotient has $m=n$ (and then
+> $H=A_n$ in its natural action) or $m\ge2n$. For $n=5,6,8$ the only exceptions with $n<m<2n$ are $A_5$ on $6$, $A_6$ on $10$,
+> and $A_8\cong\mathrm{GL}_4(2)$ on $15$ points.
+
+*Proof for $n\ge9$.* Let $\pi:H\to A_n$ be the quotient.
+- **Imprimitive.** Choose a maximal block system: $b$ blocks of size $a$, $a,b\ge2$, kernel $K_0$, and $\bar H$ primitive of degree $b$.
+  $\pi(K_0)\trianglelefteq A_n$, so it is $1$ or $A_n$.
+  - If $\pi(K_0)=1$, then $A_n$ is a quotient of $\bar H\le S_b$, so $b\ge n$.
+  - If $\pi(K_0)=A_n$, then $K_0$ is subdirect in $\prod_\Delta K_0^\Delta$ with $K_0^\Delta\le S_a$. Lemma 3.1 gives $a\ge n$.
+  - Either way $m=ab\ge2n$.
+- **Primitive, $\ker\pi=1$.** $H\cong A_n$ acts primitively of degree $m$. For $n\ge9$ every proper subgroup of $A_n$ of index
+  $<\binom n2$ is a point stabiliser (Dixon–Mortimer, *Permutation Groups*, Thm 5.2B; cited). Hence $m=n$ or $m\ge\binom n2\ge2n$.
+- **Primitive, $\ker\pi\ne1$.** $\ker\pi$ contains a minimal normal subgroup $M_0\cong T^k$ of $H$, which is transitive.
+  - *$T$ abelian.* Then $m=p^k$, and $A_n$ is a section of $H/M_0\le\mathrm{GL}_k(p)$. If $m<2n$, then
+    $|\mathrm{GL}_k(p)|<m^k\le m^{\log_2m}<(2n)^{\log_2 2n}<n!/2$ for $n\ge9$, which is impossible.
+  - *$T$ nonabelian, $C_H(M_0)=1$.* $A_n$ is a section of $H/M_0\le\mathrm{Out}(T)\wr S_k$. $\mathrm{Out}(T)$ is solvable (Schreier), so
+    $A_n$ is a section of $S_k$, and $k\ge n$. A faithful action of $T^k$ has degree $\ge k\,\mu(T)\ge5k$ (Easdown–Praeger; cited),
+    so $m\ge5n$.
+  - *$T$ nonabelian, $C_H(M_0)\ne1$.* Then there is a second regular minimal normal subgroup $M_1\cong M_0$, and $m=|T|^k$.
+    $A_n$ is a section of $M_1$ or of $\mathrm{Out}(T)\wr S_k$. So $|T|\ge n!/2$ or $k\ge n$, and $m\ge2n$ in both cases. $\square$
+
+*The cases $n\le8$:* `scripts/WALL_entry_degrees.g` **[exact]** runs through all transitive groups of degree $n<m<2n$. The
+results:
+- $n=7$: none;
+- $n=5$: only `TransitiveGroup(6,12)` $=\mathrm{PSL}_2(5)$;
+- $n=6$: only `TransitiveGroup(10,26)` $=\mathrm{PSL}_2(9)$;
+- $n=8$: only `TransitiveGroup(15,72)` $=\mathrm{GL}_4(2)$.
+
+The same sweep is an independent counterexample search for the proof above: it finds no hit for $9\le n\le15$ (all degrees
+$\le29$). Degree $2n$ is attained for every $5\le n\le15$, e.g. by $A_n\times C_2$, or by $f(x^2-c)$ in Remark 3.3.
+
+**Remark 3.3 (the $2n$ examples contain $s$).** The step $\beta=\sqrt{s+c}$, i.e. $g=f(x^2-c)$ of degree $2n$, is a non-natural
+entry with $m=2n$. Its field contains $s=\beta^2-c$. So "root-free" in Theorem C(3) is a genuine extra condition. Theorem C(3)
+says that every root-free entry has $m\ge2n$, not that every entry of degree $\ge2n$ is root-free.
+
+**Remark 3.4 (disjoint entries; exploratory).** Call the entry *disjoint* if $E_{j+1}\hat B'\cap N\hat B'=\hat B'$. Equivalently,
+$\pi(H_\beta)=A_n$, i.e. $\ker\pi$ is transitive. $J_t$ is the model case: it is disjoint, with $m=2^n$.
+- *Primitive and disjoint.* $\ker\pi=1$ is impossible, since a proper $H_\beta$ cannot map onto $A_n\cong H$. So $M_0\le\ker\pi$.
+  - In the affine case $A_n$ is a section of $\mathrm{GL}_k(p)$. For $n\ge9$ this needs $k\ge n-2$ (Wagner's bound on the minimal
+    degree of $A_n$ over $\mathbb F_p$, cited), so $m\ge2^{n-2}$.
+  - In the nonabelian cases $k\ge n$, as above.
+  - So primitive disjoint entries are exponentially large `[proof-review, sketch]`.
+- *Imprimitive and disjoint:* open.
+- *Data:* the GAP sweep finds that the minimal disjoint-entry degree for $n=5,6,7$ is $16$, attained by $2^4\!:\!A_n$ (affine).
+- *Question (DE):* do all disjoint entries have degree $\ge2^{n-2}$?
+
+## 4. Consequences
+
+**Corollary 4.1 (offset line).** Let $F\subseteq P\cap\mathbb R$, $K=F(s)$ totally real, $G\supseteq A_n$, and suppose $f$ has no root in $P$. Let
+$E\subseteq P$ be any field. Then one of the following holds:
+1. $N\not\subseteq\hat E$. Then every honest witness over $E(s)$ for a form over $F$ is a projective witness over $K$ with
+   scalar in $F$ (Theorem A). So $E$ is useless beyond the base for Nearby Poles Thm 1, Elliptic Shifts, Odd Towers C′ and
+   Moving Line.
+2. $N\subseteq\hat E$. Then *every* tower from $F$ to $E$ (in particular every $P$-construction of $E$) has a root-free entry step.
+   Its carrying constituent has degree $m\ge2n$ (for $n\ge7$, $n\ne8$), with a group having an $A_n$ quotient and containing
+   neither $A_m$ nor $S_m$. "Root-free" holds because $f$ has no root in $P\supseteq E_{j+1}$.
+
+So, for the offset line, the auxiliary-field freedom is exactly case 2. Everything else is the base-field projective problem,
+which `Wall-Joint-Variety.md` and `Wall-Joint-Families.md` treat geometrically and Odd Towers (HJ) arithmetically.
+
+**Corollary 4.2 (R5 scope).** Theorem C applies to every tower, with no $\mathfrak S_D$-hypothesis on the base. So in any
+$P$-construction of a root of $f$ ($n\ge7$, $n\ne8$), the entry step of $N$ is of one of two kinds:
+- (direct) an engine equation whose carrying constituent has degree $n$, which adjoins a root of $f$ at that step;
+- (root-free) an engine equation of degree $\ge2n$, with a non-generic constituent group (an $A_n$ quotient, not
+  $\supseteq A_m$), adjoining no root.
+
+Loop3's open item ("first $A_D$-steps that produce some other $A_D$-field", Loop3 §7) therefore splits into:
+- **(R5-dir)** direct entries over a base whose closure lies outside $\mathfrak S_D$. Loop3 Theorem F$_\mathfrak S$ handles direct entries
+  over $\mathfrak S_D$-bases only.
+- **(R5-rf)** root-free entries of degree $\ge2n$ with non-generic group.
+
+Steps with $n<m<2n$ are excluded outright, in every degree $n\ge9$ and over every base.
+
+**Corollary 4.3 (engines).** For $n\ge9$, over any base, the following never let $N$ enter:
+- degree-$\le8$ engines, Bézier$\times$Bézier (degree 9), square roots, conics and pure Chebyshev $T_p=c$ (dihedral);
+- every engine equation of degree $<2n$, except by adjoining a root of $f$ at that step.
+
+In particular, a trinomial, Chebyshev trinomial or Engine S step of degree $m$ with $n<m<2n$ either adjoins a root of $f$ or
+does not involve $N$ at all. Loop3 §2 had the degree bound $\ge D$ only over $\mathfrak S_D$-bases.
+
+## 5. Break point and scope
+
+**Break point (NE).** A root-free entry step: an engine equation $g$ over a $P$-base $B$ with $N\not\subseteq\hat B$, and a
+$\hat B(\sqrt d)$-constituent $H\le S_m$ with the following properties:
+- $m\ge2n$;
+- $H$ has an $A_n$ quotient realised by $N$;
+- $H$ contains neither $A_m$ nor $S_m$;
+- $E_{j+1}$ contains no root of $f$.
+
+For the offset line one needs such a field making $n-3$ shifts honest. This is strictly smaller than the unrestricted
+"auxiliary witness fields" question: Theorem A disposes of all non-entangled ones, Prop. 3.2 removes $n<m<2n$, and Theorem C(2)
+removes $m=n$. It is a uniform question about engine equations with **non-generic monodromy**, which Hilbert irreducibility
+makes thin but does not exclude.
+
+**Next tests** (write first; AGENTS §5 rule 2(c) applies to any data):
+1. For each engine family (trinomial $x^m+ax+b$, Chebyshev $T_m+ay+b$, Engine S, offset intersection), describe the locus of
+   parameters over $\hat B'$ where the group is non-generic and has an $A_n$ quotient. For trinomials the generic group is $S_m$.
+   Non-generic specialisations come from rational points on explicit Hurwitz-type curves. Expected shape: finitely many
+   components per $m$; test whether the components with an $A_n$ quotient have the imprimitive form of Remark 3.4.
+2. Question (DE) of Remark 3.4: the imprimitive disjoint case.
+3. Combine (R5-dir) with Loop3 Theorem F: does F$_\mathfrak S$ extend to bases whose closures contain $A_D$-fields linearly
+   disjoint from $N$? Lemma O$_\mathfrak S$ uses only Fact 0$_\mathfrak S$, which holds whenever $N_fk\cap\hat B$ is in $F(\sqrt d)$. That is the
+   step-1 fact above. A direct entry therefore satisfies Fact 0 by construction, which suggests Theorem F$_\mathfrak S$(O),(A) hold
+   verbatim for direct entries over *any* base. (A) also uses $k^{[D]}$-closure; this is not checked.
+
+**Scope.**
+- Theorem A: any characteristic-0 base, $n\ge5$, $G\in\{A_n,S_n\}$, any auxiliary algebraic extension with $N\not\subseteq\hat E$.
+- Theorem C(1),(2): any tower, $n\ge5$ (and $n\ne6$ in (2)). C(3): $n\ge9$ by proof, $n=7$ by exhaustive check.
+- Not covered: root-free entries of degree $\ge2n$ (the break point); bases where $f$ is reducible, which is excluded by
+  minimality of the entry index; transcendental steps (algebraic towers only).
+- Cited, not re-proved: Nakaoka stability, Mortimer's submodule lattice, Dixon–Mortimer Thm 5.2B, Easdown–Praeger,
+  Schreier's conjecture (CFSG), Wagner's bound (Remark 3.4 only).
