@@ -54,7 +54,7 @@ Do **not** build a route assuming any of the following — each was explicitly r
 | Engine / Row | Curves Crossed | Dials / Scope | Tschirnhaus Variety & Degree | Real Reach / Notes |
 | --- | --- | --- | --- | --- |
 | **T0** `[Lean]` | `power_law 9` $\times$ $\mathbb{Q}$-sextic | $\mathbb{Q}$ | $V_2 = \{p_1 = p_2 = 0\}$ (Meyer) | Closes all nonreal rational nonics |
-| **T1** `[Lean]` | `power_law 9` $\times$ $P$-quartic (`Lemma Q`) | $P$ | $V_4 = \{p_1 = \dots = p_4 = 0\}$ | $r \le 5$ (Rolle); closes $r \le 3$ via `S48` |
+| **T1** `[Lean]` at exponent 8 only; exponent 9 `[proof-review]` (same proof; CLAIMS §1, 2026-12-22) | `power_law 9` $\times$ $P$-quartic (`Lemma Q`) | $P$ | $V_4 = \{p_1 = \dots = p_4 = 0\}$ | $r \le 5$ (Rolle); closes $r \le 3$ via `S48` |
 | **T2** (`n=7,8` `[Lean]`) | `power_law ±1/2` $\times$ quartic graph | $P$ | Odd engine $t R(t^2) - e_9$ | 1 $P$-line in $L_{135}$ off pairing $\mathbb{P}^3$'s closes $r = 9$ |
 | **Row B5** (`S62`–`S65`, `nonic-b5`) | $\mathbb{Q}$-quintic graph $\times$ cubic Bézier $(t^2, a t^3 + b t)$ | $\mathbb{Q}$ (or $P$ + 1 inv $I$) | $V_A = \{p_1=p_3=p_5=0\} \subset \mathbb{P}(K\times\mathbb{Q})$ (Fano index 1) | Reaches $r = 9$! Local+Br proved; closed 6 Voight $S_9$ + 1 $A_9$ |
 | **Row E (`T6`)** (`D1E`) | $\mathbb{Q}$-sextic graph $\times$ Bézier $(t^2, \text{cubic})$ | $\mathbb{Q}$ ($F = 9, c_{\text{lin}} = 1$) | $25 p_3 p_7 = 21 p_5^2$ (deg **10**, contains $L_{135}$) | Normal form $\sigma(t)E(t^2)+r(t)$; dominated over $P$ |

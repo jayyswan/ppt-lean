@@ -1,0 +1,43 @@
+  start 0: max residual 1.51e-01, Q-gap 2.21e-02, 1-max|cos| 4.09e-06, cube rank 8
+  start 1: max residual 5.15e-05, Q-gap 1.14e-07, 1-max|cos| 6.66e-16, cube rank 5
+  start 2: max residual 9.32e-02, Q-gap 1.11e-03, 1-max|cos| 8.00e-06, cube rank 9
+  start 3: max residual 6.57e-13, Q-gap 2.14e-07, 1-max|cos| 0.00e+00, cube rank 4
+  start 4: max residual 1.71e-13, Q-gap 2.66e-08, 1-max|cos| 0.00e+00, cube rank 3
+  start 5: max residual 1.78e-15, Q-gap 2.78e-16, 1-max|cos| 0.00e+00, cube rank 5
+  start 6: max residual 6.98e-15, Q-gap 5.55e-17, 1-max|cos| 3.33e-16, cube rank 5
+  start 7: max residual 5.75e-07, Q-gap 1.36e-07, 1-max|cos| 1.11e-16, cube rank 5
+  start 8: max residual 1.64e-03, Q-gap 3.42e-04, 1-max|cos| 4.43e-06, cube rank 8
+  start 9: max residual 6.89e-02, Q-gap 1.40e-02, 1-max|cos| 4.52e-04, cube rank 9
+  start 10: max residual 4.44e-16, Q-gap 5.27e-16, 1-max|cos| 0.00e+00, cube rank 5
+  start 11: max residual 2.22e-15, Q-gap 4.61e-03, 1-max|cos| -2.22e-16, cube rank 3
+  start 12: max residual 1.33e-14, Q-gap 2.56e-08, 1-max|cos| 0.00e+00, cube rank 3
+  start 13: max residual 6.32e-02, Q-gap 6.11e-03, 1-max|cos| 1.40e-03, cube rank 9
+  start 14: max residual 1.07e-14, Q-gap 5.13e-17, 1-max|cos| 0.00e+00, cube rank 6
+  start 15: max residual 4.56e-15, Q-gap 8.33e-17, 1-max|cos| -2.22e-16, cube rank 5
+  start 16: max residual 8.69e-02, Q-gap 7.83e-04, 1-max|cos| 2.97e-06, cube rank 9
+  start 17: max residual 3.99e-14, Q-gap 3.88e-02, 1-max|cos| 0.00e+00, cube rank 3
+  start 18: max residual 6.66e-15, Q-gap 1.93e-02, 1-max|cos| -2.22e-16, cube rank 3
+  start 19: max residual 6.66e-16, Q-gap 8.27e-11, 1-max|cos| -2.22e-16, cube rank 5
+  start 20: max residual 4.55e-15, Q-gap 1.11e-16, 1-max|cos| 0.00e+00, cube rank 5
+  start 21: max residual 2.86e-14, Q-gap 1.37e-14, 1-max|cos| -2.22e-16, cube rank 5
+  start 22: max residual 7.76e-02, Q-gap 1.23e-02, 1-max|cos| 1.76e-04, cube rank 9
+  start 23: max residual 1.72e-05, Q-gap 3.74e-07, 1-max|cos| 1.23e-14, cube rank 5
+  start 24: max residual 1.78e-15, Q-gap 8.33e-17, 1-max|cos| 1.11e-16, cube rank 5
+  start 25: max residual 1.63e-14, Q-gap 1.04e-02, 1-max|cos| -2.22e-16, cube rank 3
+  start 26: max residual 2.00e-03, Q-gap 3.47e-05, 1-max|cos| 2.31e-03, cube rank 9
+  start 27: max residual 4.90e-13, Q-gap 9.83e-17, 1-max|cos| 0.00e+00, cube rank 6
+  start 28: max residual 3.30e-12, Q-gap 4.86e-07, 1-max|cos| -2.22e-16, cube rank 4
+  start 29: max residual 4.69e-15, Q-gap 5.83e-16, 1-max|cos| 1.11e-16, cube rank 5
+smallest max-residuals:
+  4.441e-16   Q-gap 5.274e-16   1-max|cos| 0.000e+00   cube rank 5
+  6.661e-16   Q-gap 8.267e-11   1-max|cos| -2.220e-16   cube rank 5
+  1.776e-15   Q-gap 2.776e-16   1-max|cos| 0.000e+00   cube rank 5
+  1.776e-15   Q-gap 8.327e-17   1-max|cos| 1.110e-16   cube rank 5
+  2.220e-15   Q-gap 4.609e-03   1-max|cos| -2.220e-16   cube rank 3
+  4.548e-15   Q-gap 1.110e-16   1-max|cos| 0.000e+00   cube rank 5
+  4.558e-15   Q-gap 8.327e-17   1-max|cos| -2.220e-16   cube rank 5
+  4.692e-15   Q-gap 5.829e-16   1-max|cos| 1.110e-16   cube rank 5
+  6.661e-15   Q-gap 1.931e-02   1-max|cos| -2.220e-16   cube rank 3
+  6.977e-15   Q-gap 5.551e-17   1-max|cos| 3.331e-16   cube rank 5
+exact solutions with cube rank <= 3 (3 proportional groups): 6
+nondegenerate exact solutions: 0 of 30

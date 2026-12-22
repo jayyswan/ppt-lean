@@ -1,0 +1,7 @@
+r = 9: real lines on H4 off diagonals: 109 of 120 starts; best min relative root gap = 0.0536
+r = 7: real lines on H4 off diagonals: 111 of 120 starts; best min relative root gap = 0.0545
+r = 5: real lines on H4 off diagonals: 119 of 120 starts; best min relative root gap = 0.0978
+r = 3: real lines on H4 off diagonals: 120 of 120 starts; best min relative root gap = 0.12
+r = 1: real lines on H4 off diagonals: 120 of 120 starts; best min relative root gap = 0.158
+
+[exited with code 0]

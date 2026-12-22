@@ -1,0 +1,9 @@
+(A) |PSL(2,8)| = 504  r in [1, 9]
+    |PGammaL(2,8)| = 1512  r in [1, 9]
+    A9: r in [1, 5, 9] (involutions = 2 or 4 disjoint transpositions); S9: r in [1, 3, 5, 7, 9]
+(B) on the D_K family: Q4 = 0 , Q5 = 0
+    in power sums (p1 = 0): Q4 = p2**2/24 - p4/4 ,  Q5 = -p2*p3/18 + p5/5
+(C) totally real points on X_K (p2 = 1) with distinct coordinates: 1251 of 2000 starts
+    widest-gap example: [ 0.378257 -0.296151 -0.405274  0.088176  0.467271 -0.193533 -0.48639
+  0.175705  0.271938]  min gap 0.0811
+    min of p4/p2^2 on {p1 = 0} (r = 9): 0.116667 < 1/6

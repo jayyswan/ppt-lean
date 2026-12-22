@@ -31,7 +31,8 @@ More generally **(Dn)** for degree $n$. (D9) would extend the current degree-8 t
   difference between the ℚ case and the $P$ case.
 - **$r\le3$ real roots** `[proof-audited][interval]` over $P_{\mathrm{Alg}}$ (old `nonics-over-P.md` §1,
   `S48.1`–`S48.2`, audit `S112.4`): a chain of steps of degree ≤ 6 reaching $V_4$, uniform in the field.
-  *To check:* that no step uses arithmetic of $P_{\mathrm{Alg}}$, so that it holds over $P$ as written.
+  *Checked 2026-12-22* (`D9-session-1.md` §2): no step uses arithmetic of $P_{\mathrm{Alg}}$; it holds over $P$
+  `[proof-review]`, modulo the exponent-9 engine gap noted there.
 - **$r=5$**: open. `notes/algebraic/Nonic-five-cubic.md` states its reduction for $F=P_{\mathrm{Alg}}$ or $P$:
   one $F$-line on a cubic surface $S_{x,L}$ whose 27 real lines have group $\mathrm{PSp}_4(3)$ closes the case
   `[proof-review][interval]`. Follow-ups: `Nonic-five-twisted-cubic.md`, `Nonic-five-eckardt.md`.
@@ -52,10 +53,25 @@ More generally **(Dn)** for degree $n$. (D9) would extend the current degree-8 t
   The practical consequence: aim for constructions valid on open chambers of each signature, as the
   degree-8 proof is.
 
-## Next steps (not started)
+## Status after session 1 (2026-12-22, `D9-session-1.md`)
 
-1. Check that the $r\le3$ chain works over $P$ as written (above).
-2. $r=5$ over $P$: choose a line on $S_{x,L}$ continuously across the $r=5$ chamber, or find a way
-   around needing one.
-3. $r=7$ and $r=9$: engines that can produce 7 or 9 real roots from data over $P$ (old
-   `engines-and-ppt-primitives.md` rows G, PH offset, Engine S).
+- **Case list over $P$:** open cases are $A_9$ $r=5$, $S_9$ $r=7$, and $r=9$ for $\mathrm{PSL}(2,8)$, $\mathrm{P\Gamma L}(2,8)$, $A_9$, $S_9$.
+  Solvable nonics over $P$ (any $r$, via trig) and imprimitive ones are done `[exact]` + `[proof-review]`.
+- **$r\le3$ holds over $P$**: S48.1 uses only that the base is Euclidean and closed under degree $\le8$
+  `[proof-review]` (chain itself `[proof-audited][interval]`). Gap: the engine $x^9=$ quartic is in Lean only
+  at exponent 8 (`Pptc/Octic/Engine.lean`); exponent 9 is the same proof.
+- **Decisive-step lemma (signature form)** `[proof-review]`: the step that splits $f$ has degree $\ge9$; if
+  it has degree 9 it produces a real root of $f$ and has the same $r$; transcendental steps never split $f$.
+- **Single uniform target (T-D_K):** a $P$-line on the quartic $H_4(K)=\{p_1=0,\ 6p_4=p_2^2\}\subset\mathbb P^7$
+  (then a quintic step gives a point of the D_K variety $X_K$; D_K = cubic Bézier $\times\ y=x^3$). Real lines on
+  $H_4$ exist off the diagonals in every signature `[numerical]`, so the obstruction is only $P$-rationality.
+- Attempt via lines through a point and the plane rulings of the second-order Klein quadric: break point is a
+  $P$-point on the Fano curve $\Gamma_Q$ of lines on a $(2,3)$ threefold, natural maps of degree $\approx189$ `[heuristic]`.
+  The cone variant ($\mathbb P^3$-sections of $H_4$ that are cones over plane quartics) has expected dimension $-1$;
+  a numerical search found only degenerate solutions `[numerical]`.
+
+## Next steps
+
+1. Find any $P$-rational structure on $F(H_4)$ (7-dim, $K_F=\mathcal O(2)$ if smooth) that the symmetric
+   form $6p_4-p_2^2$ provides and a general quartic lacks.
+2. Formalize T1 at exponent 9 when formalization is reopened.
