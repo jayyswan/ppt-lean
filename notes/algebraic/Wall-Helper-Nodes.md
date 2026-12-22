@@ -289,6 +289,10 @@ about $M$ or $M_8$.
 - Without such a mechanism, the density route to (CV$_K$) should be considered **closed in practice**: GF Theorem GF together
   with Theorem H′ and §5. The offset line then depends on sporadic preparations, and the wall map's other nodes deserve the
   next session.
+- *Amendment (2026-12-22, later).* "Closed in practice" is a heuristic judgement, not a proof. The project counts a route as dead
+  only when that is proven, so the density route stays **open**. [Helper Gonality](Wall-Helper-Gonality.md) Theorem A decides
+  one stratum (low interpolation weight). It does this by gonality rather than nodes, and moves the break point to high-weight or
+  rigidly split families.
 
 ## References
 
