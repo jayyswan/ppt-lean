@@ -80,4 +80,4 @@ Do **not** build a route assuming any of the following — each was explicitly r
 
 ## 5. Probe plan for new primitives (2026-12-22)
 
-`notes/ppt-curves/PLAN-probes-screenlock.md`: UI probes for claim (C) (no vector two-curve operation or curved non-disk pen), the screenlocking survey of drags and sliders (no new curve operation found; chart sliders are integer lattices), and the data-point-drag lead for P-sextic graphs. Desk research; nothing run yet.
+`notes/ppt-curves/PLAN-probes-screenlock.md`: UI probes for claim (C) (no vector two-curve operation or curved non-disk pen), an unverified catalogue of drags and sliders for screenlocking (recalled, not measured), and the data-point-drag lead for P-sextic graphs. Desk research; nothing run yet.
