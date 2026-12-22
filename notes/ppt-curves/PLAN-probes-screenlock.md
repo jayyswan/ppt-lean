@@ -137,7 +137,7 @@ translation, the offset distance), and the parameter bound counts parameters, no
 screenlocking matters only where PowerPoint *computes* something from the dragged value: a new curve family,
 or a value written into data that a downstream algorithm uses.
 
-### 3.1 Drag targets
+### 3.1 Drag targets (from existing repo surveys where cited; otherwise recalled, *to verify*)
 
 | Target | What PowerPoint does with it | Verdict |
 |---|---|---|
@@ -154,9 +154,9 @@ or a value written into data that a downstream algorithm uses.
 | 3-D model free rotation (glTF) | Raster render | Nothing (raster). |
 | Table column and row borders | Cell geometry | Rectangles. |
 
-### 3.2 Sliders in the Format panes
+### 3.2 Sliders in the Format panes (unverified catalogue)
 
-The schema types below are recalled, *to verify*. The stored resolution after a slider drag is measured in
+Everything in this table is recalled, not measured, and is *to verify*. The stored resolution after a slider drag is measured in
 probe S0.
 
 | Pane | Slider | Stored as | Effect on geometry | Verdict |
@@ -172,8 +172,10 @@ probe S0.
 | Chart: bar of pie | Second plot size, Gap | integer % | Rectangles and sectors | Lattice. |
 | Status-bar zoom | View zoom | View only | Part of the screenlocking mechanics, not geometry. |
 
-Conclusion of the desk survey: **no slider found feeds a curve operation that is new.** The fine-resolution
-sliders drive affine copies or raster effects. The chart sliders are integer lattices.
+**Status: hypotheses, not findings.** This table was written from memory of the ECMA-376 schema and of Office
+behaviour. No slider was dragged and nothing was measured. If the recalled storage types and effects are right,
+none of these sliders feeds a new curve operation: the fine-resolution ones drive affine copies or raster effects,
+and the chart ones store integers. Every row needs checking in PowerPoint (probe S0, plus a look at the output geometry).
 
 ### 3.3 Probe S0: slider resolution
 
