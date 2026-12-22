@@ -38,6 +38,7 @@ More generally **(Dn)** for degree $n$. (D9) would extend the current degree-8 t
   `[proof-review][interval]`. Follow-ups: `Nonic-five-twisted-cubic.md`, `Nonic-five-eckardt.md`.
 - **$r=7$**: open. The trace quadric $\{p_1=p_2=0\}$ has signature $(7,1)$ and no real lines (`S44.1`),
   and $x^9=$ quartic has at most 5 real roots (Rolle). Surviving engines: old `nonics-over-P.md` §3.
+- **Toolkit-conditional route for $r\le7$ (2026-12-22)** `[proof-review]` sketch: if $P$-coefficient sextic graphs become drawable (chart data-point drag in PowerPoint ≤ 2003 plus screenlocking; ruling pending), then $V_2$ has $P$-points whenever $r\le7$ (indefinite trace form over a Euclidean field), and $x^9=$ sextic closes $r=5,7$. See `../ppt-curves/PLAN-probes-screenlock.md` §4.
 - **$r=9$ (totally real)**: open, even over ℚ. Old `FRONTS/totally-real-nonics.md`.
 
 ## Structural remarks
