@@ -536,6 +536,22 @@ Statuses are as of 2026-12-17.
 > - **Next:** (1) the Lemma-T rigidity attempt for (GP$_0''$) using the $A_D$-module $H^0(2K_Y)$; (2) gonality $\ge D$ for curves of genus $\ge2$ on
 >   $V_{D-4}$, $D\ge8$ (would extend the no-go to the 3-fold engine).
 
+> **Status update 2026-12-22, latest+12 (`Wall-Tschirnhaus-Stable.md`), R5 line, Loop3 Next (2).** Results `[proof-review]`; checks `[exact]`
+> (`scripts/WALL_tschirnhaus_stable.py`).
+> - **Lemma 1:** $V_{D-m-1}$ is a **smooth** irreducible complete intersection for every $m<D$, since $\gcd(F,F')\mid Dq-Xq'$ leaves $\ge D-m$ distinct
+>   roots. So $K_V=\mathcal O(c_m)$ holds, and by BDELU (Compositio 2017, Thm 1.10) $\operatorname{cov.gon}(V)\ge c_m+2$. This is $\ge D$ from $D=8$ for the
+>   surface and from $D=10$ for the 3-fold.
+> - **Theorem SR (stable reduction):** Fact 0 acts on the **Hilbert point** $[C]$, not on $\bar{\mathbb Q}(C)$. A curve over an $\mathfrak S_D$-field with a closed
+>   $S_D$-invariant property either serves finitely many targets, or is $A_D$-stable, or moves in an $A_D$-stable family covering an $A_D$-stable
+>   subvariety of dimension $\ge2$. Rigid non-stable curves serve finitely many targets. This overturns the Loop3 §6 claim that Fact 0 cannot reach non-stable curves.
+> - **Theorem Q** ($x^D=$ quadratic, $D\ge8$). For each degree bound $d$, outside finitely many targets: no curve in $V_f$ over an $\mathfrak S_D$-field carries a
+>   pencil of degree $<D$ over it. Pencils of degree $\le c_2+1\approx D^2/2$ reduce to (GP$_0''$) on finitely many fixed $A_D$-curves.
+> - **Theorem C** ($x^D=$ cubic, $D\ge10$). The same holds, except through $A_D$-stable surfaces $V\cap\{\Phi=0\}$ (invariant $\Phi$, degree $\ge D-3$) that are
+>   **not** normal with canonical singularities and are covered by curves of gonality $<D$. **New break point (c$'$)**, strictly smaller than Loop3 (c).
+> - Scope: one step; Hilbert-generic fibres; exceptional set finite for each $d$, but not uniform in $d$; $D=7$ ($m=2$) and $D=8,9$ ($m=3$) not covered.
+> - **Next on this line:** (c$'$) via an adjoint-ideal $(\mathrm{BVA})$ bound, or Loop3 Next (1) (GP$_0''$) rigidity. Pencils of degree $>c_m+1$ on non-stable
+>   curves need a covering invariant that sees monodromy (pre-registered failure: general $S_n$-pencils).
+
 ### A. Level 1: tower domination (main workstream)
 
 **A0. Definitions and the specialisation lemma.** This is the target to write and prove first.
@@ -809,3 +825,6 @@ Each row changes the status of a node. That is the test this plan applies to its
 - 2026-12-22 (Claude Code, fifth session): `Wall-Chain-Check.md` (rule (b) end-to-end validation, ES → NP → Defs drawing, `scripts/WALL_chain_e2e.py`, all pass; findings F1/F2) and
   `Wall-Odd-Towers-General.md` `[proof-review]` (Theorem C′ ⊇ ON Thm C, break point (HJ) ⊊ (CYC), all $n$; Prop. E conjugate pairs elliptic; Lemma F fixed shifts genus $1+2^{m-1}(m-2)$;
   Remark H heuristic vs structure). Checks `[exact]` in `scripts/WALL_odd_towers_general.py`.
+- 2026-12-22 (Claude Code, sixth session; R5 line, Loop3 Next (2)): `Wall-Tschirnhaus-Stable.md` `[proof-review]`, checks `[exact]` in `scripts/WALL_tschirnhaus_stable.py`.
+  Lemma 1 ($V_{D-m-1}$ smooth), Lemma 2 ($A_D$-stable surfaces in the 3-fold have degree $\ge D-3$), Theorem SR (stable reduction via the Hilbert point), Theorems Q/C.
+  Break point (c$'$): non-canonical $A_D$-stable surfaces in $V_{D-4}$ covered by curves of gonality $<D$.
