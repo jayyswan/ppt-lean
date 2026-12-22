@@ -586,6 +586,20 @@ Statuses are as of 2026-12-17.
 > - **Next on this line:** (ES-c), which would give Theorem Ch for Engine S; or the two-step question on $\bar M_n$, a fibre product of moment surfaces over a curve
 >   with a rational parameter plane (§9.2 of the note). The latter is the first tower question with known singularities.
 
+> **Status update 2026-12-22, latest+15 (`Wall-Engine-S-Conductor.md`), R5 line, CM Next 1 (ES-c).** Results `[proof-review]`; checks `[exact]`/`[numerical]`
+> (`scripts/WALL_engine_s_conductor.py`).
+> - **Lemma D:** for $b_4\ne0$, $\gcd(F,F')$ divides the quartic $R=rq-4p^2b_4z^2$ (identity $z^{2p-3}R=z^{p-2}rE-2pb_4F'$, $E=2pF-zF'$), so the deficiency is $\le4$
+>   off $\Sigma_0$ except at the $\mu_p$ point. **Theorem 1:** $\operatorname{Sing}W_p=\Sigma_0\cup\{\delta\ge4\}$ (the Euler element $E\in W_4$ is always a tangent condition).
+> - **Lemma C ((ES-c) settled):** along $\Sigma_0\setminus\Sigma_{00}$, $W_p$ = ordinary $(p-2)!$-fold curve point $\times$ smooth; tangent cone the reduced CI $\{e_1=\dots=e_{p-2}=0\}$;
+>   conductor $c_p=\binom{p-2}2$ per branch (not the $\approx p^2/e^2$ of the CM §7 heuristic). Hilbert functions `[exact mod l]` for $p\le7$.
+> - **Props 4.1–4.2:** the strata $\Sigma_{00}$ ($p$ roots at 0) and $P_*$ ($p+1$ roots at 0) are resolved by one blow-up plus normalization; discrepancies $-p(p-3)/2$, $-(p-3)(p+2)/2$.
+>   **Prop. O:** every other deficiency-4 point is an ODP for every $p$ (the residue relation of the conditions is $q$, and $q(\xi)\xi^{p-1}=-2pb_4\ne0$).
+> - **Theorem K$_S$:** $\operatorname{cov.gon}(W_p)\ge q_p+2$, $q_p=\frac12(p-5)(p+1)$ ($p$ odd), $\frac12(p-4)(p+1)$ ($p$ even); $>n=2p$ for $p\ge8$, $\sim n^2/8$. The S94.4 Engine S row
+>   (gap S118.4) is repaired. **Theorem Ch$_S$:** the Chebyshev one-step exclusion for Engine S ($n=2p\ge16$, pencil degree $\le q_p+1$, totally real targets included), except
+>   via $A_n$-stable surfaces covered by curves of gonality $\le q_p+1$.
+> - **New break point (ES-s)** ⊊ (ES-c): $A_n$-stable surfaces of $W_p$ (symmetric: preimages of curves in $\mathbb P(p-1,p,p+1,2p)$; or chiral). Both totally-real-capable
+>   engines (Chebyshev, Engine S) now carry one-step exclusions. Wall status unchanged; no root acquired.
+
 ### A. Level 1: tower domination (main workstream)
 
 **A0. Definitions and the specialisation lemma.** This is the target to write and prove first.
@@ -869,3 +883,7 @@ Each row changes the status of a node. That is the test this plan applies to its
   `scripts/WALL_chebyshev_moment.py`. Remark R (TS engines miss totally real targets), Lemma Q, Prop S (Humbert-cone singularities of $\bar M_n$), Theorem K
   (cov.gon $\ge\gamma_n\sim n^2/4$; S118.4 $M_{n,K}$ repaired), Lemma 4′ (TS (GP$_0''$) clauses vacuous), Theorem Ch (totally real included), Prop N (Engine S model
   non-normal). Break point (ES-c).
+- 2026-12-22 (Claude Code, ninth session; R5 line, (ES-c)): `Wall-Engine-S-Conductor.md` `[proof-review]`, checks in `scripts/WALL_engine_s_conductor.py`
+  (`[exact]` identities, Hilbert functions mod $\ell$, section budget; `[numerical]` ranks and eliminant roots). Lemma D (deficiency $\le4$ off $\Sigma_0\cup\{\mu_p\}$),
+  Theorem 1 ($\operatorname{Sing}W_p$), Lemma C (conductor $\binom{p-2}2$: (ES-c) settled), Props 4.1–4.2 ($\Sigma_{00}$, $P_*$), Prop. O (ODPs), Theorem K$_S$
+  (cov.gon $\ge q_p+2>2p$ for $p\ge8$; S118.4 Engine S row repaired), Theorem Ch$_S$ up to $A_n$-stable surfaces. Break point (ES-s).
