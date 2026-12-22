@@ -81,6 +81,13 @@ All of these are **necessary conditions on restricted towers or map families** �
 
 ## 4. Immediate Next Actions (Top Priority)
 
+### 2026-12-22 · Helper curves must be very nodal: Hodge-index bound at the Governing Field break point (Claude Code)
+
+* [Helper Nodes §2–3](../../Wall-Helper-Nodes.md) [proof-review]. For a family over any curve $\Gamma$ (genus $\gamma$), with $u$ of polar degree $m$ and $s$ of total pole order $f<m$ placewise (GF Prop. F at poles of $Y$), the helper curve is a member of the pencil $\{a-u^{2k}=c\}$. It has $\Gamma'\equiv k\infty_-+2kmF$ and $\Gamma'^2=2k^2(2m-f)$, and $k$-branch base points over the poles of $u$. **Prop. 2:** $g(\tilde\Gamma')=1+k(\gamma-1)+km(n+p+k-3)-\delta_{\rm nb}$, independent of $Y$. Node-free families are dense. Discriminant degree, simple part and $h$-square part are [exact] on six families, $n=9$–$12$ (`scripts/WALL_helper_nodes.py`).
+* [§4](../../Wall-Helper-Nodes.md) [proof-review]. **Theorem H:** one vanishing difference class $c_i-c_1$ forces $\delta_{\rm nb}\ge\frac12k^2m$ (Hodge index on the étale double cover; base points can supply at most half of what is needed). **Theorem H′:** (T2), hence (T1), forces $\delta_{\rm nb}\ge(1-2^{1-2g})k^2m$ (Fourier form on the $(\mathbb Z/2)^{2g}$ cover; node vectors form a binary code of distance $\ge k^2m/2$). **Cor. H1:** (T1)/(T2) fail on all node-free families; this reproves GF Lemma 1. **Cor. H2:** density on families of dimension $\ge2$ needs a helper variety that is non-normal off its base locus. The cup-product invariant is void (pre-registered failure).
+* §5, heuristic: the required nodal stratum has expected dimension $\lesssim n-(k^2-n-2)m<0$ in every degree. A solution must be a non-transverse point.
+* **Break point (strictly smaller):** a non-transverse family over genus $\le1$ with $\ge(1-2^{1-2g})k^2m$ helper nodes that kill the classes. Recommendation: no computer search; continue only with a named mechanism forcing the coincidences, otherwise treat the density route to (CV) as closed in practice. Wall status unchanged; no root acquired.
+
 ### 2026-12-22 · Governing fields for the Elliptic Shifts character: decided no-go (Claude Code)
 
 * [Governing Field §2](../../Wall-Governing-Field.md) [proof-review]. **Lemma 1:** at a fixed generator, the honest test (T1), the projective test (T2) and the two-orbit comparison (T3) all fail at the generic point of the $u$-line, even over $\bar{\mathbb Q}$. Proof by divisors on $C_D$: $a=2(hv-R_*)$ has a simple zero at $\infty_+$, so $\bar{\mathbb Q}(X)/\bar{\mathbb Q}(C_D)$ is cyclic of degree $2k$ with unique quadratic subfield $\bar{\mathbb Q}(C_D)(\sqrt a)$. Hypotheses (H1)–(H2) checked on $S_9$/$S_{10}$ inputs [exact] (`scripts/WALL_governing_field.py`).
