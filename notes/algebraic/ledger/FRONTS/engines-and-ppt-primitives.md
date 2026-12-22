@@ -37,7 +37,7 @@ Do **not** build a route assuming any of the following — each was explicitly r
 
 | Disallowed / Unavailable Primitive | Ruling & Reason | What It Kills |
 | --- | --- | --- |
-| **Graphs of degree $\ge 5$ polynomials with $P$ coefficients** | Jason, Nov 19 (`S51.3` moot) | $P$-quintic/sextic base curves; only $\mathbb{Q}$-graphs $\deg \le 6$ and $P$-quartic graphs (`T1`) exist. |
+| **Graphs of degree $\ge 5$ polynomials with $P$ coefficients** | Jason, Nov 19 (`S51.3` moot) | $P$-quintic/sextic base curves; only $\mathbb{Q}$-graphs $\deg \le 6$ and $P$-quartic graphs (`T1`) exist. *2026-12-22:* a chart data-point drag (PowerPoint ≤ 2003, *to verify*) plus screenlocking would lift this; ruling pending (`../IDEAS.md` §3 Q7, `../../../ppt-curves/PLAN-probes-screenlock.md` §4). |
 | **Rational-function graphs $y = A(x)/B(x)$ of degree $> 1/1$** | Jason, Dec 10 | Direct `S120.2` drawability of the `S119` $\mathrm{P\Gamma L}(2,8)$ family; only degree-1/1 hyperbolas exist. |
 | **Two-curve combining operations** (sum/product/quotient of curves) | `Z4`, `Y1c`, Jason Dec 1 | `W1` holds for the whole toolkit: curves interact only through $P$-numbers. |
 | **Unboundedly many $P$-parameters with linear degree growth** | `G2`, Jason Dec 1 | `Route 2` & Wooley `(BD)`: offset towers give $M_j \le 6 + 3j$ vs $D_j = (j+2)2^j$ ($M \approx 3\log_2 D$). |
@@ -77,3 +77,7 @@ Do **not** build a route assuming any of the following — each was explicitly r
 
 - Every algebraic curve in `Pptc/Defs.lean` has the form $\mathrm{Aff} \circ (\mathrm{offset} \circ \mathrm{Aff})^j(B)$, with parameter count $M_j \le 6 + 3j$ and degree $D_j = (j+2) 2^j$ (`G2.md`, `S111.3`).
 - Because every non-base offset summand adds a binary-quadratic square root $\sqrt{Q_j(t)}$, the circle-method / Wooley invariant is trapped at $\dim X / R \le 4/n + 1/e + o(1)$ (`Q3.md`). Breaking `W1` inside $P$ requires either **towers** (not single drawings) or a genuinely new curve constructor with $\ge c \cdot n$ $P$-parameters per $K$-condition (a `Defs.lean` change — Jason's decision only).
+
+## 5. Probe plan for new primitives (2026-12-22)
+
+`notes/ppt-curves/PLAN-probes-screenlock.md`: UI probes for claim (C) (no vector two-curve operation or curved non-disk pen), the screenlocking survey of drags and sliders (no new curve operation found; chart sliders are integer lattices), and the data-point-drag lead for P-sextic graphs. Desk research; nothing run yet.
