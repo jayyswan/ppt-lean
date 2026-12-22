@@ -751,6 +751,18 @@ candidate for an L2 invariant.
 >   Method no-gos count only if they settle a proposed route. Audit each session's main claim before building on it.
 > - **Not scheduled:** R5 per-engine one-step exclusions ((c″), (ES-s)); R5 loop measures; R4 ((B-ord), a methods node); full
 >   ampleness of $\mathbb Q^{\rm solv}$ (A2), which overshoots. None is declared dead.
+> - **Done 2026-12-22 (session after the review):** R-d, the audit ([Audit-Entry-Steps-Odd-Towers](Audit-Entry-Steps-Odd-Towers.md)):
+>   Entry-Steps Thms A, C, Prop. 3.2, Cor. 4.1–4.3 and Odd Towers General Thm C′, Prop. E, Lemma F **pass** ([proof-audited], same
+>   model family; scripts rerun with GAP/PARI/SymPy). Scope note: C′ needs an $n$-cycle in $G$ (vacuous for $A_n$, $n$ even).
+>   R-c ([Quadratic Layer](Wall-Quadratic-Layer.md)): Lemma Q1 puts ES Thm 1 and Prop. E on one quartic
+>   $\sigma^2=\Delta w^4+2pw^2+1$; the layer is finite at each generator (Audit-RL-4 Prop. B) and family-free at ES generators
+>   (Joint Families via a finite map). Neither pre-registered outcome occurred: no uniform bound is provable (uniform Mordell–Lang
+>   depends on rank), and there is no many-pairs mechanism. **R-c stopped.** Elliptic Shifts Thm 1 (non-Lean parts) is still
+>   unaudited.
+> - **NEXT SESSION: Arena E, Entry-Steps §5 Next 1, positive side first.** Name an engine equation over a $P$-base whose
+>   non-generic group realises an entangled witness field (one making $\ge n-3$ shifts honest), and pre-register its failure.
+>   Per-engine exclusions of root-free entries count only if they settle that named route (§0.1 exception-shaving clause). A lead
+>   with the caveat is in IDEAS (trinomial $m$-cycle inertia).
 
 > **Previous target (set 2026-12-21 by Jason; superseded 2026-12-22 by the block above): the open positive step of [Elliptic Shifts](Wall-Elliptic-Shifts.md)** (§0.3, entry "2026-12-21, Elliptic Shifts" above).
 > - **Target:** for a general totally real $S_n$ input, either force the unramified quadratic character $d=t^{n\bmod2}(Y+t)$ to vanish on the quotient (9), or construct the needed projective square directly. Elliptic Shifts §6 gives a second route: make the characters of two helper orbits agree after pullback.
@@ -935,3 +947,6 @@ Each row changes the status of a node. That is the test this plan applies to its
 - 2026-12-22 (Claude Code, review addendum): Jason left the direction to the review. `Wall-Review-2026-12-22.md` §6: all wall effort on square
   certificates, in two arenas (B: base-field points with the generator moving; E: entangled auxiliary fields via root-free entry steps). The Ampleness
   Ladder assessment re-read: (A2) not recommended (overshoot); (A4) is the solvable case of Arena B. §4 reset accordingly.
+- 2026-12-22 (Claude Code, R-d + R-c): `Audit-Entry-Steps-Odd-Towers.md` (all audited items pass; DM 5.2B citation replaced by a
+  Bochert argument; C′ scope note) and `Wall-Quadratic-Layer.md` (Lemma Q1 [proof-review], checks `[exact]` in
+  `scripts/WALL_quadratic_layer.py`; R-c stopped, neither outcome). Next: Arena E.
