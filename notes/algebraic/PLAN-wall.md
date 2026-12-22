@@ -77,6 +77,10 @@ frozen. Every live route ends at (B-ord) (Y-av)$_{R(t)}$ or at (B-ar) L2-arithme
   - or a decided, unconditional statement that is strictly weaker than the wall.
 - Positive (membership) claims must use $\mathcal T_M^{L}$ (solvable steps only adjoin elements of $L$), not $\mathcal T_M$
   (`Wall-Review` §2.4).
+- **Exception-shaving clause (added 2026-12-22, `Wall-Review-2026-12-22.md` R-a).** A "strictly smaller" break point counts
+  only if a complete proof at that point would settle a node of the wall map, or a uniform statement about towers. Shrinking
+  the exceptional set of a one-step (single-engine, single-step) no-go does not count: W1 already settles single steps (§0.2).
+  Per-engine one-step exclusions are allowed only as an explicitly labelled repair of an existing claim (e.g. S94.4/S118.4).
 
 ### 0.2 Toolkit scope (added 2026-12-19 at Jason's prompt: "are we using all the powerful tools?")
 
@@ -727,7 +731,24 @@ candidate for an L2 invariant.
 
 ## 4. The next session, step by step
 
-> **NEXT SESSION (set 2026-12-21 by Jason): the open positive step of [Elliptic Shifts](Wall-Elliptic-Shifts.md)** (§0.3, entry "2026-12-21, Elliptic Shifts" above).
+> **NEXT SESSION (set 2026-12-22, [Wall-Review-2026-12-22](Wall-Review-2026-12-22.md), at Jason's request). Supersedes the
+> 2026-12-21 target below.** Order: R-d → R-b → R-c → R-e; R3 of the 2026-12-19 review when a line stops.
+> - **R-d, audit first.** Independent audit of Entry-Steps Theorems A and C and Prop. 3.2 (the base of R-b). Before R-c, audit
+>   Odd Towers General Theorem C′ and Prop. E, and the non-Lean parts of Elliptic Shifts Theorem 1.
+> - **R-b, R5 restarted from Entry-Steps Theorem C.** The engine census of one-step exclusions is paused: (c″) and (ES-s) stay
+>   recorded and are not targets (§0.1 exception-shaving clause). Write first: does a root-free entry (degree $\ge2n$,
+>   non-generic group) give a monotone invariant around the loop, or can it be followed by a cheaper direct entry? Short first
+>   item: Entry-Steps §5 Next 3, (R5-dir). Pre-registered failure: imprimitive entries of degree in $[2n,2^{n-2})$
+>   (question (DE)).
+> - **R-c, offset line, one session then decide.** (HJ) has the shape of (B-ar) (a comparison, not an equivalence). The one
+>   session: can shifts chosen after $s$, from quadratic layers $\mathbb Q(\sqrt q)$ with $q$ varying, make $\ge n-3$ forms
+>   honest at one generator? Check overlap with Audit-Reciprocal-Lift-4 Prop. A and Joint Families first. Bounded number
+>   proved ⇒ stop the offset line at (HJ) with scope; unbounded mechanism ⇒ continue with rank growth for $E_t$. No further
+>   method no-gos at (HJ) unless they settle (HJ).
+> - **R-e.** R4 of the 2026-12-19 review (constructive (B-ord)), once, with its two-session budget and stop rule.
+> - **Cadence (R-f).** Each research session's main claim is audited before the next session builds on it.
+
+> **Previous target (set 2026-12-21 by Jason; superseded 2026-12-22 by the block above): the open positive step of [Elliptic Shifts](Wall-Elliptic-Shifts.md)** (§0.3, entry "2026-12-21, Elliptic Shifts" above).
 > - **Target:** for a general totally real $S_n$ input, either force the unramified quadratic character $d=t^{n\bmod2}(Y+t)$ to vanish on the quotient (9), or construct the needed projective square directly. Elliptic Shifts §6 gives a second route: make the characters of two helper orbits agree after pullback.
 > - **Constraints:**
 >   - The split primes must be chosen **before** the helper field $J$ is known.
@@ -903,3 +924,7 @@ Each row changes the status of a node. That is the test this plan applies to its
   `scripts/WALL_entry_degrees.g` (GAP transitive library) and `scripts/WALL_entangled_example.gp`. Theorem A (witness collapse for auxiliary fields with
   $N\not\subseteq\hat E$), Example 2.3 (entangled $J_t$, sharpness), Theorem C (entry step: $m\ge n$; $m=n\Rightarrow$ root adjoined; root-free $\Rightarrow m\ge2n$),
   Prop. 3.2, Cor. 4.1–4.3. Break point (NE).
+- 2026-12-22 (Claude Code, review at Jason's request): `Wall-Review-2026-12-22.md`. No new mathematics. Verdict: discipline held; the R5 line
+  drifted into a per-engine census of one-step exclusions (TS-Stable, TS-Adjoint, Chebyshev-Moment, Engine-S-Conductor), and the offset line's
+  break point (HJ) has the shape of (B-ar). §0.1 exception-shaving clause added (also AGENTS §5.8). §4 next session reset: audit Entry-Steps,
+  R5 from Entry-Steps Theorem C, one quadratic-layer session on the offset line, R4 once.
