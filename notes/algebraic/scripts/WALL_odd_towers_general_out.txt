@@ -1,0 +1,7 @@
+[1] norm identity prod(t+Y_j) = (-1)^n D(-t): ok for n = 2..7
+[2a] (beta+gamma sqrt q)^2 = s^2+a+b sqrt q  <=>  E_t: ok
+[2b] det(l Q1 + m Q2) = l*(a*l + b*m)*(l**2*q - m**2)
+[2c] E_t smooth for (a,b,q) in {(5,1,2),(7,2,3),(11,3,5),(3,1,5)}; singular when b=0 or a^2=qb^2; points (1:0:+-1:0): ok
+[3a] genus 1+2^(m-1)(m-2) (R-H = adjunction) for m=1..8: [0, 1, 5, 17, 49, 129, 321, 769]
+[3b] Gamma_T smooth for T = {1,2}, {1,2,3}, {2,3,7}: ok
+All checks passed.

@@ -81,6 +81,14 @@ All of these are **necessary conditions on restricted towers or map families** �
 
 ## 4. Immediate Next Actions (Top Priority)
 
+### 2026-12-22 · Chain check, and odd-tower helpers without the pencil (Claude Code)
+
+* [Chain Check](../../Wall-Chain-Check.md): rule (b) end-to-end validation of ES Thm 1 → Nearby Poles placement → drawing under `Pptc/Defs.lean`. Planted inputs $f=XR_1^2-(X+A)(X+B)$ with $(A,B)\in\{(1,3),(2,7),(1,8)\}$, every real embedding: unique crossing (independent 2-D root finding), Bézier and offset identities, guard readout and recovery all pass at $\le10^{-53}$ [numerical, 60 digits] `scripts/WALL_chain_e2e.py`. **F1:** the guard readout is a tangency of multiplicity 2 (legal: `inter_*` needs only a singleton); NP §3 should say so. **F2:** the readout is optional, because the placement point generates $F'(s)$.
+* [Odd Towers General §1](../../Wall-Odd-Towers-General.md) [proof-review]. **Theorem C′:** $h^+(K)$ odd, $J$ a one-step odd-tower field, $t\in\mathcal O_J$ totally positive, $(-1)^nD(-t)$ with even valuations off ${\rm disc}D$, local conditions at ${\rm disc}D$ $\Rightarrow Y+t^\sigma\in (KJ)^{\times2}$ for all $\sigma$. Contains ON Theorem C. No pencil, every $n\ge5$, several fields. **Break point (HJ)** ⊊ (CYC): $J_i$-points of $v^2=\prod(x+s_j^2)$ (genus $\lfloor(n-1)/2\rfloor$) with $\ge n-3$ conjugates.
+* [§3](../../Wall-Odd-Towers-General.md) [proof-review]. **Prop. E:** $t=a+b\sqrt q$, $b\ne0$, $a^2\ne qb^2$: $s^2+t\in K(\sqrt q)^{\times2}$ iff $s$ comes from $E_t(K)$, $E_t=\{\beta^2+q\gamma^2-s^2=a,\ 2\beta\gamma=b\}$, an elliptic curve over $\mathbb Q$. Rank growth over $K$ not proved.
+* [§4](../../Wall-Odd-Towers-General.md) [proof-review]. **Lemma F:** a fixed Galois-stable shift set of size $m$ is honest only on $\Gamma_T(K)$, genus $1+2^{m-1}(m-2)$ (0, 1, 5, 17, …). Fixed shifts supply at most 2 forms on infinitely many generators. Checks [exact] `scripts/WALL_odd_towers_general.py`.
+* [§5](../../Wall-Odd-Towers-General.md) **Remark H** [heuristic, labelled]: the random model predicts $\asymp\Delta^{2/n-1}\to0$ solutions to the problem ES Thm 1 solves for every $K$. Heuristic-finiteness verdicts in this line are not evidence of nonexistence.
+
 ### 2026-12-22 · Odd narrow class number makes the Elliptic Shifts square test a valuation test (Claude Code)
 
 * [Odd Narrow §1](../../Wall-Odd-Narrow.md) [proof-review]. **Lemma S:** $F$ totally real with $h^+(F)$ odd; $d\gg0$ with all finite valuations even $\Rightarrow d\in F^{\times2}$.
