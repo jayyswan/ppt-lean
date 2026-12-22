@@ -55,6 +55,8 @@ More generally **(Dn)** for degree $n$. (D9) would extend the current degree-8 t
 
 ## Status after session 1 (2026-12-22, `D9-session-1.md`)
 
+*(Superseded in part by session 3: (T-D_K) below is false at $r=9$ (S122.3) and, given (C7), at $r=7$.)*
+
 - **Case list over $P$:** open cases are $A_9$ $r=5$, $S_9$ $r=7$, and $r=9$ for $\mathrm{PSL}(2,8)$, $\mathrm{P\Gamma L}(2,8)$, $A_9$, $S_9$.
   Solvable nonics over $P$ (any $r$, via trig) and imprimitive ones are done `[exact]` + `[proof-review]`.
 - **$r\le3$ holds over $P$**: S48.1 uses only that the base is Euclidean and closed under degree $\le8$
@@ -86,10 +88,27 @@ More generally **(Dn)** for degree $n$. (D9) would extend the current degree-8 t
   singular, i.e. drawable". This locates the obstruction of the smooth-partner reduction (`nonic-levels.md` §5,
   Lead C) as one explicit equation.
 
+## Status after session 3 (2026-12-22, `D9-session-3.md`)
+
+- **Audit:** sessions 1–2 missed archive result **S122.3** (`CLAIMS.md`): at $r=9$ real lines on $H_4$ are
+  imprimitive, so (T-D_K) was already false at $r=9$. It holds over the new $P$ `[proof-review]`; its key identity
+  is re-checked `[exact]` (`d9_h4_r9_rigidity.py`). Also relevant and missed: S122.4 (lines on $Q_5$, the surviving
+  D_K line route) and S123.
+- **Correction of session 1 §4.4:** existence of real lines does not make (T-D_K) "only a question of
+  $P$-rationality". The real lines on $H_4$ form a family of real dimension 2 at $r=9$, **4 at $r=7$**, and 7 at $r=5$
+  (complex: 7) `[numerical]` (`d9_h4_real_dims.py`, `d9_h4_line_dims.py`).
+- **New, $r=7$:** every real line found passes through a singular point of $H_4$ (coordinates take 3 values, each 3
+  times): 30 of 30 lines `[numerical]` (`d9_h4_r7_singular.py`). Conjecture **(C7)**: this holds for all real lines at $r=7$.
+- **Σ-avoidance lemma** `[proof-review]`: for $G\in\{A_9,S_9,\mathrm{PSL}(2,8),\mathrm{P\Gamma L}(2,8)\}$ over any field, no rational
+  line in $\mathbb P(K_0)$ contains a point with $\le3$ distinct conjugate coordinates. So no $P$-line on $H_4(K)$ meets
+  $\operatorname{Sing}H_4$, in any signature. With (C7): no $P$-line on $H_4(K)$ at $r=7$.
+- **(T-D_K) is open only at $r=5$** (smooth, Zariski-dense real lines). At $r=9$ it is false; at $r=7$ it is false given (C7).
+
 ## Next steps
 
-1. Find any $P$-rational structure on $F(H_4)$ (7-dim, $K_F=\mathcal O(2)$ if smooth) that the symmetric
-   form $6p_4-p_2^2$ provides and a general quartic lacks.
-2. Partner search, seen from the node form: a drawable family with a free $P$-parameter whose crossings with
-   $N$ reproduce the 9 points of a *smooth* Weierstrass member of the pencil, plus known $P$-points (`D3.md` §5).
-3. Formalize T1 at exponent 9 when formalization is reopened.
+1. Prove (C7): find a nonlinear real certificate, e.g. through the local real structure of $F(H_4)$ along the
+   4-dimensional family of lines through $\operatorname{Sing}H_4$ (`D9-session-3.md` §4.4).
+2. Run the real-dimension test on the other line targets: lines on $Q_5$ (S122.4) at $r=7,9$, and lines in $L_{135}$ (T2).
+3. $r=5$: (T-D_K) open, no real obstruction. Combine with the $\mathrm{PSp}_4(3)$ reduction (`Nonic-five-cubic.md`).
+4. Partner search for Bézier × Bézier (session 2, smooth Weierstrass partner).
+5. Formalize T1 at exponent 9 when formalization is reopened.

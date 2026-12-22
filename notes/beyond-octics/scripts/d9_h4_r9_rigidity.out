@@ -1,0 +1,11 @@
+(A) exact mean identity
+   mean(6p4 - p2^2) - [(1/4) sum (N_i-N_j)^2 - |Z2|^2/8] = 0
+
+(B) r = 9: real lines on H4 and their frames
+   lines found: 56 of 60 starts
+   max relative spread of N_j = |z_j|^2 over the lines:      2.48e-04
+   max |sigma_k(w)|, k in (1,2,4,5,7,8):                     2.03e-04
+   max within-triangle spread of U(y_j) = y^3 - (3/4)rho^2 y: 3.31e-04
+
+(C) r = 7 control: spread of N on real lines (no rigidity expected)
+   lines found: 26; relative spread of N over the 7 real coordinates: min 0.710, median 2.756
