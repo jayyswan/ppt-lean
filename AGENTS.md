@@ -64,8 +64,14 @@ Before ending a research or formalization session:
 
 The project's goal is the **main wall**: is $P$ (resp. $M_8$, $M$) real closed, equivalently PRC (`FRONTS/trinomial-and-PRC.md` §1). Sessions have repeatedly drifted into per-field and per-degree work that cannot change its status. Examples: P8 checkpoints, row censuses, and the decic B5 search. The plan for wall work is `notes/algebraic/PLAN-wall.md`.
 
-1. **Relevance gate.** Before any computation, write down (i) the *uniform* statement it bears on, meaning one about all fields, all curves or all degrees, or a theorem about a class of constructions, and (ii) what happens to that statement's status under each outcome. If no outcome changes a node on the wall map (`PLAN-wall.md` §3), do not run it.
-2. **Per-instance work is a tool, not a result.** One more field, degree or row, or one more conditional reduction for one degree, is not progress. Such computations are allowed only as a counterexample search for a stated uniform claim, or as a check of a step in a written proof.
+1. **Relevance gate.** Before any computation, write down (i) the *uniform* statement it bears on, meaning one about all fields, all curves or all degrees, or a theorem about a class of constructions, and (ii) what happens to that statement's status under each outcome. If no outcome changes a node on the wall map (`PLAN-wall.md` §3), do not run it. For the purposes in rule 2(a)–(c), the statement may instead be the heuristic, proof chain or family named there.
+2. **Per-instance work is a tool, not a result.** One more field, degree or row, or one more conditional reduction for one degree, is not progress, and benchmarks, censuses and "the next field / degree" stay banned. Per-instance computations are allowed (refined 2026-12-22 at the user's direction):
+   - as a counterexample search for a stated uniform claim, or as a check of a step in a written proof;
+   - **(a) heuristic test:** to test a heuristic ("heuristically finite", "negative expected dimension", ...) that a recorded break point or route decision rests on. An untested heuristic is not a closure;
+   - **(b) end-to-end validation:** to run one example through a chain of [proof-review] steps (e.g. Elliptic Shifts → Nearby Poles → drawing) to catch errors that step-by-step audits miss. The value is the check of the chain, not the instance;
+   - **(c) exploratory data:** on a family, where a pattern would point to a uniform structure (e.g. unexpected small Galois groups in specializations).
+
+   For (a)–(c), before running: name the heuristic, chain or family; state what each outcome would change; set a time box (default one hour of compute). Report the result as evidence about that heuristic, chain or family, never as progress on the instance.
 3. **Write first.** A session's main output is a written argument (an attempted proof with its exact break point, a no-go theorem with scope, or a settled node). Computation probes the break point; it does not replace the argument.
 4. **Check the scope of a meta-wall before calling a route dead** (`PLAN-wall.md` §2.1). Most closures hold only for single steps, bounded data, or constructions uniform over moduli.
 5. **Drift stop.** If the next step after an attempt is "the next field / degree / bigger search", stop and record what the attempt showed about the uniform claim.

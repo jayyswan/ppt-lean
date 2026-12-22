@@ -30,8 +30,18 @@ to produce output on one field, one degree or one row. The causes, stated plainl
 - (ii) what happens to $U$'s status under **each** outcome.
 
 If no outcome changes the status of a node on the wall map (§3), do not run the computation.
-Per-field and per-degree computations are allowed only as a counterexample search for a stated
-uniform claim, or as a check of a step in a written proof.
+Per-field and per-degree computations are allowed as a counterexample search for a stated
+uniform claim, or as a check of a step in a written proof. Since 2026-12-22 (user's direction)
+they are also allowed, time-boxed and with outcomes stated in advance, for three more purposes
+(`AGENTS.md` §5.2):
+- **(a)** testing a heuristic that a recorded break point or route decision rests on;
+- **(b)** validating a chain of [proof-review] steps end to end on one example;
+- **(c)** exploratory data on a family, where a pattern would indicate uniform structure.
+
+Benchmarks, censuses and "the next field / degree" remain excluded. For (a)–(c) the relevance
+gate reads: $U$ may be the heuristic, the proof chain or the family, and (ii) says what each
+outcome does to it. Heuristic negatives ("expected finitely many", "negative expected
+dimension") are **not closures** until tested or proved.
 
 **What counts as progress:**
 - a proof or a disproof of a node on the wall map;
@@ -667,7 +677,7 @@ candidate for an L2 invariant.
 >   - **Theorem G.** Odd $h^+$ survives adjoining a real cyclic $2^r$-field ramified at one prime that has a single prime of odd ramification index in the current field (Chevalley).
 >   - **Prop. R.** For odd $h^+(K)$, rational shifts $Y+t\in K^{\times2}$ are exactly the points of $v^2=N(t+Y)$ (genus $\lfloor(n-1)/2\rfloor$) up to $p$-adic conditions at $p\mid\operatorname{disc}D$. Honest equals projective there.
 >   - **Theorem C.** If $h^+(K)$ is odd and an ES helper field lies in such a tower, then $\chi_d=0$ automatically, the 2-adic largeness condition is dropped, and the helper lies in $L$ (no drawing). Degrees: odd $n\ge11$ except $2^m+1$. Scope: even $h^+(K)$ cannot be repaired by disjoint base change (Lemma B).
->   - **Break point (CYC):** a rational $u$ with $G_{u^{2k}}$ cyclic of degree $2^r$ and ramified at one prime inert in $K$. Heuristically finitely many $u$ (pre-registered). Not searched (per-instance).
+>   - **Break point (CYC):** a rational $u$ with $G_{u^{2k}}$ cyclic of degree $2^r$ and ramified at one prime inert in $K$. Heuristically finitely many $u$ (pre-registered). Not searched. Under the 2026-12-22 rule (a), a time-boxed factorization-pattern probe of the specializations is allowed. Step 1 first: several ramified primes in Theorem G (Rédei-type condition).
 >   - Checks [numerical, GRH class groups]: `scripts/WALL_odd_helpers_genus.gp`, `scripts/WALL_odd_helpers_shifts.gp`.
 
 > **2026-12-19.** On the offset line the next session follows §0.3: the general square certificate, after the short
