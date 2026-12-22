@@ -1,16 +1,22 @@
 """N5E_monodromy2.py -- as N5E_monodromy.py, but failed paths are re-tracked in a second random
 plane/point chart, and the partial maps are saved (N5E_maps_<seed>.npy) so that several runs
 can be combined.  Usage: py N5E_monodromy2.py seed nloops R.  [numerical]"""
-import sys
+import os, sys
 import numpy as np
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from pptlib.outputs import guard_outputs, pop_force
 from N5E_core import pack, track, newton, residual, find_index, rc
 from N5E_target import target_family
 
 n = 9
-G = np.load("N5E_G2.npy")
-S = np.load("N5E_sols2.npy")
+G = np.load(os.path.join(HERE, "N5E_G2.npy"))
+S = np.load(os.path.join(HERE, "N5E_sols2.npy"))
 N = len(S)
+pop_force()
 seed = int(sys.argv[1]); nloops = int(sys.argv[2]); R = float(sys.argv[3])
+MAPS_FILE = os.path.join(HERE, "N5E_maps_%d.npy" % seed)
+guard_outputs(MAPS_FILE)
 rng = np.random.default_rng(seed)
 G3 = rc(np.random.default_rng(seed + 1000), 4, 4)
 CH = 12
@@ -70,7 +76,7 @@ for L in range(nloops):
     Z[ok] = newton(Z[ok], V0, G, n)
     img = np.array([find_index(z, S) if o else -1 for z, o in zip(Z, ok)])
     maps.append(img)
-    np.save(f"N5E_maps_{seed}.npy", np.array(maps))
+    np.save(MAPS_FILE, np.array(maps))
     good = img >= 0
     print(f"seed {seed} loop {L}: failed {int((~good).sum())} (first pass {bad.size}), "
           f"moved {int((img[good] != np.arange(N)[good]).sum())}, "

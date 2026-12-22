@@ -12,15 +12,15 @@ For each solution x = (b, l1, l2, z, q) it reports, as log10 of a scale-free siz
   size    |x|: large = solution running off to infinity
 Floats for discovery only.  Run: py -I D3P_degen.py [seed]   (needs D3P_sols_seed<seed>.npy)
 """
-import sys
+import os, sys
 import numpy as np
 
 seed = int(sys.argv[1]) if len(sys.argv) > 1 else 1
-sys.argv = [sys.argv[0], str(seed), "0"]          # reuse the start construction, no loops
-src = open("D3P_monodromy.py", encoding="utf-8").read()
-src = src[: src.index("sols = [x0]")]
-exec(compile(src, "D3P_monodromy.py", "exec"))      # defines F, pts_and_jac, refine, p0, ...
-sols = np.load(f"D3P_sols_seed{seed}.npy")
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+sys.argv = [sys.argv[0], str(seed), "0"]          # D3P_monodromy reads the seed from argv on import
+from D3P_monodromy import *                       # noqa: F401,F403  start construction: F, pts_and_jac, refine, p0, ...
+sols = np.load(os.path.join(HERE, f"D3P_sols_seed{seed}.npy"))
 print("loaded", len(sols), "solutions at the complex base point")
 
 S, Q1, Q2, R1, R2 = p0

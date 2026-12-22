@@ -14,7 +14,8 @@ from fractions import Fraction
 
 import numpy as np
 
-sys.path.insert(0, "notes/algebraic/scripts")
+import os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from R3_search import NF, quotient_rows, quad_forms, eval_quads, kernel, Q5, Q6, Q7
 
 

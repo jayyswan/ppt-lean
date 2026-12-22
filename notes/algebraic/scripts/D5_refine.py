@@ -1,6 +1,6 @@
-import numpy as np, glob, sys, mpmath as mp
-sys.argv = ['x', '0', '0']
-exec(open('D5_s11lines.py').read().split('sols = []')[0])
+import numpy as np, glob, os, sys, mpmath as mp
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from D5_s11lines import W
 mp.mp.dps = 45
 S = []
 for f in sorted(glob.glob('s11_seed*.npy')):

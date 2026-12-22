@@ -13,9 +13,10 @@ g - x and g - y must agree (l > d, l not dividing pqd).
 For each engine and prime we enumerate ALL F over F_l with (N) and (S) and
 report those passing the Frobenius test with >= 12 usable points.
 """
+import os
 import sys
 from itertools import product
-sys.path.insert(0, ".")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from flint import nmod_poly
 
 def types_table(p, q, l):

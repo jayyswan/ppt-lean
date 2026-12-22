@@ -6,6 +6,9 @@ from itertools import combinations, product
 from math import prod, isqrt, gcd
 from pathlib import Path
 import json
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pptlib.galois import inverse_mod_poly, rational_reconstruction
 from flint import fmpz_poly as Z, nmod_poly, nmod_mat
 from WALL_reciprocal_towers import mq_mul, mq_norm, certify_SN
 from sympy import isprime
@@ -82,9 +85,7 @@ def mod(u):
 
 
 def invert(d,g):
-    one,s,_ = d.xgcd(g)
-    assert one == 1
-    return s%g
+    return inverse_mod_poly(d,g)
 
 
 def rank_checks(g,ws):
@@ -125,12 +126,9 @@ def rank_checks(g,ws):
 def rational_lift(v):
     # Recover a short representative and subsequently check the entire
     # proposed relation over Q, independently of this prime.
-    a,b,s,t = M,v%M,0,1
-    while b>isqrt(M//2):
-        j=a//b
-        a,b,s,t=b,a-j*b,t,s-j*t
-    assert t and gcd(b,t)==1 and (b-v*t)%M==0
-    return Q(b,t)
+    r = rational_reconstruction(v,M)
+    assert r is not None
+    return r
 
 
 def recover(g,ws,kernel):

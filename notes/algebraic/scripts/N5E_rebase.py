@@ -4,16 +4,22 @@ The base line is shared, so loops through L' and loops through L_* generate one 
 the same 150 labelled points.  Solutions are moved to the new parametrisation geometrically
 (Eckardt point and tangent plane as elements of K (x) R), then refined.  Maps are saved as
 N5E_maps_rb<seed>.npy with the labels of N5E_sols2.npy.  Usage: seed nloops R s0.  [numerical]"""
-import sys
+import os, sys
 import numpy as np
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from pptlib.outputs import guard_outputs, pop_force
 from N5E_core import pack, track, newton, residual, find_index, rc
 from N5E_target import target_family, family_through, r as rvec
 
 n = 9
-G = np.load("N5E_G2.npy")
-S = np.load("N5E_sols2.npy")
+G = np.load(os.path.join(HERE, "N5E_G2.npy"))
+S = np.load(os.path.join(HERE, "N5E_sols2.npy"))
 N = len(S)
+pop_force()
 seed, nloops, R, s0 = int(sys.argv[1]), int(sys.argv[2]), float(sys.argv[3]), float(sys.argv[4])
+MAPS_FILE = os.path.join(HERE, "N5E_maps_rb%d.npy" % seed)
+guard_outputs(MAPS_FILE)
 rng = np.random.default_rng(seed)
 G3 = rc(np.random.default_rng(seed + 1000), 4, 4)
 CH = 12
@@ -112,7 +118,7 @@ for L in range(nloops):
     Z[ok] = newton(Z[ok], V0, G, n)
     img = np.array([find_index(z, Sn) if o else -1 for z, o in zip(Z, ok)])
     maps.append(img)
-    np.save(f"N5E_maps_rb{seed}.npy", np.array(maps))
+    np.save(MAPS_FILE, np.array(maps))
     g = img >= 0
     print(f"rebase seed {seed} loop {L}: failed {int((~g).sum())}, moved "
           f"{int((img[g] != np.arange(N)[g]).sum())}, stragglers -> {img[[5, 11, 101]]}", flush=True)

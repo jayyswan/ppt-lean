@@ -8,7 +8,8 @@ Backend: python-flint (Python fallback, labelled).
 import sys
 from fractions import Fraction
 from flint import fmpz_poly, fmpq_poly
-sys.path.insert(0, ".")
+import os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from C1_chebyshev_trinomial import sturm_count, certify_Sn
 
 def re_im(k):

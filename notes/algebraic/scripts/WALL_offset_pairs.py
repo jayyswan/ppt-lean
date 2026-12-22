@@ -4,25 +4,10 @@ Python 3 and SymPy. All the small degrees below test steps in the proof.
 No point search or floating point computations.
 """
 from itertools import combinations, product
+import os, sys
 import sympy as sp
-
-
-def insert(basis, x):
-    """Insert a packed GF(2) vector, returning whether it increased the span."""
-    while x:
-        j = x.bit_length() - 1
-        if j not in basis:
-            basis[j] = x
-            return True
-        x ^= basis[j]
-    return False
-
-
-def rank(rows):
-    basis = {}
-    for row in rows:
-        insert(basis, row)
-    return len(basis)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pptlib.linalg import gf2_insert as insert, gf2_rank as rank
 
 
 def act(x, cycle, width=1):

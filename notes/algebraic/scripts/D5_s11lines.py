@@ -8,8 +8,6 @@ import sys
 import numpy as np
 from math import comb
 
-seed, nst = int(sys.argv[1]), int(sys.argv[2])
-rng = np.random.default_rng(seed)
 hr = np.random.default_rng(11)
 # trace-zero basis e_i - e_9, i = 1..8
 tb = np.zeros((8, 9))
@@ -81,18 +79,25 @@ def oddsums(z):
     return max(abs(np.sum((u + s * v) ** 7)) for s in (0.3, -0.7 + 0.2j, 1.1j))
 
 
-sols = []
-for k in range(nst):
-    z0 = (rng.normal(size=10) + 1j * rng.normal(size=10)) * rng.choice([0.3, 1, 3])
-    z, r = newton(z0)
-    if z is None:
-        continue
-    if abs(np.linalg.det(jac(z))) < 1e-8 * max(1, np.linalg.norm(z)) ** 10:
-        continue  # singular: not a reduced isolated point (pairing contacts land here)
-    if oddsums(z) < 1e-6:
-        continue  # pairing line (all odd power sums vanish)
-    if all(np.linalg.norm(z - w) > 1e-6 * (1 + np.linalg.norm(z)) for w in sols):
-        sols.append(z)
-nreal = sum(1 for z in sols if np.abs(z.imag).max() < 1e-8)
-print(f"seed {seed} starts {nst}: distinct nonsingular good lines {len(sols)}, real {nreal}")
-np.save(f"s11_seed{seed}.npy", np.array(sols))
+def main():
+    seed, nst = int(sys.argv[1]), int(sys.argv[2])
+    rng = np.random.default_rng(seed)
+    sols = []
+    for k in range(nst):
+        z0 = (rng.normal(size=10) + 1j * rng.normal(size=10)) * rng.choice([0.3, 1, 3])
+        z, r = newton(z0)
+        if z is None:
+            continue
+        if abs(np.linalg.det(jac(z))) < 1e-8 * max(1, np.linalg.norm(z)) ** 10:
+            continue  # singular: not a reduced isolated point (pairing contacts land here)
+        if oddsums(z) < 1e-6:
+            continue  # pairing line (all odd power sums vanish)
+        if all(np.linalg.norm(z - w) > 1e-6 * (1 + np.linalg.norm(z)) for w in sols):
+            sols.append(z)
+    nreal = sum(1 for z in sols if np.abs(z.imag).max() < 1e-8)
+    print(f"seed {seed} starts {nst}: distinct nonsingular good lines {len(sols)}, real {nreal}")
+    np.save(f"s11_seed{seed}.npy", np.array(sols))
+
+
+if __name__ == "__main__":
+    main()

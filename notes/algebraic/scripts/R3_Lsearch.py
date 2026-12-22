@@ -15,6 +15,9 @@ from fractions import Fraction
 
 import numpy as np
 
+from math import gcd as _gcd
+import os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from R3_search import NF, Q7, Q6, Q5, kernel, mat_rank
 
 QS = {"n5": Q5, "n6": Q6, "n7": Q7}
@@ -100,12 +103,6 @@ def complement(W, dim):
             den = den * z.denominator // _gcd(den, z.denominator)
         out.append([int(z * den) for z in v])
     return out
-
-
-def _gcd(a, b):
-    while b:
-        a, b = b, a % b
-    return abs(a)
 
 
 def quad_matrix(F, r):

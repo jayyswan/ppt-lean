@@ -1,5 +1,6 @@
-import pickle, sys, numpy as np
-exec(open('D5_probe.py').read().split('if __name__')[0])
+import os, pickle, sys, numpy as np
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from D5_probe import probe, pairing_line
 allpts = pickle.load(open('jump_points.pkl', 'rb'))
 for key, zs in sorted(allpts.items(), key=lambda kv: -len(kv[1])):
     for z in zs[:2]:

@@ -23,9 +23,11 @@ Part 6. Engine S (p,1), z-model W = {e_k(z)=0, k in [1,2p-1] minus {p-1,p,p+1}} 
         exact statement is the dimension count of Prop. N.
 Run: python3 WALL_chebyshev_moment.py [NMAX]      (default NMAX = 12; sympy; about a minute)
 """
-import sys
+import os, sys
 from math import factorial, isqrt, ceil
 import sympy as sp
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pptlib.numeric import elementary_symmetric as esym
 
 x, a, c, cp = sp.symbols('x a c cp')
 
@@ -181,13 +183,6 @@ def part6():
     import random
     mp.mp.dps = 50
     print("Part 6: Engine S (p,1) z-model, Jacobian rank on Sigma_0 vs generic  [numerical]")
-
-    def esym(vals, k):
-        e = [mp.mpc(1)] + [mp.mpc(0)] * len(vals)
-        for v in vals:
-            for j in range(len(vals), 0, -1):
-                e[j] += e[j - 1] * v
-        return e[k] if 0 <= k <= len(vals) else mp.mpc(0)
 
     def rank(y, S):
         M = mp.matrix(len(S), len(y))

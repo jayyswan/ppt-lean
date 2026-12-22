@@ -2,31 +2,21 @@
 generated groupoid, cycle types of the complete permutations, and N5E_perms.txt (complete
 permutations, 1-based) for a group-order computation.  [numerical]"""
 import glob
+import os, sys
 import numpy as np
-maps = np.vstack([np.load(f) for f in sorted(glob.glob("N5E_maps_*.npy"))])
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from pptlib.perms import UnionFind, cycle_type
+maps = np.vstack([np.load(f) for f in sorted(glob.glob(os.path.join(HERE, "N5E_maps_*.npy")))])
 N = maps.shape[1]
-parent = list(range(N))
-def root(i):
-    while parent[i] != i:
-        parent[i] = parent[parent[i]]; i = parent[i]
-    return i
+uf = UnionFind(N)
 for m in maps:
     for i, j in enumerate(m):
         if j >= 0:
-            parent[root(i)] = root(int(j))
-sizes = {}
-for i in range(N):
-    sizes[root(i)] = sizes.get(root(i), 0) + 1
-print(len(maps), "loops; orbit sizes:", sorted(sizes.values(), reverse=True))
+            uf.union(i, int(j))
+print(len(maps), "loops; orbit sizes:", uf.class_sizes())
 perms = [m for m in maps if (m >= 0).all() and len(set(m)) == N]
-with open("N5E_perms.txt", "w") as f:
+with open(os.path.join(HERE, "N5E_perms.txt"), "w") as f:
     for m in perms:
-        seen = np.zeros(N, bool); cyc = []
-        for i in range(N):
-            if not seen[i]:
-                c, j = 0, i
-                while not seen[j]:
-                    seen[j] = True; j = m[j]; c += 1
-                cyc.append(c)
-        print("complete permutation, cycle type:", sorted(cyc, reverse=True))
+        print("complete permutation, cycle type:", sorted(cycle_type(m), reverse=True))
         f.write(" ".join(str(int(i) + 1) for i in m) + "\n")

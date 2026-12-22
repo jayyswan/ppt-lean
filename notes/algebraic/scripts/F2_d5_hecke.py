@@ -13,8 +13,9 @@ Checks (exact, python-flint):
      s in F_l (l = 7..400, l != 5) where both are etale  -> isomorphic pullbacks.
   4. The cycle types along lambda1 lie in F20 = AGL(1,5): the family is solvable.
 """
+import os
 import sys
-sys.path.insert(0, ".")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from flint import fmpq_poly, fmpq, nmod_poly
 from F1_core import primes_between
 

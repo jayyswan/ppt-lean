@@ -1,12 +1,19 @@
 """N5E_chart.py -- move the target solutions to a new random chart G' and column-normalised
 coordinates, then re-run detours from the generic set and refine everything in the new chart,
-to settle whether the near-singular endpoints are chart artefacts.  [numerical]"""
+to settle whether the near-singular endpoints are chart artefacts.  Writes N5E_sols2.npy and
+N5E_G2.npy (refuses to overwrite them unless --force is given).  [numerical]"""
+import os, sys
 import numpy as np
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from pptlib.outputs import guard_outputs
 from N5E_core import *
 from N5E_target import target_family
+OUT_SOLS, OUT_G = os.path.join(HERE, "N5E_sols2.npy"), os.path.join(HERE, "N5E_G2.npy")
+guard_outputs(OUT_SOLS, OUT_G)
 n = 9
-G = np.load("N5E_G.npy"); S = np.load("N5E_Sgen.npy"); Vg = np.load("N5E_Vgen.npy")
-sols = np.load("N5E_sols.npy")
+G = np.load(os.path.join(HERE, "N5E_G.npy")); S = np.load(os.path.join(HERE, "N5E_Sgen.npy")); Vg = np.load(os.path.join(HERE, "N5E_Vgen.npy"))
+sols = np.load(os.path.join(HERE, "N5E_sols.npy"))
 B0, B1 = target_family(np.array([1.0, 0.0, 0.0]))
 D = 1 / np.linalg.norm(B0 + 0j, axis=0)            # column scaling (B1 cols 0,1 are zero)
 Vt = pack(B0, B1, np.ones(n), np.zeros(n))
@@ -61,4 +68,4 @@ for trial in range(3):
 allend = np.array(allend)
 conds = np.array([np.linalg.cond(J(z[None], Vt2[None], G2, n)[0]) for z in allend])
 print("total", len(allend), "max cond", conds.max(), "distinct s", len(np.unique(np.round(allend[:, 5], 7))))
-np.save("N5E_sols2.npy", allend); np.save("N5E_G2.npy", G2)
+np.save(OUT_SOLS, allend); np.save(OUT_G, G2)

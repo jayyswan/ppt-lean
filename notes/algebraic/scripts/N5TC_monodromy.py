@@ -6,17 +6,17 @@ with random complex corners.  Breadth-first search from solution 0, tracking one
 (element, loop); endpoints are matched against the saved fibre.  Prints the orbit size reached.
 Backend: numpy, double precision.  [numerical]
 """
-import sys
+import os, sys
 import numpy as np
-sys.path.insert(0, "notes/algebraic/scripts")
-from N5TC_count import coeffs, Fsys, Jsys, track, refine
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from N5TC_count import coeffs, Fsys, Jsys, track, refine, SOLS_FILE, G_FILE
 
 LIMIT = int(sys.argv[1]) if len(sys.argv) > 1 else 60
 rng = np.random.default_rng(11)
 n = 9
-gp = np.load("notes/algebraic/scripts/N5TC_g_seed.npy")
+gp = np.load(G_FILE)
 g0, patch = gp[:n], gp[n:]
-sols = np.load("notes/algebraic/scripts/N5TC_sols_seed.npy")
+sols = np.load(SOLS_FILE)
 print("fibre size", len(sols))
 
 corners = [g0 + 0.6 * (rng.normal(size=n) + 1j * rng.normal(size=n)) for _ in range(4)]

@@ -4,6 +4,8 @@
 # A crossing at Bezier parameter s satisfies  Y^2 W = d^2 X'^2  (W = X'^2 + Y'^2) and has
 # x = (X X' + Y Y') / X'.  Also: the decic row (line in general position).
 import sympy as sp, random
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from CT_row_census2 import rank_mod, filtered_gens, P, mod
 s, xx, h = sp.symbols('s xx h')
 random.seed(7)
