@@ -552,6 +552,24 @@ Statuses are as of 2026-12-17.
 > - **Next on this line:** (c$'$) via an adjoint-ideal $(\mathrm{BVA})$ bound, or Loop3 Next (1) (GP$_0''$) rigidity. Pencils of degree $>c_m+1$ on non-stable
 >   curves need a covering invariant that sees monodromy (pre-registered failure: general $S_n$-pencils).
 
+> **Status update 2026-12-22, latest+13 (`Wall-Tschirnhaus-Adjoint.md`), R5 line, TS Next 1 (c$'$).** Results `[proof-review]`; checks `[exact]`
+> (`scripts/WALL_tschirnhaus_adjoint.py`).
+> - **Lemma A:** the Jacobian ideal of a reduced hypersurface lies in its adjoint ideal (valuative proof: lifted coordinate fields lie in
+>   $z^{-k_E}\langle z\partial_z,\partial_w\rangle$).
+> - **Classification:** an irreducible $A_D$-stable surface in $V_{D-4}$ is either $S_D$-stable, cut out by a symmetric $\bar\Phi(e_{D-3},\dots,e_D)$, or
+>   chiral, in which case its image in $\mathbb P(D-3,\dots,D)$ is totally tangent to the discriminant.
+> - **Theorem D:** for $S_D$-stable $S^*$, the pullbacks $G_j=\pi^*\partial_{e_j}\bar\Phi$ (degree $e-j$) lie in $\operatorname{adj}(S^*)$ at every point with distinct
+>   coordinates, since $V\to V/S_D$ is étale there. If this also holds on the diagonal (condition $(\star)$), then $\operatorname{cov.gon}(S^*)\ge c_3+D-1$
+>   **whatever the singularities off the diagonal**. Prop. T: $(\star)$ holds at rational points of $S^*$ and where $\pi(S^*)$ is analytically trivial
+>   along the discriminant normal.
+> - **New break point (c$''$) ⊊ (c$'$):** chiral surfaces, or $S_D$-stable surfaces with a non-rational singularity on the diagonal at a point where
+>   $\pi(S^*)$ is not analytically trivial along the discriminant normal (non-simple contact or tangency along a curve), or bad points on strata with
+>   $\ge2$ coincidences. All are contact conditions with one fixed hypersurface.
+> - The first attempt, tangent fields of $V$, fails: invariant fields start at degree $(D-3)(D-4)-1$ ($D=8,9,10$ `[exact]`), and the $\chi$ lower
+>   bound for all fields becomes positive only above $c_3$ (heuristic).
+> - **Next on this line:** (c$''$)(i) chiral surfaces via the double curve $S^*\cap\sigma S^*$; (c$''$)(ii) contact bounds with the discriminant
+>   (Remark 3.2); or transfer the quotient-coordinate argument to the offset form varieties.
+
 ### A. Level 1: tower domination (main workstream)
 
 **A0. Definitions and the specialisation lemma.** This is the target to write and prove first.
@@ -828,3 +846,6 @@ Each row changes the status of a node. That is the test this plan applies to its
 - 2026-12-22 (Claude Code, sixth session; R5 line, Loop3 Next (2)): `Wall-Tschirnhaus-Stable.md` `[proof-review]`, checks `[exact]` in `scripts/WALL_tschirnhaus_stable.py`.
   Lemma 1 ($V_{D-m-1}$ smooth), Lemma 2 ($A_D$-stable surfaces in the 3-fold have degree $\ge D-3$), Theorem SR (stable reduction via the Hilbert point), Theorems Q/C.
   Break point (c$'$): non-canonical $A_D$-stable surfaces in $V_{D-4}$ covered by curves of gonality $<D$.
+- 2026-12-22 (Claude Code, seventh session; R5 line, TS Next 1): `Wall-Tschirnhaus-Adjoint.md` `[proof-review]`, checks `[exact]` in
+  `scripts/WALL_tschirnhaus_adjoint.py`. Lemma A (Jac ⊆ adj), chiral/symmetric classification, Theorem D ($\operatorname{cov.gon}\ge c_3+D-1$ for $S_D$-stable surfaces
+  under the diagonal condition $(\star)$, any singularities off the diagonal), Prop. T. Break point (c$''$) ⊊ (c$'$): discriminant-contact surfaces.

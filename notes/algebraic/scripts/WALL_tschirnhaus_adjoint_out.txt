@@ -1,0 +1,39 @@
+Part 1: D, c3, c3+4D-6, D(D-1)/2, bound c3+D-1, need > D-1 and > c3+1
+8 2 28 28 9 True True
+9 6 36 36 14 True True
+10 11 45 45 20 True True
+11 17 55 55 27 True True
+12 24 66 66 35 True True
+13 32 78 78 44 True True
+14 41 91 91 54 True True
+15 51 105 105 65 True True
+16 62 120 120 77 True True
+20 116 190 190 135 True True
+30 321 435 435 350 True True
+40 626 780 780 665 True True
+symbolic identity residue: 0 | numeric all ok: True
+c3 >= 1 (so c3+D-1 > D-1) first at D = 8
+Part 2: D=8, first weight with non-Euler invariant tangent field: 20 ; (D-3)(D-4) = 20
+Part 2: D=9, first weight with non-Euler invariant tangent field: 30 ; (D-3)(D-4) = 30
+Part 2: D=10, first weight with non-Euler invariant tangent field: 42 ; (D-3)(D-4) = 42
+Part 3: point in C^2 (k=1) det = z | lift in z^{-k}<z d/dz, d/dw>: True
+Part 3: point in C^3 (k=2) det = z**2 | lift in z^{-k}<z d/dz, d/dw>: True
+Part 3: line in C^3 (k=1) det = z | lift in z^{-k}<z d/dz, d/dw>: True
+Part 3: two point blow-ups in C^2, chart (z, z^2 w) (k=2) det = z**2 | lift in z^{-k}<z d/dz, d/dw>: True
+Part 4: D, c3, first a with positive lower bound, a/D^2
+8 2 7 0.109 a0 > c3: True
+9 6 14 0.173 a0 > c3: True
+10 11 22 0.22 a0 > c3: True
+11 17 31 0.256 a0 > c3: True
+12 24 42 0.292 a0 > c3: True
+13 32 55 0.325 a0 > c3: True
+14 41 69 0.352 a0 > c3: True
+15 51 84 0.373 a0 > c3: True
+16 62 101 0.395 a0 > c3: True
+17 74 120 0.415 a0 > c3: True
+18 87 140 0.432 a0 > c3: True
+19 101 162 0.449 a0 > c3: True
+20 116 185 0.463 a0 > c3: True
+30 321 498 0.553 a0 > c3: True
+50 1031 1574 0.63 a0 > c3: True
+100 4556 6889 0.689 a0 > c3: True
