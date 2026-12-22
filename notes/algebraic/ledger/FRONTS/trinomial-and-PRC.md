@@ -81,6 +81,9 @@ All of these are **necessary conditions on restricted towers or map families** �
 
 ## 4. Immediate Next Actions (Top Priority)
 
+### 2026-12-22 · Direction: square certificates only (review, Claude Code)
+* [Wall-Review-2026-12-22](../../Wall-Review-2026-12-22.md) §6, no new mathematics. All wall effort goes to square certificates: Arena B (base-field points with the generator moving) and Arena E (entangled auxiliary fields through root-free entry steps). R5 one-step exclusions, R5 loop measures and R4 are not scheduled. The Ampleness Ladder entry below was an assessment; its premise fell with Theorem GF, and (A4) is the solvable case of Arena B. Next sessions: `../../PLAN-wall.md` §4.
+
 ### 2026-12-22 · Witness collapse and entry steps (Claude Code)
 
 * [Entry Steps §2](../../Wall-Entry-Steps.md) [proof-review]. **Theorem A:** $n\ge5$, $G\in\{A_n,S_n\}$, $E$ any auxiliary field with $N\not\subseteq\hat E$, $x\in K$, $\sqrt x\in\hat EN$ $\Rightarrow$ $x\in c\{1,d\}K^{\times2}$, $c\in F$. Non-entangled auxiliary witness fields give only projective witnesses over the shift field (Cor. A2), so Joint Variety B / Joint Families / Helper Gonality cover them. **Example 2.3:** the entangled $J_t=F(\sum_j\sqrt{s_j^2+t})$ makes every generic rational shift honest (sharp; as hard as the target). [exact] `scripts/WALL_entangled_example.gp`.

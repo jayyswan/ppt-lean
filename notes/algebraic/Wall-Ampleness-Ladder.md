@@ -128,6 +128,12 @@ $A_i$, each with a field of degree $\ge\dim A_i$ in its endomorphism algebra.
 
 ## 3. Assessment: do not attack ampleness of $\mathbb Q^{\rm solv}$ directly
 
+> **Amendment 2026-12-22 ([Wall-Review-2026-12-22](Wall-Review-2026-12-22.md) §6.1).** This section is an assessment, not a rule.
+> Reason 3 (overshoot) stands for full ampleness (A2). Reason 1 is not a reason under the project's goal. Reason 2 is scoped to
+> the listed mechanisms. The §4 premise (density machinery makes (CV) the better bet) fell with Governing Field Theorem GF. By
+> Entry-Steps Theorem A, (A4) is the base-field certificate problem with solvable residue fields, so it is part of the square
+> certificate program (Arena B), not excluded.
+
 1. **It is a well-known open problem.** Bary-Soroker–Fehm, *Open Problems in the Theory of Ample Fields* (arXiv 1106.1310), list
    ampleness of $\mathbb Q^{\rm ab}$ as open; it would imply the Shafarevich conjecture. Ampleness of $\mathbb Q^{\rm solv}$ is weaker
    and still open, and "$\mathbb Q^{\rm solv}$ PAC" is a long-standing conjecture. Even *existence* of solvable points on curves over

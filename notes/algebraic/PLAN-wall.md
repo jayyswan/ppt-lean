@@ -268,6 +268,7 @@ shift (Sweeps §§6–8, Pairs §2); a fixed sweep over a number field has finit
   against the ${\rm GL}_2$/CM structure of those Jacobians. So the Heegner mechanism (Çiperiani–Wiles, the only unconditional source of
   solvable points on a class of positive-genus curves) cannot supply $C_f(\mathbb Q^{\rm solv})$. Together with S98.1 (local conditions
   void) and Offset Gonality (low-degree fibres), every known mechanism for ampleness-type points is blocked on $C_f$.
+- *(2026-12-22: premise superseded by Governing Field Theorem GF; re-read in Wall-Review-2026-12-22 §6.1.)*
 - **Recommendation (assessment, for Jason's decision).** Keep the §4 target (Elliptic Shifts open step). Attack it as an arithmetic-statistics
   existence problem with a named mechanism: a **governing field** for the character as the helper varies. Its pre-registered failure is a no-go
   for that method. Elliptic Shifts Theorem 1 may be used (Jason's rule: an external result with a Lean proof is usable).
@@ -731,22 +732,25 @@ candidate for an L2 invariant.
 
 ## 4. The next session, step by step
 
-> **NEXT SESSION (set 2026-12-22, [Wall-Review-2026-12-22](Wall-Review-2026-12-22.md), at Jason's request). Supersedes the
-> 2026-12-21 target below.** Order: R-d → R-b → R-c → R-e; R3 of the 2026-12-19 review when a line stops.
-> - **R-d, audit first.** Independent audit of Entry-Steps Theorems A and C and Prop. 3.2 (the base of R-b). Before R-c, audit
->   Odd Towers General Theorem C′ and Prop. E, and the non-Lean parts of Elliptic Shifts Theorem 1.
-> - **R-b, R5 restarted from Entry-Steps Theorem C.** The engine census of one-step exclusions is paused: (c″) and (ES-s) stay
->   recorded and are not targets (§0.1 exception-shaving clause). Write first: does a root-free entry (degree $\ge2n$,
->   non-generic group) give a monotone invariant around the loop, or can it be followed by a cheaper direct entry? Short first
->   item: Entry-Steps §5 Next 3, (R5-dir). Pre-registered failure: imprimitive entries of degree in $[2n,2^{n-2})$
->   (question (DE)).
-> - **R-c, offset line, one session then decide.** (HJ) has the shape of (B-ar) (a comparison, not an equivalence). The one
->   session: can shifts chosen after $s$, from quadratic layers $\mathbb Q(\sqrt q)$ with $q$ varying, make $\ge n-3$ forms
->   honest at one generator? Check overlap with Audit-Reciprocal-Lift-4 Prop. A and Joint Families first. Bounded number
->   proved ⇒ stop the offset line at (HJ) with scope; unbounded mechanism ⇒ continue with rank growth for $E_t$. No further
->   method no-gos at (HJ) unless they settle (HJ).
-> - **R-e.** R4 of the 2026-12-19 review (constructive (B-ord)), once, with its two-session budget and stop rule.
-> - **Cadence (R-f).** Each research session's main claim is audited before the next session builds on it.
+> **NEXT SESSIONS (set 2026-12-22, [Wall-Review-2026-12-22](Wall-Review-2026-12-22.md) §6; Jason left the choice of direction to
+> that review). All wall effort goes to square certificates.** Supersedes the 2026-12-21 target below and the first-version
+> R-b/R-e order of the review.
+> - **Why.** Over $P$, enough points on the certificate curves $C_f$ for all totally real $S_D$-polynomials is equivalent to the
+>   wall (Certificate Theorem P). The drawing side is audited (Nearby Poles Thm 1: $n-3$ forms suffice; chain check passed).
+>   Entry-Steps Cor. 4.1 leaves exactly two arenas.
+> - **R-d, audit first.** Entry-Steps Theorems A and C and Prop. 3.2; Odd Towers General Theorem C′ and Prop. E.
+> - **Arena B (base-field points, generator moving).** Shift fields from what IH$(<n)$ puts in $P$ (solvable, totally real $S_k$
+>   with $k<n$, composita). First session: R-c, the quadratic layer. Can shifts chosen after $s$, from $\mathbb Q(\sqrt q)$ with
+>   $q$ varying, make $\ge n-3$ forms honest at one generator? Check overlap with Audit-Reciprocal-Lift-4 Prop. A and Joint
+>   Families first. Bounded number proved ⇒ record the scope and move to other Arena B mechanisms; unbounded ⇒ rank growth for $E_t$.
+>   Solvable-point (A4-type) mechanisms belong here; (A4) is the solvable-residue-field case of this arena (review §6.1).
+> - **Arena E (entangled auxiliary fields).** Fields in $P$ whose closure contains $N$; constructing one needs a root-free entry
+>   step of degree $\ge2n$ with non-generic monodromy (Entry-Steps Thm C, (NE)). Question: can an engine equation over a $P$-base
+>   realise some entangled witness field cheaply? First test: Entry-Steps §5 Next 1.
+> - **Rules.** Each session names a positive mechanism that would produce points or forms, writes first, pre-registers failure.
+>   Method no-gos count only if they settle a proposed route. Audit each session's main claim before building on it.
+> - **Not scheduled:** R5 per-engine one-step exclusions ((c″), (ES-s)); R5 loop measures; R4 ((B-ord), a methods node); full
+>   ampleness of $\mathbb Q^{\rm solv}$ (A2), which overshoots. None is declared dead.
 
 > **Previous target (set 2026-12-21 by Jason; superseded 2026-12-22 by the block above): the open positive step of [Elliptic Shifts](Wall-Elliptic-Shifts.md)** (§0.3, entry "2026-12-21, Elliptic Shifts" above).
 > - **Target:** for a general totally real $S_n$ input, either force the unramified quadratic character $d=t^{n\bmod2}(Y+t)$ to vanish on the quotient (9), or construct the needed projective square directly. Elliptic Shifts §6 gives a second route: make the characters of two helper orbits agree after pullback.
@@ -758,7 +762,7 @@ candidate for an L2 invariant.
 > - **Do not re-propose** the Cusp Engines follow-ups (IDEAS, 2026-12-21). Theorem T confirms that every radical-type engine needs these squares, so this step is the bottleneck for the whole offset line.
 > - **Status 2026-12-21 ([Joint Variety](Wall-Joint-Variety.md)).** Family constructions are excluded in the certified ranges: the joint varieties are of general type. The step itself (projective, $k=n-5$) remains open at a geometric break point (§0.3 entry). A session continuing here should take the relative-theta certificate or the G0-type curve classification, and should not extend the LP.
 > - **Status 2026-12-21, later ([Joint Families](Wall-Joint-Families.md)).** The family question is settled at the step's own parameters. There is no rational family (Theorem U) and no genus-one family (Theorem E), so the relative-theta and G0 targets above are superseded for the purpose of excluding families. Full general type at $r_0=3$ remains open but is no longer worth pursuing (drift stop). The step is now arithmetic: individual degree-$k$ points on $D_Y$ over the Mordell–Weil set. A session needs a named arithmetic mechanism before any computation.
-> - **Assessment 2026-12-21 ([Ampleness Ladder](Wall-Ampleness-Ladder.md)).** Do not attack $\mathbb Q^{\rm solv}$ ampleness directly, and do not add sufficient-condition variants. The step is the inductive (CV$_K$). Suggested mechanism: a governing field for the character as the helper varies (write first, pre-registered failure). Elliptic Shifts Theorem 1 is usable: its Sha input has an external Lean proof (2026-12-22). Special-point constructions on $C_f$ are excluded (Prop. SP).
+> - **Assessment 2026-12-21 ([Ampleness Ladder](Wall-Ampleness-Ladder.md)).** *(Re-read 2026-12-22, Wall-Review-2026-12-22 §6.1: this was an assessment, not a rule; its premise for preferring (CV) fell with Theorem GF. (A2) stays not recommended; (A4) is part of Arena B.)* Do not attack $\mathbb Q^{\rm solv}$ ampleness directly, and do not add sufficient-condition variants. The step is the inductive (CV$_K$). Suggested mechanism: a governing field for the character as the helper varies (write first, pre-registered failure). Elliptic Shifts Theorem 1 is usable: its Sha input has an external Lean proof (2026-12-22). Special-point constructions on $C_f$ are excluded (Prop. SP).
 > - **Status 2026-12-22 ([Governing Field](Wall-Governing-Field.md)).** The governing-field mechanism is closed (Theorem GF: density-type methods succeed only on families where the character vanishes generically; none at a fixed generator). Next on this step: the function-field break point of Governing Field §4.4 (a 2-torsion class on the helper curve of a family over a genus-$\le1$ base), or sporadic preparations with a named non-density mechanism. Do not pursue Rédei/Smith-type statistics here.
 > - **Status 2026-12-22, later ([Helper Nodes](Wall-Helper-Nodes.md)).** The §4.4 break point is now confined. Vanishing on a family forces the helper curve to have singularities off its base points of total $\delta\ge\tfrac12k^2m$ for one difference class, and $\ge(1-2^{1-2g})k^2m$ for (T2) or (T1). This is Theorems H and H′ (Hodge index on the double cover), with $m=\deg(u)_\infty$.
 >   - Exact helper genus: $1+k(\gamma-1)+km(n+p+k-3)-\delta_{\rm nb}$. Node-free families are dense, and (T1)/(T2) fail on them.
@@ -928,3 +932,6 @@ Each row changes the status of a node. That is the test this plan applies to its
   drifted into a per-engine census of one-step exclusions (TS-Stable, TS-Adjoint, Chebyshev-Moment, Engine-S-Conductor), and the offset line's
   break point (HJ) has the shape of (B-ar). §0.1 exception-shaving clause added (also AGENTS §5.8). §4 next session reset: audit Entry-Steps,
   R5 from Entry-Steps Theorem C, one quadratic-layer session on the offset line, R4 once.
+- 2026-12-22 (Claude Code, review addendum): Jason left the direction to the review. `Wall-Review-2026-12-22.md` §6: all wall effort on square
+  certificates, in two arenas (B: base-field points with the generator moving; E: entangled auxiliary fields via root-free entry steps). The Ampleness
+  Ladder assessment re-read: (A2) not recommended (overshoot); (A4) is the solvable case of Arena B. §4 reset accordingly.

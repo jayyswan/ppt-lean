@@ -55,10 +55,11 @@ The offset line is a genuine route: square certificates for all totally real $S_
   enough points on $C^+_{s^2}:v^2=\prod_j(x+s_j^2)$, genus $\lfloor(n-1)/2\rfloor$, over one-step odd-tower fields, with $s$ and
   the fields moving together.
 - **(HJ) has the shape of (B-ar):** points on fixed-genus curves, unbounded in number, over fields inside the field that grow
-  without bound. It is also of the same kind as "$\mathbb Q^{\rm solv}$ is ample", which Ampleness Ladder advised not to
-  attack directly. This is a **convergence**, not a reformulation: the offset line arrived independently at the main
-  arithmetic break point. That is informative (the offset line has no shortcut past (B-ar)). It also means more method
-  no-gos at (HJ) are mapping, not attacking.
+  without bound. This is a **convergence**, not a reformulation: the offset line arrived independently at the main
+  arithmetic break point, so it has no shortcut past (B-ar), and more method no-gos at (HJ) are mapping, not attacking.
+  *(Corrected in §6: the first version also called (HJ) "of the same kind as $\mathbb Q^{\rm solv}$ ample". That was loose.
+  $C^+_{s^2}$ is hyperelliptic over $\mathbb Q$, so it has plenty of $\mathbb Q^{\rm solv}$-points; the difficulty in (HJ) is
+  the restriction to one-step odd-tower fields, imposed by Odd Narrow to keep $h^+$ odd.)*
 - **The one lead pointing somewhere new: Prop. E.** A conjugate quadratic pair of shifts is honest at $s$ iff $s$ comes from
   $E_t(K)$, an elliptic curve over $\mathbb Q$. Genus one is the only genus where solvable-point and rank-growth results
   exist. Limits already proved: a *fixed* shift set of size $m\ge3$ is honest at only finitely many $s$ (Lemma F, genus
@@ -114,7 +115,7 @@ only constructive attack the reviews recommended that nobody has tried.
 
 **R-f. Cadence.** Fewer sessions, each followed by an audit of its main claim, in preference to many unaudited sessions per day.
 
-**Suggested order:** R-d (audit Entry-Steps A/C) → R-b → R-c → R-e, with R3 when a line stops.
+**Suggested order:** R-d (audit Entry-Steps A/C) → R-b → R-c → R-e, with R3 when a line stops. *(Superseded by §6.)*
 
 ## 5. Not checked
 
@@ -123,3 +124,65 @@ only constructive attack the reviews recommended that nobody has tried.
 - The claim that (HJ) "has the shape of (B-ar)" is a comparison of problem types, not an equivalence. No reduction in either
   direction is proved.
 - The candidate measure in R-b is a suggestion. Whether it is monotone is exactly the open question.
+
+---
+
+## 6. Addendum (same day): one program, square certificates
+
+Jason asked why the sessions treated Ampleness Ladder's "do not attack $\mathbb Q^{\rm solv}$ ampleness" as a rule. He then left
+the choice of direction to this review: "Whichever you think will be more effective in getting us to our goal. If you think
+that attacking square certificates is more effective and should take all of our effort, I am fine with that too."
+
+### 6.1 The Ampleness Ladder assessment, re-read
+
+Its §3 gave three reasons. (1) "Famous open problem": not a reason under this project's goal; the wall is one too. (2) "No
+foothold": every known point-producing mechanism (local conditions, low-gonality fibres, special points, finite formula lists)
+is blocked on $C_f$. This is real but scoped to those mechanisms. (3) "Overshoots": full ampleness (A2) is order-free and about
+all varieties. This one is sound, **for (A2) only**. Its positive recommendation, to prefer (CV) because density machinery has
+the right shape, lost its premise one day later: Governing Field Theorem GF shows density methods succeed only on families
+where the character vanishes identically. Nobody re-opened the assessment, and PLAN-wall §4 had copied it as an instruction
+("Do not attack …") while the PLAN entry itself said "assessment, for Jason's decision". So it acted as a rule it never was.
+
+**What stands now.**
+- Full ampleness (A2) stays not recommended, by reason (3) alone.
+- (A4), solvable points on the certificate curves, is **not** a separate target and is not excluded. By Entry-Steps Theorem A
+  with $F=\mathbb Q(z)$ and $E=\mathbb Q^{\rm solv}$ (so $N\not\subseteq\hat E$): if $\alpha-z\in\mathbb Q^{\rm solv}(\alpha)^{\times2}$,
+  then $\alpha-z\in c\,\Lambda\,F(\alpha)^{\times2}$ with $c\in F$. So (A4) is exactly the base-field (projective) certificate
+  problem with solvable residue fields, a special case of the inductive problem, whose residue fields may be any fields that
+  IH$(<n)$ puts in $P$. Solvable-point mechanisms are welcome inside the program below.
+
+### 6.2 Decision: all wall effort on square certificates
+
+**Reasons.**
+1. It is the wall in its most explicit form. Over $P$, enough points on $C_f$ (or $S_f$) for all totally real $S_D$-polynomials
+   is **equivalent** to the wall (Certificate Theorem P, Ampleness Ladder §1.2), and one family of explicit curves is the object.
+2. The drawing side is done and audited: Nearby Poles Theorem 1 ($n-3$ positive definite square forms suffice) passed an
+   independent audit, and the chain ES → Nearby Poles → `Pptc/Defs.lean` drawing passed an end-to-end check.
+3. Entry-Steps Cor. 4.1 splits the remaining freedom into exactly two arenas (below). Each is a uniform, positive question.
+4. What R5 has that matters (root-free entry steps, Entry-Steps Theorem C) is Arena E below. The loop-measure question itself has
+   produced one-step exclusions but no candidate measure; it is set aside, not declared dead.
+
+**Arena B: base-field points, generator moving.** Projective witnesses over the shift field, with the generator $s$ of $K$ moving
+and the shift fields drawn from the fields IH$(<n)$ puts in $P$ (solvable fields, totally real $S_k$-fields with $k<n$, their
+composita). Known limits: finitely many per fixed generator in low degree (Frey; Audit-Reciprocal-Lift-4 Prop. B); no rational
+or genus-one families (Joint Families); no density method (Governing Field). Not limited: residue degrees beyond Frey's range,
+and sporadic points with $s$ and the field moving together. Live leads: the quadratic layer (Odd Towers Prop. E; R-c) and
+solvable-point mechanisms in genus one (Çiperiani–Wiles is the only unconditional one known).
+
+**Arena E: entangled auxiliary fields.** Fields $E\subseteq P$ whose closure contains $N$. By Entry-Steps Theorem C every
+construction of such a field has a root-free entry step of degree $\ge2n$ with non-generic monodromy (break point (NE)).
+Example 2.3's $J_t$ makes every generic shift honest but is as hard as the target. The positive question: can an engine equation
+(trinomial, Chebyshev, Engine S, offset intersection) over a $P$-base, with non-generic group, realise **some** entangled witness
+field cheaply? First test: Entry-Steps §5 Next 1 (non-generic loci with an $A_n$ quotient, per engine family).
+
+**Session rules for the program.**
+- Each session names a positive mechanism that would produce points or forms, writes the attempt first, and pre-registers how it
+  could fail.
+- A method no-go counts only if it settles a mechanism that was proposed as a route. Mapping no-gos around a break point do not.
+- The main claim of each session is audited before the next session builds on it (R-d, R-f).
+- Not scheduled: R5 per-engine exclusions, R5 loop measures, R4 ((B-ord) is a methods node), full ampleness (A2).
+
+**Order.** R-d audit (Entry-Steps Theorems A and C, Prop. 3.2; Odd Towers General Theorem C′ and Prop. E) → Arena B, R-c
+(quadratic layer, one session, then stop or continue) → Arena E, Entry-Steps Next 1 → alternate between the two arenas by
+which has a named positive mechanism.
+
