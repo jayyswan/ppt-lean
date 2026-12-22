@@ -256,8 +256,9 @@ shift (Sweeps §§6–8, Pairs §2); a fixed sweep over a number field has finit
   void) and Offset Gonality (low-degree fibres), every known mechanism for ampleness-type points is blocked on $C_f$.
 - **Recommendation (assessment, for Jason's decision).** Keep the §4 target (Elliptic Shifts open step). Attack it as an arithmetic-statistics
   existence problem with a named mechanism: a **governing field** for the character as the helper varies. Its pre-registered failure is a no-go
-  for that method. Use the preprint-free version: Elliptic Shifts Theorem 1 depends on an unaudited Sha-finiteness preprint and is
-  effectively `[conditional]` (AGENTS rule 3). Cheap first test: families at $r_0\le2$ (Joint Families §7, still open).
+  for that method. Use the preprint-free version: Elliptic Shifts Theorem 1 depends on an unaudited Sha-finiteness preprint with **no Lean proof**
+  (checked 2026-12-22: the comparator files `ShaAV.lean` and `ShaFiniteness.lean` end in `sorry`). It is `[conditional]` (AGENTS rule 3). Jason's rule:
+  an external result may be used once a Lean proof of it exists. Cheap first test: families at $r_0\le2$ (Joint Families §7, still open).
 
 **Housekeeping, at most 15 minutes.** Rerun the three checks of `Wall-Dependent-Crossings.md` §9
 (`scripts/WALL_dependent_crossings.py`, `scripts/WALL_dependent_crossings.gp`, `scripts/WALL_recover_crossing.gp`). The
