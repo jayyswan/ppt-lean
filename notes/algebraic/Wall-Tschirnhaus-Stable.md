@@ -227,6 +227,10 @@ contradiction. So $\mathcal P_\delta^{A_D}$ is finite. $\square$
 - What remains is a non-canonical $A_D$-stable surface. For Lemma 3 apply the same dichotomy to the sweep of a positive-dimensional
   family of stable curves. $\square$
 
+> **Amendment (2026-12-22, [Chebyshev Moment](Wall-Chebyshev-Moment.md) Lemma 4′).** In Lemma 4 the genus-0 alternative needs
+> $\deg t\ge n\ge1+\sqrt{1+D!/168}>c_m+1$. So the (GP$_0''$) endings of Theorem Q(b) and of Theorem C ($\delta=c_3+1$) cannot occur: Q(b) is a full
+> exclusion, and C ends in (c$'$) alone.
+
 **New break point (c$'$), strictly smaller than Loop3 (c).** For $D\ge10$: an irreducible $A_D$-stable surface
 $S^*=V_{D-4}\cap\{\Phi=0\}$ with $\Phi$ a weighted-homogeneous invariant in $(e_{D-3},e_{D-2},e_{D-1},e_D,\Delta)$, which is non-normal or has
 non-canonical singularities, and is covered by curves of gonality $<D$. Loop3 (c) asked about *all* curves of positive genus on the

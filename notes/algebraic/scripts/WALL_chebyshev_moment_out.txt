@@ -1,0 +1,62 @@
+Part 1: Chebyshev identity and q in (f, f')
+  identities hold for n <= 30: True
+  coefficients of q in x (n symbolic-free check at n=30): [-899*a**2, -1800*a*c, -a**2 - 900*c**2 + 900]
+Part 2: locus deg gcd(f,f') >= 3 via Groebner of psc_0, psc_1, psc_2
+  n=5: solutions []; deficiency at c=+1: 2, at c=-1: 2; ok=True
+  n=6: solutions [(0, 1)]; deficiency at c=+1: 3, at c=-1: 2; ok=True
+  n=7: solutions [(0, -1), (0, 1)]; deficiency at c=+1: 3, at c=-1: 3; ok=True
+  n=8: solutions [(0, -1), (0, 1)]; deficiency at c=+1: 4, at c=-1: 3; ok=True
+  n=9: solutions [(0, -1), (0, 1)]; deficiency at c=+1: 4, at c=-1: 4; ok=True
+  n=10: solutions [(0, -1), (0, 1)]; deficiency at c=+1: 5, at c=-1: 4; ok=True
+  n=11: solutions [(0, -1), (0, 1)]; deficiency at c=+1: 5, at c=-1: 5; ok=True
+  n=12: solutions [(0, -1), (0, 1)]; deficiency at c=+1: 6, at c=-1: 5; ok=True
+Part 3: tangent cone of the discriminant curve at (0, c0)
+  n=7, c0=+1: r=3, lowest degree of disc = 3, = prod(xi a + c') over double roots: True, squarefree: True
+  n=7, c0=-1: r=3, lowest degree of disc = 3, = prod(xi a + c') over double roots: True, squarefree: True
+  n=8, c0=+1: r=4, lowest degree of disc = 4, = prod(xi a + c') over double roots: True, squarefree: True
+  n=8, c0=-1: r=3, lowest degree of disc = 3, = prod(xi a + c') over double roots: True, squarefree: True
+  n=9, c0=+1: r=4, lowest degree of disc = 4, = prod(xi a + c') over double roots: True, squarefree: True
+  n=9, c0=-1: r=4, lowest degree of disc = 4, = prod(xi a + c') over double roots: True, squarefree: True
+  n=10, c0=+1: r=5, lowest degree of disc = 5, = prod(xi a + c') over double roots: True, squarefree: True
+  n=10, c0=-1: r=4, lowest degree of disc = 4, = prod(xi a + c') over double roots: True, squarefree: True
+  n=11, c0=+1: r=5, lowest degree of disc = 5, = prod(xi a + c') over double roots: True, squarefree: True
+  n=11, c0=-1: r=5, lowest degree of disc = 5, = prod(xi a + c') over double roots: True, squarefree: True
+  n=12, c0=+1: r=6, lowest degree of disc = 6, = prod(xi a + c') over double roots: True, squarefree: True
+  n=12, c0=-1: r=5, lowest degree of disc = 5, = prod(xi a + c') over double roots: True, squarefree: True
+Part 4: numbers for Theorem K, Theorem Ch, amendment to TS
+  n  m_n  r_n  g(H_r)  disc  k_n  gamma_n  gamma_n>n  1+sqrt(n!/168)~
+   9   18   4       1   -1   1     12     True  47
+  10   25   5       5   -2   1     18     True  147
+  11   33   5       5   -2   1     25     True  488
+  12   42   6      17   -3   2     22     True  1689
+  13   52   6      17   -3   2     30     True  6089
+  14   63   7      49   -4   2     39     True  22780
+  15   75   7      49   -4   2     49     True  88226
+  16   88   8     129   -5   3     45     True  352903
+  17  102   8     129   -5   3     56     True  1455056
+  18  117   9     321   -6   3     68     True  6173279
+  19  133   9     321   -6   3     81     True  26908698
+  20  150  10     769   -7   4     76     True  120339352
+  30  375  15   45057  -12   6    203     True  1256537333432900
+  40  700  20 2097153  -17   9    351     True  69689587391240135235001
+  50 1125  25 88080385  -22  11    588     True  13454971908473749260608661028711
+  60 1650  30 3489660929  -27  14    826     True  7037732958480964347854175068183795960333
+  gamma_n > n and gamma_n - 1 < 1+sqrt(n!/168) for 9 <= n <= 60; 168 (n^2/2)^2 < n! for 9<=n<400: True
+  (for n >= 400: n!/(168 (n^2/2)^2) is increasing since (n+1)^4/n^4 < n+1.)
+  Humbert genus 1+deg*(r-4)/2 = 1+2^(r-3)(r-4): True
+  TS amendment: c_m+1 < 1+sqrt(D!/168)
+    m=2: from D=8 (c_m+1=8, 1+sqrt(D!/168)~16): True
+    m=3: from D=10 (c_m+1=12, 1+sqrt(D!/168)~147): True
+    m=4: from D=11 (c_m+1=11, 1+sqrt(D!/168)~488): True
+    m=5: from D=13 (c_m+1=16, 1+sqrt(D!/168)~6089): True
+    m=6: from D=14 (c_m+1=15, 1+sqrt(D!/168)~22780): True
+    m=7: from D=15 (c_m+1=14, 1+sqrt(D!/168)~88226): True
+    m=8: from D=17 (c_m+1=20, 1+sqrt(D!/168)~1455056): True
+Part 5: totally real points (|a|+|c|<1 gives n real roots in (-1,1))
+  Sturm counts all equal n for 9 <= n <= 15 at 3 samples: True
+Part 6: Engine S (p,1) z-model, Jacobian rank on Sigma_0 vs generic  [numerical]
+  p=4: equations 4, rank on Sigma_0 = 3 (p-1), generic rank = 4 (2p-4): True
+  p=5: equations 6, rank on Sigma_0 = 4 (p-1), generic rank = 6 (2p-4): True
+  p=6: equations 8, rank on Sigma_0 = 5 (p-1), generic rank = 8 (2p-4): True
+  p=7: equations 10, rank on Sigma_0 = 6 (p-1), generic rank = 10 (2p-4): True
+ALL OK: True

@@ -570,6 +570,22 @@ Statuses are as of 2026-12-17.
 > - **Next on this line:** (c$''$)(i) chiral surfaces via the double curve $S^*\cap\sigma S^*$; (c$''$)(ii) contact bounds with the discriminant
 >   (Remark 3.2); or transfer the quotient-coordinate argument to the offset form varieties.
 
+> **Status update 2026-12-22, latest+14 (`Wall-Chebyshev-Moment.md`), R5 line on the goal-equivalent engine.** Results `[proof-review]`; checks `[exact]`
+> (`scripts/WALL_chebyshev_moment.py`).
+> - **Remark R (scope finding):** $X^D-q$ with $\deg q\le m$ has $\le m+2$ distinct real roots (Rolle). So every TS/Adjoint exclusion is automatic for totally
+>   real targets, and until now no R5 one-step exclusion constrained a Wall-Sym target.
+> - **Lemma Q / Prop S:** $\gcd(T_n+ax+c,T_n'+a)\mid n^2(1-(ax+c)^2)-a^2(1-x^2)$. So the Chebyshev moment surface $\bar M_n$ (goal-equivalent by S43.1′) is normal,
+>   with singular points exactly the cones over Humbert curves above $(a,c)=(0,\pm1)$ (discrepancy $3-r$, $r\approx n/2$). This explains S118.4.
+> - **Theorem K:** $\operatorname{cov.gon}(\bar M_n)\ge\gamma_n\sim n^2/4$, $>n$ for $n\ge9$ (adjoint section $a^k$). It repairs the S94.4 $M_{n,K}$ row.
+> - **Lemma 4′:** on fixed $A_D$-curves the genus-0 alternative needs pencil degree $\ge1+\sqrt{D!/168}$. So TS Thm Q(b) is a **full exclusion** and Thm C loses its
+>   (GP$_0''$) clause. (GP$_0''$) survives only on Loop3's trinomial curve, where the pencil degree is unbounded.
+> - **Theorem Ch:** for $n\ge9$, outside finitely many targets per curve degree, no curve on $\bar M_{n,f}$ over an $\mathfrak S_n$-field carries an $\mathfrak S_n$-pencil of
+>   degree $<\gamma_n$. **Any signature, totally real included.** There is no surface exception and no (GP$_0''$).
+> - **Prop N:** the Engine S $(p,1)$ z-model is singular along a divisor ($p-1$ roots at $z=0$, $(p-2)!$ branches), so it is non-normal for $p\ge4$. The S94.4/S118.4
+>   picture of isolated $\mu_p$-doubled points is incomplete. **Break point (ES-c):** the conductor of that branch germ.
+> - **Next on this line:** (ES-c), which would give Theorem Ch for Engine S; or the two-step question on $\bar M_n$, a fibre product of moment surfaces over a curve
+>   with a rational parameter plane (§9.2 of the note). The latter is the first tower question with known singularities.
+
 ### A. Level 1: tower domination (main workstream)
 
 **A0. Definitions and the specialisation lemma.** This is the target to write and prove first.
@@ -849,3 +865,7 @@ Each row changes the status of a node. That is the test this plan applies to its
 - 2026-12-22 (Claude Code, seventh session; R5 line, TS Next 1): `Wall-Tschirnhaus-Adjoint.md` `[proof-review]`, checks `[exact]` in
   `scripts/WALL_tschirnhaus_adjoint.py`. Lemma A (Jac ⊆ adj), chiral/symmetric classification, Theorem D ($\operatorname{cov.gon}\ge c_3+D-1$ for $S_D$-stable surfaces
   under the diagonal condition $(\star)$, any singularities off the diagonal), Prop. T. Break point (c$''$) ⊊ (c$'$): discriminant-contact surfaces.
+- 2026-12-22 (Claude Code, eighth session; R5 line on the goal-equivalent engine): `Wall-Chebyshev-Moment.md` `[proof-review]`, checks `[exact]` in
+  `scripts/WALL_chebyshev_moment.py`. Remark R (TS engines miss totally real targets), Lemma Q, Prop S (Humbert-cone singularities of $\bar M_n$), Theorem K
+  (cov.gon $\ge\gamma_n\sim n^2/4$; S118.4 $M_{n,K}$ repaired), Lemma 4′ (TS (GP$_0''$) clauses vacuous), Theorem Ch (totally real included), Prop N (Engine S model
+  non-normal). Break point (ES-c).
