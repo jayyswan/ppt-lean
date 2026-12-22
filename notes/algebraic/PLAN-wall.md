@@ -242,6 +242,23 @@ shift (Sweeps §§6–8, Pairs §2); a fixed sweep over a number field has finit
 - Decided, unconditional, weaker than the wall (§0.1). The open step ($k=n-5$) has no rational, elliptic, or elliptic-containing abelian family of solutions. This is the family exclusion Joint Variety could not reach in the window. General type at $r_0=3$ is still open: $\kappa\ge k+1$, and $\ge\dim-4$ under $C^+_{n,m}$ (citation to check).
 - **Drift stop.** The family side of the step is closed except for $\kappa=0$ families without elliptic curves. Do not continue Kodaira-dimension refinements. What remains is individual degree-$k$ points on $D_Y$ as $Y$ moves in the Mordell–Weil set of Elliptic Shifts §2, a (B-ar)-type demand. A new attempt must name an arithmetic mechanism first.
 
+**2026-12-21, [Ampleness Ladder](Wall-Ampleness-Ladder.md), at Jason's question ("attack $\mathbb Q^{\rm solv}$ ample, or find the weaker sufficient version?").**
+- **Verdict: neither, as posed.** The weaker-version question is already settled (§1 there, bookkeeping only). The order-free chain is
+  $\mathbb Q^{\rm ab}$ ample ⇒ $\mathbb Q^{\rm solv}$ ample ⇒ (A4) $\alpha-z\in\mathbb Q^{\rm solv}(\alpha)^{\times2}$ for infinitely many
+  $z\in\mathbb Q^{\rm solv}$ ⇒ (A5) $3D-7$ such $z$ ⇒ wall. Over $P$ itself the analogue is equivalent to the wall (Theorem P). The form the
+  recent sessions use is **inductive**: IH$(<n)$ plus (CV$_K$), one vanishing unramified character among the Elliptic Shifts preparations,
+  gives degree $n$. It needs number fields only and uses the toolkit. (A2) is order-free and may be strictly harder than the wall. Do not
+  spend sessions on further sufficient-condition variants (§0.1).
+- **Decided, unconditional, scoped (Prop. SP, `[proof-review]`).** For group $\supseteq A_D$, $D\ge6$, $C_f$ is not dominated over $\bar{\mathbb Q}$
+  by any modular, quaternionic Shimura or Fermat curve. The proof uses the factor $J(H_I)$, $|I|=6$, which has End $=\mathbb Z$ (Zarhin),
+  against the ${\rm GL}_2$/CM structure of those Jacobians. So the Heegner mechanism (Çiperiani–Wiles, the only unconditional source of
+  solvable points on a class of positive-genus curves) cannot supply $C_f(\mathbb Q^{\rm solv})$. Together with S98.1 (local conditions
+  void) and Offset Gonality (low-degree fibres), every known mechanism for ampleness-type points is blocked on $C_f$.
+- **Recommendation (assessment, for Jason's decision).** Keep the §4 target (Elliptic Shifts open step). Attack it as an arithmetic-statistics
+  existence problem with a named mechanism: a **governing field** for the character as the helper varies. Its pre-registered failure is a no-go
+  for that method. Use the preprint-free version: Elliptic Shifts Theorem 1 depends on an unaudited Sha-finiteness preprint and is
+  effectively `[conditional]` (AGENTS rule 3). Cheap first test: families at $r_0\le2$ (Joint Families §7, still open).
+
 **Housekeeping, at most 15 minutes.** Rerun the three checks of `Wall-Dependent-Crossings.md` §9
 (`scripts/WALL_dependent_crossings.py`, `scripts/WALL_dependent_crossings.gp`, `scripts/WALL_recover_crossing.gp`). The
 interrupted session patched the Python script last and never reran them. Record the result in front 4 and CLAIMS. Do not
@@ -629,6 +646,7 @@ candidate for an L2 invariant.
 > - **Do not re-propose** the Cusp Engines follow-ups (IDEAS, 2026-12-21). Theorem T confirms that every radical-type engine needs these squares, so this step is the bottleneck for the whole offset line.
 > - **Status 2026-12-21 ([Joint Variety](Wall-Joint-Variety.md)).** Family constructions are excluded in the certified ranges: the joint varieties are of general type. The step itself (projective, $k=n-5$) remains open at a geometric break point (§0.3 entry). A session continuing here should take the relative-theta certificate or the G0-type curve classification, and should not extend the LP.
 > - **Status 2026-12-21, later ([Joint Families](Wall-Joint-Families.md)).** The family question is settled at the step's own parameters. There is no rational family (Theorem U) and no genus-one family (Theorem E), so the relative-theta and G0 targets above are superseded for the purpose of excluding families. Full general type at $r_0=3$ remains open but is no longer worth pursuing (drift stop). The step is now arithmetic: individual degree-$k$ points on $D_Y$ over the Mordell–Weil set. A session needs a named arithmetic mechanism before any computation.
+> - **Assessment 2026-12-21 ([Ampleness Ladder](Wall-Ampleness-Ladder.md)).** Do not attack $\mathbb Q^{\rm solv}$ ampleness directly, and do not add sufficient-condition variants. The step is the inductive (CV$_K$). Suggested mechanism: a governing field for the character as the helper varies (write first, pre-registered failure). Work in the preprint-free version. Special-point constructions on $C_f$ are excluded (Prop. SP).
 
 > **2026-12-19.** On the offset line the next session follows §0.3: the general square certificate, after the short
 > housekeeping step there. The steps below are the original 2026-12-17 plan; A0, A1 and A5 are done (see the log).
@@ -741,3 +759,5 @@ Each row changes the status of a node. That is the test this plan applies to its
 - 2026-12-21 (Claude Code, later): Joint Variety break point attacked by the helper-column fibration (`Wall-Joint-Families.md`,
   `[proof-review]`; checks `[exact]` in `scripts/WALL_joint_families.py`). Theorem U (uniruled iff $k\ge g+1$, $r_0\ge3$), Theorem E (no genus-$\le1$
   family, $r_0=3$, $k\le2^{n-2}-n$), Theorem G ($r_0\ge4$: general type for $k<g$). Family side of the open step closed; remaining demand arithmetic.
+- 2026-12-21 (Claude Code, at Jason's question on ampleness): `Wall-Ampleness-Ladder.md`. Ladder of sufficient statements recorded once (bookkeeping). Prop. SP
+  `[proof-review]`: $C_f$ ($D\ge6$, group $\supseteq A_D$) is not dominated by modular, Shimura or Fermat curves, so no special-point supply. Recommendation: inductive (CV) via a governing field; preprint-free.

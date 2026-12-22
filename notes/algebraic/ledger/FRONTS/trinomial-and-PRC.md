@@ -81,6 +81,12 @@ All of these are **necessary conditions on restricted towers or map families** �
 
 ## 4. Immediate Next Actions (Top Priority)
 
+### 2026-12-21 · Ampleness of $\mathbb Q^{\rm solv}$ is not the target (Claude Code)
+
+* [Ampleness Ladder §1](../../Wall-Ampleness-Ladder.md), bookkeeping. The sufficient statements are (A4)/(A5): many $z\in\mathbb Q^{\rm solv}$ with $\alpha-z$ square in $\mathbb Q^{\rm solv}(\alpha)$. The analogue over $P$ is equivalent to the wall. The working form is inductive: IH$(<n)$ + (CV$_K$), one vanishing Elliptic Shifts character. No further variants (PLAN §0.1).
+* [§2](../../Wall-Ampleness-Ladder.md) [proof-review]. **Prop. SP:** $C_f$ ($D\ge6$, group $\supseteq A_D$) is not dominated by modular, Shimura or Fermat curves, so no Heegner/CM supply of solvable points. With S98.1 and Offset Gonality, every known ampleness mechanism is blocked on $C_f$.
+* Recommendation (§4): attack (CV) with a governing-field mechanism, preprint-free. Elliptic Shifts Theorem 1 is effectively [conditional] on an unaudited Sha-finiteness preprint.
+
 ### 2026-12-21 · The open step admits no rational or elliptic family (Claude Code)
 
 * [Joint Families §§1–3](../../Wall-Joint-Families.md) [proof-review]. Forgetting the helper columns fibres $X_{n,r_0+k}/(N_h\rtimes S_k)$ over $X_{n,r_0}$ with fibre ${\rm Sym}^kD_Y$. Lemma 1: $\kappa(X_{n,3})=1$ for $n\ge5$, by a $t=1$ certificate in the $z$-differences [exact]; its Iitaka fibration is the cross-ratio $\lambda$, with abelian fibres. **Theorem U:** for $r_0\ge3$ the helper-varying variety is uniruled iff $k\ge g(D_Y)+1$ (honest: $g(C_Y)+1$). So the open step ($r_0=3$, $k=n-5$) has no rational family of solutions.
