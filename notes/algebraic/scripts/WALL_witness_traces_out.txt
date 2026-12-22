@@ -1,0 +1,9 @@
+(A) n=5, t=1: max |recovered y_i - y_i| = 4.895162488715843043 E-307
+(A) dual-basis formula y(s_i) = sum_k tau_k e_k(s_i)/f'(s_i): max error = 6.118953110894803803 E-307
+(B) orbit {1,2}: |recovered y1 - y1| = 0.E-307
+(B) min poly of y1+y2: degree 40, irreducible over Q: 1
+(C) Q=(T-(-1))^2+6: prod Q(s_i) = 44521 (square); theta factor degrees: [16, 16]
+(C) Q=(T-(1))^2+4: prod Q(s_i) = 10201 (square); theta factor degrees: [1, 1, 5, 5, 10, 10]
+(C) Q=(T-(1))^2+6: prod Q(s_i) = 43681 (square); theta factor degrees: [16, 16]
+(D) y^2 - (s^2-2s+5) over Q(s): factor degrees [1, 1]; root: y + (-2*w^4 + 8*w^2 + w - 3)
+(E) |z_i| - dist_i: 6.675221575521604149 E-308; signs [1, -1, 1, -1, 1]; signed distance sum = 3 (rounding error exponent -1022)

@@ -759,10 +759,18 @@ candidate for an L2 invariant.
 >   (Joint Families via a finite map). Neither pre-registered outcome occurred: no uniform bound is provable (uniform Mordell–Lang
 >   depends on rank), and there is no many-pairs mechanism. **R-c stopped.** Elliptic Shifts Thm 1 (non-Lean parts) is still
 >   unaudited.
-> - **NEXT SESSION: Arena E, Entry-Steps §5 Next 1, positive side first.** Name an engine equation over a $P$-base whose
->   non-generic group realises an entangled witness field (one making $\ge n-3$ shifts honest), and pre-register its failure.
->   Per-engine exclusions of root-free entries count only if they settle that named route (§0.1 exception-shaving clause). A lead
->   with the caveat is in IDEAS (trinomial $m$-cycle inertia).
+> - ~~NEXT SESSION: Arena E, Entry-Steps §5 Next 1, positive side first.~~ **Done 2026-12-22 ([Witness Traces](Wall-Witness-Traces.md),
+>   [proof-review]); pre-registered outcome (F1).** Theorem T: $\sqrt{Q(s)}\in E(s)$ iff the twisted traces
+>   $\sum_{i\in O}s_i^k\sqrt{Q(s_i)}$ lie in $E$ ($O$ = $E$-conjugates of $s$). So every witness field contains its trace field
+>   $L$, and for totally real $f$, $L\subseteq P$ iff the $O$-roots are in $P$ (Cor. T2). Over a non-entangled shift field each form is
+>   projective (Arena B) or forces an entangled $L$ of degree $\ge2^{n-1}$ (Cor. T3). **Arena E is the target restated and is retired
+>   as a certificate route** (§0.1; cf. Reciprocal Extensions Thm D). (NE) stays only as the R5 tower question (not scheduled); the
+>   trinomial $m$-cycle lead is moot here.
+> - **NEXT SESSION: Arena B only** (projective witnesses over shift fields $B\subseteq P$, generator moving). Name a positive
+>   mechanism that would produce $B$-points on the projective twists of $S_f$, write first, pre-register failure. Ledger candidates:
+>   rank growth for $E_t$ over $K$ (Odd Towers Prop. E); families with $r_0\le2$ (IDEAS lead (RU)); solvable points in genus one.
+>   Witness Traces Prop. 4.1 gives a one-factorization honesty test (signed distance sums) for checking proof steps; it is not
+>   a licence for a form census. Audit Witness Traces T2/T3 before building on them.
 
 > **Previous target (set 2026-12-21 by Jason; superseded 2026-12-22 by the block above): the open positive step of [Elliptic Shifts](Wall-Elliptic-Shifts.md)** (§0.3, entry "2026-12-21, Elliptic Shifts" above).
 > - **Target:** for a general totally real $S_n$ input, either force the unramified quadratic character $d=t^{n\bmod2}(Y+t)$ to vanish on the quotient (9), or construct the needed projective square directly. Elliptic Shifts §6 gives a second route: make the characters of two helper orbits agree after pullback.
@@ -950,3 +958,6 @@ Each row changes the status of a node. That is the test this plan applies to its
 - 2026-12-22 (Claude Code, R-d + R-c): `Audit-Entry-Steps-Odd-Towers.md` (all audited items pass; DM 5.2B citation replaced by a
   Bochert argument; C′ scope note) and `Wall-Quadratic-Layer.md` (Lemma Q1 [proof-review], checks `[exact]` in
   `scripts/WALL_quadratic_layer.py`; R-c stopped, neither outcome). Next: Arena E.
+- 2026-12-22 (Claude Code, Arena E): `Wall-Witness-Traces.md` `[proof-review]` (Theorem T twisted traces; Cor. T1–T4; Prop. 4.1), checks in
+  `scripts/WALL_witness_traces.gp` (`[numerical]` identities, `[exact]` degrees and one honest form). Pre-registered (F1): Arena E is target-equivalent
+  and retired; the program has one arena (B). Next: Arena B with a named positive mechanism.
