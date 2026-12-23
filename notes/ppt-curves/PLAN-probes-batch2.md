@@ -26,8 +26,10 @@ are not usable). This plan does not repeat batch 1.
 3. **Press on the object itself, not its text or frame.** Batch 1's SmartArt drag most likely selected the
    frame or the text, and recorded "not draggable" in error.
 4. **Before calling something raster, decode it.** A vector EMF holds `FillPath`/`DrawPath` records with
-   point lists; raster shows up as `DrawImagePoints`, or as an SVG holding only an embedded PNG. The parsers
-   used in batch 1 are in `notes/warp/probes/` (`emfparse`) and `notes/algebraic/Y1c.md`.
+   point lists; raster shows up as `DrawImagePoints`, or as an SVG holding only an embedded PNG. Batch 1's
+   probes import `emfparse` (`from emfparse import dissect`), but `emfparse.py` was **never committed**. Look for
+   it in the local probes folder on the PC, or rewrite it; the method is in `notes/algebraic/Y1c.md`. Commit it
+   to `notes/warp/probes/` this time, along with any other helper the scripts import (e.g. `fg.py`).
 5. **Save scripts and raw JSON** in `notes/warp/probes/`. Write results to `notes/ppt-curves/PROBE-RESULTS-batch2.md`,
    using the same table format as batch 1. Give every row *measured*, *negative*, *not run* (with the reason)
    or *inconclusive* (with the reason).
