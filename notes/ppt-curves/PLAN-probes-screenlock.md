@@ -1,5 +1,7 @@
 # PLAN-probes-screenlock: UI probes for curve-combining operations, and where exact drags help
 
+**Status 2026-12-23: run on PowerPoint 365. Results in `PROBE-RESULTS-screenlock.md` (with a review at its end). P1–P5 were negative; S0/S1 were set aside; S2 is not informative (snap on, no screenlocking).**
+
 Written 2026-12-22 (Claude Code), at the user's request. Desk research only: no PowerPoint was run in
 this session. Everything marked *to verify* is recalled from the ECMA-376 schema or from general knowledge of
 Office and must be checked in the UI before anyone relies on it. The probes are meant for a local session on the

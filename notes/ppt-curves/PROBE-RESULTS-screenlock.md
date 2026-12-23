@@ -47,3 +47,38 @@ Reading: no curved non-disk pen. The only non-disk pen is the highlighter's rect
 `Y1c.md` section 3). Limits: thickness resolution is one pixel (0.17 pt), so a nib anisotropy below about 20 percent in the
 thin pens would not show; the vector outlines' point lists were not decoded (the path object did not parse with
 `emfparse`), so fine pen shape is unmeasured. Rainbow and other pens from the Add menu were not drawn.
+
+## Review (2026-12-23, Claude Code, the session that wrote the plan)
+
+**Sound and decisive for claim (C):**
+- **P1.** A non-affine warp of an offset band would vary its width by tens of percent under Triangle or
+  Inflate. The 2 % spread rules that out.
+- **P3/P3b.** Every export and paste route of a 3-D shape is raster.
+- **P4a.** Cycle layouts use a circle even in very non-square frames, so they place nothing on an ellipse.
+
+**Sound, with a stated limit:**
+- **P2.** The EMF records show that compound and dash styles are pen attributes. The widened outline that
+  ungrouping produces was not measured for these styles. `Y1c.md` measured it for plain strokes (round pen),
+  and compound lines are offsets at fixed fractions, so a non-disk pen there is very unlikely.
+- **Ink.** Ink pens are resolved only to one pixel (0.17 pt), and their outlines were not decoded.
+- **P5.** The drag test in 365 is negative, and the user found the same by hand. The older-version route
+  stays open, pending the ruling in IDEAS §3 Q7.
+
+**Not informative as run, so do not cite:**
+- **S2 and S2b.** Snap-to-grid was on and screenlocking was not used. The 0.6 pt node lattice and the 1.7°
+  rotation residual describe grid-snapped mouse drags, not screenlocked ones. These rows of plan §3.1 remain
+  *unverified*.
+- **The SmartArt node drag (S2b) conflicts with the user's deck.** The Compendium's angle n-section moves
+  circles inside a Basic Cycle, and adding circles rescales the moved angle in proportion. The probe pressed
+  at a node's text centre with the SmartArt frame selected. That press most likely selected the frame or the
+  text rather than the shape. Read the result as "drag not achieved", not "nodes not draggable". This does not
+  affect (C) or P: the n-section adds no numbers to P.
+
+**Gaps, as recorded:** S0 and S1 (sliders, set aside by the user); S3 for the picture, chart and SmartArt
+panes and the on-canvas handles; crop and connector drags; the Rainbow and other Add-menu pens.
+
+**Net:** claim (C) survives every probe aimed at it: warp∘stroke, compound and dash pens, 3-D exports, ink.
+That is strong survey evidence, but it is not a proof that no such operation exists. No route to a wall
+breakthrough was found in current PowerPoint. The one live lead from the plan is §4 (P-coefficient sextic
+graphs through an older PowerPoint), which serves the beyond-octics track, not the wall.
+
