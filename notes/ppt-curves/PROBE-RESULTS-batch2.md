@@ -72,3 +72,16 @@ Run 2026-12-22 at 100 % display scaling, under the Q7 rulings (drag value and pi
 | Trendline | Order 6 on the stored values. The equation's 15-digit coefficients match the exact interpolant of the stored values to relative error 4.6e-8 to 1.7e-7. Against the targets' interpolant the monomial coefficients differ by up to 7 % (9.27 vs 8.64 constant term): monomial coefficients amplify the 0.01 value errors badly, which is not an error in the fit. |
 | Read-off | Baked trendline: one 168-node freeform. Its crossing with y = 4 is at **x = 3.538**; the targets' exact sextic crosses at 3.5452 and the stored values' interpolant at 3.5222 (numpy roots, double precision). |
 | Verdict | **Every step of the pipeline works mechanically in PowerPoint 365 + Graph**: edge, calibration bake, snapped target, clamped drag, trendline, bake, read-off. The numbers agree to about 1 px plus Graph's 2-decimal rounding of drags. With pixels and stored precision idealized (Q7), each step is exact, and the result is the graph of the sextic with P coefficients. Only the snap itself was simulated: the script placed the chart at the computed offset instead of snapping it to a constructed rectangle. |
+
+## F5: making screen-locked drags easier and more consistent (`probe_f5_methods.py`, `probe_f5_edgerect.py`; `f5_methods*.json`, `f5_edgerect.json`)
+
+Same rig as the end-to-end run; target π; bar 4 dragged. Helpers in `_f5_lock.py`.
+
+| Question | Result |
+|---|---|
+| Repeatability | Five configurations dragged twice each: **every pair stored identical values.** |
+| Axis zoom (value-axis window of typed rational width 6, 1, 0.3, 0.1, 0.03 around the target) | The error in px stays constant, so the error in units shrinks with the window, and **Graph's rounding of drag values gets finer with the scale** (2 decimals at width 6, 5 decimals at 0.03). Edge drawn first: π stored as 3.16, 3.146, 3.1426, 3.142, **3.14166** (error 0.8–1.7 px every time; 6.7e-5 at width 0.03). |
+| One calibration | With tick labels off and a fixed plot area, level → slide x follows from the axis bounds alone: a bake at window 3.0–3.3 matched the prediction from the 0–6 bake within 0.32 pt. One bake serves every window. |
+| Press offset in Graph | A press 3 px inside the bar end added exactly 3 px to the result: Graph's drag is relative (the bar end keeps its offset from the cursor). Press on the end itself. |
+| Edge rectangle | PowerPoint's resize is absolute: the side lands at the cursor (768.0 pt = pixel 1919) whatever the press offset or speed (9 of 10 trials). The exception: with other shapes on the slide, a **smart guide** snapped it to 764.25 pt (5 px short), which caused a constant 6 px error in the first methods run. Smart guides have no command id; drawing the edge rectangle **before any other shape** avoids them. The edge can also be drawn as a new rectangle with its corner dragged into the edge (same 768.0 pt). |
+| Recipe | (1) Draw the edge rectangle first. (2) Fixed-layout chart (no tick labels, fixed plot area), one calibration bake. (3) For each target: a narrow rational axis window around it, chart placed so the target level sits on the edge, press on the bar end, clamp. (4) Restore a common axis before the trendline. Remaining error about 1 px of the zoomed scale. |

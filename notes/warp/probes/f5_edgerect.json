@@ -1,0 +1,139 @@
+{
+ "runs": [
+  {
+   "label": "plain",
+   "inset": 0,
+   "steps": 60,
+   "dt": 0.03,
+   "press": 1680,
+   "R_pt": 768.0,
+   "R_px": 1919,
+   "R_px_exact": 1919.78,
+   "cursor": [
+    1919,
+    248
+   ]
+  },
+  {
+   "label": "plain",
+   "inset": 0,
+   "steps": 60,
+   "dt": 0.03,
+   "press": 1680,
+   "R_pt": 768.0,
+   "R_px": 1919,
+   "R_px_exact": 1919.78,
+   "cursor": [
+    1919,
+    248
+   ]
+  },
+  {
+   "label": "plain",
+   "inset": 0,
+   "steps": 60,
+   "dt": 0.03,
+   "press": 1680,
+   "R_pt": 768.0,
+   "R_px": 1919,
+   "R_px_exact": 1919.78,
+   "cursor": [
+    1919,
+    248
+   ]
+  },
+  {
+   "label": "inset2",
+   "inset": 2,
+   "steps": 60,
+   "dt": 0.03,
+   "press": 1678,
+   "R_pt": 768.0,
+   "R_px": 1919,
+   "R_px_exact": 1919.78,
+   "cursor": [
+    1919,
+    248
+   ]
+  },
+  {
+   "label": "slow",
+   "inset": 0,
+   "steps": 150,
+   "dt": 0.03,
+   "press": 1680,
+   "R_pt": 768.0,
+   "R_px": 1919,
+   "R_px_exact": 1919.78,
+   "cursor": [
+    1919,
+    248
+   ]
+  },
+  {
+   "label": "from far left",
+   "inset": 0,
+   "steps": 60,
+   "dt": 0.03,
+   "press": 1080,
+   "R_pt": 767.9998931884766,
+   "R_px": 1919,
+   "R_px_exact": 1919.7798574066162,
+   "cursor": [
+    1919,
+    248
+   ]
+  },
+  {
+   "label": "with shapes",
+   "inset": 0,
+   "steps": 60,
+   "dt": 0.03,
+   "press": 1680,
+   "R_pt": 768.0,
+   "R_px": 1919,
+   "R_px_exact": 1919.78,
+   "cursor": [
+    1919,
+    227
+   ]
+  },
+  {
+   "label": "with shapes",
+   "inset": 0,
+   "steps": 60,
+   "dt": 0.03,
+   "press": 1680,
+   "R_pt": 768.0,
+   "R_px": 1919,
+   "R_px_exact": 1919.78,
+   "cursor": [
+    1919,
+    227
+   ]
+  },
+  {
+   "label": "with shapes",
+   "inset": 0,
+   "steps": 60,
+   "dt": 0.03,
+   "press": 1680,
+   "R_pt": 764.2499389648438,
+   "R_px": 1914,
+   "R_px_exact": 1914.7736685180664,
+   "cursor": [
+    1919,
+    227
+   ]
+  }
+ ],
+ "drawn": {
+  "L_px": 1500,
+  "R_pt": 768.0,
+  "R_px_exact": 1919.78,
+  "cursor": [
+   1919,
+   760
+  ]
+ }
+}
