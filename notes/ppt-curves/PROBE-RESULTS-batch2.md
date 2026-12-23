@@ -89,3 +89,29 @@ Same rig as the end-to-end run; target π; bar 4 dragged. Helpers in `_f5_lock.p
 ## F5: annotated video of the recipe (`probe_f5_video.py`, `_f5_video.py`, `f5_video.json`; video `f5-screen-snap-demo.mp4`)
 
 Recorded 2026-12-22: the consistency recipe end to end with real mouse actions, with captions for each step, the cursor drawn in, and a 4× magnifier at the screen edge. Axis windows of width 0.3. Stored values 2.7082, 3.1426, 3.733, 4.3158, 5.1974, 5.4154, 5.4786 (errors 0.8–1.4e-3, about 1 px of each zoomed axis). The baked trendline meets y = 4 at **x = 3.5457**; the exact sextic through the targets crosses at 3.5452. The account avatar in PowerPoint's title bar is painted over in every frame (checked by a colour scan of all 1999 frames). The snap step is still script placement.
+
+## F5 without typing or aim: Graph's frame clamp (`probe_f5_nt_explore.py`, `probe_f5_nt_clamp.py`, `probe_f5_nt_snap.py`, `_f5_nt.py`; `f5_nt_*.json`)
+
+Rulings (IDEAS Q7, 2026-12-22): no typed values; aiming a press is not exact; menu picks, spinner arrows, Graph's
+sample data and automatic axis are allowed; snapping is exact. Display at 100 %, PowerPoint 365 16.0.20625.
+
+| Finding | Detail |
+|---|---|
+| Frame resize in PowerPoint only zooms | Resizing the OLE frame (COM or mouse) leaves Graph's chart area unchanged (530 pt); the in-place view is drawn zoomed to the frame. The clamp below works in Graph's own coordinates, so the zoom does not move it. |
+| In-place resize is absolute | Dragging the right handle of Graph's in-place hatched border puts the border's outer edge at the cursor (inner window edge 5 px inside), whatever part of the handle is pressed; it changes Graph's chart area. Pushed past the screen edge it stops 5 px inside the last column (1914 of 1919), every time. |
+| Graph clamps a dragged bar at its frame | A bar dragged beyond Graph's window stores the value at a fixed position near the chart area's right edge: releases at 1400, 1600, 1800, 2300 px all stored 117.1 (`f5_nt_linear.json`). Values past the axis maximum are allowed up to that point; inside the window the value is linear in the release. |
+| The clamp ignores the press | Presses at the bar end −3, −2, −1, 0, +2 px all stored 117.1 (0.1 = 0.44 px at that scale), `f5_nt_clamp_offset.json`. So the press needs no aim: select the bar, press anywhere on its end handle, drag past the frame. |
+| Exact layout without legend and tick labels | Menu picks: Bar, no legend, no tick labels, value axis Auto unticked (frozen at the automatic 0–100). Then plot inside width = chart-area width − 15 pt exactly (7 widths, residual 0), inside left 8 pt, and the clamp sits 7.5 pt right of the plot's inside right edge: stored value V = 100·(1 + 7.5 / (CA − 15)) within Graph's rounding (`f5_nt_clamp.json`). With the legend on, fonts autoscale and the layout is not affine (residuals ±4 pt, `f5_nt_legend.json`). |
+| One value, legal end to end | Edge rectangle first (side on the last column); helper rectangle at the constructed left position L; chart dragged by mouse, aimed 2–3 px off, snaps onto the helper (4 of 5; one snapped to another target); in place, right border pushed past the screen edge (lands at 1914); bar dragged past the frame. Stored 101.1, 101.5, 100.9, 101.3, 102.0 vs the formula 101.106, 101.506, 100.904, 101.276, 101.984 (`f5_nt_snap.json`). Chain: L (snapped, P) → frame width = edge − 5 px − L → CA → V, a Möbius function of L with rational constants. |
+| 7 points without typing | In Graph's datasheet, select East 1st–3rd Qtr (mouse), Copy and Paste (toolbar) into column E: East becomes a 7-point series of sample values. |
+
+Caveats and open points:
+- Graph quantizes the chart-area width to whole points and stores V rounded to about one pixel; both are
+  pixel-level idealizations of the kind already ruled.
+- The achievable V lie in (100, 100 + 750/IW): the clamp is only 7.5 pt (10 px) past the plot, so with ~1 px storage
+  only about ten distinguishable levels per chart width range. Legal under the idealization; poor for a numeric demo.
+  Targets are mapped affinely into that interval and the final curve mapped back with rational scale/translate.
+- Each of the 7 bars needs its own chart width: shrink, snap, edge-resize, clamp, per bar. Not yet run for all 7
+  with the trendline (stopped at 5 % battery).
+- Unticking Auto was done by COM (equivalent to the checkbox); the helper rectangle at L was placed by COM as the
+  stand-in for its P-construction.
