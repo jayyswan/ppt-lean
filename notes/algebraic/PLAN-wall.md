@@ -775,7 +775,8 @@ candidate for an L2 invariant.
 >   a licence for a form census. Audit Witness Traces T2/T3 before building on them.
 >   *(2026-12-23: Witness Traces audited, [Audit-Witness-Traces](Audit-Witness-Traces.md): T, T1–T3, Prop. 4.1 pass; T2 needs $\ge m-3$ forms.)*
 > - **Done 2026-12-23 (eight parallel tracks, Claude Code with subagents; details in `ledger/FRONTS/trinomial-and-PRC.md` §4).** No missing
->   root acquired. All three ledger candidates for Arena B are decided in scope, all [proof-review]:
+>   root acquired. Two of the three ledger candidates for Arena B are decided in scope and the third, (RU), is reduced; infinite
+>   shift fields are decided too. All [proof-review]:
 >   - rank growth for $E_t$: [Rank Growth](Wall-Rank-Growth.md) Thm RS (row-separated families over Weil restrictions of abelian or rationally
 >     connected varieties carry only constant forms, at most two; $n\ge10$), Cor. MW (Mordell–Weil cosets: at most two forms, any rank),
 >     Prop. P (rational maps transport at most $2+(m-2)/d$ forms);
@@ -788,14 +789,17 @@ candidate for an L2 invariant.
 >     [Toolkit Escape](Wall-Toolkit-Escape.md) (Front 5): arc length transfers torsion data and never creates it (Lemma D, Thm B); open only for
 >     offset∘affine words with an $\ell$-descent arc-length differential. Elliptic Shifts Thm 1 audited ([Audit-Elliptic-Shifts](Audit-Elliptic-Shifts.md)):
 >     PASS with repair R1; its only remaining input is the external Lean Sha theorem (text-audited, not built).
->   - Lead (RU) (families at $r_0\le2$): see the T2 entry in `ledger/FRONTS/trinomial-and-PRC.md` §4.
+>   - lead (RU), families at $r_0\le2$: [RU Families](Wall-RU-Families.md): the elliptic-surface mechanism fails (Prop. 5); Lemma 2 (no fixed-generator
+>     family for $k_t\gamma<2^{n-3}$, all $n\ge5$) and Theorem H (covering genus $\le1$ families need helper curves of genus $\ge2$) reduce (RU) to the
+>     covering-gonality statement (BP) for horizontal curves on the $r_0=3$ varieties. Reduced, not settled.
 > - **NEXT SESSION (set 2026-12-23): Offset Gonality for moving configurations.** Rank Growth (break point BP1) and Solvable Points
 >   (break point (GC$^{\rm hw}$)) end independently at the question already named in [Helper Gonality](Wall-Helper-Gonality.md) §6: extend Offset
 >   Gonality Thm 1 from fixed slots to a moving configuration (relative $\mathcal X_b\to M_{0,n}$), in particular to slots coupled through symmetric
 >   functions of a point and to moving generators of high substitution degree. A proof would settle the family node of Arena B. Pre-registered
 >   failure: low-gonality curves created at collisions (Lemma Col). Write first. Do not reopen (a)–(e), Mordell–Weil cosets, solvable-point
 >   theorems on genus $\le4$ curves, or infinite shift fields. Pending audits (not run, by the user's choice): Infinite Bases Thm I and Prop. 4.4;
->   Rank Growth Thm RS (Step 2 in shape (S2) and the CDJLZ coset step); the Witness Traces auditor's Lemma V.
+>   Rank Growth Thm RS (Step 2 in shape (S2) and the CDJLZ coset step); the Witness Traces auditor's Lemma V; RU Families Lemmas 1, 2, 4
+>   and Theorem H. Alternative next target if the gonality attack stalls: (BP) of RU Families (horizontal curves).
 
 > **Previous target (set 2026-12-21 by Jason; superseded 2026-12-22 by the block above): the open positive step of [Elliptic Shifts](Wall-Elliptic-Shifts.md)** (§0.3, entry "2026-12-21, Elliptic Shifts" above).
 > - **Target:** for a general totally real $S_n$ input, either force the unramified quadratic character $d=t^{n\bmod2}(Y+t)$ to vanish on the quotient (9), or construct the needed projective square directly. Elliptic Shifts §6 gives a second route: make the characters of two helper orbits agree after pullback.

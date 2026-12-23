@@ -1,0 +1,14 @@
+[1] 4u^2 (s^2+t) = u^4+(4t-2)u^2+1 and r^2 = s^2+1 for s,r = (u -+ 1/u)/2: ok
+[2] p_a(bidegree (k,e) on P1xP1) = (k-1)(e-1); on ExP1 = 1+e(k-1): ok
+[3] t=1 certificate for X_{n,3}, X_{n,3}/<c_2>, X_{n,3}/<c_1,c_2>, 5<=n<=40: ok
+[4]  n | Lemma 2: excluded k_t*gamma < 2^(n-3) | HG Cor. A3: k_t*gamma < B(floor(n/4)-2), n>=28 only
+      9 |             64                     | n/a
+     12 |            512                     | n/a
+     20 |         131072                     | n/a
+     27 |       16777216                     | n/a
+     28 |       33554432                     | 32
+     32 |      536870912                     | 44
+     40 |   137438953472                     | 74
+    open-step degrees n-4, n-3 lie in the Lemma 2 range for gamma <= 2, 9<=n<=60: ok
+[5] open step: k' = n-5 lies in the ranges of Joint Families U and E (both versions), 9<=n<=60: ok
+all checks passed
