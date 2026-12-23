@@ -1,0 +1,45 @@
+{
+ "animations_tab_found": true,
+ "path_mid": {
+  "click_pt": [
+   359.0,
+   258.375
+  ],
+  "selection": {
+   "type": 0
+  },
+  "shot": "C:\\Users\\jason\\AppData\\Local\\Temp\\svgfill\\f4b_path_mid.png",
+  "clipboard": [],
+  "pasted": [],
+  "effects_before_after": [
+   2,
+   2
+  ],
+  "context_menu": [
+   "Edit Points",
+   "Close Path",
+   "Reverse Path Direction"
+  ]
+ },
+ "end_ghost_centre": {
+  "click_pt": [
+   557.0,
+   282.0
+  ],
+  "selection": {
+   "type": 0
+  },
+  "shot": "C:\\Users\\jason\\AppData\\Local\\Temp\\svgfill\\f4b_end_ghost_centre.png",
+  "clipboard": [],
+  "pasted": [],
+  "effects_before_after": [
+   2,
+   2
+  ],
+  "context_menu": [
+   "Edit Points",
+   "Close Path",
+   "Reverse Path Direction"
+  ]
+ }
+}

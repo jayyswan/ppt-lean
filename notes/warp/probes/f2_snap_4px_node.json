@@ -1,0 +1,203 @@
+{
+ "snap_to_grid": false,
+ "snap_to_shapes": true,
+ "viewProps": [
+  "<p:cSldViewPr snapToGrid=\"0\" snapToObjects=\"1\">"
+ ],
+ "px_per_pt": 1.20875,
+ "off_px": 4.0,
+ "drags": [
+  {
+   "subject": "edit_points_node",
+   "target": "ellipse",
+   "pointer_pt": [
+    718.097,
+    196.07
+   ],
+   "pointer_dist_to_outline": 3.211,
+   "final": [
+    718.3448,
+    196.4138
+   ],
+   "final_dist_to_outline": 3.2132,
+   "final_minus_pointer": [
+    0.248,
+    0.343
+   ],
+   "perp_foot_of_pointer": [
+    715.488,
+    197.941
+   ],
+   "final_minus_perp_foot": [
+    2.857,
+    -1.528
+   ],
+   "on_outline": false,
+   "nodes_after": 4,
+   "first_node": [
+    40.0,
+    500.0
+   ]
+  },
+  {
+   "subject": "edit_points_node",
+   "target": "ellipse",
+   "pointer_pt": [
+    368.976,
+    112.513
+   ],
+   "pointer_dist_to_outline": 3.6,
+   "final": [
+    364.9656,
+    119.4482
+   ],
+   "final_dist_to_outline": 1.8114,
+   "final_minus_pointer": [
+    -4.011,
+    6.935
+   ],
+   "perp_foot_of_pointer": [
+    370.03,
+    115.955
+   ],
+   "final_minus_perp_foot": [
+    -5.064,
+    3.493
+   ],
+   "on_outline": false,
+   "nodes_after": 4,
+   "first_node": [
+    40.00008010864258,
+    499.9999084472656
+   ]
+  },
+  {
+   "subject": "edit_points_node",
+   "target": "ellipse",
+   "pointer_pt": [
+    241.572,
+    343.33
+   ],
+   "pointer_dist_to_outline": 3.133,
+   "final": [
+    240.0001,
+    347.0344
+   ],
+   "final_dist_to_outline": 6.5717,
+   "final_minus_pointer": [
+    -1.572,
+    3.705
+   ],
+   "perp_foot_of_pointer": [
+    244.126,
+    341.516
+   ],
+   "final_minus_perp_foot": [
+    -4.126,
+    5.518
+   ],
+   "on_outline": false,
+   "nodes_after": 4,
+   "first_node": [
+    40.00008010864258,
+    500.0
+   ]
+  },
+  {
+   "subject": "edit_points_node",
+   "target": "bezier",
+   "pointer_pt": [
+    268.046,
+    416.132
+   ],
+   "pointer_dist_to_outline": 3.532,
+   "final": [
+    265.6552,
+    418.2068
+   ],
+   "final_dist_to_outline": 5.197,
+   "final_minus_pointer": [
+    -2.39,
+    2.074
+   ],
+   "perp_foot_of_pointer": [
+    267.498,
+    412.643
+   ],
+   "final_minus_perp_foot": [
+    -1.843,
+    5.563
+   ],
+   "on_outline": false,
+   "nodes_after": 4,
+   "first_node": [
+    40.0,
+    499.9999084472656
+   ]
+  },
+  {
+   "subject": "edit_points_node",
+   "target": "bezier",
+   "pointer_pt": [
+    466.598,
+    431.851
+   ],
+   "pointer_dist_to_outline": 3.213,
+   "final": [
+    460.9656,
+    433.931
+   ],
+   "final_dist_to_outline": 6.283,
+   "final_minus_pointer": [
+    -5.632,
+    2.08
+   ],
+   "perp_foot_of_pointer": [
+    467.183,
+    428.691
+   ],
+   "final_minus_perp_foot": [
+    -6.217,
+    5.24
+   ],
+   "on_outline": false,
+   "nodes_after": 4,
+   "first_node": [
+    40.00008010864258,
+    500.0
+   ]
+  },
+  {
+   "subject": "edit_points_node",
+   "target": "bezier",
+   "pointer_pt": [
+    673.423,
+    445.088
+   ],
+   "pointer_dist_to_outline": 2.978,
+   "final": [
+    664.5518,
+    447.1724
+   ],
+   "final_dist_to_outline": 3.6426,
+   "final_minus_pointer": [
+    -8.871,
+    2.084
+   ],
+   "perp_foot_of_pointer": [
+    672.91,
+    442.155
+   ],
+   "final_minus_perp_foot": [
+    -8.358,
+    5.018
+   ],
+   "on_outline": false,
+   "nodes_after": 4,
+   "first_node": [
+    40.0,
+    500.0
+   ]
+  }
+ ]
+}

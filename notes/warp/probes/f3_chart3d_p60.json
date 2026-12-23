@@ -1,0 +1,1119 @@
+[
+ {
+  "chart": "3DLine",
+  "perspective": 60,
+  "wallfill": false,
+  "read_back": {
+   "rot": 35,
+   "elev": 25,
+   "persp": 60,
+   "right_angle": false
+  },
+  "emf": {
+   "emf_bytes": 30668880,
+   "dissect": {
+    "emf": {
+     "HEADER": 1,
+     "COMMENT": 37,
+     "SAVEDC": 27,
+     "SETICMMODE": 6,
+     "SETMITERLIMIT": 2,
+     "STRETCHDIBITS": 2,
+     "MODIFYWORLDTRANSFORM": 31,
+     "EXTCREATEPEN": 2,
+     "SELECTOBJECT": 62,
+     "90": 2,
+     "DELETEOBJECT": 25,
+     "RESTOREDC": 27,
+     "28": 21,
+     "EXTSELECTCLIPRGN": 21,
+     "12": 21,
+     "10": 21,
+     "82": 21,
+     "22": 21,
+     "18": 21,
+     "24": 21,
+     "84": 21,
+     "CREATEBRUSHINDIRECT": 3,
+     "POLYGON16": 3,
+     "BITBLT": 1,
+     "EOF": 1
+    },
+    "emfp": {
+     "Header": 1,
+     "SetPageTransform": 1,
+     "SetPixelOffsetMode": 1,
+     "SetWorldTransform": 218,
+     "SetClipRect": 69,
+     "Object": 78,
+     "SetClipRegion": 69,
+     "SetInterpolationMode": 28,
+     "SetAntiAliasMode": 28,
+     "DrawImagePoints": 1,
+     "Save": 26,
+     "SetTextRenderingHint": 26,
+     "DrawPath": 2,
+     "Restore": 26,
+     "GetDC": 21,
+     "FillRects": 3,
+     "EndOfFile": 1
+    },
+    "objects": {
+     "Region": 69,
+     "Image/Bitmap": 1,
+     "Image/123346171": 1,
+     "Image/2632784891": 1,
+     "Image/2053521646": 1,
+     "Image/3753902080": 1,
+     "Pen": 2,
+     "Path": 2
+    },
+    "path_sizes": [
+     8,
+     10
+    ],
+    "bitmaps": [
+     [
+      0,
+      0
+     ]
+    ],
+    "nested_metafiles": 0
+   },
+   "nested": null
+  },
+  "n_paths": 2,
+  "transforms": [
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     -667.0,
+     -333.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     281.0,
+     102.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ]
+  ],
+  "vertical_edges": {
+   "n_vertical": 5,
+   "angle_min": 0.0,
+   "angle_max": 0.0,
+   "n_pairs": 0,
+   "intersections_median": null,
+   "intersections_iqr": null
+  }
+ },
+ {
+  "chart": "3DLine",
+  "perspective": 60,
+  "wallfill": true,
+  "read_back": {
+   "rot": 35,
+   "elev": 25,
+   "persp": 60,
+   "right_angle": false
+  },
+  "emf": {
+   "emf_bytes": 31255816,
+   "dissect": {
+    "emf": {
+     "HEADER": 1,
+     "COMMENT": 46,
+     "SAVEDC": 27,
+     "SETICMMODE": 6,
+     "SETMITERLIMIT": 2,
+     "STRETCHDIBITS": 2,
+     "MODIFYWORLDTRANSFORM": 31,
+     "EXTCREATEPEN": 2,
+     "SELECTOBJECT": 62,
+     "90": 2,
+     "DELETEOBJECT": 25,
+     "RESTOREDC": 27,
+     "28": 21,
+     "EXTSELECTCLIPRGN": 21,
+     "12": 21,
+     "10": 21,
+     "82": 21,
+     "22": 21,
+     "18": 21,
+     "24": 21,
+     "84": 21,
+     "CREATEBRUSHINDIRECT": 3,
+     "POLYGON16": 3,
+     "BITBLT": 1,
+     "EOF": 1
+    },
+    "emfp": {
+     "Header": 1,
+     "SetPageTransform": 1,
+     "SetPixelOffsetMode": 1,
+     "SetWorldTransform": 218,
+     "SetClipRect": 69,
+     "Object": 87,
+     "SetClipRegion": 69,
+     "SetInterpolationMode": 28,
+     "SetAntiAliasMode": 28,
+     "DrawImagePoints": 1,
+     "Save": 26,
+     "SetTextRenderingHint": 26,
+     "DrawPath": 2,
+     "Restore": 26,
+     "GetDC": 21,
+     "FillRects": 3,
+     "EndOfFile": 1
+    },
+    "objects": {
+     "Region": 69,
+     "Image/Bitmap": 1,
+     "Image/3798390330": 1,
+     "Image/2303152032": 1,
+     "Image/719986039": 1,
+     "Image/1183054589": 1,
+     "Image/4139691422": 1,
+     "Image/1625202576": 1,
+     "Image/3216681597": 1,
+     "Image/1593032198": 1,
+     "Image/888769406": 1,
+     "Image/3088112472": 1,
+     "Image/2882451441": 1,
+     "Image/3075455081": 1,
+     "Image/1744237810": 1,
+     "Pen": 2,
+     "Path": 2
+    },
+    "path_sizes": [
+     8,
+     10
+    ],
+    "bitmaps": [
+     [
+      0,
+      0
+     ]
+    ],
+    "nested_metafiles": 0
+   },
+   "nested": null
+  },
+  "n_paths": 2,
+  "transforms": [
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     -667.0,
+     -333.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     281.0,
+     102.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ]
+  ],
+  "vertical_edges": {
+   "n_vertical": 5,
+   "angle_min": 0.0,
+   "angle_max": 0.0,
+   "n_pairs": 0,
+   "intersections_median": null,
+   "intersections_iqr": null
+  }
+ },
+ {
+  "chart": "3DArea",
+  "perspective": 60,
+  "wallfill": false,
+  "read_back": {
+   "rot": 35,
+   "elev": 25,
+   "persp": 60,
+   "right_angle": false
+  },
+  "emf": {
+   "emf_bytes": 30606004,
+   "dissect": {
+    "emf": {
+     "HEADER": 1,
+     "COMMENT": 31,
+     "SAVEDC": 22,
+     "SETICMMODE": 5,
+     "SETMITERLIMIT": 2,
+     "STRETCHDIBITS": 2,
+     "MODIFYWORLDTRANSFORM": 25,
+     "EXTCREATEPEN": 2,
+     "SELECTOBJECT": 50,
+     "90": 2,
+     "DELETEOBJECT": 20,
+     "RESTOREDC": 22,
+     "28": 17,
+     "EXTSELECTCLIPRGN": 17,
+     "12": 17,
+     "10": 17,
+     "82": 17,
+     "22": 17,
+     "18": 17,
+     "24": 17,
+     "84": 17,
+     "CREATEBRUSHINDIRECT": 2,
+     "POLYGON16": 2,
+     "BITBLT": 1,
+     "EOF": 1
+    },
+    "emfp": {
+     "Header": 1,
+     "SetPageTransform": 1,
+     "SetPixelOffsetMode": 1,
+     "SetWorldTransform": 179,
+     "SetClipRect": 57,
+     "Object": 65,
+     "SetClipRegion": 57,
+     "SetInterpolationMode": 23,
+     "SetAntiAliasMode": 23,
+     "DrawImagePoints": 1,
+     "Save": 21,
+     "SetTextRenderingHint": 21,
+     "DrawPath": 2,
+     "Restore": 21,
+     "GetDC": 17,
+     "FillRects": 2,
+     "EndOfFile": 1
+    },
+    "objects": {
+     "Region": 57,
+     "Image/Bitmap": 1,
+     "Image/9423": 1,
+     "Image/648740864": 1,
+     "Image/946327649": 1,
+     "Pen": 2,
+     "Path": 2
+    },
+    "path_sizes": [
+     6,
+     10
+    ],
+    "bitmaps": [
+     [
+      0,
+      0
+     ]
+    ],
+    "nested_metafiles": 0
+   },
+   "nested": null
+  },
+  "n_paths": 2,
+  "transforms": [
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     -667.0,
+     -333.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     285.0,
+     102.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ]
+  ],
+  "vertical_edges": {
+   "n_vertical": 5,
+   "angle_min": 0.0,
+   "angle_max": 0.0,
+   "n_pairs": 0,
+   "intersections_median": null,
+   "intersections_iqr": null
+  }
+ },
+ {
+  "chart": "3DArea",
+  "perspective": 60,
+  "wallfill": true,
+  "read_back": {
+   "rot": 35,
+   "elev": 25,
+   "persp": 60,
+   "right_angle": false
+  },
+  "emf": {
+   "emf_bytes": 30986920,
+   "dissect": {
+    "emf": {
+     "HEADER": 1,
+     "COMMENT": 37,
+     "SAVEDC": 22,
+     "SETICMMODE": 5,
+     "SETMITERLIMIT": 2,
+     "STRETCHDIBITS": 2,
+     "MODIFYWORLDTRANSFORM": 25,
+     "EXTCREATEPEN": 2,
+     "SELECTOBJECT": 50,
+     "90": 2,
+     "DELETEOBJECT": 20,
+     "RESTOREDC": 22,
+     "28": 17,
+     "EXTSELECTCLIPRGN": 17,
+     "12": 17,
+     "10": 17,
+     "82": 17,
+     "22": 17,
+     "18": 17,
+     "24": 17,
+     "84": 17,
+     "CREATEBRUSHINDIRECT": 2,
+     "POLYGON16": 2,
+     "BITBLT": 1,
+     "EOF": 1
+    },
+    "emfp": {
+     "Header": 1,
+     "SetPageTransform": 1,
+     "SetPixelOffsetMode": 1,
+     "SetWorldTransform": 179,
+     "SetClipRect": 57,
+     "Object": 71,
+     "SetClipRegion": 57,
+     "SetInterpolationMode": 23,
+     "SetAntiAliasMode": 23,
+     "DrawImagePoints": 1,
+     "Save": 21,
+     "SetTextRenderingHint": 21,
+     "DrawPath": 2,
+     "Restore": 21,
+     "GetDC": 17,
+     "FillRects": 2,
+     "EndOfFile": 1
+    },
+    "objects": {
+     "Region": 57,
+     "Image/Bitmap": 1,
+     "Image/3394379599": 1,
+     "Image/4158680560": 1,
+     "Image/887176897": 1,
+     "Image/326897279": 1,
+     "Image/3385882939": 1,
+     "Image/1038322239": 1,
+     "Image/4291283506": 1,
+     "Image/3566356772": 1,
+     "Image/383217340": 1,
+     "Pen": 2,
+     "Path": 2
+    },
+    "path_sizes": [
+     6,
+     10
+    ],
+    "bitmaps": [
+     [
+      0,
+      0
+     ]
+    ],
+    "nested_metafiles": 0
+   },
+   "nested": null
+  },
+  "n_paths": 2,
+  "transforms": [
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     -667.0,
+     -333.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     285.0,
+     102.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ]
+  ],
+  "vertical_edges": {
+   "n_vertical": 5,
+   "angle_min": 0.0,
+   "angle_max": 0.0,
+   "n_pairs": 0,
+   "intersections_median": null,
+   "intersections_iqr": null
+  }
+ },
+ {
+  "chart": "3DColumn",
+  "perspective": 60,
+  "wallfill": false,
+  "read_back": {
+   "rot": 35,
+   "elev": 25,
+   "persp": 60,
+   "right_angle": false
+  },
+  "emf": {
+   "emf_bytes": 30691728,
+   "dissect": {
+    "emf": {
+     "HEADER": 1,
+     "COMMENT": 35,
+     "SAVEDC": 26,
+     "SETICMMODE": 5,
+     "SETMITERLIMIT": 2,
+     "STRETCHDIBITS": 2,
+     "RESTOREDC": 26,
+     "28": 21,
+     "EXTSELECTCLIPRGN": 21,
+     "MODIFYWORLDTRANSFORM": 27,
+     "12": 21,
+     "10": 21,
+     "82": 21,
+     "SELECTOBJECT": 54,
+     "22": 21,
+     "18": 21,
+     "24": 21,
+     "84": 21,
+     "DELETEOBJECT": 23,
+     "CREATEBRUSHINDIRECT": 3,
+     "POLYGON16": 3,
+     "BITBLT": 1,
+     "EOF": 1
+    },
+    "emfp": {
+     "Header": 1,
+     "SetPageTransform": 1,
+     "SetPixelOffsetMode": 1,
+     "SetWorldTransform": 208,
+     "SetClipRect": 67,
+     "Object": 72,
+     "SetClipRegion": 67,
+     "SetInterpolationMode": 26,
+     "SetAntiAliasMode": 26,
+     "DrawImagePoints": 1,
+     "Save": 24,
+     "SetTextRenderingHint": 24,
+     "GetDC": 21,
+     "Restore": 24,
+     "FillRects": 3,
+     "EndOfFile": 1
+    },
+    "objects": {
+     "Region": 67,
+     "Image/Bitmap": 1,
+     "Image/3943665129": 1,
+     "Image/3929129790": 1,
+     "Image/3205439537": 1,
+     "Image/2410203264": 1
+    },
+    "path_sizes": [],
+    "bitmaps": [
+     [
+      0,
+      0
+     ]
+    ],
+    "nested_metafiles": 0
+   },
+   "nested": null
+  },
+  "n_paths": 0,
+  "transforms": [
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     -667.0,
+     -333.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     281.0,
+     102.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ]
+  ]
+ },
+ {
+  "chart": "3DColumn",
+  "perspective": 60,
+  "wallfill": true,
+  "read_back": {
+   "rot": 35,
+   "elev": 25,
+   "persp": 60,
+   "right_angle": false
+  },
+  "emf": {
+   "emf_bytes": 31056324,
+   "dissect": {
+    "emf": {
+     "HEADER": 1,
+     "COMMENT": 41,
+     "SAVEDC": 26,
+     "SETICMMODE": 5,
+     "SETMITERLIMIT": 2,
+     "STRETCHDIBITS": 2,
+     "RESTOREDC": 26,
+     "28": 21,
+     "EXTSELECTCLIPRGN": 21,
+     "MODIFYWORLDTRANSFORM": 27,
+     "12": 21,
+     "10": 21,
+     "82": 21,
+     "SELECTOBJECT": 54,
+     "22": 21,
+     "18": 21,
+     "24": 21,
+     "84": 21,
+     "DELETEOBJECT": 23,
+     "CREATEBRUSHINDIRECT": 3,
+     "POLYGON16": 3,
+     "BITBLT": 1,
+     "EOF": 1
+    },
+    "emfp": {
+     "Header": 1,
+     "SetPageTransform": 1,
+     "SetPixelOffsetMode": 1,
+     "SetWorldTransform": 208,
+     "SetClipRect": 67,
+     "Object": 78,
+     "SetClipRegion": 67,
+     "SetInterpolationMode": 26,
+     "SetAntiAliasMode": 26,
+     "DrawImagePoints": 1,
+     "Save": 24,
+     "SetTextRenderingHint": 24,
+     "GetDC": 21,
+     "Restore": 24,
+     "FillRects": 3,
+     "EndOfFile": 1
+    },
+    "objects": {
+     "Region": 67,
+     "Image/Bitmap": 1,
+     "Image/2606295957": 1,
+     "Image/2873641168": 1,
+     "Image/3215012525": 1,
+     "Image/2072877192": 1,
+     "Image/3436739904": 1,
+     "Image/2605350154": 1,
+     "Image/43399082": 1,
+     "Image/1161109328": 1,
+     "Image/3911345182": 1,
+     "Image/2140953757": 1
+    },
+    "path_sizes": [],
+    "bitmaps": [
+     [
+      0,
+      0
+     ]
+    ],
+    "nested_metafiles": 0
+   },
+   "nested": null
+  },
+  "n_paths": 0,
+  "transforms": [
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     -667.0,
+     -333.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     281.0,
+     102.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ]
+  ]
+ },
+ {
+  "chart": "3DPie",
+  "perspective": 60,
+  "wallfill": false,
+  "read_back": {
+   "rot": 35,
+   "elev": 25,
+   "persp": 60,
+   "right_angle": null
+  },
+  "emf": {
+   "emf_bytes": 33249116,
+   "dissect": {
+    "emf": {
+     "HEADER": 1,
+     "COMMENT": 26,
+     "SAVEDC": 11,
+     "SETICMMODE": 6,
+     "SETMITERLIMIT": 2,
+     "STRETCHDIBITS": 2,
+     "RESTOREDC": 11,
+     "28": 5,
+     "EXTSELECTCLIPRGN": 5,
+     "MODIFYWORLDTRANSFORM": 21,
+     "12": 5,
+     "10": 5,
+     "82": 5,
+     "SELECTOBJECT": 42,
+     "22": 5,
+     "18": 5,
+     "24": 5,
+     "84": 5,
+     "DELETEOBJECT": 12,
+     "CREATEBRUSHINDIRECT": 4,
+     "POLYGON16": 8,
+     "EXTCREATEPEN": 4,
+     "BITBLT": 1,
+     "EOF": 1
+    },
+    "emfp": {
+     "Header": 1,
+     "SetPageTransform": 1,
+     "SetPixelOffsetMode": 1,
+     "SetWorldTransform": 65,
+     "SetClipRect": 18,
+     "Object": 33,
+     "SetClipRegion": 18,
+     "SetInterpolationMode": 11,
+     "SetAntiAliasMode": 11,
+     "DrawImagePoints": 1,
+     "Save": 9,
+     "SetTextRenderingHint": 9,
+     "GetDC": 5,
+     "Restore": 9,
+     "FillRects": 4,
+     "DrawPath": 4,
+     "EndOfFile": 1
+    },
+    "objects": {
+     "Region": 18,
+     "Image/Bitmap": 1,
+     "Image/1040944266": 1,
+     "Image/1884320407": 1,
+     "Image/4030849126": 1,
+     "Image/1199464539": 1,
+     "Image/2694791664": 1,
+     "Image/1095373": 1,
+     "Pen": 4,
+     "Path": 4
+    },
+    "path_sizes": [
+     4,
+     4,
+     4,
+     4
+    ],
+    "bitmaps": [
+     [
+      0,
+      0
+     ]
+    ],
+    "nested_metafiles": 0
+   },
+   "nested": null
+  },
+  "n_paths": 4,
+  "transforms": [
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     55.0,
+     -333.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     55.0,
+     -333.0
+    ]
+   ],
+   [
+    "SetWorldTransform",
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ]
+  ],
+  "vertical_edges": {
+   "n_vertical": 2,
+   "angle_min": 0.0,
+   "angle_max": 0.0,
+   "n_pairs": 0,
+   "intersections_median": null,
+   "intersections_iqr": null
+  }
+ }
+]

@@ -1,0 +1,500 @@
+{
+ "snap_to_grid": false,
+ "snap_to_shapes": true,
+ "viewProps": [
+  "<p:cSldViewPr snapToGrid=\"0\" snapToObjects=\"1\">"
+ ],
+ "px_per_pt": 1.20875,
+ "off_px": 4,
+ "drags": [
+  {
+   "subject": "line_end",
+   "target": "ellipse",
+   "pointer_pt": [
+    718.097,
+    196.07
+   ],
+   "pointer_dist_to_outline": 3.211,
+   "final": [
+    718.3448,
+    196.138
+   ],
+   "final_dist_to_outline": 3.3732,
+   "final_minus_pointer": [
+    0.248,
+    0.068
+   ],
+   "perp_foot_of_pointer": [
+    715.488,
+    197.941
+   ],
+   "final_minus_perp_foot": [
+    2.857,
+    -1.803
+   ],
+   "on_outline": false
+  },
+  {
+   "subject": "line_end",
+   "target": "ellipse",
+   "pointer_pt": [
+    368.976,
+    112.513
+   ],
+   "pointer_dist_to_outline": 3.6,
+   "final": [
+    369.1035,
+    112.5517
+   ],
+   "final_dist_to_outline": 3.5254,
+   "final_minus_pointer": [
+    0.127,
+    0.039
+   ],
+   "perp_foot_of_pointer": [
+    370.03,
+    115.955
+   ],
+   "final_minus_perp_foot": [
+    -0.926,
+    -3.403
+   ],
+   "on_outline": false
+  },
+  {
+   "subject": "line_end",
+   "target": "ellipse",
+   "pointer_pt": [
+    241.572,
+    343.33
+   ],
+   "pointer_dist_to_outline": 3.133,
+   "final": [
+    241.6552,
+    343.4483
+   ],
+   "final_dist_to_outline": 3.1332,
+   "final_minus_pointer": [
+    0.083,
+    0.118
+   ],
+   "perp_foot_of_pointer": [
+    244.126,
+    341.516
+   ],
+   "final_minus_perp_foot": [
+    -2.471,
+    1.932
+   ],
+   "on_outline": false
+  },
+  {
+   "subject": "line_end",
+   "target": "bezier",
+   "pointer_pt": [
+    268.046,
+    416.132
+   ],
+   "pointer_dist_to_outline": 3.532,
+   "final": [
+    268.138,
+    416.2758
+   ],
+   "final_dist_to_outline": 3.6876,
+   "final_minus_pointer": [
+    0.092,
+    0.143
+   ],
+   "perp_foot_of_pointer": [
+    267.498,
+    412.643
+   ],
+   "final_minus_perp_foot": [
+    0.64,
+    3.632
+   ],
+   "on_outline": false
+  },
+  {
+   "subject": "line_end",
+   "target": "bezier",
+   "pointer_pt": [
+    466.598,
+    431.851
+   ],
+   "pointer_dist_to_outline": 3.213,
+   "final": [
+    466.7586,
+    432.0
+   ],
+   "final_dist_to_outline": 3.3306,
+   "final_minus_pointer": [
+    0.161,
+    0.149
+   ],
+   "perp_foot_of_pointer": [
+    467.183,
+    428.691
+   ],
+   "final_minus_perp_foot": [
+    -0.424,
+    3.309
+   ],
+   "on_outline": false
+  },
+  {
+   "subject": "line_end",
+   "target": "bezier",
+   "pointer_pt": [
+    673.423,
+    445.088
+   ],
+   "pointer_dist_to_outline": 2.978,
+   "final": [
+    673.6552,
+    445.2414
+   ],
+   "final_dist_to_outline": 3.169,
+   "final_minus_pointer": [
+    0.232,
+    0.154
+   ],
+   "perp_foot_of_pointer": [
+    672.91,
+    442.155
+   ],
+   "final_minus_perp_foot": [
+    0.745,
+    3.087
+   ],
+   "on_outline": false
+  },
+  {
+   "subject": "edit_points_node",
+   "target": "ellipse",
+   "pointer_pt": [
+    718.097,
+    196.07
+   ],
+   "pointer_dist_to_outline": 3.211,
+   "final": [
+    66.6667,
+    506.6667
+   ],
+   "final_dist_to_outline": 241.5799,
+   "final_minus_pointer": [
+    -651.431,
+    310.596
+   ],
+   "perp_foot_of_pointer": [
+    715.488,
+    197.941
+   ],
+   "final_minus_perp_foot": [
+    -648.821,
+    308.725
+   ],
+   "on_outline": false
+  },
+  {
+   "subject": "edit_points_node",
+   "target": "ellipse",
+   "pointer_pt": [
+    368.976,
+    112.513
+   ],
+   "pointer_dist_to_outline": 3.6,
+   "final": [
+    66.6668,
+    506.6666
+   ],
+   "final_dist_to_outline": 241.5798,
+   "final_minus_pointer": [
+    -302.309,
+    394.154
+   ],
+   "perp_foot_of_pointer": [
+    370.03,
+    115.955
+   ],
+   "final_minus_perp_foot": [
+    -303.363,
+    390.712
+   ],
+   "on_outline": false
+  },
+  {
+   "subject": "edit_points_node",
+   "target": "ellipse",
+   "pointer_pt": [
+    241.572,
+    343.33
+   ],
+   "pointer_dist_to_outline": 3.133,
+   "final": [
+    66.6668,
+    506.6667
+   ],
+   "final_dist_to_outline": 241.5798,
+   "final_minus_pointer": [
+    -174.905,
+    163.337
+   ],
+   "perp_foot_of_pointer": [
+    244.126,
+    341.516
+   ],
+   "final_minus_perp_foot": [
+    -177.459,
+    165.15
+   ],
+   "on_outline": false
+  },
+  {
+   "subject": "edit_points_node",
+   "target": "bezier",
+   "pointer_pt": [
+    268.046,
+    416.132
+   ],
+   "pointer_dist_to_outline": 3.532,
+   "final": [
+    66.6667,
+    506.6666
+   ],
+   "final_dist_to_outline": 91.0433,
+   "final_minus_pointer": [
+    -201.379,
+    90.534
+   ],
+   "perp_foot_of_pointer": [
+    267.498,
+    412.643
+   ],
+   "final_minus_perp_foot": [
+    -200.831,
+    94.023
+   ],
+   "on_outline": false
+  },
+  {
+   "subject": "edit_points_node",
+   "target": "bezier",
+   "pointer_pt": [
+    466.598,
+    431.851
+   ],
+   "pointer_dist_to_outline": 3.213,
+   "final": [
+    66.6668,
+    506.6667
+   ],
+   "final_dist_to_outline": 91.0432,
+   "final_minus_pointer": [
+    -399.931,
+    74.816
+   ],
+   "perp_foot_of_pointer": [
+    467.183,
+    428.691
+   ],
+   "final_minus_perp_foot": [
+    -400.516,
+    77.975
+   ],
+   "on_outline": false
+  },
+  {
+   "subject": "edit_points_node",
+   "target": "bezier",
+   "pointer_pt": [
+    673.423,
+    445.088
+   ],
+   "pointer_dist_to_outline": 2.978,
+   "final": [
+    66.6667,
+    506.6667
+   ],
+   "final_dist_to_outline": 91.0433,
+   "final_minus_pointer": [
+    -606.756,
+    61.579
+   ],
+   "perp_foot_of_pointer": [
+    672.91,
+    442.155
+   ],
+   "final_minus_perp_foot": [
+    -606.243,
+    64.512
+   ],
+   "on_outline": false
+  },
+  {
+   "subject": "connector_end",
+   "target": "ellipse",
+   "pointer_pt": [
+    718.097,
+    196.07
+   ],
+   "pointer_dist_to_outline": 3.211,
+   "final": [
+    710.8965,
+    194.4828
+   ],
+   "final_dist_to_outline": 1.6224,
+   "final_minus_pointer": [
+    -7.201,
+    -1.588
+   ],
+   "perp_foot_of_pointer": [
+    715.488,
+    197.941
+   ],
+   "final_minus_perp_foot": [
+    -4.591,
+    -3.459
+   ],
+   "on_outline": false,
+   "end_connected": false
+  },
+  {
+   "subject": "connector_end",
+   "target": "ellipse",
+   "pointer_pt": [
+    368.976,
+    112.513
+   ],
+   "pointer_dist_to_outline": 3.6,
+   "final": [
+    365.7931,
+    111.7242
+   ],
+   "final_dist_to_outline": 5.2948,
+   "final_minus_pointer": [
+    -3.183,
+    -0.789
+   ],
+   "perp_foot_of_pointer": [
+    370.03,
+    115.955
+   ],
+   "final_minus_perp_foot": [
+    -4.237,
+    -4.231
+   ],
+   "on_outline": false,
+   "end_connected": false
+  },
+  {
+   "subject": "connector_end",
+   "target": "ellipse",
+   "pointer_pt": [
+    241.572,
+    343.33
+   ],
+   "pointer_dist_to_outline": 3.133,
+   "final": [
+    240.0,
+    340.1379
+   ],
+   "final_dist_to_outline": 2.6082,
+   "final_minus_pointer": [
+    -1.572,
+    -3.192
+   ],
+   "perp_foot_of_pointer": [
+    244.126,
+    341.516
+   ],
+   "final_minus_perp_foot": [
+    -4.126,
+    -1.378
+   ],
+   "on_outline": false,
+   "end_connected": false
+  },
+  {
+   "subject": "circle_centre",
+   "target": "ellipse",
+   "pointer_pt": [
+    718.097,
+    196.07
+   ],
+   "pointer_dist_to_outline": 3.211,
+   "final": [
+    710.069,
+    192.8276
+   ],
+   "final_dist_to_outline": 1.257,
+   "final_minus_pointer": [
+    -8.028,
+    -3.243
+   ],
+   "perp_foot_of_pointer": [
+    715.488,
+    197.941
+   ],
+   "final_minus_perp_foot": [
+    -5.419,
+    -5.114
+   ],
+   "on_outline": false
+  },
+  {
+   "subject": "circle_centre",
+   "target": "ellipse",
+   "pointer_pt": [
+    368.976,
+    112.513
+   ],
+   "pointer_dist_to_outline": 3.6,
+   "final": [
+    364.9655,
+    108.0
+   ],
+   "final_dist_to_outline": 9.096,
+   "final_minus_pointer": [
+    -4.011,
+    -4.513
+   ],
+   "perp_foot_of_pointer": [
+    370.03,
+    115.955
+   ],
+   "final_minus_perp_foot": [
+    -5.064,
+    -7.955
+   ],
+   "on_outline": false
+  },
+  {
+   "subject": "circle_centre",
+   "target": "ellipse",
+   "pointer_pt": [
+    241.572,
+    343.33
+   ],
+   "pointer_dist_to_outline": 3.133,
+   "final": [
+    239.1724,
+    338.4828
+   ],
+   "final_dist_to_outline": 2.3787,
+   "final_minus_pointer": [
+    -2.399,
+    -4.847
+   ],
+   "perp_foot_of_pointer": [
+    244.126,
+    341.516
+   ],
+   "final_minus_perp_foot": [
+    -4.954,
+    -3.034
+   ],
+   "on_outline": false
+  }
+ ]
+}

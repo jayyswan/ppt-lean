@@ -1,0 +1,173 @@
+{
+ "snap_to_grid": false,
+ "snap_to_shapes": true,
+ "viewProps": [
+  "<p:cSldViewPr snapToGrid=\"0\" snapToObjects=\"1\">"
+ ],
+ "px_per_pt": 1.20875,
+ "off_px": 2.0,
+ "drags": [
+  {
+   "subject": "line_end",
+   "target": "ellipse",
+   "pointer_pt": [
+    716.443,
+    196.898
+   ],
+   "pointer_dist_to_outline": 1.384,
+   "final": [
+    716.6897,
+    196.9655
+   ],
+   "final_dist_to_outline": 1.5456,
+   "final_minus_pointer": [
+    0.247,
+    0.068
+   ],
+   "perp_foot_of_pointer": [
+    715.318,
+    197.705
+   ],
+   "final_minus_perp_foot": [
+    1.372,
+    -0.739
+   ],
+   "on_outline": false
+  },
+  {
+   "subject": "line_end",
+   "target": "ellipse",
+   "pointer_pt": [
+    369.804,
+    114.168
+   ],
+   "pointer_dist_to_outline": 1.776,
+   "final": [
+    369.931,
+    114.2069
+   ],
+   "final_dist_to_outline": 1.701,
+   "final_minus_pointer": [
+    0.128,
+    0.039
+   ],
+   "perp_foot_of_pointer": [
+    370.318,
+    115.867
+   ],
+   "final_minus_perp_foot": [
+    -0.387,
+    -1.66
+   ],
+   "on_outline": false
+  },
+  {
+   "subject": "line_end",
+   "target": "ellipse",
+   "pointer_pt": [
+    243.226,
+    342.503
+   ],
+   "pointer_dist_to_outline": 1.305,
+   "final": [
+    243.3103,
+    342.6207
+   ],
+   "final_dist_to_outline": 1.3049,
+   "final_minus_pointer": [
+    0.084,
+    0.118
+   ],
+   "perp_foot_of_pointer": [
+    244.288,
+    341.744
+   ],
+   "final_minus_perp_foot": [
+    -0.978,
+    0.877
+   ],
+   "on_outline": false
+  },
+  {
+   "subject": "line_end",
+   "target": "bezier",
+   "pointer_pt": [
+    268.046,
+    414.478
+   ],
+   "pointer_dist_to_outline": 1.897,
+   "final": [
+    268.138,
+    414.6207
+   ],
+   "final_dist_to_outline": 2.0522,
+   "final_minus_pointer": [
+    0.092,
+    0.143
+   ],
+   "perp_foot_of_pointer": [
+    267.753,
+    412.604
+   ],
+   "final_minus_perp_foot": [
+    0.385,
+    2.017
+   ],
+   "on_outline": false
+  },
+  {
+   "subject": "line_end",
+   "target": "bezier",
+   "pointer_pt": [
+    466.598,
+    430.196
+   ],
+   "pointer_dist_to_outline": 1.586,
+   "final": [
+    466.7586,
+    430.3448
+   ],
+   "final_dist_to_outline": 1.703,
+   "final_minus_pointer": [
+    0.161,
+    0.148
+   ],
+   "perp_foot_of_pointer": [
+    466.886,
+    428.637
+   ],
+   "final_minus_perp_foot": [
+    -0.127,
+    1.708
+   ],
+   "on_outline": false
+  },
+  {
+   "subject": "line_end",
+   "target": "bezier",
+   "pointer_pt": [
+    672.596,
+    443.433
+   ],
+   "pointer_dist_to_outline": 1.206,
+   "final": [
+    672.0,
+    442.7586
+   ],
+   "final_dist_to_outline": 0.4395,
+   "final_minus_pointer": [
+    -0.596,
+    -0.675
+   ],
+   "perp_foot_of_pointer": [
+    672.391,
+    442.245
+   ],
+   "final_minus_perp_foot": [
+    -0.391,
+    0.513
+   ],
+   "on_outline": false
+  }
+ ]
+}

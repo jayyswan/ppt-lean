@@ -1,0 +1,133 @@
+[
+ {
+  "chart": "3DColumn",
+  "right_angle": false,
+  "persp": 60,
+  "svg": {
+   "bytes": 38470,
+   "paths": 0,
+   "images": 1,
+   "polys": 0
+  },
+  "emf": {
+   "bytes": 30691728,
+   "path_sizes": [],
+   "drawimage": 1,
+   "fillpath": 0,
+   "drawpath": 0,
+   "fillpoly": 0
+  }
+ },
+ {
+  "chart": "3DColumn",
+  "right_angle": true,
+  "persp": 0,
+  "svg": {
+   "bytes": 25709,
+   "paths": 0,
+   "images": 1,
+   "polys": 0
+  },
+  "emf": {
+   "bytes": 14027016,
+   "path_sizes": [],
+   "drawimage": 1,
+   "fillpath": 0,
+   "drawpath": 0,
+   "fillpoly": 0
+  }
+ },
+ {
+  "chart": "3DLine",
+  "right_angle": true,
+  "persp": 0,
+  "svg": {
+   "bytes": 25567,
+   "paths": 2,
+   "images": 1,
+   "polys": 0
+  },
+  "emf": {
+   "bytes": 26272072,
+   "path_sizes": [
+    8,
+    10
+   ],
+   "drawimage": 1,
+   "fillpath": 0,
+   "drawpath": 2,
+   "fillpoly": 0
+  }
+ },
+ {
+  "chart": "3DPie",
+  "right_angle": null,
+  "persp": 0,
+  "svg": {
+   "bytes": 29911,
+   "paths": 0,
+   "images": 1,
+   "polys": 0
+  },
+  "emf": {
+   "bytes": 33230104,
+   "path_sizes": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "drawimage": 1,
+   "fillpath": 0,
+   "drawpath": 4,
+   "fillpoly": 0
+  }
+ },
+ {
+  "chart": "2DColumn",
+  "right_angle": null,
+  "persp": null,
+  "svg": {
+   "bytes": 3591,
+   "paths": 5,
+   "images": 0,
+   "polys": 0
+  },
+  "emf": {
+   "bytes": 25548,
+   "path_sizes": [
+    12,
+    16,
+    16,
+    16,
+    2
+   ],
+   "drawimage": 0,
+   "fillpath": 3,
+   "drawpath": 2,
+   "fillpoly": 0
+  }
+ },
+ {
+  "chart": "Surface",
+  "right_angle": false,
+  "persp": 60,
+  "svg": {
+   "bytes": 41312,
+   "paths": 2,
+   "images": 1,
+   "polys": 0
+  },
+  "emf": {
+   "bytes": 30458476,
+   "path_sizes": [
+    6,
+    8
+   ],
+   "drawimage": 1,
+   "fillpath": 0,
+   "drawpath": 2,
+   "fillpoly": 0
+  }
+ }
+]

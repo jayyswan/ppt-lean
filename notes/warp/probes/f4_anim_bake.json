@@ -1,0 +1,102 @@
+{
+ "effects": [
+  [
+   127,
+   1
+  ],
+  [
+   15,
+   2
+  ]
+ ],
+ "path_read": "M 0 0 C 0.15 -0.25 0.35 0.25 0.45 0.05 E",
+ "start_state": {
+  "left": 80.0,
+  "top": 220.0,
+  "w": 90.0,
+  "h": 70.0,
+  "rot": 0.0
+ },
+ "predicted_end_centre": [
+  557.0,
+  282.0
+ ],
+ "route1_duplicate": {
+  "morph_set": true,
+  "dup_state": {
+   "left": 80.0,
+   "top": 220.0,
+   "w": 90.0,
+   "h": 70.0,
+   "rot": 0.0
+  },
+  "dup_effects": 2
+ },
+ "route2_slideshow": {
+  "clipboard_after_ctrl_c": [],
+  "com_state_during_show": {
+   "left": 80.0,
+   "top": 220.0,
+   "w": 90.0,
+   "h": 70.0,
+   "rot": 0.0
+  },
+  "com_left_top_during_show": [
+   80.0,
+   220.0
+  ],
+  "context_menu": [
+   "Next",
+   "Previous",
+   "Last Viewed",
+   "See All Slides",
+   "Magnify Slide",
+   "Custom Show",
+   "Show Presenter View",
+   "Screen",
+   "Pointer Options",
+   "Start Subtitles",
+   "Subtitle Settings",
+   "Camera",
+   "Keep Slides Updated",
+   "Update Slides",
+   "Help",
+   "Pause",
+   "End Show",
+   "Type to search and use the up and down arrow keys to navigate",
+   "Jason Jewell",
+   "Share",
+   "More Options",
+   "More Options",
+   "More Options",
+   "Layout",
+   "Section",
+   "Character Spacing",
+   "Change Case",
+   "More Options",
+   "More Options",
+   "More Options",
+   "More Options",
+   "Line Spacing",
+   "Columns",
+   "Text Direction",
+   "Align Text",
+   "Convert to SmartArt",
+   "Shapes",
+   "Arrange",
+   "Quick Styles",
+   "More Options"
+  ]
+ },
+ "route3_ghost_click": {
+  "selection_type": 0
+ },
+ "route4_copy_path": {
+  "clipboard": [],
+  "shapes_before": 1,
+  "shapes_after": 1,
+  "new": [],
+  "effects_after": 2
+ },
+ "route5_video_gif": "not run: output is a video/GIF file (raster by format)"
+}
