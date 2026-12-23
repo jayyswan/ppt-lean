@@ -33,3 +33,18 @@ committed with this run (plan lesson 4). There is no `fg.py`; nothing imports it
 chart engine's 3-D is raster (F3), so neither shape 3-D (batch 1) nor chart 3-D gives a vector perspective map.
 **No new read-out:** nothing snaps onto an outline (F2), and no animation end state can be captured (F4). The
 catenary route is closed too: a log axis moves only data points, so it cannot act on a drawn curve (F6). **The one positive is F5:** the data-point drag works in current 365's Graph, so P-coefficient sextic graphs become drawable under the user's ruling. That serves the beyond-octics track, not the wall.
+
+## F5 follow-up: extracting the curve and numbers (no mouse; `probe_f5_extract.py`, `f5_extract.json`)
+
+The data-sheet values were set by COM to (2, 5, 3.437, 4, 5, 2, 1), standing in for screen-locked drags. Graph 2-D column chart, order-6 polynomial trendline.
+
+| Step | Result |
+|---|---|
+| Bake: Paste Special EMF, then Ungroup repeatedly (UI: Ctrl+Shift+G) | 56 ordinary PowerPoint shapes: the trendline is **one freeform polyline with 168 nodes**; the 7 columns are filled rectangles; gridlines, ticks and labels are separate shapes. |
+| Data → slide map | From the column rectangles: x = 51.913·k + 75.43 pt, y = −42.586·v + 322.57 pt; column residuals 0.045 pt (x), 0.046 pt (y). |
+| Curve fidelity | Baked freeform vs the exact interpolant (coefficients 1511/144000, −111/640, 112817/144000, 14099/16000, −264671/18000, 135629/4000, −3741/200): perpendicular distance **max 0.47 pt, rms 0.20 pt**, over x ∈ [1.0006, 7.0011]. Coarser than the raw EMF (0.15 pt), because the bake lands on a grid of about ⅛ pt. Idealized as exact (user ruling). |
+| Number read-out | The freeform crosses the level y = 3 at x = **1.127 and 5.781** (node list); the exact roots of p(x) = 3 in [1, 7] are 1.118 and 5.783. Merge Shapes ▸ Fragment of the freeform with a 0.01 pt bar at that level runs without error (fragment vertices not decoded). The baked column heights also read the stored values directly (column 3: 3.434 vs 3.437). |
+
+So, given the drags, the route yields a P-coefficient sextic as an ordinary PowerPoint curve, and toolkit operations act on it.
+
+**Screenlocking the drag: not yet tested (needs the mouse).** The user's technique (Google Slides deck, "Arbitrary rotation via Screen-snap" and "Stars … via Screen-snap"): move the window so the screen edge cuts the canvas. A drag pushed into the edge stops exactly there (the cursor cannot leave the screen). Geometry snapped to a rectangle drawn from that edge then makes the clamped drag land on a constructed coordinate. Only the snapped relation matters, not the edge's pixel position. The deck notes both examples do not work in PowerPoint. Planned test: with Graph active in place and the window pushed partly off-screen, drag two column tops into the screen edge. (i) Both must store the same value, with no auto-scroll. (ii) Then align a constructed level to the edge (snap the chart shape to an edge rectangle) and check that the stored value equals that level's data value.
