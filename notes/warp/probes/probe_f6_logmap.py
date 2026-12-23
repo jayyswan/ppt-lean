@@ -69,7 +69,7 @@ try:
             try:
                 s1 = ch.SeriesCollection(1)
                 s1.ErrorBar(1, 1, 1, 0.5)     # xlY, xlBoth, xlFixedValue
-                s1.ErrorBar(0, 1, 1, 0.5)     # xlX
+                s1.ErrorBar(-4168, 1, 1, 0.5)  # xlX
                 r["errorbars"] = True
             except Exception as ex:
                 r["errorbars"] = repr(ex)[:120]
