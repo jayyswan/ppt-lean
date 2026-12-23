@@ -788,7 +788,7 @@ candidate for an L2 invariant.
 >     at different generators, (d) norm tori, (e) the Pythagorean route (wall ⟺ $P_{\rm Alg}$ hereditarily Pythagorean; no leverage);
 >     [Toolkit Escape](Wall-Toolkit-Escape.md) (Front 5): arc length transfers torsion data and never creates it (Lemma D, Thm B); open only for
 >     offset∘affine words with an $\ell$-descent arc-length differential. Elliptic Shifts Thm 1 audited ([Audit-Elliptic-Shifts](Audit-Elliptic-Shifts.md)):
->     PASS with repair R1; its only remaining input is the external Lean Sha theorem (text-audited, not built).
+>     PASS with repair R1; with the external Lean Sha theorem it is **unconditional** (user's decision, 2026-12-23: a checked Lean proof exists).
 >   - lead (RU), families at $r_0\le2$: [RU Families](Wall-RU-Families.md): the elliptic-surface mechanism fails (Prop. 5); Lemma 2 (no fixed-generator
 >     family for $k_t\gamma<2^{n-3}$, all $n\ge5$) and Theorem H (covering genus $\le1$ families need helper curves of genus $\ge2$) reduce (RU) to the
 >     covering-gonality statement (BP) for horizontal curves on the $r_0=3$ varieties. Reduced, not settled.
