@@ -1,0 +1,64 @@
+{
+ "snap_to_grid": true,
+ "adjust_handle": [
+  {
+   "target": 0.3,
+   "read": 0.29867,
+   "predicted_from_pixel": 0.299401
+  },
+  {
+   "target": 0.45,
+   "read": 0.43967,
+   "predicted_from_pixel": 0.449102
+  },
+  {
+   "target": 0.123,
+   "read": 0.12167,
+   "predicted_from_pixel": 0.122754
+  }
+ ],
+ "edit_points_node": [
+  {
+   "px_move": [
+    13,
+    -7
+   ],
+   "pt_move_read": [
+    7.2,
+    -3.6
+   ],
+   "pt_move_expected": [
+    6.5,
+    -3.5
+   ]
+  },
+  {
+   "px_move": [
+    -29,
+    31
+   ],
+   "pt_move_read": [
+    -16.2,
+    17.4
+   ],
+   "pt_move_expected": [
+    -14.5,
+    15.5
+   ]
+  },
+  {
+   "px_move": [
+    3,
+    3
+   ],
+   "pt_move_read": [
+    1.2,
+    1.8
+   ],
+   "pt_move_expected": [
+    1.5,
+    1.5
+   ]
+  }
+ ]
+}

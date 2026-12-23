@@ -55,6 +55,8 @@ would unlock the named problems are the catenary, the log-cosine and the circle 
 - Several P5 items were reasoned rather than driven in the UI: ink, typed equations, Morph,
   3-D models, picture tools, and text effects on converted text.
 - P3b's fill-handle rules were tested with `Range.AutoFill`, not with a real mouse drag.
+- Probe-plan run 2026-12-22 (`PROBE-RESULTS-screenlock.md`): P1-P5 negative in current 365. Still open: Sketched and ink pens,
+  SmartArt drag-then-relayout, rotation/crop/connector drags, the slider panes (sidelined), P5 in an older PowerPoint.
 
 ## Constructor drafts for the user
 

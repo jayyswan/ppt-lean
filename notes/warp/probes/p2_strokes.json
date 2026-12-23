@@ -1,0 +1,291 @@
+{
+ "single": {
+  "size": 1136,
+  "emfp": {
+   "Header": 1,
+   "SetPageTransform": 1,
+   "SetPixelOffsetMode": 1,
+   "SetWorldTransform": 5,
+   "SetClipRect": 1,
+   "Save": 1,
+   "SetTextRenderingHint": 1,
+   "SetAntiAliasMode": 1,
+   "SetInterpolationMode": 1,
+   "Object": 3,
+   "DrawPath": 1,
+   "Restore": 1,
+   "SetClipRegion": 1,
+   "EndOfFile": 1
+  },
+  "pens": [
+   {
+    "width": 304800.0,
+    "join": 3,
+    "miter": 8.0,
+    "dashoff": 0.0
+   }
+  ],
+  "npaths": 1,
+  "path_sizes": [
+   4
+  ]
+ },
+ "double": {
+  "size": 2512,
+  "emfp": {
+   "Header": 1,
+   "SetPageTransform": 1,
+   "SetPixelOffsetMode": 1,
+   "SetWorldTransform": 5,
+   "SetClipRect": 1,
+   "Save": 1,
+   "SetTextRenderingHint": 1,
+   "SetAntiAliasMode": 1,
+   "SetInterpolationMode": 1,
+   "Object": 3,
+   "DrawPath": 1,
+   "Restore": 1,
+   "SetClipRegion": 1,
+   "EndOfFile": 1
+  },
+  "pens": [
+   {
+    "width": 304800.0,
+    "join": 3,
+    "miter": 8.0,
+    "dashoff": 0.0,
+    "compound": [
+     0.0,
+     0.3333,
+     0.6667,
+     1.0
+    ]
+   }
+  ],
+  "npaths": 1,
+  "path_sizes": [
+   4
+  ]
+ },
+ "thickthin": {
+  "size": 2512,
+  "emfp": {
+   "Header": 1,
+   "SetPageTransform": 1,
+   "SetPixelOffsetMode": 1,
+   "SetWorldTransform": 5,
+   "SetClipRect": 1,
+   "Save": 1,
+   "SetTextRenderingHint": 1,
+   "SetAntiAliasMode": 1,
+   "SetInterpolationMode": 1,
+   "Object": 3,
+   "DrawPath": 1,
+   "Restore": 1,
+   "SetClipRegion": 1,
+   "EndOfFile": 1
+  },
+  "pens": [
+   {
+    "width": 304800.0,
+    "join": 3,
+    "miter": 8.0,
+    "dashoff": 0.0,
+    "compound": [
+     0.0,
+     0.2,
+     0.4,
+     1.0
+    ]
+   }
+  ],
+  "npaths": 1,
+  "path_sizes": [
+   4
+  ]
+ },
+ "thinthick": {
+  "size": 2512,
+  "emfp": {
+   "Header": 1,
+   "SetPageTransform": 1,
+   "SetPixelOffsetMode": 1,
+   "SetWorldTransform": 5,
+   "SetClipRect": 1,
+   "Save": 1,
+   "SetTextRenderingHint": 1,
+   "SetAntiAliasMode": 1,
+   "SetInterpolationMode": 1,
+   "Object": 3,
+   "DrawPath": 1,
+   "Restore": 1,
+   "SetClipRegion": 1,
+   "EndOfFile": 1
+  },
+  "pens": [
+   {
+    "width": 304800.0,
+    "join": 3,
+    "miter": 8.0,
+    "dashoff": 0.0,
+    "compound": [
+     0.0,
+     0.6,
+     0.8,
+     1.0
+    ]
+   }
+  ],
+  "npaths": 1,
+  "path_sizes": [
+   4
+  ]
+ },
+ "triple": {
+  "size": 3192,
+  "emfp": {
+   "Header": 1,
+   "SetPageTransform": 1,
+   "SetPixelOffsetMode": 1,
+   "SetWorldTransform": 5,
+   "SetClipRect": 1,
+   "Save": 1,
+   "SetTextRenderingHint": 1,
+   "SetAntiAliasMode": 1,
+   "SetInterpolationMode": 1,
+   "Object": 3,
+   "DrawPath": 1,
+   "Restore": 1,
+   "SetClipRegion": 1,
+   "EndOfFile": 1
+  },
+  "pens": [
+   {
+    "width": 304800.0,
+    "join": 3,
+    "miter": 8.0,
+    "dashoff": 0.0,
+    "compound": [
+     0.0,
+     0.1667,
+     0.3333,
+     0.6667,
+     0.8333,
+     1.0
+    ]
+   }
+  ],
+  "npaths": 1,
+  "path_sizes": [
+   4
+  ]
+ },
+ "roundDot": {
+  "size": 2520,
+  "emfp": {
+   "Header": 1,
+   "SetPageTransform": 1,
+   "SetPixelOffsetMode": 1,
+   "SetWorldTransform": 5,
+   "SetClipRect": 1,
+   "Save": 1,
+   "SetTextRenderingHint": 1,
+   "SetAntiAliasMode": 1,
+   "SetInterpolationMode": 1,
+   "Object": 3,
+   "DrawPath": 1,
+   "Restore": 1,
+   "SetClipRegion": 1,
+   "EndOfFile": 1
+  },
+  "pens": [
+   {
+    "width": 304800.0,
+    "startcap": 2,
+    "endcap": 2,
+    "join": 3,
+    "miter": 8.0,
+    "dashcap": 2,
+    "dashoff": 0.0,
+    "dashes": [
+     1.0,
+     3.0
+    ]
+   }
+  ],
+  "npaths": 1,
+  "path_sizes": [
+   4
+  ]
+ },
+ "dash": {
+  "size": 1844,
+  "emfp": {
+   "Header": 1,
+   "SetPageTransform": 1,
+   "SetPixelOffsetMode": 1,
+   "SetWorldTransform": 5,
+   "SetClipRect": 1,
+   "Save": 1,
+   "SetTextRenderingHint": 1,
+   "SetAntiAliasMode": 1,
+   "SetInterpolationMode": 1,
+   "Object": 3,
+   "DrawPath": 1,
+   "Restore": 1,
+   "SetClipRegion": 1,
+   "EndOfFile": 1
+  },
+  "pens": [
+   {
+    "width": 304800.0,
+    "join": 3,
+    "miter": 8.0,
+    "dashoff": 0.0,
+    "dashes": [
+     4.0,
+     3.0
+    ]
+   }
+  ],
+  "npaths": 1,
+  "path_sizes": [
+   4
+  ]
+ },
+ "longDash": {
+  "size": 2048,
+  "emfp": {
+   "Header": 1,
+   "SetPageTransform": 1,
+   "SetPixelOffsetMode": 1,
+   "SetWorldTransform": 5,
+   "SetClipRect": 1,
+   "Save": 1,
+   "SetTextRenderingHint": 1,
+   "SetAntiAliasMode": 1,
+   "SetInterpolationMode": 1,
+   "Object": 3,
+   "DrawPath": 1,
+   "Restore": 1,
+   "SetClipRegion": 1,
+   "EndOfFile": 1
+  },
+  "pens": [
+   {
+    "width": 304800.0,
+    "join": 3,
+    "miter": 8.0,
+    "dashoff": 0.0,
+    "dashes": [
+     8.0,
+     3.0
+    ]
+   }
+  ],
+  "npaths": 1,
+  "path_sizes": [
+   4
+  ]
+ }
+}

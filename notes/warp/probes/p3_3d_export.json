@@ -1,0 +1,126 @@
+{
+ "shape_emf": {
+  "ok": true,
+  "size": 8219820,
+  "emf_summary": {
+   "emf": {
+    "HEADER": 1,
+    "COMMENT": 13,
+    "SAVEDC": 1,
+    "SETICMMODE": 1,
+    "SETMITERLIMIT": 2,
+    "STRETCHDIBITS": 2,
+    "BITBLT": 1,
+    "RESTOREDC": 1,
+    "EOF": 1
+   },
+   "emfp": {
+    "Header": 1,
+    "SetPageTransform": 1,
+    "SetPixelOffsetMode": 1,
+    "SetWorldTransform": 4,
+    "SetClipRect": 1,
+    "SetInterpolationMode": 2,
+    "SetAntiAliasMode": 2,
+    "Object": 8,
+    "DrawImagePoints": 1,
+    "SetClipRegion": 1,
+    "EndOfFile": 1
+   },
+   "objects": {
+    "Image/Bitmap": 1,
+    "Image/3642484969": 1,
+    "Image/2602664989": 1,
+    "Image/2152755040": 1,
+    "Image/2382822831": 1,
+    "Image/272696337": 1,
+    "Image/789212175": 1,
+    "Region": 1
+   },
+   "path_sizes": [],
+   "bitmaps": [
+    [
+     0,
+     0
+    ]
+   ],
+   "nested_metafiles": 0
+  }
+ },
+ "shape_wmf": {
+  "ok": true,
+  "size": 11487372
+ },
+ "slide_emf": {
+  "ok": true,
+  "size": 8220356,
+  "emf_summary": {
+   "emf": {
+    "HEADER": 1,
+    "COMMENT": 15,
+    "SAVEDC": 2,
+    "SETICMMODE": 2,
+    "MODIFYWORLDTRANSFORM": 2,
+    "SELECTOBJECT": 4,
+    "POLYGON16": 1,
+    "SETMITERLIMIT": 2,
+    "STRETCHDIBITS": 2,
+    "RESTOREDC": 2,
+    "EXTSELECTCLIPRGN": 2,
+    "BITBLT": 1,
+    "EOF": 1
+   },
+   "emfp": {
+    "Header": 1,
+    "SetPageTransform": 1,
+    "SetPixelOffsetMode": 1,
+    "SetWorldTransform": 7,
+    "SetClipRect": 1,
+    "Save": 1,
+    "SetTextRenderingHint": 1,
+    "SetAntiAliasMode": 3,
+    "SetInterpolationMode": 3,
+    "FillRects": 1,
+    "Restore": 1,
+    "Object": 8,
+    "DrawImagePoints": 1,
+    "GetDC": 1,
+    "SetClipRegion": 1,
+    "EndOfFile": 1
+   },
+   "objects": {
+    "Image/Bitmap": 1,
+    "Image/3642484969": 1,
+    "Image/2602664989": 1,
+    "Image/2152755040": 1,
+    "Image/2382822831": 1,
+    "Image/272696337": 1,
+    "Image/789212175": 1,
+    "Region": 1
+   },
+   "path_sizes": [],
+   "bitmaps": [
+    [
+     0,
+     0
+    ]
+   ],
+   "nested_metafiles": 0
+  }
+ },
+ "slide_svg": {
+  "error": "com_error(-2147352567, 'Exception occurred.', (0, 'Microsoft PowerPoint', \"Slide.Export : PowerPoint"
+ },
+ "shape_svg": {
+  "ok": true,
+  "size": 44559
+ },
+ "copy_pdf": {
+  "ok": true,
+  "size": 63706
+ },
+ "copy_svg": {
+  "ok": false,
+  "size": 0
+ }
+}

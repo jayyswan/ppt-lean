@@ -1,0 +1,704 @@
+{
+ "Pen: White, 3.5 mm": {
+  "n_shapes": 1,
+  "types": [
+   23
+  ],
+  "size": 1220,
+  "emfp": {
+   "Header": 1,
+   "SetPageTransform": 1,
+   "SetPixelOffsetMode": 1,
+   "SetWorldTransform": 5,
+   "SetClipRect": 1,
+   "SetTextRenderingHint": 1,
+   "SetAntiAliasMode": 2,
+   "Object": 2,
+   "FillPath": 1,
+   "SetClipRegion": 1,
+   "EndOfFile": 1
+  },
+  "summary": {
+   "emf": {
+    "HEADER": 1,
+    "COMMENT": 4,
+    "SAVEDC": 1,
+    "SETICMMODE": 1,
+    "MODIFYWORLDTRANSFORM": 2,
+    "CREATEBRUSHINDIRECT": 1,
+    "SELECTOBJECT": 2,
+    "19": 2,
+    "BEGINPATH": 1,
+    "MOVETOEX": 1,
+    "LINETO": 1,
+    "POLYBEZIERTO16": 2,
+    "POLYLINETO16": 1,
+    "CLOSEFIGURE": 1,
+    "ENDPATH": 1,
+    "FILLPATH": 1,
+    "BITBLT": 1,
+    "RESTOREDC": 1,
+    "EOF": 1
+   },
+   "emfp": {
+    "Header": 1,
+    "SetPageTransform": 1,
+    "SetPixelOffsetMode": 1,
+    "SetWorldTransform": 5,
+    "SetClipRect": 1,
+    "SetTextRenderingHint": 1,
+    "SetAntiAliasMode": 2,
+    "Object": 2,
+    "FillPath": 1,
+    "SetClipRegion": 1,
+    "EndOfFile": 1
+   },
+   "objects": {
+    "Path": 1,
+    "Region": 1
+   },
+   "path_sizes": [
+    16
+   ],
+   "bitmaps": [],
+   "nested_metafiles": 0
+  },
+  "path_sizes": [
+   16
+  ],
+  "radial_extent_pt_by_10deg": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "extent_min_max_mean": [
+   0,
+   0,
+   0.0
+  ]
+ },
+ "Pen: Red, 0.35 mm": {
+  "n_shapes": 1,
+  "types": [
+   23
+  ],
+  "size": 1192,
+  "emfp": {
+   "Header": 1,
+   "SetPageTransform": 1,
+   "SetPixelOffsetMode": 1,
+   "SetWorldTransform": 5,
+   "SetClipRect": 1,
+   "SetTextRenderingHint": 1,
+   "SetAntiAliasMode": 2,
+   "Object": 2,
+   "FillPath": 1,
+   "SetClipRegion": 1,
+   "EndOfFile": 1
+  },
+  "summary": {
+   "emf": {
+    "HEADER": 1,
+    "COMMENT": 4,
+    "SAVEDC": 1,
+    "SETICMMODE": 1,
+    "MODIFYWORLDTRANSFORM": 2,
+    "CREATEBRUSHINDIRECT": 1,
+    "SELECTOBJECT": 2,
+    "19": 2,
+    "BEGINPATH": 1,
+    "MOVETOEX": 1,
+    "LINETO": 2,
+    "POLYBEZIERTO16": 2,
+    "CLOSEFIGURE": 1,
+    "ENDPATH": 1,
+    "FILLPATH": 1,
+    "BITBLT": 1,
+    "RESTOREDC": 1,
+    "EOF": 1
+   },
+   "emfp": {
+    "Header": 1,
+    "SetPageTransform": 1,
+    "SetPixelOffsetMode": 1,
+    "SetWorldTransform": 5,
+    "SetClipRect": 1,
+    "SetTextRenderingHint": 1,
+    "SetAntiAliasMode": 2,
+    "Object": 2,
+    "FillPath": 1,
+    "SetClipRegion": 1,
+    "EndOfFile": 1
+   },
+   "objects": {
+    "Path": 1,
+    "Region": 1
+   },
+   "path_sizes": [
+    15
+   ],
+   "bitmaps": [],
+   "nested_metafiles": 0
+  },
+  "path_sizes": [
+   15
+  ],
+  "radial_extent_pt_by_10deg": [
+   0.667,
+   0.75,
+   0.75,
+   0.833,
+   0.75,
+   0.833,
+   0.75,
+   0.667,
+   0.833,
+   0.833,
+   0.667,
+   0.667,
+   0.75,
+   0.667,
+   0.75,
+   0.667,
+   0.583,
+   0.583,
+   0.583,
+   0.583,
+   0.583,
+   0.583,
+   0.5,
+   0.583,
+   0.5,
+   0.667,
+   0.583,
+   0.583,
+   0.583,
+   0.667,
+   0.667,
+   0.583,
+   0.667,
+   0.667,
+   0.75,
+   0.75
+  ],
+  "extent_min_max_mean": [
+   0.5,
+   0.833,
+   0.669
+  ]
+ },
+ "Pen: Galaxy, 0.5 mm": {
+  "n_shapes": 1,
+  "types": [
+   23
+  ],
+  "err": "TypeError('can only concatenate str (not \"NoneType\") to str')",
+  "radial_extent_pt_by_10deg": [
+   1.083,
+   1.083,
+   1.083,
+   1.083,
+   1.083,
+   1.167,
+   1.167,
+   1.083,
+   1.083,
+   1.0,
+   1.083,
+   1.083,
+   1.0,
+   0.917,
+   0.917,
+   1.0,
+   0.917,
+   0.917,
+   0.833,
+   0.917,
+   0.917,
+   0.833,
+   0.917,
+   0.833,
+   0.833,
+   0.917,
+   0.917,
+   0.917,
+   0.917,
+   0.917,
+   0.833,
+   0.917,
+   0.917,
+   1.0,
+   1.083,
+   1.083
+  ],
+  "extent_min_max_mean": [
+   0.833,
+   1.167,
+   0.979
+  ]
+ },
+ "Pencil: Gray, 0.5 mm": {
+  "n_shapes": 1,
+  "types": [
+   23
+  ],
+  "size": 12768,
+  "emfp": {
+   "Header": 1,
+   "SetPageTransform": 1,
+   "SetPixelOffsetMode": 1,
+   "SetWorldTransform": 4,
+   "SetClipRect": 1,
+   "SetInterpolationMode": 2,
+   "SetAntiAliasMode": 2,
+   "Object": 2,
+   "DrawImagePoints": 1,
+   "SetClipRegion": 1,
+   "EndOfFile": 1
+  },
+  "summary": {
+   "emf": {
+    "HEADER": 1,
+    "COMMENT": 6,
+    "SAVEDC": 1,
+    "SETICMMODE": 1,
+    "SETMITERLIMIT": 2,
+    "STRETCHDIBITS": 2,
+    "BITBLT": 1,
+    "RESTOREDC": 1,
+    "EOF": 1
+   },
+   "emfp": {
+    "Header": 1,
+    "SetPageTransform": 1,
+    "SetPixelOffsetMode": 1,
+    "SetWorldTransform": 4,
+    "SetClipRect": 1,
+    "SetInterpolationMode": 2,
+    "SetAntiAliasMode": 2,
+    "Object": 2,
+    "DrawImagePoints": 1,
+    "SetClipRegion": 1,
+    "EndOfFile": 1
+   },
+   "objects": {
+    "Image/Bitmap": 1,
+    "Region": 1
+   },
+   "path_sizes": [],
+   "bitmaps": [
+    [
+     0,
+     0
+    ]
+   ],
+   "nested_metafiles": 0
+  },
+  "path_sizes": [],
+  "radial_extent_pt_by_10deg": [
+   0.583,
+   0.583,
+   0.667,
+   0.667,
+   0.667,
+   0.667,
+   0.667,
+   0.583,
+   0.583,
+   0.583,
+   0.583,
+   0.583,
+   0.667,
+   0.583,
+   0.667,
+   0.583,
+   0.167,
+   0.167,
+   0.167,
+   0.5,
+   0.5,
+   0.583,
+   0.583,
+   0.417,
+   0.417,
+   0.333,
+   0.333,
+   0.333,
+   0.333,
+   0.583,
+   0.583,
+   0.417,
+   0.583,
+   0.667,
+   0.667,
+   0.583
+  ],
+  "extent_min_max_mean": [
+   0.167,
+   0.667,
+   0.523
+  ]
+ },
+ "Highlighter: Yellow, 6 mm": {
+  "n_shapes": 1,
+  "types": [
+   23
+  ],
+  "size": 1376,
+  "emfp": {
+   "Header": 1,
+   "SetPageTransform": 1,
+   "SetPixelOffsetMode": 1,
+   "SetWorldTransform": 5,
+   "SetClipRect": 1,
+   "SetTextRenderingHint": 1,
+   "SetAntiAliasMode": 2,
+   "Object": 2,
+   "FillPath": 1,
+   "SetClipRegion": 1,
+   "EndOfFile": 1
+  },
+  "summary": {
+   "emf": {
+    "HEADER": 1,
+    "COMMENT": 4,
+    "SAVEDC": 1,
+    "SETICMMODE": 1,
+    "CREATEBRUSHINDIRECT": 1,
+    "SELECTOBJECT": 6,
+    "BITBLT": 3,
+    "20": 2,
+    "24": 2,
+    "MODIFYWORLDTRANSFORM": 2,
+    "94": 1,
+    "19": 2,
+    "POLYGON16": 1,
+    "RESTOREDC": 1,
+    "EOF": 1
+   },
+   "emfp": {
+    "Header": 1,
+    "SetPageTransform": 1,
+    "SetPixelOffsetMode": 1,
+    "SetWorldTransform": 5,
+    "SetClipRect": 1,
+    "SetTextRenderingHint": 1,
+    "SetAntiAliasMode": 2,
+    "Object": 2,
+    "FillPath": 1,
+    "SetClipRegion": 1,
+    "EndOfFile": 1
+   },
+   "objects": {
+    "Path": 1,
+    "Region": 1
+   },
+   "path_sizes": [
+    6
+   ],
+   "bitmaps": [],
+   "nested_metafiles": 0
+  },
+  "path_sizes": [
+   6
+  ],
+  "radial_extent_pt_by_10deg": [
+   4.333,
+   4.417,
+   4.667,
+   5.083,
+   5.75,
+   6.833,
+   8.75,
+   9.083,
+   8.667,
+   8.5,
+   8.667,
+   9.083,
+   8.5,
+   6.583,
+   5.5,
+   4.833,
+   4.5,
+   4.25,
+   4.25,
+   4.25,
+   4.5,
+   4.833,
+   5.5,
+   6.583,
+   8.5,
+   8.917,
+   8.5,
+   8.417,
+   8.5,
+   8.917,
+   8.75,
+   6.833,
+   5.75,
+   5.083,
+   4.667,
+   4.417
+  ],
+  "extent_min_max_mean": [
+   4.25,
+   9.083,
+   6.532
+  ]
+ },
+ "Fountain Pen: Dark Blue, 0.5 mm": {
+  "n_shapes": 1,
+  "types": [
+   23
+  ],
+  "size": 1220,
+  "emfp": {
+   "Header": 1,
+   "SetPageTransform": 1,
+   "SetPixelOffsetMode": 1,
+   "SetWorldTransform": 5,
+   "SetClipRect": 1,
+   "SetTextRenderingHint": 1,
+   "SetAntiAliasMode": 2,
+   "Object": 2,
+   "FillPath": 1,
+   "SetClipRegion": 1,
+   "EndOfFile": 1
+  },
+  "summary": {
+   "emf": {
+    "HEADER": 1,
+    "COMMENT": 4,
+    "SAVEDC": 1,
+    "SETICMMODE": 1,
+    "MODIFYWORLDTRANSFORM": 2,
+    "CREATEBRUSHINDIRECT": 1,
+    "SELECTOBJECT": 2,
+    "19": 2,
+    "BEGINPATH": 1,
+    "MOVETOEX": 1,
+    "LINETO": 1,
+    "POLYBEZIERTO16": 2,
+    "POLYLINETO16": 1,
+    "CLOSEFIGURE": 1,
+    "ENDPATH": 1,
+    "FILLPATH": 1,
+    "BITBLT": 1,
+    "RESTOREDC": 1,
+    "EOF": 1
+   },
+   "emfp": {
+    "Header": 1,
+    "SetPageTransform": 1,
+    "SetPixelOffsetMode": 1,
+    "SetWorldTransform": 5,
+    "SetClipRect": 1,
+    "SetTextRenderingHint": 1,
+    "SetAntiAliasMode": 2,
+    "Object": 2,
+    "FillPath": 1,
+    "SetClipRegion": 1,
+    "EndOfFile": 1
+   },
+   "objects": {
+    "Path": 1,
+    "Region": 1
+   },
+   "path_sizes": [
+    16
+   ],
+   "bitmaps": [],
+   "nested_metafiles": 0
+  },
+  "path_sizes": [
+   16
+  ],
+  "radial_extent_pt_by_10deg": [
+   0.5,
+   0.5,
+   0.583,
+   0.583,
+   0.583,
+   0.583,
+   0.583,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.417,
+   0.5,
+   0.417,
+   0.417,
+   0.417,
+   0.417,
+   0.417,
+   0.333,
+   0.25,
+   0.333,
+   0.333,
+   0.25,
+   0.25,
+   0.417,
+   0.417,
+   0.417,
+   0.417,
+   0.417,
+   0.333,
+   0.417,
+   0.5,
+   0.583,
+   0.5
+  ],
+  "extent_min_max_mean": [
+   0.25,
+   0.583,
+   0.447
+  ]
+ },
+ "Brush Pen: Green, 1 mm": {
+  "n_shapes": 1,
+  "types": [
+   23
+  ],
+  "size": 1220,
+  "emfp": {
+   "Header": 1,
+   "SetPageTransform": 1,
+   "SetPixelOffsetMode": 1,
+   "SetWorldTransform": 5,
+   "SetClipRect": 1,
+   "SetTextRenderingHint": 1,
+   "SetAntiAliasMode": 2,
+   "Object": 2,
+   "FillPath": 1,
+   "SetClipRegion": 1,
+   "EndOfFile": 1
+  },
+  "summary": {
+   "emf": {
+    "HEADER": 1,
+    "COMMENT": 4,
+    "SAVEDC": 1,
+    "SETICMMODE": 1,
+    "MODIFYWORLDTRANSFORM": 2,
+    "CREATEBRUSHINDIRECT": 1,
+    "SELECTOBJECT": 2,
+    "19": 2,
+    "BEGINPATH": 1,
+    "MOVETOEX": 1,
+    "LINETO": 1,
+    "POLYBEZIERTO16": 2,
+    "POLYLINETO16": 1,
+    "CLOSEFIGURE": 1,
+    "ENDPATH": 1,
+    "FILLPATH": 1,
+    "BITBLT": 1,
+    "RESTOREDC": 1,
+    "EOF": 1
+   },
+   "emfp": {
+    "Header": 1,
+    "SetPageTransform": 1,
+    "SetPixelOffsetMode": 1,
+    "SetWorldTransform": 5,
+    "SetClipRect": 1,
+    "SetTextRenderingHint": 1,
+    "SetAntiAliasMode": 2,
+    "Object": 2,
+    "FillPath": 1,
+    "SetClipRegion": 1,
+    "EndOfFile": 1
+   },
+   "objects": {
+    "Path": 1,
+    "Region": 1
+   },
+   "path_sizes": [
+    16
+   ],
+   "bitmaps": [],
+   "nested_metafiles": 0
+  },
+  "path_sizes": [
+   16
+  ],
+  "radial_extent_pt_by_10deg": [
+   1.0,
+   1.083,
+   1.083,
+   1.083,
+   1.167,
+   1.167,
+   1.083,
+   1.083,
+   1.083,
+   1.0,
+   1.083,
+   1.083,
+   1.0,
+   1.167,
+   0.917,
+   1.0,
+   0.917,
+   0.917,
+   0.917,
+   0.917,
+   0.917,
+   0.833,
+   0.917,
+   0.833,
+   0.833,
+   0.917,
+   0.917,
+   0.917,
+   0.917,
+   0.917,
+   1.0,
+   0.917,
+   0.917,
+   1.0,
+   1.083,
+   1.083
+  ],
+  "extent_min_max_mean": [
+   0.833,
+   1.167,
+   0.991
+  ]
+ }
+}
