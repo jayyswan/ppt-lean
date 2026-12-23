@@ -115,3 +115,21 @@ Caveats and open points:
   with the trendline (stopped at 5 % battery).
 - Unticking Auto was done by COM (equivalent to the checkbox); the helper rectangle at L was placed by COM as the
   stand-in for its P-construction.
+
+### Self-calibrated full run (`probe_f5_nt_full.py`, `f5_nt_full.json`; `f5_nt_zoomres.json`, `f5_nt_fixedplot.json`)
+
+Layout constants are not assumed: with V/hi = 1 + m/(D − c) (D = edge side − helper side, constructed), c and m are
+measured from three calibration clamps whose values are read only as ratios of baked lengths, using an untouched
+sample bar as reference (V/hi_c = (len_b/ref_b)·(ref_c/IW_c)). East extended to 7 points by datasheet copy/paste with
+the mouse.
+
+- Mechanics: all 10 clamps (3 calibration, 7 targets) ran by mouse: every chart move snapped onto its helper (1–4 tries,
+  checked), every in-place border stopped at 1914, every stored value matched V = hi·(1 + 7.5/IW) within Graph's 0.1
+  (e.g. IW 414 → 122.17, stored 122.2; IW 305 → 122.95, stored 122.9).
+- Calibration failed numerically: baked lengths are quantized to one pixel (0.75 pt) and the clamp sits only ~10 px past
+  the plot, so r = V/hi − 1 ≈ 0.003–0.016 came out with errors of the same size (0.0031 for a true 0.010); the fit gave
+  c = 262, m = 1.77 (true ≈ 26, 7.5), so the targets were missed (stored t 4.17…5.19 for 2.71…5.48). Graph's stored
+  values have the same ~1 px resolution. Exact under the pixel idealization; a numeric demo needs a larger margin.
+- Zoom 200/300 does not help directly: the chart (7 categories) then does not fit on screen.
+- Next idea, not working yet: a hand-shrunk (fixed) plot area would make the clamp margin hundreds of px, with c, m
+  still measured by the calibration. The first attempt did not select the plot area (no change).
