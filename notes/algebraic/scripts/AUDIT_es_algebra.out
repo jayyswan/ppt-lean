@@ -1,0 +1,21 @@
+[A1] w_e^2 = x([2]U) - e for e = e1 : True
+[A1] w_e^2 = x([2]U) - e for e = e2 : True
+[A1] w_e^2 = x([2]U) - e for e = e3 : True
+[A2] (X,Y) on dY^2=X(X+1)(X+b)  ->  (dX,d^2Y) on E_d: True
+[A3] E  : c4 = 16*(b**2 - b + 1)  Delta = 16*b**2*(b - 1)**2
+[A3] E_d: c4 = 16*d**2*(b**2 - b + 1)  Delta = 16*b**2*d**6*(b - 1)**2
+[A3] c4(E)=16(1-b+b^2), Delta(E)=16 b^2 (b-1)^2, c4(E_d)=d^2 c4(E), Delta(E_d)=d^6 Delta(E): True
+[A3] E mod (prime | b): y^2 = X**2*(X + 1) ; singular point (0,0); tangent cone y^2 = X^2 (slopes +-1, split): True
+[A4] Y=x([2]U)=w_0^2, Y+A=w_{-A}^2, Y+B=w_{-B}^2 on y^2=X(X+A)(X+B): True
+[A4] with A=d, B=bd: B/A = b ; A>0, B-A = d(b-1) > 0 for d>0, b>1
+[A5] positive branch, A=3,B=7: lim_{X->0+} w_0 = -oo , lim_{X->oo} w_0 = oo : True
+[A5] generic: w_0 ~ -AB/(2 sqrt(AB X)) at 0+, w_0 ~ sqrt(X)/2 at oo (A,B>0)
+[A6] Lemma Q1 split fibre: (X/y,(X^2-AB)/((X+A)(X+B))) on sigma^2=Delta w^4+2pw^2+1, sigma/(2w)=w_0, and w0+w1*A=w_{-A}, w0+w1*B=w_{-B}: True
+[A7] d=5, U=(5/4,75/8) on y^2=X(X+5)(X+10): s=-31/12, Y=s^2=961/144, Y+A=(41/12)^2, Y+B=(49/12)^2: True
+[A8] (n,k)=(9,5): deg E<=k-1 True; G_a=E+aR*+a^2/4, LC=a True; R* indep. of low coeffs True; slope -1 True; norm (7) at roots True; limit (-1)^k T^k+1/4 True
+[A8] (n,k)=(10,5): deg E<=k-1 True; G_a=E+aR*+a^2/4, LC=a True; R* indep. of low coeffs True; slope -1 True; norm (7) at roots True; limit (-1)^k T^k+1/4 True
+[A8] (n,k)=(10,7): deg E<=k-1 True; G_a=E+aR*+a^2/4, LC=a True; R* indep. of low coeffs True; slope -1 True; norm (7) at roots True; limit (-1)^k T^k+1/4 True
+[A8] (n,k)=(11,6): deg E<=k-1 True; G_a=E+aR*+a^2/4, LC=a True; R* indep. of low coeffs True; slope -1 True; norm (7) at roots True; limit (-1)^k T^k+1/4 True
+[A8] (n,k)=(12,7): deg E<=k-1 True; G_a=E+aR*+a^2/4, LC=a True; R* indep. of low coeffs True; slope -1 True; norm (7) at roots True; limit (-1)^k T^k+1/4 True
+[A8] (n,k)=(13,8): deg E<=k-1 True; G_a=E+aR*+a^2/4, LC=a True; R* indep. of low coeffs True; slope -1 True; norm (7) at roots True; limit (-1)^k T^k+1/4 True
+ALL CHECKS PASSED

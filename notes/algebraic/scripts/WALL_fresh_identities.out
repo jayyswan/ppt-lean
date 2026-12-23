@@ -1,0 +1,8 @@
+(1) Joukowski: 0
+(2) pigeonhole: 0
+(3) Moebius shift: 0
+(4) x-T pair: 0
+(5) Moebius transfer: 0
+    leading coeff: P**2*cc**2 - 2*P*a*cc + Q2*cc**2 + a**2  discriminant: -4*Q2*(a*d - b*cc)**2
+(6) odd torsion bookkeeping m=1..99: True
+ALL CHECKS PASS

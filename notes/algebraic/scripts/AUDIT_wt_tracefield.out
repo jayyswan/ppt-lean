@@ -1,0 +1,40 @@
+== S5, sum-zero, N(x) square: f = x^5 - 5*x^3 + 4*x - 1, x = x^2 + 2*x + 7
+  Phi_0: degree 32, max rounding distance 3.3165995696983232089 E-1481
+  Phi_0 factor degrees: [16, 16]
+  [Q(tau_0):Q] = 16  (P0 irreducible: 1)
+  f over Q(tau_0): factor degrees [5]  => f irreducible: 1
+  tau_1 in Q(tau_0): yes (Phi_1 rounding distance 5.609204371606433802 E-1476, 2 roots of Phi_1 in Q(tau_0))
+  tau_2 in Q(tau_0): yes (Phi_2 rounding distance 4.987662166521026565 E-1468, 2 roots of Phi_2 in Q(tau_0))
+  tau_3 in Q(tau_0): yes (Phi_3 rounding distance 3.414561397505170844 E-1456, 2 roots of Phi_3 in Q(tau_0))
+  tau_4 in Q(tau_0): yes (Phi_4 rounding distance 1.5109836487998121275 E-1445, 2 roots of Phi_4 in Q(tau_0))
+  EXACT: (sum_k r_k e_k(s)/f'(s))^2 == x(s) in Q(tau_0)[s]/(f): 1
+== A5, sum-zero: f = x^5 + 20*x + 16, x = x^2 + 6*x + 14
+  Phi_0: degree 32, max rounding distance 8.694647901969300016 E-1476
+  Phi_0 factor degrees: [16, 16]
+  [Q(tau_0):Q] = 16  (P0 irreducible: 1)
+  f over Q(tau_0): factor degrees [5]  => f irreducible: 1
+  tau_1 in Q(tau_0): yes (Phi_1 rounding distance 1.2720375288709350522 E-1464, 2 roots of Phi_1 in Q(tau_0))
+  tau_2 in Q(tau_0): yes (Phi_2 rounding distance 1.1899229112518019608 E-1456, 2 roots of Phi_2 in Q(tau_0))
+  tau_3 in Q(tau_0): yes (Phi_3 rounding distance 1.2115856162829913775 E-1440, 2 roots of Phi_3 in Q(tau_0))
+  tau_4 in Q(tau_0): yes (Phi_4 rounding distance 4.580912016272430168 E-1437, 2 roots of Phi_4 in Q(tau_0))
+  EXACT: (sum_k r_k e_k(s)/f'(s))^2 == x(s) in Q(tau_0)[s]/(f): 1
+== S5, generic (Entry-Steps Ex. 2.3, J_1): f = x^5 - 5*x^3 + 4*x - 1, x = x^2 + 1
+  Phi_0: degree 32, max rounding distance 3.571079159996319196 E-1488
+  Phi_0 factor degrees: [32]
+  [Q(tau_0):Q] = 32  (P0 irreducible: 1)
+  f over Q(tau_0): factor degrees [5]  => f irreducible: 1
+  tau_1 in Q(tau_0): yes (Phi_1 rounding distance 3.343346340421696783 E-1483, 2 roots of Phi_1 in Q(tau_0))
+  tau_2 in Q(tau_0): yes (Phi_2 rounding distance 7.011505464508042252 E-1477, 2 roots of Phi_2 in Q(tau_0))
+  tau_3 in Q(tau_0): yes (Phi_3 rounding distance 2.371051074149515134 E-1470, 2 roots of Phi_3 in Q(tau_0))
+  tau_4 in Q(tau_0): yes (Phi_4 rounding distance 5.254415029304832028 E-1458, 2 roots of Phi_4 in Q(tau_0))
+  EXACT: (sum_k r_k e_k(s)/f'(s))^2 == x(s) in Q(tau_0)[s]/(f): 1
+== S5, sum-zero, N(x) = disc f nonsquare: f = x^5 - 5*x^3 + 4*x - 1, x = 5*x^4 - 15*x^2 + 4
+  Phi_0: degree 32, max rounding distance 1.2270409669446741876 E-1477
+  Phi_0 factor degrees: [32]
+  [Q(tau_0):Q] = 32  (P0 irreducible: 1)
+  f over Q(tau_0): factor degrees [5]  => f irreducible: 1
+  tau_1 in Q(tau_0): yes (Phi_1 rounding distance 1.2523646751232403579 E-1471, 2 roots of Phi_1 in Q(tau_0))
+  tau_2 in Q(tau_0): yes (Phi_2 rounding distance 4.564184254021569194 E-1463, 2 roots of Phi_2 in Q(tau_0))
+  tau_3 in Q(tau_0): yes (Phi_3 rounding distance 2.0402359557367047462 E-1453, 2 roots of Phi_3 in Q(tau_0))
+  tau_4 in Q(tau_0): yes (Phi_4 rounding distance 1.7975542704932084040 E-1443, 2 roots of Phi_4 in Q(tau_0))
+  EXACT: (sum_k r_k e_k(s)/f'(s))^2 == x(s) in Q(tau_0)[s]/(f): 1

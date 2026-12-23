@@ -1,0 +1,177 @@
+# external repository: openai/math, commit 25d68c071b4859f800ddbe07a3d51f37830104d2 (shallow read-only clone, 2026-12-23)
+# command: python3 -I AUDIT_es_lean_closure.py <clone>/lean OAI.NumberTheory.ShaAV.Comparator
+in-repo modules in closure: 5493
+external import roots (root: number of distinct modules imported):
+  Lean: 11
+  Mathlib: 570
+lines scanned: 694620
+
+[sorry / admit token] 0 hit(s)
+
+[axiom declaration] 0 hit(s)
+
+[opaque declaration] 11 hit(s)
+    OAI.NumberTheory.EllipticRank.ScaleEj:11: private opaque ejBitsSpec :
+    OAI.NumberTheory.RankCircuits.Aero.Asset:59: opaque venue (P : Market S K) (A : Type) [AddCommMonoid A] [Module K A] : Floor P A := {
+    OAI.NumberTheory.RankCircuits.NSA.Coefficient:21: opaque coefficientChoice (G : Scale) : {K : Subfield ℝˢ //
+    OAI.NumberTheory.RankCircuits.NSA.Runtime:18: opaque sealImpl {α : Sort u} (a : α) : {x // x = a} := ⟨a,rfl⟩
+    OAI.NumberTheory.RankCircuits.ScaleSeq:14: private opaque qBitsSpec :
+    OAI.NumberTheory.ShaFiniteness.ActData:28: opaque upDySpec (x : ℝ) :
+    OAI.NumberTheory.ShaFiniteness.Base:31: opaque pow2Aux (n : ℕ) : { x : ℕ // x = 2 ^ n } := ⟨_, rfl⟩
+    OAI.NumberTheory.StrongArtin.Arithmetic.Local:53: opaque finite (p : Nat.Primes) : BarData (.fin p) := {
+    OAI.NumberTheory.StrongArtin.Arithmetic.Place:105: opaque model (v : Place K p) : Model v := Classical.choice <| by
+    OAI.NumberTheory.StrongArtin.Arithmetic.Sub:55: opaque qbarModel : QbarModel := @QbarModel.mk (AlgebraicClosure ℚ) _ _ (AlgebraicClosure.
+    OAI.NumberTheory.Transcendence.Tensor.Diagonal.BoundCore:33: opaque evalBundle : {f : G → ℕ // ∀ g, f g = g.c * s.T^g.t * s.B g.b * s.N^g.n} :=
+
+[unsafe keyword] 0 hit(s)
+
+[partial def] 146 hit(s)
+    OAI.NumberTheory.EllipticRank.Inv.Grains.FM:17: partial def ext (k : Nat) : Nat :=
+    OAI.NumberTheory.EllipticRank.Inv.Grains.Inverter:41: partial def Pairing.clear (b : Pairing) (f : Row) : CoreM Row := do
+    OAI.NumberTheory.EllipticRank.Inv.Grains.Sign:58: partial def posMon (k : Nat) : Build Expr := do
+    OAI.NumberTheory.EllipticRank.Inv.Grains.Sign:74: partial def dom? (s t : Nat) (i := 0) : Option Dom := do
+    OAI.NumberTheory.EllipticRank.Inv.Grains.Solve:62: partial def searchAux (c : Chain) (bs : List Pairing) (cfg : Params)
+    OAI.NumberTheory.EllipticRank.LEX.Skim:68: partial def kids (e : Expr) : MetaM (Option (Expr × Expr)) := do
+    OAI.NumberTheory.EllipticRank.LEX.Skim:74: partial def tap? (e : Expr) : MetaM (Option (Expr × Expr)) := do
+    OAI.NumberTheory.EllipticRank.LEX.Skim:81: partial def find? (t : Expr) (pred : Expr → MetaM Bool) :
+    OAI.NumberTheory.EllipticRank.LEX.Skim:97: partial def prove (l t : Expr) : MetaM (Expr × List MVarId) := do
+    OAI.NumberTheory.EllipticRank.LEX.Skim:114: partial def sew (x y t : Expr) : MetaM (Expr × List MVarId) := do
+    OAI.NumberTheory.EllipticRank.Low.AutoCore:115: partial def solve (g : MVarId) : MetaM (List MVarId) := withIncRecDepth do
+    OAI.NumberTheory.EllipticRank.XTR.Stage.Attr:9: partial def strip (e : Expr) : Expr :=
+    OAI.NumberTheory.EllipticRank.XTR.Stage.Attr:59: partial def matchesAux (pattern subject : Expr) : MetaM Bool := do
+    OAI.NumberTheory.EllipticRank.XTR.Stage.Attr:76: partial def solveCore (target : Expr) : M (Option Expr) := do
+    OAI.NumberTheory.EllipticRank.XTR.Stage.Attr:84: partial def runRules (target : Expr) : M (Option Expr) := do
+    OAI.NumberTheory.EllipticRank.XTR.Stage.Attr:102: partial def attempt (n : Name) (target : Expr) : M (Option Expr) := do
+    OAI.NumberTheory.HeckeWeil.Flats.Oom.Engine:98: partial def tryBinary (d : Driver) (x : Expr)
+    OAI.NumberTheory.HeckeWeil.Flats.Oom.Engine:130: partial def binary? (d : Driver) (x : Expr) : MetaM (Option Expr) := do
+    OAI.NumberTheory.HeckeWeil.Flats.Oom.Engine:260: partial def collect (d : Driver) (start : Array Tmpl) : MetaM Book := do
+    OAI.NumberTheory.HeckeWeil.Flats.Oom.Engine:285: partial def visit (b : Book) (o : OrderingData) (k : Key) : OrderingData :=
+    OAI.NumberTheory.HeckeWeil.Flats.Oom.FM:203: partial def mergeFold {α : Type} [Inhabited α] (p q : Vec)
+    OAI.NumberTheory.HeckeWeil.Flats.Oom.FM:379: partial def anchor (V : Vars) (tr : Trail) (q : Lit) : Lit := Id.run do
+    OAI.NumberTheory.HeckeWeil.Flats.Oom.FM:427: partial def solve (V : Vars) (cs : Array Clause) : CoreM Result := do
+    OAI.NumberTheory.HeckeWeil.Flats.Oom.Forward:52: partial def refute (v : Vars) (bs : Array Box) (p : Lit) : Option (Thunk Expr) := do
+    OAI.NumberTheory.HeckeWeil.Flats.Oom.Forward:86: partial def subst (bs : Array Box) (p : Lit) : Lit := Id.run do
+    OAI.NumberTheory.HeckeWeil.Flats.Oom.Peak:166: partial def bound (s : Ctx) (x : Expr) : MetaM (Option Fact) := do
+    OAI.NumberTheory.HeckeWeil.Flats.Oom.Peak:175: partial def core (s : Ctx) (x : Expr) : MetaM (Option Fact) := do
+    OAI.NumberTheory.HeckeWeil.Flats.Oom.Peak:199: partial def reduce (s : Ctx) (x : Expr) (u : Level) (t fn : Expr) :
+    OAI.NumberTheory.HeckeWeil.Flats.Oom.Rules:26: partial def Normalizer.norm (n : Normalizer) (e : Expr) : MetaM Expr := do
+    OAI.NumberTheory.HeckeWeil.Flats.Wire.Derive:21: partial def bundleSyntax (p t h : Term) (fields : Array Ident) :
+    OAI.NumberTheory.HeckeWeil.Flats.Wire.Tactic:35: partial def hb (e : Expr) : Expr :=
+    OAI.NumberTheory.HeckeWeil.Flats.Wire.Tactic:150: partial def sources (d : Expr) : List Solution := Id.run do
+    OAI.NumberTheory.HeckeWeil.Flats.Wire.Tactic:180: partial def ph (p : Expr) : Expr :=
+    OAI.NumberTheory.HeckeWeil.Flats.Wire.Tactic:192: partial def matchFn (p x : Expr) (locals : Array Expr := #[]) : MetaM Bool := do
+    OAI.NumberTheory.HeckeWeil.Flats.Wire.Tactic:233: partial def bundle (σ α f : Expr) : MetaM Expr := do
+    OAI.NumberTheory.HeckeWeil.Flats.Wire.Tactic:262: partial def deckMatch (d deck : Expr) (extra : List Ext := []) : MetaM (Option (List Ext))
+    OAI.NumberTheory.HeckeWeil.Flats.Wire.Tactic:318: partial def solve (c : Ctx) (t : Task) : MetaM Solution := withIncRecDepth do
+    OAI.NumberTheory.HeckeWeil.Flats.Wire.Tactic:343: partial def solveLet (c : Ctx) (t : Task) (n : Name) (a v body : Expr) (args : Array Expr)
+    OAI.NumberTheory.HeckeWeil.Flats.Wire.Tactic:364: partial def solveMatch (c : Ctx) (t : Task) (m : Match) : MetaM Solution := do
+    OAI.NumberTheory.HeckeWeil.Money.Arena:320: partial def invCore (x : Term) : Build Reduction := do
+    ... 106 more
+
+[implemented_by / extern] 0 hit(s)
+
+[native evaluation (native_decide, decide +native, ofReduceBool/Nat, trustCompiler)] 0 hit(s)
+
+[kernel skip / debug options] 0 hit(s)
+
+[environment mutation / axiom or sorry constructors] 0 hit(s)
+
+[metaprogram definers (elab/macro/syntax/*_rules)] 55 hit(s)
+    OAI.Internal.ProofLocalInstance:11: elab  ""  c:letConfig d:letDecl : tactic => do
+    OAI.NumberTheory.EllipticRank.Ambient.Blues.Dyestuff:33: macro_rules
+    OAI.NumberTheory.EllipticRank.Ambient.Gallery.Run:65: macro_rules
+    OAI.NumberTheory.EllipticRank.Ambient.Performance:46: macro_rules
+    OAI.NumberTheory.EllipticRank.Ambient.Tide.Floodgate:30: macro_rules
+    OAI.NumberTheory.EllipticRank.FQ.Input:28: macro_rules
+    OAI.NumberTheory.EllipticRank.Gate.Bound:47: syntax & ""  Lean.Parser.Tactic.optConfig (& "" )? (& "" )?
+    OAI.NumberTheory.EllipticRank.Gate.Bound:50: macro_rules
+    OAI.NumberTheory.EllipticRank.Geo.Stage:68: syntax & ""  optConfig ( ""  term,*  "" )? (colGt  ""   ""  ident,*  "" )? : tactic
+    OAI.NumberTheory.EllipticRank.Geo.Stage:69: macro_rules
+    OAI.NumberTheory.EllipticRank.Geo.Yards:18: syntax & ""  optConfig ( ""  term,*  "" )? (colGt  ""   ""  ident,*  "" )? : tactic
+    OAI.NumberTheory.EllipticRank.Geo.Yards:19: macro_rules
+    OAI.NumberTheory.EllipticRank.Housing.Bounds:29: syntax & ""  Lean.Parser.Tactic.optConfig term:max ( ""  term,*  "" )?
+    OAI.NumberTheory.EllipticRank.Housing.Bounds:31: macro_rules
+    OAI.NumberTheory.EllipticRank.Housing.MCash:59: syntax (name := tacticMCash) & ""  optConfig (& "" )?
+    OAI.NumberTheory.EllipticRank.Housing.MCash:64: elab_rules : tactic
+    OAI.NumberTheory.EllipticRank.Inv.Grains:45: syntax (name := tacticGrains) & ""  optConfig term:max ( "" )?
+    OAI.NumberTheory.EllipticRank.Inv.Grains:48: elab_rules : tactic
+    OAI.NumberTheory.EllipticRank.Inv.Pay:12: syntax (name := tacticPay) & ""  optConfig ( "" )? ( ""  term,*  "" )?
+    OAI.NumberTheory.EllipticRank.Inv.Pay:15: macro_rules
+    OAI.NumberTheory.EllipticRank.Inv.Quote.Convex:12: macro  ""  : tactic =>
+    OAI.NumberTheory.EllipticRank.Inv.Quote.Mix:93: macro  ""  : tactic =>
+    OAI.NumberTheory.EllipticRank.LEX.Skim:131: elab (name := skimTac) & ""  : tactic =>
+    OAI.NumberTheory.EllipticRank.Low.AutoCore:126: elab  ""  : tactic => withMainContext do
+    OAI.NumberTheory.EllipticRank.Low.AutoCore:134: macro  ""  t:term  ""  p:term : tactic =>
+    OAI.NumberTheory.EllipticRank.XTR.Lab.Base:126: elab_rules : tactic
+    OAI.NumberTheory.EllipticRank.XTR.Stage.Tactic:11: elab_rules : tactic
+    OAI.NumberTheory.HeckeWeil.Flats.Oom:92: elab_rules : tactic
+    OAI.NumberTheory.HeckeWeil.Flats.Wire.Tactic:102: syntax (name := wire_rule)  ""  (ppSpace num)? : attr
+    OAI.NumberTheory.HeckeWeil.Money.Driver:238: syntax moneyArgs := optConfig (& "" )? ( ""  term,*  "" )?
+    OAI.NumberTheory.HeckeWeil.Money.Driver:240: syntax (name := moneyTac) & ""  moneyArgs : tactic
+    OAI.NumberTheory.HeckeWeil.Money.Parse:54: syntax (name := money_add)  ""  ident : attr
+    OAI.NumberTheory.RankCircuits.Cash.Frontend:123: syntax (name := tacticCash) & ""  optConfig (& "" )?
+    OAI.NumberTheory.RankCircuits.Cash.Frontend:128: elab_rules : tactic
+    OAI.NumberTheory.RankCircuits.Cash.L.Front:30: syntax (name := «lcash_rule»)  ""  (& "" )? : attr
+    OAI.NumberTheory.RankCircuits.Cash.L.Front:249: syntax (name := tacticLCash) & ""  optConfig (& "" )?
+    OAI.NumberTheory.RankCircuits.Cash.L.Front:254: elab_rules : tactic
+    OAI.NumberTheory.RankCircuits.Cash.Rule:53: syntax (name := «cash_rule»)  ""  (& "" )? (& "" )? (& "" )? : attr
+    OAI.NumberTheory.RankCircuits.EC.Monomial:110: macro_rules
+    OAI.NumberTheory.RankCircuits.Flags.Layer:162: macro_rules
+    ... 15 more
+
+[command-time code (run_cmd/run_elab/run_meta/#eval/initialize)] 67 hit(s)
+    OAI.NumberTheory.EllipticRank.Inv.Grains.FM:151: initialize registerTraceClass `grains.fm
+    OAI.NumberTheory.EllipticRank.Inv.Grains.Solve:59: initialize registerTraceClass `grains
+    OAI.NumberTheory.EllipticRank.Low.AutoCore:26: initialize registerTraceClass `Low.relate
+    OAI.NumberTheory.EllipticRank.Low.AutoCore:62: initialize ext : SimpleScopedEnvExtension (Key × Name × Nat) Rules ←
+    OAI.NumberTheory.EllipticRank.Low.AutoCore:65: initialize registerBuiltinAttribute {
+    OAI.NumberTheory.EllipticRank.XTR.Stage.Attr:29: initialize db : SimpleScopedEnvExtension (Key × Bool × Name) Table ←
+    OAI.NumberTheory.EllipticRank.XTR.Stage.Attr:54: initialize register `xderive false
+    OAI.NumberTheory.EllipticRank.XTR.Stage.Attr:55: initialize register `xderive_first true
+    OAI.NumberTheory.EllipticRank.XTR.Stage.Attr:56: initialize registerTraceClass `XDerive
+    OAI.NumberTheory.HeckeWeil.Flats.Oom.Engine:302: initialize registerTraceClass `hw.oom.engine
+    OAI.NumberTheory.HeckeWeil.Flats.Oom.Rules:14: initialize inlineAttr : TagAttribute ←
+    OAI.NumberTheory.HeckeWeil.Flats.Oom.Rules:146: initialize ruleExt : SimpleScopedEnvExtension Entry RuleSet ←
+    OAI.NumberTheory.HeckeWeil.Flats.Oom.Rules:152: initialize registerBuiltinAttribute {
+    OAI.NumberTheory.HeckeWeil.Flats.Wire.Tactic:11: initialize registerTraceClass `hw.wire
+    OAI.NumberTheory.HeckeWeil.Flats.Wire.Tactic:12: initialize registerTraceClass `hw.wire.match
+    OAI.NumberTheory.HeckeWeil.Flats.Wire.Tactic:97: initialize ruleExt : SimpleScopedEnvExtension Entry Rules ←
+    OAI.NumberTheory.HeckeWeil.Flats.Wire.Tactic:105: initialize registerBuiltinAttribute {
+    OAI.NumberTheory.HeckeWeil.Money.Driver:28: initialize registerTraceClass `money
+    OAI.NumberTheory.HeckeWeil.Money.Driver:29: initialize registerTraceClass `money.model
+    OAI.NumberTheory.HeckeWeil.Money.Driver:30: initialize registerTraceClass `money.search
+    OAI.NumberTheory.HeckeWeil.Money.Parse:47: initialize extension : SimpleScopedEnvExtension (Name × Option Name) Ext ←
+    OAI.NumberTheory.HeckeWeil.Money.Parse:57: initialize registerBuiltinAttribute {
+    OAI.NumberTheory.HeckeWeil.Money.Parse:65: initialize registerBuiltinAttribute {
+    OAI.NumberTheory.RankCircuits.Cash.Frontend:51: initialize registerTraceClass `cash.model
+    OAI.NumberTheory.RankCircuits.Cash.L.Front:24: initialize extraExt : SimpleScopedEnvExtension (Head × Option Head × Rule) ExtraMap ←
+    OAI.NumberTheory.RankCircuits.Cash.L.Front:33: initialize registerBuiltinAttribute {
+    OAI.NumberTheory.RankCircuits.Cash.L.Front:195: initialize registerTraceClass `lcash.model
+    OAI.NumberTheory.RankCircuits.Cash.L.Solve:339: initialize registerTraceClass `lcash
+    OAI.NumberTheory.RankCircuits.Cash.L.Solve:340: initialize registerTraceClass `lcash.search
+    OAI.NumberTheory.RankCircuits.Cash.Rule:34: initialize ruleExt : SimpleScopedEnvExtension (Head × Option Head × Rule) RuleMap ←
+    OAI.NumberTheory.RankCircuits.Cash.Rule:56: initialize registerBuiltinAttribute {
+    OAI.NumberTheory.RankCircuits.Cash.Rule:87: initialize registerTraceClass `cash.rule
+    OAI.NumberTheory.RankCircuits.Cash.Search:357: initialize registerTraceClass `cash
+    OAI.NumberTheory.RankCircuits.Mist.Trigger:13: initialize registerTraceClass `mist
+    OAI.NumberTheory.RankCircuits.Mist.Trigger:14: initialize registerTraceClass `mist.steps
+    OAI.NumberTheory.RankCircuits.Mist.Trigger:15: initialize registerTraceClass `mist.rule
+    OAI.NumberTheory.RankCircuits.Mist.Trigger:30: initialize ext : SimpleScopedEnvExtension Entry (NameMap (Array Entry)) ←
+    OAI.NumberTheory.RankCircuits.Mist.Trigger:58: initialize registerBuiltinAttribute {
+    OAI.NumberTheory.RankCircuits.NSA.LegalTactic:13: initialize registerTraceClass `NSA.legal
+    OAI.NumberTheory.RankCircuits.NSA.LegalTactic:57: initialize ext : SimpleScopedEnvExtension (Key × Rule Name) (Rules Name) ←
+    ... 27 more
+
+set_option names used (count):
+  allowUnsafeReducibility: 102
+  autoImplicit: 464
+  backward.inferInstanceAs.wrap.reuseSubInstances: 371
+  backward.isDefEq.respectTransparency: 437
+  exponentiation.threshold: 18
+  linter.checkUnivs: 1
+  linter.dupNamespace: 2
+  linter.unusedSectionVars: 77
+  linter.unusedVariables: 4
+  maxHeartbeats: 12
+  synthInstance.checkSynthOrder: 1
+  synthInstance.maxSize: 1536

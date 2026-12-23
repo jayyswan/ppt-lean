@@ -1,0 +1,32 @@
+n = 5, G = A5: number of submodules = 4, dimensions = 
+[ 0, 1, 4, 5 ], equal to [0,1,n-1,n]: true; e_i distinct mod <1>: true
+n = 5, G = S5: number of submodules = 4, dimensions = 
+[ 0, 1, 4, 5 ], equal to [0,1,n-1,n]: true; e_i distinct mod <1>: true
+n = 6, G = A6: number of submodules = 4, dimensions = 
+[ 0, 1, 5, 6 ], equal to [0,1,n-1,n]: true; e_i distinct mod <1>: true
+n = 6, G = S6: number of submodules = 4, dimensions = 
+[ 0, 1, 5, 6 ], equal to [0,1,n-1,n]: true; e_i distinct mod <1>: true
+n = 7, G = A7: number of submodules = 4, dimensions = 
+[ 0, 1, 6, 7 ], equal to [0,1,n-1,n]: true; e_i distinct mod <1>: true
+n = 7, G = S7: number of submodules = 4, dimensions = 
+[ 0, 1, 6, 7 ], equal to [0,1,n-1,n]: true; e_i distinct mod <1>: true
+n = 8, G = A8: number of submodules = 4, dimensions = 
+[ 0, 1, 7, 8 ], equal to [0,1,n-1,n]: true; e_i distinct mod <1>: true
+n = 8, G = S8: number of submodules = 4, dimensions = 
+[ 0, 1, 7, 8 ], equal to [0,1,n-1,n]: true; e_i distinct mod <1>: true
+n = 9, G = A9: number of submodules = 4, dimensions = 
+[ 0, 1, 8, 9 ], equal to [0,1,n-1,n]: true; e_i distinct mod <1>: true
+n = 9, G = S9: number of submodules = 4, dimensions = 
+[ 0, 1, 8, 9 ], equal to [0,1,n-1,n]: true; e_i distinct mod <1>: true
+n = 10, G = A10: number of submodules = 4, dimensions = 
+[ 0, 1, 9, 10 ], equal to [0,1,n-1,n]: true; e_i distinct mod <1>: true
+n = 10, G = S10: number of submodules = 4, dimensions = 
+[ 0, 1, 9, 10 ], equal to [0,1,n-1,n]: true; e_i distinct mod <1>: true
+n = 11, G = A11: number of submodules = 4, dimensions = 
+[ 0, 1, 10, 11 ], equal to [0,1,n-1,n]: true; e_i distinct mod <1>: true
+n = 11, G = S11: number of submodules = 4, dimensions = 
+[ 0, 1, 10, 11 ], equal to [0,1,n-1,n]: true; e_i distinct mod <1>: true
+n = 12, G = A12: number of submodules = 4, dimensions = 
+[ 0, 1, 11, 12 ], equal to [0,1,n-1,n]: true; e_i distinct mod <1>: true
+n = 12, G = S12: number of submodules = 4, dimensions = 
+[ 0, 1, 11, 12 ], equal to [0,1,n-1,n]: true; e_i distinct mod <1>: true

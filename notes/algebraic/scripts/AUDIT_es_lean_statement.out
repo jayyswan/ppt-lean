@@ -1,0 +1,21 @@
+# external repository: openai/math, commit 25d68c071b4859f800ddbe07a3d51f37830104d2 (shallow read-only clone, 2026-12-23)
+# command: python3 -I AUDIT_es_lean_statement.py <clone>/lean
+SAME  ContinuousCohomology.tateShafarevich
+SAME  SAV.AbVar (structure)
+SAME  attribute line
+SAME  SAV.spec
+SAME  SAV.specMap
+SAME  IsCommMonObj instance
+SAME  SAV.AbVar.Point
+SAME  AddCommGroup instance
+SAME  SAV.AbVar.map
+SAME  local TopologicalSpace instance
+SAME  local DiscreteTopology instance
+SAME  SAV.AbVar.galoisRepresentation
+SAME  SAV.AbVar.tateShafarevich
+SAME  finite_tateShafarevich (statement only)
+variables in challenge: ['variable {k : Type} [Field k]', 'variable {R S : Type} [CommRing R] [Algebra k R] [CommRing S] [Algebra k S]', 'variable (A : AbVar k)']
+variables in solution AbVar.lean: ['variable {k : Type} [Field k]', 'variable {R S T : Type} [CommRing R] [Algebra k R] [CommRing S] [Algebra k S] [CommRing T] [Algebra k T]', 'variable (A : AbVar k)']
+variables in solution Comparator.lean: ['variable {k : Type} [Field k] (A : AbVar k)', 'variable [NumberField k]']
+permitted axioms (ShaAV.json): ['"propext",', '"Quot.sound",', '"Classical.choice"']
+ALL LISTED DECLARATIONS TEXTUALLY IDENTICAL: True
