@@ -40,6 +40,8 @@ point selected by click (name box confirms `Series "y" Point "4"`), then a slow 
 | XY scatter, markers only | point 4 | data sheet unchanged; the press selected/moved the **plot area** |
 | Line with markers | point 5 | data sheet unchanged; markers unchanged |
 
+**Superseded (batch 2, `PROBE-RESULTS-batch2.md` F5):** a 2-D column drag *does* edit the data in current 365 Graph once the point is properly selected (click, click, click the top edge, drag the top handle): 3 → 3.437. The XY/line negatives below were most likely selection failures.
+
 So in current Microsoft 365 the Graph object does **not** edit data by dragging a marker (P5 check 1
 fails here), consistent with the recalled removal. Not tested: older PowerPoint (needs the ruling
 in §4 question 1), and whether the cursor ever changes to the edit crosshair. Checks 2-5 are moot
