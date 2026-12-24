@@ -3,32 +3,31 @@ no assumed layout constants. Takes the mouse (only inside the PowerPoint window 
 background; it writes f5_nt_full.json as it goes.
 
 Model of one clamp (verified in f5_nt_clamp.json): with the value axis frozen at [0, hi], a bar dragged past
-Graph's frame stores V with V/hi = 1 + m/(D - c), where D = R - L is the constructed distance from the
-edge rectangle's side R to the helper side L that the chart's left edge snaps to, and c, m collect every
-layout offset. c and m are *measured* here, from three calibration clamps whose values are read only as
-ratios of baked lengths:
-    V_i/hi_c = (len_i / ref_b) * (ref_c / IW_c)
-ref = an untouched sample bar (West, 1st Qtr); IW_c = clipped length of a clamped bar in a bake with the
-axis still frozen; len_i, ref_b from a bake after Auto is ticked again. Then, with the axis frozen at its
-new automatic bounds, each target t_k is set by D_k = c + m/u_k, u_k = ALPHA*t_k + BETA (a rational
-affine map, undone at the end). Finally: Auto, Column, trendline order 6, bake, read the curve as ratios.
+Graph's frame stores V with V/hi = 1 + m/IW, where IW is the plot's inside width and m the clamp's overshoot past
+the plot (a layout constant). The chart's right side is fixed by Graph's in-place border, pushed past the screen
+edge: it stops at the same screen column E whatever part of its handle is pressed (f5_nt_full_*_jit1_audit.json).
+So IW = E - L - k, with L the chart's left side and k a layout constant.
+
+Reference line (2026-12-24, replaces the edge rectangle): the right side RP of a rectangle drawn anywhere at the
+left of the slide, clear of everything else. Each helper of width D is snapped with its left side onto RP, and the
+chart's left side onto the helper's right side, so L = RP + D. Where RP sits does not matter; nothing is pushed
+against the screen edge in PowerPoint. (The old edge rectangle's stop depended on the press, and could leave its
+side within 1 pt of the bake's edges, where a snap cannot be aimed: PROBE-RESULTS-batch2.md, press audit.)
+
+Calibration by mouse (no reading): one clamp with a helper of width D_cal (5 unit squares), then a bake. Baked bars
+are not clipped and the bake is at slide scale, so G = [axis, last gridline] has |G| = IW_cal and
+M = [last gridline, clamped bar end] has |M| = m (rectangles resized by their side handles until they snap onto
+those edges). From IW_cal = E - (RP + D_cal) - k: a chart at L = RP + D has IW = m/u exactly when
+D = D_cal + |G| - |M|/u. So each helper D_k = D_cal + |G| - |M|/u_k, u_k = ALPHA t_k + BETA, is a shortcut
+combination of lengths on the slide (D_cal, G, M and the squares).
 
 Ground rule (owner, 2026-12-23): a person may make any shape whose size is a constructible combination of
 lengths already on the slide (the shortcut); everything that carries such a shape into Graph's data must be
-done in the UI. So the script itself may only *create* shortcut shapes: the coefficient squares, and each
-helper of width D (D from the squares and the calibration bakes by field operations). It creates the helper
-at an arbitrary spot; the mouse then drags it until its right side snaps onto the edge rectangle's right side
-(so its left side is at R - D), and drags the chart until its left side snaps onto the helper's left side.
-
-Calibration by mouse (no reading): one clamp at D_cal, then bake. Baked bars are not clipped and the bake is
-at slide scale, so in the bake m = (clamped bar's end) - (last gridline), and the plot width IW = (last
-gridline) - (axis line), with c = D_cal - IW. Rectangles are resized by their side handles until they snap
-onto those edges: M = [last gridline, bar end]; G = [axis, last gridline], then G moved until its right side
-snaps onto R, and C = [chart's left side, G's left side]. Then |M| = m and |C| = c are segments on the slide;
-each D_k = c + m/u_k is a shortcut combination of them and the squares.
+done in the UI. So the script itself only *creates* shortcut shapes (the coefficient squares, each helper) at an
+arbitrary spot; the mouse snaps them into place.
 
 Stand-ins for menu picks / checkboxes done by COM: Insert Object, chart type, legend on, font autoscale off,
-tick labels none, Auto (un)ticked, Add Trendline, Copy / Paste Special / Ungroup. Real mouse: edge rectangle,
+tick labels none, Auto (un)ticked, Add Trendline, Copy / Paste Special / Ungroup. Real mouse: reference rectangle,
 datasheet copy/paste (7 points), every helper and chart move (snapped), every in-place resize, every bar
 drag. Data reads by COM are for checking only; the final read-off only verifies the baked curve.
 
@@ -69,7 +68,7 @@ UNIT = 72.0                                            # unit square side (a def
 r2, r3, c2 = math.sqrt(2), math.sqrt(3), 2 ** (1 / 3)
 T = [2 + r2 / 2, math.pi, 2 + r3, 4 + c2 / 4, 3 * r3, 4 + r2, math.sqrt(30)]
 ALPHA, BETA = 1 / 14, 1 / 160                       # u in [0.20, 0.40]
-CAL_CAT, CAL_UNITS = 1, 7                              # one calibration clamp at D_cal = 7 unit squares
+CAL_CAT, CAL_UNITS = 1, 5                              # one calibration clamp with a helper of 5 unit squares
 # Legend on with font autoscale off: for chart widths >= 345 pt the legend is a fixed 92 pt, the plot is the
 # chart width minus a constant, and the clamp sits ~103 pt past the plot (f5_nt_fixedplot_legend.json).
 out = dict(targets=T, alpha=ALPHA, beta=BETA, cal=[], clamps=[])
@@ -124,7 +123,7 @@ try:
              "known rational amounts. The last step undoes the stretch and shift by mouse, leaving the graph of P "
              "itself, measured in unit squares.\n"
              "Nothing is typed and no press has to hit an exact pixel: every length enters by a snap or by a "
-             "resize that stops at the screen edge.\n"
+             "resize of Graph's border that stops at the screen edge, wherever its handle is pressed.\n"
              "Mouse actions are real. Menu picks and checkboxes are applied by script and named in the captions. "
              "Shapes whose size is a constructible combination of lengths already on the slide are created by "
              "script (the agreed shortcut); the mouse places every one of them.", 12)
@@ -135,24 +134,17 @@ try:
     if cb.GetPressedMso("SnapToGrid"): cb.ExecuteMso("SnapToGrid")
     if not cb.GetPressedMso("SnapToShapes"): cb.ExecuteMso("SnapToShapes")
 
-    # 1. edge rectangle, drawn first
-    say("1 · Setup: the edge rectangle", "Snap To Shapes on, Snap To Grid off; the window runs past the right screen "
-        "edge. Draw a narrow rectangle and drag its right side handle far past the screen edge: it stops at the edge. "
-        "That side, R, is the fixed reference for every length.")
-    rect = lab.s.Shapes.AddShape(1, ptx(SW - 40), 20, 12, 30); rect.Fill.ForeColor.RGB = 0x00C000   # narrow: its left side stays clear of chart edges
-    H.focus(); rect.Select(); time.sleep(0.8)
-    hx, hy = px(rect.Left + rect.Width), py(rect.Top + rect.Height / 2)
-    ej = (JR.randint(-4, 4), JR.randint(-4, 4)) if JIT is not None else (0, 0)
-    out["edge_press_offset"] = ej
-    H.gdrag(hx + ej[0], hy + ej[1], SW + 300, hy + ej[1], steps=60)
-    R = rect.Left + rect.Width
-    out["edge"] = dict(R=R, px=px(R)); save()
-    # R need not be at the screen edge: it is only a reference line, and it cancels (c absorbs R - E, where E is
-    # Graph's own edge stop). The press and drag speed can leave it short of the edge (the view may autoscroll),
-    # so record it. What must hold is that the view does not move between clamps: checked at every clamp.
-    out["edge"]["at_screen_edge"] = abs(px(R) - (SW - 1)) <= 1
+    # 1. the reference line: the right side RP of a rectangle drawn anywhere at the left, clear of other shapes
+    say("1 · Setup: the reference line", "Snap To Shapes on, Snap To Grid off. Draw a rectangle anywhere near the "
+        "left of the slide, clear of everything else. Its right side, RP, is the reference line for every helper. "
+        "Where it sits does not matter: it cancels out.")
+    x_ref = 20 + (JR.uniform(0, 30) if JIT is not None else 0)
+    rect = lab.s.Shapes.AddShape(1, x_ref, 56, 30, 24); rect.Fill.ForeColor.RGB = 0x00C000; rect.Name = "ref"
+    label(rect, "RP")
+    RP = rect.Left + rect.Width
+    out["ref"] = dict(RP=RP, px=px(RP)); save()
     VIEW0 = (px(0), win.View.Zoom); out["view0"] = VIEW0       # horizontal only: in-place activation scrolls vertically
-    H.esc(); say(None, None, f"R at screen px {px(R)}"); time.sleep(1.5 if VID else 0)
+    time.sleep(2 if VID else 0)
 
     if SQUARES:   # input slide (shortcut shapes): unit square, then the seven coefficient squares
         s2 = lab.p.Slides.Add(2, 12)
@@ -274,32 +266,31 @@ try:
     CUR = {"t": ""}
 
     def place_helper(D, name="", why=""):
-        """Shortcut shape of width D, created at an arbitrary spot; the mouse snaps its right side onto R."""
-        x0 = R - D - random.uniform(25, 60)
+        """Shortcut shape of width D, created at an arbitrary spot; the mouse snaps its left side onto RP."""
+        x0 = RP + random.uniform(25, 60)
         helper = lab.s.Shapes.AddShape(1, x0, 56, D, 24); helper.Fill.ForeColor.RGB = 0xC08000
         label(helper, name)
-        say(CUR["t"] + ": place the helper", why + " Drag the helper right until its right side snaps onto the edge "
-            "rectangle's side R: its left side, where the chart will go, is then exactly D from the screen edge.",
-            f"D = {D:.2f} pt")
+        say(CUR["t"] + ": place the helper", why + " Drag the helper left until its left side snaps onto the reference "
+            "line RP: its right side, where the chart will go, is then exactly D from RP.", f"D = {D:.2f} pt")
         tries = []
         for attempt in range(5):
             H.focus(); gx, gy = px(helper.Left + 30), py(helper.Top + 12)
             H.gclick(gx, gy); N.W(1.0, 0.4)
             miss = random.choice([-3, -2, 2, 3])
-            dx = px(R) - px(helper.Left + helper.Width) + miss
+            dx = px(RP) - px(helper.Left) + miss
             N.drag(gx, gy, gx + dx, gy, steps=60, dwell=0.5); N.W(1.0, 0.4); H.esc()
-            tries.append(dict(miss=miss, right=helper.Left + helper.Width, top=helper.Top))
-            if abs(helper.Left + helper.Width - R) < 1e-3: return helper, tries
-        raise RuntimeError(f"helper did not snap to R={R}: {tries}")
+            tries.append(dict(miss=miss, left=helper.Left, top=helper.Top))
+            if abs(helper.Left - RP) < 1e-3: return helper, tries
+        raise RuntimeError(f"helper did not snap to RP={RP}: {tries}")
 
     def clamp(cat, D, tag, keep=False, name="", why=""):
         say(CUR["t"] + ": make room", "Open the chart in place and drag its border in, so the chart can be moved.")
         N.activate(sh); N.inplace_resize(px(sh.Left) + 330); H.esc(); H.esc()
         helper, htries = place_helper(D, name, why)
-        L = helper.Left
+        L = helper.Left + helper.Width
         if not N.FAST: H.refresh(sh)
         snapped, tries = False, []
-        say(CUR["t"] + ": snap the chart", "Drag the chart until its left side snaps onto the helper's left side. A miss "
+        say(CUR["t"] + ": snap the chart", "Drag the chart until its left side snaps onto the helper's right side. A miss "
             "of a few pixels doesn't matter: the snap corrects it.", f"D = {D:.2f} pt")
         for attempt in range(4):
             H.focus(); gx, gy = px(sh.Left + 40), py(sh.Top + 40)
@@ -311,7 +302,8 @@ try:
             if abs(sh.Left - L) < 1e-3: snapped = True; break
         if not snapped: raise RuntimeError(f"{tag}: chart did not snap to helper at {L}: {tries}")
         say(CUR["t"] + ": push the border to the edge", "Double-click the chart and drag the hatched border's right "
-            "handle far past the screen edge. It stops at the edge, so the chart's width is now set by D alone.",
+            "handle far past the screen edge. It stops at the edge, whatever part of the handle is pressed, so the chart's "
+            "width is now set by D alone.",
             f"D = {D:.2f} pt")
         if AUDIT and tag == "cal":            # the real chart state: push again and again from spread presses
             aud = out.setdefault("audit", {"push": [], "drag": []})
@@ -320,9 +312,12 @@ try:
                 N.activate(sh); rr = N.inplace_resize(SW + 300, jit=(dx, dy))
                 aud["push"].append(dict(dx=dx, dy=dy, press=rr["press"], handle=rr["handle"], graph=rr.get("GRAPH:"), graph9=rr.get("GRAPH9"),
                                         CA=N.g(N.g(ch, "ChartArea"), "Width"), IW=N.g(N.g(ch, "PlotArea"), "InsideWidth")))
-                aud["push"][-1]["chart_left_moved"] = abs(sh.Left - L) > 1e-3
+                # Graph re-rounds the frame's left side to a whole pixel when it resizes in place (sub-pixel L only):
+                # a shift under 0.75 pt is that, not a move. A press that misses the handle moves the chart far.
+                aud["push"][-1]["frame_left"] = sh.Left
+                aud["push"][-1]["chart_left_moved"] = abs(sh.Left - L) > 0.75
                 print("audit push", aud["push"][-1], flush=True); H.esc(); H.esc(); save()
-                if abs(sh.Left - L) > 1e-3: raise RuntimeError(f"audit push {dx, dy} moved the chart: {sh.Left} vs {L}")
+                if abs(sh.Left - L) > 0.75: raise RuntimeError(f"audit push {dx, dy} moved the chart: {sh.Left} vs {L}")
         N.activate(sh)
         pjk = pj(); r1 = N.inplace_resize(SW + 300, jit=pjk)
         before = ds.Cells(2, cat + 1).Value
@@ -335,7 +330,7 @@ try:
                 print("audit drag", aud["drag"][-1], flush=True); save()
                 ds.Cells(2, cat + 1).Value = before; H.esc(); H.esc(); N.activate(sh)
         say(CUR["t"] + f": drag bar {cat} off the chart", "Click the bar, click it again, click its end; drag far "
-            "right and release anywhere past the chart. Graph stores a fixed clamp value: hi x (1 + m/(D - c)).",
+            "right and release anywhere past the chart. Graph stores a fixed clamp value: hi x (1 + m/(plot width)).",
             f"D = {D:.2f} pt")
         bjk = bj(); b = N.bar_drag(7 - cat, SW + 300, jit=bjk)
         for redo in range(2):                 # a drag Graph missed leaves the bar where it was: do it again
@@ -344,7 +339,7 @@ try:
             out.setdefault("bar_redos", []).append(tag)
         view = (px(0), win.View.Zoom)
         if view != VIEW0: raise RuntimeError(f"{tag}: the view moved: {view} vs {VIEW0}")
-        rec = dict(tag=tag, cat=cat, view=view, view_y=py(0), D=D, L=L, push_handle=r1.get("handle"), D_built=R - L, helper_tries=htries, snap_tries=tries, graph=r1["GRAPH:"], frame_w=sh.Width,
+        rec = dict(tag=tag, cat=cat, view=view, frame_left=sh.Left, view_y=py(0), D=D, L=L, push_handle=r1.get("handle"), D_built=L - RP, helper_tries=htries, snap_tries=tries, graph=r1["GRAPH:"], frame_w=sh.Width,
                    push_press=r1["press"], push_jit=pjk, bar_press=b["press"], bar_jit=bjk,
                    CA=N.g(N.g(ch, "ChartArea"), "Width"), IW=N.g(N.g(ch, "PlotArea"), "InsideWidth"),
                    stored=ds.Cells(2, cat + 1).Value)
@@ -392,15 +387,15 @@ try:
             try: p.Delete()
             except Exception: pass
 
-    # 3. calibration by mouse: one clamp, one bake, segments M (= m) and C (= c) snapped onto its edges
-    D_cal = CAL_UNITS * UNIT                                   # shortcut: 7 unit squares
+    # 3. calibration by mouse: one clamp, one bake, segments G (= plot width) and M (= m) snapped onto its edges
+    D_cal = CAL_UNITS * UNIT                                   # shortcut: 5 unit squares
     CUR["t"] = "2 · Calibration"
-    crec = clamp(CAL_CAT, D_cal, "cal", keep=True, name="helper  D_cal = 7 units",
-                 why="Calibration helper: width D_cal = 7 unit squares. Any width from 360 to 700 pt would do: this "
-                     "clamp is only a sample to measure c and m from, and D_cal cancels out of c.")
-    hcal = crec["helper"]
+    crec = clamp(CAL_CAT, D_cal, "cal", name="helper  D_cal = 5 units",
+                 why="Calibration helper: width D_cal = 5 unit squares (any convenient width works; it is used again "
+                     "below).")
     say("2 · Calibration: bake", "Copy the chart, Paste Special > Picture (Enhanced Metafile), Ungroup (applied by "
-        "script). The bake is at slide scale and its bars are not clipped, so c and m can be caught on its edges.")
+        "script). The bake is at slide scale and its bars are not clipped, so the plot width and m can be caught on "
+        "its edges.")
     bc, parts, info = bake_bars("cal_frozen")
     bars = [d for d in info if d["fill"] and d["rgb"] == col_e and d["W"] > 9 and d["H"] > 9]
     x_a = min(d["L"] for d in bars)
@@ -423,33 +418,24 @@ try:
     seg["G_L"] = snap_resize(G, "L", x_a, "G left", alts=near(x_a))
     seg["G_R"] = snap_resize(G, "R", x_b, "G right", alts=near(x_b))
     label(G, "G = plot width")
-    say("2 · Calibration: slide G to R", "Drag G until its right side snaps onto R. The gap between the helper's left "
-        "side and G is now D_cal - plot width, which is c.")
-    seg["G_move"] = snap_move(G, "R", R, "G to R")
-    say("2 · Calibration: rectangle C", "Make rectangle C: left side snapped onto the helper's left side, right side "
-        "onto G's left side. |C| = c.")
-    C = lab.s.Shapes.AddShape(1, hcal.Left + 15, 92, 40, 26); C.Fill.ForeColor.RGB = 0x9050D0; label(C, "C")
-    seg["C_L"] = snap_resize(C, "L", hcal.Left, "C left", alts=near(hcal.Left))              # the calibration helper's left = L
-    seg["C_R"] = snap_resize(C, "R", G.Left, "C right")
-    hcal.Delete()
-    label(C, "C = c")
     say("2 · Calibration: rectangle M", "Make rectangle M: left side snapped onto the last gridline, right side onto "
         "the clamped bar's end. |M| = m, the clamp's overshoot past the plot.")
     M = lab.s.Shapes.AddShape(1, x_b + 15, 56, 40, 24); M.Fill.ForeColor.RGB = 0x2090F0; label(M, "M", "c")
     seg["M_L"] = snap_resize(M, "L", x_b, "M left", alts=near(x_b))
     seg["M_R"] = snap_resize(M, "R", x_e, "M right", misses=(1, 2), alts=near(x_e))
-    # (aimed from outside: the legend box's right edge is 2 px inside the bar end, R about 9 px outside)
+    # (aimed from outside: the legend box's right edge is 2 px inside the bar end, the screen edge about 9 px outside)
     label(M, "M = m", "c")
-    say(None, None, f"m = {M.Width:.2f} pt   c = {C.Width:.2f} pt"); time.sleep(3 if VID else 0)
+    say(None, None, f"m = {M.Width:.2f} pt   |G| = {G.Width:.2f} pt"); time.sleep(3 if VID else 0)
     sh.Visible = -1
-    m_, c_ = M.Width, C.Width                    # stand-in for the shortcut: shapes built from |M| and |C|
+    m_, g_ = M.Width, G.Width                    # stand-in for the shortcut: shapes built from |M|, |G| and D_cal
+    K = D_cal + g_
     hi_c = out["axis_c"][1]
-    out["cal"] = dict(D_cal=D_cal, G_left=G.Left - (R - (x_b - x_a)), x_axis=x_a, x_grid=x_b, x_end=x_e, IW_bake=x_b - x_a, IW_com=crec["IW"],
-                      m=m_, c=c_, snaps=seg, stored=crec["stored"],
-                      r_from_segments=m_ / (D_cal - c_), r_stored_check=crec["stored"] / hi_c - 1)
-    out["fit"] = dict(c=c_, m=m_)
-    drop(parts); G.Delete()
-    for S_ in (M, C): S_.Delete()                   # widths recorded; even hidden, their edges attract snaps
+    out["cal"] = dict(D_cal=D_cal, x_axis=x_a, x_grid=x_b, x_end=x_e, IW_bake=x_b - x_a, IW_com=crec["IW"],
+                      m=m_, G=g_, K=K, snaps=seg, stored=crec["stored"],
+                      r_from_segments=m_ / g_, r_stored_check=crec["stored"] / hi_c - 1)
+    out["fit"] = dict(K=K, m=m_)
+    drop(parts)
+    for S_ in (G, M): S_.Delete()                   # widths recorded; even hidden, their edges attract snaps
     save(); print("calibration", out["cal"], flush=True)
 
     # 4. targets, axis frozen at its new automatic bounds
@@ -457,20 +443,21 @@ try:
     # grabbed for its own target. c and m are lengths on the slide and do not depend on the axis top.
     auto(); time.sleep(0.3); out["axis_t"] = freeze(); N.refresh(sh)
     U = [ALPHA * t + BETA for t in T]
-    Dk = [c_ + m_ / u for u in U]
+    Dk = [K - m_ / u for u in U]
     out["U"], out["Dk"] = U, Dk; save()
     out["targets"], out["alpha"], out["beta"] = T, ALPHA, BETA
-    if min(Dk) < 360 or max(Dk) > 700: raise RuntimeError(f"distances out of range: {Dk}")
+    Lk = [RP + d for d in Dk]                    # the chart's left side: on screen, chart wide enough (CA >= 345)
+    if min(Lk) < 250 or max(Lk) > 520: raise RuntimeError(f"chart positions out of range: {Lk}")
     say("3 · The seven values", "Tick and untick Auto on the value axis (it refreezes at 0 to 150). For each k: helper "
-        "width D_k = |C| + |M|/u_k with u_k = α P((k-4)/3) + β, α = %s, β = %s (shortcut shapes), then the same four "
+        "width D_k = D_cal + |G| - |M|/u_k with u_k = α P((k-4)/3) + β, α = %s, β = %s (shortcut shapes), then the same four "
         "moves. Graph stores hi x (1 + u_k)." % (Fraction(ALPHA).limit_denominator(1000), Fraction(BETA).limit_denominator(1000)))
     time.sleep(4 if VID else 0)
     for k in range(7):
         CUR["t"] = f"3 · Value {k + 1} of 7"
         if k == 1: speed(3)
         clamp(k + 1, Dk[k], f"t{k + 1}", name=f"helper  D{k + 1} = c + m/u{k + 1}",
-              why=f"Helper {k + 1}: width D{k + 1} = |C| + |M|/u{k + 1}, made from rectangles C and M and the squares, "
-                  f"so that Graph stores hi x (1 + u{k + 1}).")
+              why=f"Helper {k + 1}: width D{k + 1} = D_cal + |G| - |M|/u{k + 1}, made from the calibration helper's width, "
+                  f"rectangles G and M and the squares, so that Graph stores hi x (1 + u{k + 1}).")
     speed(1)
     bt, parts, _ = bake_bars("t_frozen"); drop(parts)
     IWt = bt["IW_grid"]

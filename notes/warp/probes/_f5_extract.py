@@ -53,7 +53,8 @@ class Mouse:
 
     def resize(self, S, sd, target, tag, misses=(-2, 2), tol=1e-3, pad=0):
         """Drag S's middle handle on side sd ('L', 'R', 'T', 'B') until that side snaps onto target. pad: how many
-        px outside the side the handle is drawn (PowerPoint pads the frame of a group whose edges are lines)."""
+        px outside the side the handle is drawn (PowerPoint pads the frame of a group whose edges are lines). Only the press
+        is offset: the side then follows the cursor, and snaps when released within ~6 px of a target (measured)."""
         px, py, tries = self.px, self.py, []
         opp = {"L": "R", "R": "L", "T": "B", "B": "T"}[sd]
         for attempt in range(5):
@@ -65,10 +66,10 @@ class Mouse:
                 ImageGrab.grab((cx - 300, cy - 200, cx + 300, cy + 200)).save(DEBUG + f"/{tag.replace(' ', '_')}_{attempt}.png")
             if sd in "LR":
                 yh = py(S.Top + S.Height / 2); o = pad if sd == "R" else -pad
-                N.drag(px(self.side(S, sd)) + o, yh, px(target) + miss + o, yh, steps=60, dwell=0.5)
+                N.drag(px(self.side(S, sd)) + o, yh, px(target) + miss, yh, steps=60, dwell=0.5)
             else:
                 xh = px(S.Left + S.Width / 2); o = pad if sd == "B" else -pad
-                N.drag(xh, py(self.side(S, sd)) + o, xh, py(target) + miss + o, steps=60, dwell=0.5)
+                N.drag(xh, py(self.side(S, sd)) + o, xh, py(target) + miss, steps=60, dwell=0.5)
             N.W(1.0, 0.4)
             if DEBUG:
                 from PIL import ImageGrab
@@ -79,6 +80,12 @@ class Mouse:
             if abs(self.side(S, opp) - other) > 1e-3: raise RuntimeError(f"{tag}: the drag moved the shape")
             got = self.side(S, sd); tries.append(dict(miss=miss, got=got))
             if abs(got - target) < tol: return tries
+        near = []
+        for z in self.s.Shapes:
+            for k_, v_ in (("T", z.Top), ("B", z.Top + z.Height), ("M", z.Top + z.Height / 2), ("L", z.Left),
+                           ("R", z.Left + z.Width), ("C", z.Left + z.Width / 2)):
+                if any(abs(v_ - t_["got"]) < 1.5 for t_ in tries): near.append((z.Name, z.Type, z.Visible, k_, v_))
+        self.out.setdefault("snap_fail_debug", {})[tag] = dict(target=target, near=near, S=(S.Left, S.Top, S.Width, S.Height))
         raise RuntimeError(f"{tag}: resize did not snap to {target}: {tries}")
 
 

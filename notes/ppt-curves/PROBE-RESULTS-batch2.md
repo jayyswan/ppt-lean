@@ -177,6 +177,9 @@ Graph's data is done in the UI, and nothing is read off.
   snaps exactly (to float rounding) onto another shape's side, a line, a baked gridline, a baked bar end and
   the baked axis. Not while the live chart lies under the bake (`f5_nt_resizesnap2.json`); hiding the chart
   (Selection Pane) restores it.
+- (Superseded 2026-12-24: the edge rectangle R and segment C below are replaced by a reference line drawn at the
+  left. See "Reference line on the left" at the end of this file. The rest of this section still describes the run
+  it names.)
 - Calibration (one clamp at D_cal = 7 unit squares, then a bake; the bake is at slide scale): M = [last
   gridline, clamped bar end] gives m; G = [axis, last gridline] moved until its right side snaps onto R, then
   C = [calibration helper's left side, G's left side] gives c = D_cal − IW. All seven snaps landed:
@@ -262,4 +265,50 @@ bake's outer edges (880.625, 879.125) and the hidden chart's right side (879.0).
 those every time, even with an exact aim. A person cannot pick between snap targets about 1 px apart without an
 aimed press, so the recipe as written is not safe for every press on the edge rectangle. Since R need not be at the
 screen edge, the fix is to take the reference line from a shape placed well clear of the chart's edges instead of
-pushing it against the screen edge. Not yet run.
+pushing it against the screen edge.
+
+### Reference line on the left: nothing pushed against the screen edge in PowerPoint (2026-12-24; `probe_f5_nt_full.py --fast --squares [--jitter SEED] [--audit]`)
+
+The recipe now takes the reference line from a rectangle drawn anywhere at the left of the slide, clear of all
+other shapes. Its right side is RP.
+- Each helper of width D is snapped with its left side onto RP, and the chart's left side onto the helper's right
+  side, so L = RP + D.
+- The chart's right side is still fixed by Graph's in-place border pushed past the screen edge, which is
+  press-independent (table above). Its plot then has inside width IW = E − L − k.
+- Calibration: one clamp with a helper of D_cal = 5 unit squares, then a bake. Two rectangles are snapped onto the
+  bake, G = [axis, last gridline] (|G| = IW_cal) and M = [last gridline, bar end] (|M| = m).
+- Since IW_cal = E − (RP + D_cal) − k, the chart has IW = m/u exactly when D = D_cal + |G| − |M|/u. Each helper is
+  that shortcut combination of D_cal, G, M and the squares.
+- RP, E and k all cancel. Gone are rectangle C, the slide of G onto R, and the edge rectangle.
+
+Runs (all at 100 % scaling):
+
+| Run | RP (pt) | Presses | m, \|G\| | Stored (k = 1..7) | Stored − target | Extracted curve vs P |
+|---|---|---|---|---|---|---|
+| plain | 50.0 | handle centres | 102.75, 351.0 | 209.2 202.3 196.7 187.5 182.2 181.7 180.7 | ≤ 0.003 | max 0.017, rms 0.006 |
+| seed 1 + audit | 73.9 | every non-snap press at a random point | 102.75, 327.0 | identical to plain | identical | identical |
+| seed 2 | 65.6 | another random set | 102.625, 335.25 | 209.2 202.3 196.8 187.6 182.2 181.7 180.8 | ≤ 0.002 | max 0.018, rms 0.007 |
+
+- Every snap landed exactly on its intended edge.
+- Seed-1 audit at the calibration clamp, now with the chart at a fractional-pixel position:
+  - Pushing Graph's border from the handle's 4 corners, 4 side midpoints and centre stopped at px 1914 every time
+    (chart area 437, inside width 327).
+  - All 8 bar drags stored 131.4.
+- The 0.1 differences in seed 2 are pixel rounding, not press dependence: seed 1, with entirely different presses,
+  reproduced the plain run exactly.
+  - Graph rounds the frame's left side to a whole pixel when it resizes in place. The frame moved 0.05–0.41 pt from
+    the snapped L; the same shift came out for all 9 audit presses.
+  - Graph's plot width is a whole number of pixels.
+  - So a different sub-pixel RP can move a stored value by one 0.1 step. Idealized pixels (owner ruling) make the
+    model exact.
+
+Automation bug found on the way, now fixed (`_f5_extract.py`): for a group of lines, the side handles are drawn
+8 px outside the frame. The script had added that offset to the release as well as the press, putting the cursor
+6–10 px past the target. A sweep of releases (`f5_extract_grp_release_sweep.json`, both slides) shows how the
+resize actually behaves:
+- the group's side follows the cursor;
+- a release within 6 px of V's bottom snaps exactly onto it (17 releases, every one that snapped landed at
+  0.000);
+- a release further away does not snap at all, which is visibly a miss.
+
+The earlier extraction succeeded only because its seeded miss happened to fall inside that radius.
