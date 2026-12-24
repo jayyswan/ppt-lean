@@ -1,0 +1,504 @@
+{
+ "fps": 6.0,
+ "size": [
+  1500,
+  1040
+ ],
+ "cap_h": 170,
+ "events": [
+  {
+   "t": 0.0,
+   "kind": "card",
+   "title": "Seven squares in, their sextic out",
+   "body": "PowerPoint + Microsoft Graph. Seven squares whose sides are the coefficients b0..b6 of a sextic P(s) become seven data values, and Graph's order-6 trendline then draws P, stretched and shifted by known rational amounts.\nNothing is typed and no press has to hit an exact pixel: every length enters by a snap or by a resize that stops at the screen edge.\nMouse actions are real. Menu picks and checkboxes are applied by script and named in the captions. Shapes whose size is a constructible combination of lengths already on the slide are created by script (the agreed shortcut); the mouse places every one of them.",
+   "secs": 11.83
+  },
+  {
+   "t": 0.0,
+   "kind": "say",
+   "title": "1 · Setup: the edge rectangle",
+   "text": "Snap To Shapes on, Snap To Grid off; the window runs past the right screen edge. Draw a narrow rectangle and drag its right side handle far past the screen edge: it stops at the edge. That side, R, is the fixed reference for every length.",
+   "note": "",
+   "speed": 1
+  },
+  {
+   "t": 6.833,
+   "kind": "say",
+   "title": "1 · Setup: the edge rectangle",
+   "text": "Snap To Shapes on, Snap To Grid off; the window runs past the right screen edge. Draw a narrow rectangle and drag its right side handle far past the screen edge: it stops at the edge. That side, R, is the fixed reference for every length.",
+   "note": "R at screen px 1919",
+   "speed": 1
+  },
+  {
+   "t": 9.667,
+   "kind": "say",
+   "title": "Input: the coefficient squares (slide 2)",
+   "text": "A unit square and seven squares of side |b0| ... |b6|, blue for +, red for -: b = √2/2, -π/3, √3/2, 2^(1/3), -e/2, -(1+√5)/4, (ln 5)/2. They are the coefficients of P(s) = Σ b_i s^i, with s = (x - 4)/3 running over [-1, 1] across the seven categories.",
+   "note": "",
+   "speed": 1
+  },
+  {
+   "t": 17.333,
+   "kind": "say",
+   "title": "1 · Setup: the chart and seven data points",
+   "text": "Insert > Object > Microsoft Graph Chart (sample data). In the datasheet: select East's 1st-3rd Qtr, Copy, click the first empty column, Paste. East now has 7 values, and nothing was typed.",
+   "note": "",
+   "speed": 1
+  },
+  {
+   "t": 34.333,
+   "kind": "say",
+   "title": "1 · Setup: chart options (menu picks, applied by script)",
+   "text": "Chart Type: Bar. Legend on; Format Chart Area > Font: Auto scale off, so the legend stays 92 pt wide. Tick labels: None. Value axis Scale: untick Auto, so it stays at 0 to 100.",
+   "note": "",
+   "speed": 1
+  },
+  {
+   "t": 36.5,
+   "kind": "say",
+   "title": "2 · Calibration: make room",
+   "text": "Open the chart in place and drag its border in, so the chart can be moved.",
+   "note": "",
+   "speed": 1
+  },
+  {
+   "t": 41.167,
+   "kind": "say",
+   "title": "2 · Calibration: place the helper",
+   "text": "Calibration helper: width D_cal = 7 unit squares. Any width from 360 to 700 pt would do: this clamp is only a sample to measure c and m from, and D_cal cancels out of c. Drag the helper right until its right side snaps onto the edge rectangle's side R: its left side, where the chart will go, is then exactly D from the screen edge.",
+   "note": "D = 504.00 pt",
+   "speed": 1
+  },
+  {
+   "t": 44.667,
+   "kind": "say",
+   "title": "2 · Calibration: snap the chart",
+   "text": "Drag the chart until its left side snaps onto the helper's left side. A miss of a few pixels doesn't matter: the snap corrects it.",
+   "note": "D = 504.00 pt",
+   "speed": 1
+  },
+  {
+   "t": 48.5,
+   "kind": "say",
+   "title": "2 · Calibration: push the border to the edge",
+   "text": "Double-click the chart and drag the hatched border's right handle far past the screen edge. It stops at the edge, so the chart's width is now set by D alone.",
+   "note": "D = 504.00 pt",
+   "speed": 1
+  },
+  {
+   "t": 51.333,
+   "kind": "say",
+   "title": "2 · Calibration: drag bar 1 off the chart",
+   "text": "Click the bar, click it again, click its end; drag far right and release anywhere past the chart. Graph stores a fixed clamp value: hi x (1 + m/(D - c)).",
+   "note": "D = 504.00 pt",
+   "speed": 1
+  },
+  {
+   "t": 60.5,
+   "kind": "say",
+   "title": "2 · Calibration: bake",
+   "text": "Copy the chart, Paste Special > Picture (Enhanced Metafile), Ungroup (applied by script). The bake is at slide scale and its bars are not clipped, so c and m can be caught on its edges.",
+   "note": "",
+   "speed": 1
+  },
+  {
+   "t": 63.333,
+   "kind": "say",
+   "title": "2 · Calibration: rectangle G",
+   "text": "Hide the live chart (Selection Pane eye). Make rectangle G and drag its side handles until its left side snaps onto the axis and its right side onto the last gridline: |G| = plot width.",
+   "note": "",
+   "speed": 1
+  },
+  {
+   "t": 70.5,
+   "kind": "say",
+   "title": "2 · Calibration: slide G to R",
+   "text": "Drag G until its right side snaps onto R. The gap between the helper's left side and G is now D_cal - plot width = D_cal - (D_cal - c) = c, whatever D_cal was.",
+   "note": "",
+   "speed": 1
+  },
+  {
+   "t": 74.0,
+   "kind": "say",
+   "title": "2 · Calibration: rectangle C",
+   "text": "Make rectangle C: left side snapped onto the helper's left side, right side onto G's left side. |C| = c.",
+   "note": "",
+   "speed": 1
+  },
+  {
+   "t": 80.5,
+   "kind": "say",
+   "title": "2 · Calibration: rectangle M",
+   "text": "Make rectangle M: left side snapped onto the last gridline, right side onto the clamped bar's end. |M| = m, the clamp's overshoot past the plot.",
+   "note": "",
+   "speed": 1
+  },
+  {
+   "t": 87.0,
+   "kind": "say",
+   "title": "2 · Calibration: rectangle M",
+   "text": "Make rectangle M: left side snapped onto the last gridline, right side onto the clamped bar's end. |M| = m, the clamp's overshoot past the plot.",
+   "note": "m = 102.75 pt   c = 121.50 pt",
+   "speed": 1
+  },
+  {
+   "t": 92.5,
+   "kind": "say",
+   "title": "3 · The seven values",
+   "text": "Tick and untick Auto on the value axis (it refreezes at 0 to 150). For each k: helper width D_k = |C| + |M|/u_k with u_k = α P((k-4)/3) + β, α = 7/44, β = 35/254 (shortcut shapes), then the same four moves. Graph stores hi x (1 + u_k).",
+   "note": "",
+   "speed": 1
+  },
+  {
+   "t": 96.333,
+   "kind": "say",
+   "title": "3 · Value 1 of 7: make room",
+   "text": "Open the chart in place and drag its border in, so the chart can be moved.",
+   "note": "",
+   "speed": 1
+  },
+  {
+   "t": 100.833,
+   "kind": "say",
+   "title": "3 · Value 1 of 7: place the helper",
+   "text": "Helper 1: width D1 = |C| + |M|/u1, made from rectangles C and M and the squares, so that Graph stores hi x (1 + u1). Drag the helper right until its right side snaps onto the edge rectangle's side R: its left side, where the chart will go, is then exactly D from the screen edge.",
+   "note": "D = 381.81 pt",
+   "speed": 1
+  },
+  {
+   "t": 115.5,
+   "kind": "say",
+   "title": "3 · Value 1 of 7: snap the chart",
+   "text": "Drag the chart until its left side snaps onto the helper's left side. A miss of a few pixels doesn't matter: the snap corrects it.",
+   "note": "D = 381.81 pt",
+   "speed": 1
+  },
+  {
+   "t": 130.0,
+   "kind": "say",
+   "title": "3 · Value 1 of 7: push the border to the edge",
+   "text": "Double-click the chart and drag the hatched border's right handle far past the screen edge. It stops at the edge, so the chart's width is now set by D alone.",
+   "note": "D = 381.81 pt",
+   "speed": 1
+  },
+  {
+   "t": 133.333,
+   "kind": "say",
+   "title": "3 · Value 1 of 7: drag bar 1 off the chart",
+   "text": "Click the bar, click it again, click its end; drag far right and release anywhere past the chart. Graph stores a fixed clamp value: hi x (1 + m/(D - c)).",
+   "note": "D = 381.81 pt",
+   "speed": 1
+  },
+  {
+   "t": 139.333,
+   "kind": "say",
+   "title": "3 · Value 1 of 7: drag bar 1 off the chart",
+   "text": "Click the bar, click it again, click its end; drag far right and release anywhere past the chart. Graph stores a fixed clamp value: hi x (1 + m/(D - c)).",
+   "note": "Graph stored 209.2",
+   "speed": 1
+  },
+  {
+   "t": 142.0,
+   "kind": "say",
+   "title": "3 · Value 2 of 7: make room",
+   "text": "Open the chart in place and drag its border in, so the chart can be moved.",
+   "note": "",
+   "speed": 3
+  },
+  {
+   "t": 143.5,
+   "kind": "say",
+   "title": "3 · Value 2 of 7: place the helper",
+   "text": "Helper 2: width D2 = |C| + |M|/u2, made from rectangles C and M and the squares, so that Graph stores hi x (1 + u2). Drag the helper right until its right side snaps onto the edge rectangle's side R: its left side, where the chart will go, is then exactly D from the screen edge.",
+   "note": "D = 416.19 pt",
+   "speed": 3
+  },
+  {
+   "t": 144.833,
+   "kind": "say",
+   "title": "3 · Value 2 of 7: snap the chart",
+   "text": "Drag the chart until its left side snaps onto the helper's left side. A miss of a few pixels doesn't matter: the snap corrects it.",
+   "note": "D = 416.19 pt",
+   "speed": 3
+  },
+  {
+   "t": 146.0,
+   "kind": "say",
+   "title": "3 · Value 2 of 7: push the border to the edge",
+   "text": "Double-click the chart and drag the hatched border's right handle far past the screen edge. It stops at the edge, so the chart's width is now set by D alone.",
+   "note": "D = 416.19 pt",
+   "speed": 3
+  },
+  {
+   "t": 147.0,
+   "kind": "say",
+   "title": "3 · Value 2 of 7: drag bar 2 off the chart",
+   "text": "Click the bar, click it again, click its end; drag far right and release anywhere past the chart. Graph stores a fixed clamp value: hi x (1 + m/(D - c)).",
+   "note": "D = 416.19 pt",
+   "speed": 3
+  },
+  {
+   "t": 149.2,
+   "kind": "say",
+   "title": "3 · Value 2 of 7: drag bar 2 off the chart",
+   "text": "Click the bar, click it again, click its end; drag far right and release anywhere past the chart. Graph stores a fixed clamp value: hi x (1 + m/(D - c)).",
+   "note": "Graph stored 202.3",
+   "speed": 3
+  },
+  {
+   "t": 150.0,
+   "kind": "say",
+   "title": "3 · Value 3 of 7: make room",
+   "text": "Open the chart in place and drag its border in, so the chart can be moved.",
+   "note": "",
+   "speed": 3
+  },
+  {
+   "t": 151.5,
+   "kind": "say",
+   "title": "3 · Value 3 of 7: place the helper",
+   "text": "Helper 3: width D3 = |C| + |M|/u3, made from rectangles C and M and the squares, so that Graph stores hi x (1 + u3). Drag the helper right until its right side snaps onto the edge rectangle's side R: its left side, where the chart will go, is then exactly D from the screen edge.",
+   "note": "D = 451.10 pt",
+   "speed": 3
+  },
+  {
+   "t": 152.667,
+   "kind": "say",
+   "title": "3 · Value 3 of 7: snap the chart",
+   "text": "Drag the chart until its left side snaps onto the helper's left side. A miss of a few pixels doesn't matter: the snap corrects it.",
+   "note": "D = 451.10 pt",
+   "speed": 3
+  },
+  {
+   "t": 153.833,
+   "kind": "say",
+   "title": "3 · Value 3 of 7: push the border to the edge",
+   "text": "Double-click the chart and drag the hatched border's right handle far past the screen edge. It stops at the edge, so the chart's width is now set by D alone.",
+   "note": "D = 451.10 pt",
+   "speed": 3
+  },
+  {
+   "t": 155.0,
+   "kind": "say",
+   "title": "3 · Value 3 of 7: drag bar 3 off the chart",
+   "text": "Click the bar, click it again, click its end; drag far right and release anywhere past the chart. Graph stores a fixed clamp value: hi x (1 + m/(D - c)).",
+   "note": "D = 451.10 pt",
+   "speed": 3
+  },
+  {
+   "t": 157.0,
+   "kind": "say",
+   "title": "3 · Value 3 of 7: drag bar 3 off the chart",
+   "text": "Click the bar, click it again, click its end; drag far right and release anywhere past the chart. Graph stores a fixed clamp value: hi x (1 + m/(D - c)).",
+   "note": "Graph stored 196.8",
+   "speed": 3
+  },
+  {
+   "t": 157.833,
+   "kind": "say",
+   "title": "3 · Value 4 of 7: make room",
+   "text": "Open the chart in place and drag its border in, so the chart can be moved.",
+   "note": "",
+   "speed": 3
+  },
+  {
+   "t": 159.333,
+   "kind": "say",
+   "title": "3 · Value 4 of 7: place the helper",
+   "text": "Helper 4: width D4 = |C| + |M|/u4, made from rectangles C and M and the squares, so that Graph stores hi x (1 + u4). Drag the helper right until its right side snaps onto the edge rectangle's side R: its left side, where the chart will go, is then exactly D from the screen edge.",
+   "note": "D = 532.02 pt",
+   "speed": 3
+  },
+  {
+   "t": 160.5,
+   "kind": "say",
+   "title": "3 · Value 4 of 7: snap the chart",
+   "text": "Drag the chart until its left side snaps onto the helper's left side. A miss of a few pixels doesn't matter: the snap corrects it.",
+   "note": "D = 532.02 pt",
+   "speed": 3
+  },
+  {
+   "t": 161.833,
+   "kind": "say",
+   "title": "3 · Value 4 of 7: push the border to the edge",
+   "text": "Double-click the chart and drag the hatched border's right handle far past the screen edge. It stops at the edge, so the chart's width is now set by D alone.",
+   "note": "D = 532.02 pt",
+   "speed": 3
+  },
+  {
+   "t": 162.833,
+   "kind": "say",
+   "title": "3 · Value 4 of 7: drag bar 4 off the chart",
+   "text": "Click the bar, click it again, click its end; drag far right and release anywhere past the chart. Graph stores a fixed clamp value: hi x (1 + m/(D - c)).",
+   "note": "D = 532.02 pt",
+   "speed": 3
+  },
+  {
+   "t": 164.833,
+   "kind": "say",
+   "title": "3 · Value 4 of 7: drag bar 4 off the chart",
+   "text": "Click the bar, click it again, click its end; drag far right and release anywhere past the chart. Graph stores a fixed clamp value: hi x (1 + m/(D - c)).",
+   "note": "Graph stored 187.6",
+   "speed": 3
+  },
+  {
+   "t": 165.667,
+   "kind": "say",
+   "title": "3 · Value 5 of 7: make room",
+   "text": "Open the chart in place and drag its border in, so the chart can be moved.",
+   "note": "",
+   "speed": 3
+  },
+  {
+   "t": 167.333,
+   "kind": "say",
+   "title": "3 · Value 5 of 7: place the helper",
+   "text": "Helper 5: width D5 = |C| + |M|/u5, made from rectangles C and M and the squares, so that Graph stores hi x (1 + u5). Drag the helper right until its right side snaps onto the edge rectangle's side R: its left side, where the chart will go, is then exactly D from the screen edge.",
+   "note": "D = 600.60 pt",
+   "speed": 3
+  },
+  {
+   "t": 168.5,
+   "kind": "say",
+   "title": "3 · Value 5 of 7: snap the chart",
+   "text": "Drag the chart until its left side snaps onto the helper's left side. A miss of a few pixels doesn't matter: the snap corrects it.",
+   "note": "D = 600.60 pt",
+   "speed": 3
+  },
+  {
+   "t": 169.833,
+   "kind": "say",
+   "title": "3 · Value 5 of 7: push the border to the edge",
+   "text": "Double-click the chart and drag the hatched border's right handle far past the screen edge. It stops at the edge, so the chart's width is now set by D alone.",
+   "note": "D = 600.60 pt",
+   "speed": 3
+  },
+  {
+   "t": 170.833,
+   "kind": "say",
+   "title": "3 · Value 5 of 7: drag bar 5 off the chart",
+   "text": "Click the bar, click it again, click its end; drag far right and release anywhere past the chart. Graph stores a fixed clamp value: hi x (1 + m/(D - c)).",
+   "note": "D = 600.60 pt",
+   "speed": 3
+  },
+  {
+   "t": 172.833,
+   "kind": "say",
+   "title": "3 · Value 5 of 7: drag bar 5 off the chart",
+   "text": "Click the bar, click it again, click its end; drag far right and release anywhere past the chart. Graph stores a fixed clamp value: hi x (1 + m/(D - c)).",
+   "note": "Graph stored 182.2",
+   "speed": 3
+  },
+  {
+   "t": 173.667,
+   "kind": "say",
+   "title": "3 · Value 6 of 7: make room",
+   "text": "Open the chart in place and drag its border in, so the chart can be moved.",
+   "note": "",
+   "speed": 3
+  },
+  {
+   "t": 175.333,
+   "kind": "say",
+   "title": "3 · Value 6 of 7: place the helper",
+   "text": "Helper 6: width D6 = |C| + |M|/u6, made from rectangles C and M and the squares, so that Graph stores hi x (1 + u6). Drag the helper right until its right side snaps onto the edge rectangle's side R: its left side, where the chart will go, is then exactly D from the screen edge.",
+   "note": "D = 607.49 pt",
+   "speed": 3
+  },
+  {
+   "t": 176.5,
+   "kind": "say",
+   "title": "3 · Value 6 of 7: snap the chart",
+   "text": "Drag the chart until its left side snaps onto the helper's left side. A miss of a few pixels doesn't matter: the snap corrects it.",
+   "note": "D = 607.49 pt",
+   "speed": 3
+  },
+  {
+   "t": 177.667,
+   "kind": "say",
+   "title": "3 · Value 6 of 7: push the border to the edge",
+   "text": "Double-click the chart and drag the hatched border's right handle far past the screen edge. It stops at the edge, so the chart's width is now set by D alone.",
+   "note": "D = 607.49 pt",
+   "speed": 3
+  },
+  {
+   "t": 178.667,
+   "kind": "say",
+   "title": "3 · Value 6 of 7: drag bar 6 off the chart",
+   "text": "Click the bar, click it again, click its end; drag far right and release anywhere past the chart. Graph stores a fixed clamp value: hi x (1 + m/(D - c)).",
+   "note": "D = 607.49 pt",
+   "speed": 3
+  },
+  {
+   "t": 180.833,
+   "kind": "say",
+   "title": "3 · Value 6 of 7: drag bar 6 off the chart",
+   "text": "Click the bar, click it again, click its end; drag far right and release anywhere past the chart. Graph stores a fixed clamp value: hi x (1 + m/(D - c)).",
+   "note": "Graph stored 181.7",
+   "speed": 3
+  },
+  {
+   "t": 181.667,
+   "kind": "say",
+   "title": "3 · Value 7 of 7: make room",
+   "text": "Open the chart in place and drag its border in, so the chart can be moved.",
+   "note": "",
+   "speed": 3
+  },
+  {
+   "t": 183.167,
+   "kind": "say",
+   "title": "3 · Value 7 of 7: place the helper",
+   "text": "Helper 7: width D7 = |C| + |M|/u7, made from rectangles C and M and the squares, so that Graph stores hi x (1 + u7). Drag the helper right until its right side snaps onto the edge rectangle's side R: its left side, where the chart will go, is then exactly D from the screen edge.",
+   "note": "D = 622.73 pt",
+   "speed": 3
+  },
+  {
+   "t": 184.333,
+   "kind": "say",
+   "title": "3 · Value 7 of 7: snap the chart",
+   "text": "Drag the chart until its left side snaps onto the helper's left side. A miss of a few pixels doesn't matter: the snap corrects it.",
+   "note": "D = 622.73 pt",
+   "speed": 3
+  },
+  {
+   "t": 185.667,
+   "kind": "say",
+   "title": "3 · Value 7 of 7: push the border to the edge",
+   "text": "Double-click the chart and drag the hatched border's right handle far past the screen edge. It stops at the edge, so the chart's width is now set by D alone.",
+   "note": "D = 622.73 pt",
+   "speed": 3
+  },
+  {
+   "t": 186.667,
+   "kind": "say",
+   "title": "3 · Value 7 of 7: drag bar 7 off the chart",
+   "text": "Click the bar, click it again, click its end; drag far right and release anywhere past the chart. Graph stores a fixed clamp value: hi x (1 + m/(D - c)).",
+   "note": "D = 622.73 pt",
+   "speed": 3
+  },
+  {
+   "t": 188.67,
+   "kind": "say",
+   "title": "3 · Value 7 of 7: drag bar 7 off the chart",
+   "text": "Click the bar, click it again, click its end; drag far right and release anywhere past the chart. Graph stores a fixed clamp value: hi x (1 + m/(D - c)).",
+   "note": "Graph stored 180.8",
+   "speed": 3
+  },
+  {
+   "t": 193.0,
+   "kind": "say",
+   "title": "4 · Read the sextic",
+   "text": "Tick Auto on the value axis, Chart Type: Column, Add Trendline > Polynomial, order 6, on East (applied by script). The trendline is hi(1 + β + α P((x - 4)/3)): P itself, stretched and shifted by known amounts.",
+   "note": "",
+   "speed": 1
+  },
+  {
+   "t": 204.0,
+   "kind": "card",
+   "title": "Result",
+   "body": "Stored values, mapped back, against the squares' sextic P((k - 4)/3):\nk = 1:  1.6146  vs  1.6150   (error -0.0004)\nk = 2:  1.3255  vs  1.3255   (error -0.0001)\nk = 3:  1.0950  vs  1.0934   (error +0.0016)\nk = 4:  0.7095  vs  0.7071   (error +0.0024)\nk = 5:  0.4832  vs  0.4819   (error +0.0013)\nk = 6:  0.4622  vs  0.4628   (error -0.0006)\nk = 7:  0.4245  vs  0.4224   (error +0.0021)\nBaked trendline vs P(s): max 0.015, rms 0.0065, on a range of 1.19. Graph rounds stored values to 0.1, which allows about ±0.002.",
+   "secs": 12.0
+  }
+ ]
+}

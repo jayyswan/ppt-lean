@@ -37,8 +37,10 @@ P(s) = sum b_i s^i with s = (x - 4)/3 (s runs over [-1, 1] across the 7 categori
 p_k = P((k - 4)/3) and the rational affine map u = ALPHA p + BETA into the clamp's range are shortcut
 arithmetic on the square sides.
 
---video <out.mp4> <imageio-ffmpeg dir>: record the run with _f5_video.Recorder (captions, cursor, click ring,
-edge zoom) and label the shapes with text (right-aligned, so the grab point 30 pt in from the left stays off it).
+--video <out.mp4> <imageio-ffmpeg dir>: record the run with _f5_video.Recorder in raw mode (cursor, click ring,
+edge zoom; no captions) to <out>.raw.mp4, with the caption timeline in <out>.raw.captions.json, then render
+<out>.mp4 with f5_video_render.py. To change captions, edit the JSON and re-render; no new recording needed.
+Shapes are labelled with text (right-aligned, so the grab point 30 pt in from the left stays off it).
 
 Usage: py probe_f5_nt_full.py [--fast] [--squares] [--video out.mp4 pylib] -> f5_nt_full[_squares][_fast].json
 """
@@ -75,7 +77,9 @@ VID = None
 if "--video" in sys.argv:
     _i = sys.argv.index("--video"); sys.path.insert(0, sys.argv[_i + 2])
     from _f5_video import Recorder
-    VID = Recorder(sys.argv[_i + 1], (420, 0, SW, H.SH - 40), fps=6)          # 6 fps: lighter on memory
+    VOUT, PYLIB = sys.argv[_i + 1], sys.argv[_i + 2]
+    VRAW = VOUT.rsplit(".", 1)[0] + ".raw.mp4"           # footage only; captions go to <raw>.captions.json
+    VID = Recorder(VRAW, (420, 0, SW, H.SH - 40), fps=6, raw=True)          # 6 fps: lighter on memory
     VID.masks = [(1600, 0, SW, 48)]                     # right end of the title bar (account area)
 
 
@@ -88,7 +92,7 @@ def card(title, body, secs):
 
 
 def speed(n):
-    if VID: VID.speed = n
+    if VID: VID.set_speed(n)
 
 
 def label(S, text, align="r", size=12):
@@ -492,7 +496,11 @@ try:
 finally:
     save()
     if VID:
-        try: VID.stop()
+        try:
+            VID.stop()
+            import subprocess                     # captions are drawn by f5_video_render.py; edit and re-render
+            subprocess.run([sys.executable, "f5_video_render.py", PYLIB, VRAW,
+                            VRAW.rsplit(".", 1)[0] + ".captions.json", VOUT], check=False)
         except Exception as e: print("video", e)
     try: H.esc()
     except Exception: pass
