@@ -71,7 +71,6 @@ Pptc/
     FirstKind            [Basic 3554–4282]   includes the lemniscate constant
     ThirdKind/           Complete [Basic 4283–5254],
                          Setup [ThirdKind 1–396], AboveOne [ThirdKind 397–end],
-                         NegativeCharacteristic (was ThirdKindCirc),
                          AllModuli (was ThirdKindAll/Main), rest of ThirdKindAll/
     Jacobi, JacobiAddition, JacobiHalving
     ArithmeticGeometricMean   (was AGM)
@@ -91,7 +90,9 @@ Pptc/
 ```
 
 `Basic.lean`, `TotallyReal.lean` and `Taylor/Main.lean` are deleted. The last two only
-collect imports. `NonicReal/` holds only notes and is not covered here.
+collect imports. `ThirdKindCirc.lean` (untracked) is an unfinished draft with only helper
+lemmas; `ThirdKindAll/Circular` proves the result, so it is not carried over.
+`NonicReal/` holds only notes and is not covered here.
 
 ## 3. Splitting the large files
 
@@ -130,7 +131,7 @@ Each step ends with a build of what it touched and a commit.
 
 0. Wait until the uncommitted work in `Basic`, `Defs`, `BoxGraph`, `Offset`,
    `Hypergeometric/Graphs`, `OffsetInversion/Parabola`, `Taylor/Engine`,
-   `TotallyReal/Engines` and `ThirdKindCirc` is committed. Line ranges are rechecked then.
+   `TotallyReal/Engines` is committed. Line ranges are rechecked then.
 1. **Build coverage.** 43 modules are not reachable from `Pptc.lean`. Fix
    `Hypergeometric/GraphsClass` (it times out), move `Scratch/` out of `Pptc/`, and set
    `globs` on the library in `lakefile.toml` (exact glob still to be checked).
