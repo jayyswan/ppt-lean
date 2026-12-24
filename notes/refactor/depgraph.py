@@ -16,8 +16,8 @@ DOT = shutil.which("dot") or r"C:\Program Files\Graphviz\bin\dot.exe"
 # Folder -> (legend name, fill colour)
 GROUPS = {
     "": ("top level", "#e9ecef"),
-    "Tactic": ("Tactic", "#e9ecef"),
-    "Warp": ("Warp", "#e9ecef"),
+    "Tactic": ("top level", "#e9ecef"),
+    "Warp": ("top level", "#e9ecef"),
     "HasseMinkowski": ("HasseMinkowski", "#ffd8a8"),
     "Hypergeometric": ("Hypergeometric", "#d0bfff"),
     "GammaRational": ("GammaRational", "#fcc2d7"),
@@ -79,11 +79,13 @@ def uncommitted():
     return {line[3:].strip().strip('"') for line in out.splitlines()}
 
 
-def main():
-    mods = read_modules()
+def render(mods, out_name, title, groups, marks, mark_keys):
+    """Draw `mods` to `out_name`.html/.png.
+
+    `mods` maps a module name to its `imports` and `lines`. `marks[name]` is a triple
+    (dashed, border colour or None, note); `mark_keys` lists (CSS style, label) for the legend.
+    """
     deps = closure(mods)
-    built = built_by_default(mods)
-    dirty = uncommitted()
     level = {}
 
     def depth(name):
@@ -108,14 +110,14 @@ def main():
         '      margin="0.08,0.04", height=0.4, color="#495057"];',
         'edge [color="#adb5bd", arrowsize=0.5, penwidth=0.8];',
     ]
-    for name, info in mods.items():
+    for name in mods:
         folder, _, short = name.rpartition(".")
-        top = folder.split(".")[0]
-        fill = GROUPS.get(top, ("", "#e9ecef"))[1]
+        fill = groups.get(folder.split(".")[0], ("", "#e9ecef"))[1]
         label = f'<<FONT POINT-SIZE="8" COLOR="#495057">{folder}</FONT><BR/>{short}>' \
             if folder else f'"{short}"'
-        style = "rounded,filled" + ("" if name in built else ",dashed")
-        extra = ', color="#e03131", penwidth=2.5' if info["path"] in dirty else ""
+        dashed, border, _note = marks[name]
+        style = "rounded,filled" + (",dashed" if dashed else "")
+        extra = f', color="{border}", penwidth=2.5' if border else ""
         src.append(f'"{name}" [label={label}, fillcolor="{fill}", style="{style}"{extra}];')
     for lv in range(max(level.values()) + 1):
         row = " ".join(f'"{n}";' for n in mods if level[n] == lv)
@@ -131,39 +133,51 @@ def main():
     svg = svg.decode("utf-8")
     svg = svg[svg.index("<svg"):]
     subprocess.run(
-        [DOT, "-Tpng", "-Gdpi=80", "-o", str(OUT / "depgraph.png")], input=graph, check=True
+        [DOT, "-Tpng", "-Gdpi=80", "-o", str(OUT / f"{out_name}.png")], input=graph, check=True
     )
 
     info = {
-        n: {
-            "imports": m["imports"],
-            "lines": m["lines"],
-            "built": n in built,
-            "dirty": m["path"] in dirty,
-        }
+        n: {"imports": m["imports"], "lines": m["lines"], "note": marks[n][2]}
         for n, m in mods.items()
     }
     legend = "".join(
         f'<span class="key"><i style="background:{colour}"></i>{label}</span>'
-        for folder, (label, colour) in GROUPS.items()
-        if folder not in ("Tactic", "Warp")
+        for label, colour in dict.fromkeys(groups.values())
+    )
+    legend += "".join(
+        f'<span class="key"><i style="background:#fff;{css}"></i>{label}</span>'
+        for css, label in mark_keys
     )
     page = TEMPLATE.replace("__SVG__", svg).replace("__LEGEND__", legend)
-    page = page.replace("__DATA__", json.dumps(info))
+    page = page.replace("__DATA__", json.dumps(info)).replace("__TITLE__", title)
     page = page.replace("__COUNT__", f"{len(mods)} files, {max(level.values()) + 1} levels")
-    (OUT / "depgraph.html").write_text(page, encoding="utf-8")
+    (OUT / f"{out_name}.html").write_text(page, encoding="utf-8")
 
     wide = max(sum(1 for n in mods if level[n] == lv) for lv in set(level.values()))
-    print(f"{len(mods)} modules, {sum(len(m['imports']) for m in mods.values())} imports, "
-          f"{len(edges)} drawn, {max(level.values()) + 1} levels, widest level {wide}")
-    print(f"not in default build: {len(mods) - len(built)}; uncommitted: "
-          f"{sum(1 for m in mods.values() if m['path'] in dirty)}")
+    print(f"{out_name}: {len(mods)} modules, {sum(len(m['imports']) for m in mods.values())} "
+          f"imports, {len(edges)} drawn, {max(level.values()) + 1} levels, widest level {wide}")
+
+
+def main():
+    mods = read_modules()
+    built = built_by_default(mods)
+    dirty = uncommitted()
+    marks = {}
+    for name, info in mods.items():
+        changed = info["path"] in dirty
+        note = ("" if name in built else " Not in the default build.") + \
+            (" Has uncommitted changes." if changed else "")
+        marks[name] = (name not in built, "#e03131" if changed else None, note)
+    groups = {k: v for k, v in GROUPS.items()}
+    render(mods, "depgraph", "Pptc import graph", groups, marks,
+           [("border-style:dashed", "not in default build"),
+            ("border:2px solid #e03131", "uncommitted")])
 
 
 TEMPLATE = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pptc import graph</title>
+<title>__TITLE__</title>
 <style>
   body { margin:0; font:13px "Segoe UI",sans-serif; color:#212529; background:#fff;
          display:flex; flex-direction:column; height:100vh; }
@@ -184,12 +198,10 @@ TEMPLATE = """<!DOCTYPE html>
   .edge.down polygon { fill:#e8590c; }
 </style></head><body>
 <header>
-  <b>Pptc import graph</b> __COUNT__. Each file sits below everything it imports.
+  <b>__TITLE__</b> __COUNT__. Each file sits below everything it imports.
   <input id="q" placeholder="find a file" list="names"><datalist id="names"></datalist>
   <button id="out">&minus;</button><button id="in">+</button><button id="fit">fit</button>
   <div>__LEGEND__
-    <span class="key"><i style="background:#fff;border-style:dashed"></i>not in default build</span>
-    <span class="key"><i style="background:#fff;border:2px solid #e03131"></i>uncommitted</span>
   </div>
   <div id="info">Hover a file to trace it. Click to keep it selected.</div>
 </header>
@@ -227,8 +239,7 @@ function show(n) {
   info.textContent = n
     ? `${n}: ${data[n].lines} lines. Builds on ${up.size} files (blue); ${down.size} files build on it (orange).`
       + ` Imports: ${data[n].imports.join(", ") || "none"}.`
-      + (data[n].built ? "" : " Not in the default build.")
-      + (data[n].dirty ? " Has uncommitted changes." : "")
+      + data[n].note
     : "Hover a file to trace it. Click to keep it selected.";
 }
 for (const n in nodes) {
