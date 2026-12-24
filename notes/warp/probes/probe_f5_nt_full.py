@@ -147,7 +147,7 @@ try:
         label(s2.Shapes("unit"), "unit", "c", 14)
         if VID:
             say("Input: the coefficient squares (slide 2)", "A unit square and seven squares of side |b0| ... |b6|, "
-                "blue for +, red for -: b = √2/2, -π/3, √3/2, ∛2, -e/2, -(1+√5)/4, (ln 5)/2. They are the coefficients "
+                "blue for +, red for -: b = √2/2, -π/3, √3/2, 2^(1/3), -e/2, -(1+√5)/4, (ln 5)/2. They are the coefficients "
                 "of P(s) = Σ b_i s^i, with s = (x - 4)/3 running over [-1, 1] across the seven categories.")
             win.View.GotoSlide(2); time.sleep(7)
         win.View.GotoSlide(1); time.sleep(0.5)
@@ -245,14 +245,14 @@ try:
 
     CUR = {"t": ""}
 
-    def place_helper(D, name=""):
+    def place_helper(D, name="", why=""):
         """Shortcut shape of width D, created at an arbitrary spot; the mouse snaps its right side onto R."""
         x0 = R - D - random.uniform(25, 60)
         helper = lab.s.Shapes.AddShape(1, x0, 56, D, 24); helper.Fill.ForeColor.RGB = 0xC08000
         label(helper, name)
-        say(CUR["t"] + ": place the helper", "The helper is a rectangle whose width is the constructed length D. "
-            "Drag it right until its right side snaps onto the edge rectangle's side R: its left side is then "
-            "exactly D from the screen edge.", f"D = {D:.2f} pt")
+        say(CUR["t"] + ": place the helper", why + " Drag the helper right until its right side snaps onto the edge "
+            "rectangle's side R: its left side, where the chart will go, is then exactly D from the screen edge.",
+            f"D = {D:.2f} pt")
         tries = []
         for attempt in range(5):
             H.focus(); gx, gy = px(helper.Left + 30), py(helper.Top + 12)
@@ -264,10 +264,10 @@ try:
             if abs(helper.Left + helper.Width - R) < 1e-3: return helper, tries
         raise RuntimeError(f"helper did not snap to R={R}: {tries}")
 
-    def clamp(cat, D, tag, keep=False, name=""):
+    def clamp(cat, D, tag, keep=False, name="", why=""):
         say(CUR["t"] + ": make room", "Open the chart in place and drag its border in, so the chart can be moved.")
         N.activate(sh); N.inplace_resize(px(sh.Left) + 330); H.esc(); H.esc()
-        helper, htries = place_helper(D, name)
+        helper, htries = place_helper(D, name, why)
         L = helper.Left
         if not N.FAST: H.refresh(sh)
         snapped, tries = False, []
@@ -346,7 +346,10 @@ try:
     # 3. calibration by mouse: one clamp, one bake, segments M (= m) and C (= c) snapped onto its edges
     D_cal = CAL_UNITS * UNIT                                   # shortcut: 7 unit squares
     CUR["t"] = "2 · Calibration"
-    crec = clamp(CAL_CAT, D_cal, "cal", keep=True, name="helper  D_cal = 7 units"); hcal = crec["helper"]
+    crec = clamp(CAL_CAT, D_cal, "cal", keep=True, name="helper  D_cal = 7 units",
+                 why="Calibration helper: width D_cal = 7 unit squares. Any width from 360 to 700 pt would do: this "
+                     "clamp is only a sample to measure c and m from, and D_cal cancels out of c.")
+    hcal = crec["helper"]
     say("2 · Calibration: bake", "Copy the chart, Paste Special > Picture (Enhanced Metafile), Ungroup (applied by "
         "script). The bake is at slide scale and its bars are not clipped, so c and m can be caught on its edges.")
     bc, parts, info = bake_bars("cal_frozen")
@@ -416,7 +419,9 @@ try:
     for k in range(7):
         CUR["t"] = f"3 · Value {k + 1} of 7"
         if k == 1: speed(3)
-        clamp(k + 1, Dk[k], f"t{k + 1}", name=f"helper  D{k + 1} = c + m/u{k + 1}")
+        clamp(k + 1, Dk[k], f"t{k + 1}", name=f"helper  D{k + 1} = c + m/u{k + 1}",
+              why=f"Helper {k + 1}: width D{k + 1} = |C| + |M|/u{k + 1}, made from rectangles C and M and the squares, "
+                  f"so that Graph stores hi x (1 + u{k + 1}).")
     speed(1)
     bt, parts, _ = bake_bars("t_frozen"); drop(parts)
     IWt = bt["IW_grid"]
