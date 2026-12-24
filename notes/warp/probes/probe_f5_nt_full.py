@@ -13,12 +13,31 @@ axis still frozen; len_i, ref_b from a bake after Auto is ticked again. Then, wi
 new automatic bounds, each target t_k is set by D_k = c + m/u_k, u_k = ALPHA*t_k + BETA (a rational
 affine map, undone at the end). Finally: Auto, Column, trendline order 6, bake, read the curve as ratios.
 
-Stand-ins (equivalent menu picks / constructions done by COM): Insert Object, chart type, legend off, tick
-labels none, Auto (un)ticked, Add Trendline, Copy / Paste Special / Ungroup, and placing each helper
-rectangle at its constructed position. Real mouse: edge rectangle, datasheet copy/paste (7 points),
-every chart move (snapped), every in-place resize, every bar drag. Data reads by COM are for checking only.
+Ground rule (owner, 2026-12-23): a person may make any shape whose size is a constructible combination of
+lengths already on the slide (the shortcut); everything that carries such a shape into Graph's data must be
+done in the UI. So the script itself may only *create* shortcut shapes: the coefficient squares, and each
+helper of width D (D from the squares and the calibration bakes by field operations). It creates the helper
+at an arbitrary spot; the mouse then drags it until its right side snaps onto the edge rectangle's right side
+(so its left side is at R - D), and drags the chart until its left side snaps onto the helper's left side.
 
-Usage: py probe_f5_nt_full.py -> f5_nt_full.json
+Calibration by mouse (no reading): one clamp at D_cal, then bake. Baked bars are not clipped and the bake is
+at slide scale, so in the bake m = (clamped bar's end) - (last gridline), and the plot width IW = (last
+gridline) - (axis line), with c = D_cal - IW. Rectangles are resized by their side handles until they snap
+onto those edges: M = [last gridline, bar end]; G = [axis, last gridline], then G moved until its right side
+snaps onto R, and C = [chart's left side, G's left side]. Then |M| = m and |C| = c are segments on the slide;
+each D_k = c + m/u_k is a shortcut combination of them and the squares.
+
+Stand-ins for menu picks / checkboxes done by COM: Insert Object, chart type, legend on, font autoscale off,
+tick labels none, Auto (un)ticked, Add Trendline, Copy / Paste Special / Ungroup. Real mouse: edge rectangle,
+datasheet copy/paste (7 points), every helper and chart move (snapped), every in-place resize, every bar
+drag. Data reads by COM are for checking only; the final read-off only verifies the baked curve.
+
+--squares: the input is a unit square and seven coefficient squares on slide 2 (blue +, red -), giving
+P(s) = sum b_i s^i with s = (x - 4)/3 (s runs over [-1, 1] across the 7 categories). The 7 values
+p_k = P((k - 4)/3) and the rational affine map u = ALPHA p + BETA into the clamp's range are shortcut
+arithmetic on the square sides.
+
+Usage: py probe_f5_nt_full.py [--fast] [--squares] -> f5_nt_full[_squares][_fast].json
 """
 import ctypes, json, math, random, re, sys, time, zipfile
 ctypes.windll.shcore.SetProcessDpiAwareness(2)
@@ -29,11 +48,17 @@ import _f5_nt as N, _f5_lock as H
 
 SW = H.SW
 N.FAST = "--fast" in sys.argv
-OUTN = "f5_nt_full_fast.json" if N.FAST else "f5_nt_full.json"
+SQUARES = "--squares" in sys.argv
+OUTN = "f5_nt_full" + ("_squares" if SQUARES else "") + ("_fast" if N.FAST else "") + ".json"
+from fractions import Fraction
+# coefficient squares (--squares): b_0..b_6 of P(s); all P-constructible (e via exp_two/log, ln 5 via log)
+B_IN = [math.sqrt(2) / 2, -math.pi / 3, math.sqrt(3) / 2, 2 ** (1 / 3), -math.e / 2, -(1 + math.sqrt(5)) / 4,
+        math.log(5) / 2]
+UNIT = 72.0                                            # unit square side (a default inserted shape, 1 in)
 r2, r3, c2 = math.sqrt(2), math.sqrt(3), 2 ** (1 / 3)
 T = [2 + r2 / 2, math.pi, 2 + r3, 4 + c2 / 4, 3 * r3, 4 + r2, math.sqrt(30)]
 ALPHA, BETA = 1 / 14, 1 / 160                       # u in [0.20, 0.40]
-CAL_D = [(5, 650.0), (6, 500.0), (7, 380.0)]          # (category, constructed distance D in pt)
+CAL_CAT, CAL_UNITS = 1, 7                              # one calibration clamp at D_cal = 7 unit squares
 # Legend on with font autoscale off: for chart widths >= 345 pt the legend is a fixed 92 pt, the plot is the
 # chart width minus a constant, and the clamp sits ~103 pt past the plot (f5_nt_fixedplot_legend.json).
 out = dict(targets=T, alpha=ALPHA, beta=BETA, cal=[], clamps=[])
@@ -62,6 +87,26 @@ try:
     out["edge"] = dict(R=R, px=px(R)); save()
     if abs(px(R) - (SW - 1)) > 1: raise RuntimeError(f"edge rectangle at {px(R)}")
     H.esc()
+
+    if SQUARES:   # input slide (shortcut shapes): unit square, then the seven coefficient squares
+        s2 = lab.p.Slides.Add(2, 12)
+        q = s2.Shapes.AddShape(1, 30, 30, UNIT, UNIT); q.Fill.ForeColor.RGB = 0x808080; q.Name = "unit"
+        x_ = 30 + UNIT + 20
+        for i, b in enumerate(B_IN):
+            a = abs(b) * UNIT
+            q = s2.Shapes.AddShape(1, x_, 30, a, a); q.Name = f"b{i}"
+            q.Fill.ForeColor.RGB = 0xC07000 if b >= 0 else 0x3030D0                      # blue +, red -
+            x_ += a + 12
+        win.View.GotoSlide(1); time.sleep(0.5)
+        # shortcut arithmetic on the square sides (relative to the unit square): values at the nodes
+        u_ = s2.Shapes("unit").Width
+        b_rel = [(1 if s2.Shapes(f"b{i}").Fill.ForeColor.RGB == 0xC07000 else -1) * s2.Shapes(f"b{i}").Width / u_
+                 for i in range(7)]
+        T = [sum(bi * ((k - 4) / 3) ** i for i, bi in enumerate(b_rel)) for k in range(1, 8)]
+        lo_p, hi_p = min(T), max(T)
+        ALPHA = float(Fraction(0.19 / (hi_p - lo_p)).limit_denominator(64))   # any rationals that land in range
+        BETA = float(Fraction(0.205 - ALPHA * lo_p).limit_denominator(256))
+        out.update(squares=dict(unit=u_, b=b_rel, b_in=B_IN), targets=T, alpha=ALPHA, beta=BETA); save()
 
     # 2. chart with sample data; East extended to 7 points by datasheet copy/paste (mouse)
     sh = lab.s.Shapes.AddOLEObject(Left=ptx(1000), Top=90, ClassName="MSGraph.Chart.8")
@@ -99,10 +144,65 @@ try:
     out["axis_c"] = freeze(); N.refresh(sh); save()
     t_start = time.time()
 
-    def clamp(cat, D, tag):
-        L = R - D
-        helper = lab.s.Shapes.AddShape(1, L, sh.Top + sh.Height + 30, 40, 25); helper.Fill.ForeColor.RGB = 0xC08000
+    def snap_move(S, side, x_target, tag):
+        """Drag S (by a point 30 pt in from its left) until side 'L'/'R' snaps onto x_target."""
+        tries = []
+        for attempt in range(5):
+            H.focus(); gx, gy = px(S.Left + 30), py(S.Top + S.Height / 2)
+            H.gclick(gx, gy); N.W(1.0, 0.4)
+            xs = S.Left if side == "L" else S.Left + S.Width
+            miss = random.choice([-3, -2, 2, 3])
+            N.drag(gx, gy, gx + px(x_target) - px(xs) + miss, gy, steps=60, dwell=0.5); N.W(1.0, 0.4); H.esc()
+            got = S.Left if side == "L" else S.Left + S.Width
+            tries.append(dict(miss=miss, got=got))
+            if abs(got - x_target) < 1e-3: return tries
+        raise RuntimeError(f"{tag}: move did not snap to {x_target}: {tries}")
+
+    def snap_resize(S, side, x_target, tag, misses=(-2, 2), alts=()):
+        """Drag S's left/right middle handle until that side snaps onto x_target (f5_nt_resizesnap.json)."""
+        tries = []
+        for attempt in range(5):
+            H.focus(); S.Select(); time.sleep(0.3)
+            xs = S.Left if side == "L" else S.Left + S.Width
+            other = S.Left + S.Width if side == "L" else S.Left
+            yh = py(S.Top + S.Height / 2); miss = random.choice(misses)
+            N.drag(px(xs), yh, px(x_target) + miss, yh, steps=60, dwell=0.5); N.W(1.0, 0.4); H.esc()
+            got = S.Left if side == "L" else S.Left + S.Width
+            if abs((S.Left + S.Width if side == "L" else S.Left) - other) > 1e-3:
+                raise RuntimeError(f"{tag}: the drag moved the shape instead of resizing it")
+            hit = [("edge", a) for a in (x_target, *alts) if abs(got - a) < 1e-3]
+            if not hit and abs(got - x_target) < 0.5:       # equal-size snap: S's width = another shape's width
+                ws = [z.Width for z in lab.s.Shapes if z.Name != S.Name]
+                hit = [("size", w) for w in ws if abs(S.Width - w) < 1e-3]
+            tries.append(dict(miss=miss, got=got, onto=hit[0] if hit else None))
+            if hit: return tries
+        dbg = []
+        for z in lab.s.Shapes:
+            for k_, v_ in (("L", z.Left), ("R", z.Left + z.Width), ("W", z.Width)):
+                if any(abs(v_ - t_["got"]) < 1.0 for t_ in tries) or (k_ == "W" and abs(v_ - S.Width) < 1.0):
+                    dbg.append((z.Name, z.Type, k_, v_, z.Top, z.Height))
+        out.setdefault("snap_fail_debug", {})[tag] = dict(S=(S.Left, S.Width), near=dbg); save()
+        raise RuntimeError(f"{tag}: resize did not snap to {x_target} (or {alts}): {tries}")
+
+    def place_helper(D):
+        """Shortcut shape of width D, created at an arbitrary spot; the mouse snaps its right side onto R."""
+        x0 = R - D - random.uniform(25, 60)
+        helper = lab.s.Shapes.AddShape(1, x0, 56, D, 24); helper.Fill.ForeColor.RGB = 0xC08000
+        tries = []
+        for attempt in range(5):
+            H.focus(); gx, gy = px(helper.Left + 30), py(helper.Top + 12)
+            H.gclick(gx, gy); N.W(1.0, 0.4)
+            miss = random.choice([-3, -2, 2, 3])
+            dx = px(R) - px(helper.Left + helper.Width) + miss
+            N.drag(gx, gy, gx + dx, gy, steps=60, dwell=0.5); N.W(1.0, 0.4); H.esc()
+            tries.append(dict(miss=miss, right=helper.Left + helper.Width, top=helper.Top))
+            if abs(helper.Left + helper.Width - R) < 1e-3: return helper, tries
+        raise RuntimeError(f"helper did not snap to R={R}: {tries}")
+
+    def clamp(cat, D, tag, keep=False):
         N.activate(sh); N.inplace_resize(px(sh.Left) + 330); H.esc(); H.esc()
+        helper, htries = place_helper(D)
+        L = helper.Left
         if not N.FAST: H.refresh(sh)
         snapped, tries = False, []
         for attempt in range(4):
@@ -116,12 +216,19 @@ try:
         if not snapped: raise RuntimeError(f"{tag}: chart did not snap to helper at {L}: {tries}")
         N.activate(sh)
         r1 = N.inplace_resize(SW + 300)
+        before = ds.Cells(2, cat + 1).Value
         b = N.bar_drag(7 - cat, SW + 300)
-        rec = dict(tag=tag, cat=cat, D=D, L=L, snap_tries=tries, graph=r1["GRAPH:"], frame_w=sh.Width,
+        for redo in range(2):                 # a drag Graph missed leaves the bar where it was: do it again
+            if ds.Cells(2, cat + 1).Value != before: break
+            H.esc(); H.esc(); N.activate(sh); N.inplace_resize(SW + 300); b = N.bar_drag(7 - cat, SW + 300)
+            out.setdefault("bar_redos", []).append(tag)
+        rec = dict(tag=tag, cat=cat, D=D, L=L, D_built=R - L, helper_tries=htries, snap_tries=tries, graph=r1["GRAPH:"], frame_w=sh.Width,
                    CA=N.g(N.g(ch, "ChartArea"), "Width"), IW=N.g(N.g(ch, "PlotArea"), "InsideWidth"),
                    stored=ds.Cells(2, cat + 1).Value)
-        H.esc(); H.esc(); helper.Delete()
-        out["clamps"].append(rec); save(); print(rec, flush=True)
+        H.esc(); H.esc()
+        if keep: rec["helper"] = helper
+        else: helper.Delete()
+        out["clamps"].append({k: v for k, v in rec.items() if k != "helper"}); save(); print(rec, flush=True)
         return rec
 
     def bake_bars(tag, horizontal=True):
@@ -161,34 +268,56 @@ try:
             try: p.Delete()
             except Exception: pass
 
-    # 3. calibration: three clamps, read back as ratios of baked lengths
-    for cat, D in CAL_D: clamp(cat, D, f"cal{cat}")
-    bc, parts, _ = bake_bars("cal_frozen"); drop(parts)
-    clen = [bc["east"][cat - 1] for cat, _ in CAL_D]
-    IWc = float(np.median(clen)) if max(clen) - min(clen) < 0.5 else bc["IW_grid"]   # clipped bars, else gridline
-    auto(); time.sleep(0.5)
-    bb, parts, _ = bake_bars("cal_auto"); drop(parts)
-    cal = []
-    for cat, D in CAL_D:
-        q_ref = (bb["east"][cat - 1] / bb["ref"]) * (bc["ref"] / IWc)        # via the reference bar
-        q = bc["east"][cat - 1] / bc["IW_grid"]                              # baked bars are not clipped
-        cal.append(dict(cat=cat, D=D, ratio=q, r=q - 1, ratio_via_ref=q_ref, len=bc["east"][cat - 1]))
+    # 3. calibration by mouse: one clamp, one bake, segments M (= m) and C (= c) snapped onto its edges
+    D_cal = CAL_UNITS * UNIT                                   # shortcut: 7 unit squares
+    crec = clamp(CAL_CAT, D_cal, "cal", keep=True); hcal = crec["helper"]          # [L, R]
+    bc, parts, info = bake_bars("cal_frozen")
+    bars = [d for d in info if d["fill"] and d["rgb"] == col_e and d["W"] > 9 and d["H"] > 9]
+    x_a = min(d["L"] for d in bars)
+    bars = sorted([d for d in bars if abs(d["L"] - x_a) < 1.5], key=lambda d: -d["T"])   # category 1 first
+    x_e = bars[CAL_CAT - 1]["L"] + bars[CAL_CAT - 1]["W"]
+    lines = [d for d in info if not d["fill"] and d["W"] < 0.6 and d["H"] > 20]
+    hmax = max(d["H"] for d in lines); x_b = max(d["L"] for d in lines if d["H"] > 0.8 * hmax)
+    ybot = max(d["T"] + d["H"] for d in info)
+    edges = sorted({e for d in info for e in (d["L"], d["L"] + d["W"])})
+    near = lambda x: tuple(e for e in edges if 0 < abs(e - x) < 0.5)   # same line to within a pixel
+    # The live chart under the bake stops resize handles snapping (f5_nt_resizesnap2.json); its height on the
+    # slide plays no part, so it is moved down out of the way and back. Segments go in the strip above.
+    sh.Visible = 0                                      # Selection Pane eye: hidden shapes do not snap
+    for q_ in parts: q_.Top = q_.Top + 40               # the whole bake, rigidly, to free a strip above it
+    x_a, x_b, x_e = x_a, x_b, x_e                       # horizontal positions unchanged
+    seg = {}
+    G = lab.s.Shapes.AddShape(1, x_a + 20, 92, 80, 26); G.Fill.ForeColor.RGB = 0x20B0B0
+    seg["G_L"] = snap_resize(G, "L", x_a, "G left", alts=near(x_a))
+    seg["G_R"] = snap_resize(G, "R", x_b, "G right", alts=near(x_b))
+    seg["G_move"] = snap_move(G, "R", R, "G to R")
+    C = lab.s.Shapes.AddShape(1, hcal.Left + 15, 92, 40, 26); C.Fill.ForeColor.RGB = 0x9050D0
+    seg["C_L"] = snap_resize(C, "L", hcal.Left, "C left", alts=near(hcal.Left))              # the calibration helper's left = L
+    seg["C_R"] = snap_resize(C, "R", G.Left, "C right")
+    hcal.Delete()
+    M = lab.s.Shapes.AddShape(1, x_b + 15, 56, 40, 24); M.Fill.ForeColor.RGB = 0x2090F0
+    seg["M_L"] = snap_resize(M, "L", x_b, "M left", alts=near(x_b))
+    seg["M_R"] = snap_resize(M, "R", x_e, "M right", misses=(1, 2), alts=near(x_e))
+    # (aimed from outside: the legend box's right edge is 2 px inside the bar end, R about 9 px outside)
+    sh.Visible = -1
+    m_, c_ = M.Width, C.Width                    # stand-in for the shortcut: shapes built from |M| and |C|
     hi_c = out["axis_c"][1]
-    for c_r in cal:
-        st = [r for r in out["clamps"] if r["tag"] == f"cal{c_r['cat']}"][0]["stored"]
-        c_r["r_stored_check"] = st / hi_c - 1                                   # COM read, check only
-    out["cal"] = cal; out["IW_c_bake"] = IWc
-    rs = np.array([c_["r"] for c_ in cal]); Ds = np.array([c_["D"] for c_ in cal])
-    # r (D - c) = m  ->  r*D = m + r*c : linear least squares in (m, c)
-    A = np.c_[np.ones(3), rs]; m_, c_ = np.linalg.lstsq(A, rs * Ds, rcond=None)[0]
-    out["fit"] = dict(c=c_, m=m_, resid=list(rs * Ds - (m_ + rs * c_))); save()
-    print("calibration", out["cal"], out["fit"], flush=True)
+    out["cal"] = dict(D_cal=D_cal, G_left=G.Left - (R - (x_b - x_a)), x_axis=x_a, x_grid=x_b, x_end=x_e, IW_bake=x_b - x_a, IW_com=crec["IW"],
+                      m=m_, c=c_, snaps=seg, stored=crec["stored"],
+                      r_from_segments=m_ / (D_cal - c_), r_stored_check=crec["stored"] / hi_c - 1)
+    out["fit"] = dict(c=c_, m=m_)
+    drop(parts); G.Delete()
+    for S_ in (M, C): S_.Delete()                   # widths recorded; even hidden, their edges attract snaps
+    save(); print("calibration", out["cal"], flush=True)
 
     # 4. targets, axis frozen at its new automatic bounds
-    out["axis_t"] = freeze(); N.refresh(sh)
+    # Auto, then freeze again: the calibration bar (> old max) must not be clipped, or its end cannot be
+    # grabbed for its own target. c and m are lengths on the slide and do not depend on the axis top.
+    auto(); time.sleep(0.3); out["axis_t"] = freeze(); N.refresh(sh)
     U = [ALPHA * t + BETA for t in T]
     Dk = [c_ + m_ / u for u in U]
     out["U"], out["Dk"] = U, Dk; save()
+    out["targets"], out["alpha"], out["beta"] = T, ALPHA, BETA
     if min(Dk) < 360 or max(Dk) > 700: raise RuntimeError(f"distances out of range: {Dk}")
     for k in range(7): clamp(k + 1, Dk[k], f"t{k + 1}")
     bt, parts, _ = bake_bars("t_frozen"); drop(parts)
@@ -242,6 +371,11 @@ try:
     out.update(trend_nodes=len(TR), baked_crossings=cr, exact_crossings=ex, stored_t=tS, stored_crossings=exS)
     save()
     print("stored t", tS, "\nbaked crossings", cr, "exact", ex, "stored-interpolant", exS, flush=True)
+    from f5_nt_readoff import readoff
+    tgt = (lambda x: sum(bi * ((x - 4) / 3) ** i for i, bi in enumerate(out["squares"]["b"]))) if SQUARES else \
+          (lambda x, cc=[float(v) for v in cT]: float(np.polyval(cc, x)))
+    out["readoff"] = readoff(lab.tmp, out, level=float(np.mean(T)), target=tgt); save()
+    print("readoff", {k: v for k, v in out["readoff"].items() if k != "curve_xy"}, flush=True)
 finally:
     save()
     try: H.esc()

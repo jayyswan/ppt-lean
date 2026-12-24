@@ -164,3 +164,32 @@ the mouse.
   rectangle): 194 s after setup against ~15 min, `f5_nt_full_fast.json`. Same mechanics (stored − designed u
   within 0.0011); its own bakes gave a slightly different fit (c = 122.08), so the stored values differ from
   the slow run by up to 0.3.
+
+### Coefficient squares in, sextic out; calibration built by mouse (`probe_f5_nt_full.py --fast --squares`, `f5_nt_full_squares_fast.json`)
+
+Ground rule (owner, 2026-12-23): a person may make any shape whose size is a constructible combination of
+lengths already on the slide (a·b, a/b, ... of existing segments); everything that carries such a shape into
+Graph's data is done in the UI, and nothing is read off.
+
+- Input: slide 2 holds a unit square and seven squares (blue +, red −) for b_0..b_6 =
+  √2/2, −π/3, √3/2, ∛2, −e/2, −(1+√5)/4, (ln 5)/2, the coefficients of P(s) in s = (x − 4)/3.
+- Resize snapping (`probe_f5_nt_resizesnap.py`, `f5_nt_resizesnap.json`): dragging a rectangle's side handle
+  snaps exactly (to float rounding) onto another shape's side, a line, a baked gridline, a baked bar end and
+  the baked axis. Not while the live chart lies under the bake (`f5_nt_resizesnap2.json`); hiding the chart
+  (Selection Pane) restores it.
+- Calibration (one clamp at D_cal = 7 unit squares, then a bake; the bake is at slide scale): M = [last
+  gridline, clamped bar end] gives m; G = [axis, last gridline] moved until its right side snaps onto R, then
+  C = [calibration helper's left side, G's left side] gives c = D_cal − IW. All seven snaps landed:
+  m = 102.75, c = 121.5; m/(D_cal − c) = 0.26863 vs the stored 0.269.
+- Each target: helper of width c + m/u_k (shortcut: from |C|, |M| and the squares) created anywhere, snapped
+  onto R by mouse; chart snapped onto the helper; edge-stopped resize; bar drag. Built widths equal the
+  intended ones to one EMU.
+- Stored P((k−4)/3) vs the squares' sextic: errors −0.0004, −0.0001, +0.0016, +0.0024, +0.0013, −0.0006,
+  +0.0021 (the earlier numeric 3-clamp calibration gave up to 0.008). Baked trendline vs P(s) over [1, 7]:
+  max 0.015, rms 0.0065 on a range of 1.19. 222 s after setup.
+- Gotchas found on the way: a 14 pt tall rectangle's side handle is missed and the drag moves the shape
+  (use ≥ 24 pt); Graph's bars and axis line sit a fraction of a pixel apart, so a side may snap onto either,
+  or onto an equal-size match with the plot rectangle (all accepted: same line with pixels idealized); the
+  legend box's right edge is 2 px inside the clamped bar's end (aim from outside); a bar beyond a frozen axis
+  is clipped and cannot be dragged again (re-freeze the axis after calibration); hidden shapes still attract
+  snaps (delete finished segments); moving shapes far off the slide scrolls the view.
