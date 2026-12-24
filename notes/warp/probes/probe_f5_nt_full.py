@@ -137,7 +137,8 @@ try:
     # 1. the reference line: the right side RP of a rectangle drawn anywhere at the left, clear of other shapes
     say("1 · Setup: the reference line", "Snap To Shapes on, Snap To Grid off. Draw a rectangle anywhere near the "
         "left of the slide, clear of everything else. Its right side, RP, is the reference line for every helper. "
-        "Where it sits does not matter: it cancels out.")
+        "Where it sits does not matter: it cancels out. Each helper below runs from RP to where the chart's left side "
+        "goes; the chart's right side is fixed by Graph itself, at the screen edge.")
     x_ref = 20 + (JR.uniform(0, 30) if JIT is not None else 0)
     rect = lab.s.Shapes.AddShape(1, x_ref, 56, 30, 24); rect.Fill.ForeColor.RGB = 0x00C000; rect.Name = "ref"
     label(rect, "RP")
@@ -271,7 +272,7 @@ try:
         helper = lab.s.Shapes.AddShape(1, x0, 56, D, 24); helper.Fill.ForeColor.RGB = 0xC08000
         label(helper, name)
         say(CUR["t"] + ": place the helper", why + " Drag the helper left until its left side snaps onto the reference "
-            "line RP: its right side, where the chart will go, is then exactly D from RP.", f"D = {D:.2f} pt")
+            "line RP. D, the helper's width, is then the distance from RP to the chart's left side.", f"D = {D:.2f} pt")
         tries = []
         for attempt in range(5):
             H.focus(); gx, gy = px(helper.Left + 30), py(helper.Top + 12)
@@ -426,6 +427,11 @@ try:
     # (aimed from outside: the legend box's right edge is 2 px inside the bar end, the screen edge about 9 px outside)
     label(M, "M = m", "c")
     say(None, None, f"m = {M.Width:.2f} pt   |G| = {G.Width:.2f} pt"); time.sleep(3 if VID else 0)
+    say("2 · Calibration: why this is enough", "Graph's border stops at the same screen column every time, so moving the "
+        "chart's left side right by d shrinks the plot by d. With a helper of width D the plot is |G| - (D - D_cal) wide, "
+        "and the clamp stores hi x (1 + |M|/plot width). To store hi x (1 + u), make the plot |M|/u wide: "
+        "D = D_cal + |G| - |M|/u. Where RP sits, and where Graph's edge stop is, cancel out.")
+    time.sleep(5 if VID else 0)
     sh.Visible = -1
     m_, g_ = M.Width, G.Width                    # stand-in for the shortcut: shapes built from |M|, |G| and D_cal
     K = D_cal + g_
@@ -440,7 +446,7 @@ try:
 
     # 4. targets, axis frozen at its new automatic bounds
     # Auto, then freeze again: the calibration bar (> old max) must not be clipped, or its end cannot be
-    # grabbed for its own target. c and m are lengths on the slide and do not depend on the axis top.
+    # grabbed for its own target. |G| and |M| are lengths on the slide and do not depend on the axis top.
     auto(); time.sleep(0.3); out["axis_t"] = freeze(); N.refresh(sh)
     U = [ALPHA * t + BETA for t in T]
     Dk = [K - m_ / u for u in U]
@@ -455,7 +461,7 @@ try:
     for k in range(7):
         CUR["t"] = f"3 · Value {k + 1} of 7"
         if k == 1: speed(3)
-        clamp(k + 1, Dk[k], f"t{k + 1}", name=f"helper  D{k + 1} = c + m/u{k + 1}",
+        clamp(k + 1, Dk[k], f"t{k + 1}", name=f"D{k + 1} = D_cal + |G| - |M|/u{k + 1}",
               why=f"Helper {k + 1}: width D{k + 1} = D_cal + |G| - |M|/u{k + 1}, made from the calibration helper's width, "
                   f"rectangles G and M and the squares, so that Graph stores hi x (1 + u{k + 1}).")
     speed(1)
