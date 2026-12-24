@@ -17,51 +17,66 @@ from depgraph import closure, read_modules, render  # noqa: E402
 SPLITS = {
     "Basic": [
         ("Geometry.Rationals", 1), ("Geometry.Coordinates", 173),
-        ("Geometry.Intersections", 283), ("Algebraic.DegreeAtMost6", 425),
-        ("Algebraic.DegreeAtMost8", 488), ("Geometry.Bezier", 720),
-        ("Algebraic.Polynomials", 838), ("Algebraic.Sextics", 1205),
-        ("Algebraic.BezierCeiling", 1466), ("Elementary.Pi", 1660),
-        ("Elementary.ExpLog", 1748), ("Elementary.LambertW", 1975),
-        ("Geometry.Translation", 2207), ("Elementary.LaplaceLimit", 2228),
-        ("Elementary.SineCosine", 2505), ("Elementary.Dottie", 2704),
-        ("Elementary.InverseTrig", 2840), ("Geometry.Transforms", 2892),
-        ("Elliptic.SecondKind", 3332), ("Elliptic.FirstKind", 3554),
-        ("Elliptic.ThirdKind.Complete", 4283),
+        ("Geometry.Intersections", 283), ("Algebraic.RationalDegreeAtMost8", 423),
+        ("Geometry.Bezier", 720), ("Algebraic.DegreeAtMost5", 838),
+        ("Algebraic.DegreeAtMost6", 1205), ("Algebraic.BezierCeiling", 1466),
+        ("Elementary.Pi", 1660), ("Elementary.ExpLog", 1748),
+        ("Elementary.LambertW", 1973), ("Geometry.Translation", 2207),
+        ("Elementary.LaplaceLimit", 2228), ("Elementary.SineCosine", 2504),
+        ("Elementary.Dottie", 2703), ("Elementary.InverseTrig", 2839),
+        ("Geometry.Transforms", 2891), ("Elliptic.SecondKind", 3329),
+        ("Elliptic.FirstKind", 3553), ("Elliptic.ThirdKind.Complete", 4281),
     ],
     "DegreeSeven": [
         ("Algebraic.DegreeSeven." + n, line) for n, line in [
-            ("Companion", 1), ("BringJerrard", 576), ("PowerSums", 952),
-            ("HermiteForm", 1230), ("NonSeparable", 2053), ("ConePoint", 2444),
-            ("Certificate", 2665), ("StereographicLine", 3297), ("OnePair", 3958)]
+            ("Companion", 1), ("BringJerrard", 565), ("PowerSums", 941),
+            ("HermiteForm", 1221), ("NonSeparable", 2044), ("ConePoint", 2433),
+            ("RootDecomposition", 2655), ("SignCertificate", 3246),
+            ("StereographicLine", 3710), ("NonrealRoot", 3947)]
     ],
     "TotallyReal.Certificate": [
         ("Algebraic.TotallyReal.Chain." + n, line) for n, line in [
-            ("Steps", 1), ("Continuity", 530), ("SignChanges", 1053),
-            ("Inputs", 1919), ("StepPolynomials", 2579), ("Density", 3201)]
+            ("Steps", 1), ("Continuity", 484), ("SignChanges", 1053),
+            ("Inputs", 1919), ("StepPolynomials", 2565), ("Density", 3201)]
+    ],
+    "TotallyReal.Main": [
+        ("Algebraic.TotallyReal.Recovery", 1), ("Algebraic.AllSeptics", 371),
+        ("Algebraic.TotallyReal.Octics", 425),
     ],
     "Gamma": [
         ("Gamma.Thirds", 1), ("Gamma.Quarters", 631), ("Gamma.Twelfths", 986),
         ("Gamma.TwentyFourths", 1120),
     ],
-    "ThirdKind": [("Elliptic.ThirdKind.Setup", 1), ("Elliptic.ThirdKind.AboveOne", 397)],
+    "ThirdKind": [("Elliptic.ThirdKind.Incomplete", 1), ("Elliptic.ThirdKind.AboveOne", 267)],
 }
+
+# Declarations that move to another piece of `Basic`, and ones that are deleted.
+MOVES = {
+    "three_Pconstructible": "Geometry.Rationals",
+    "four_Pconstructible": "Geometry.Rationals",
+    "hasDerivAt_ellipticE": "Elliptic.SecondKind",
+    "hasDerivAt_ellipticEIntegrand": "Elliptic.SecondKind",
+    "ellipticEIntegrand_Pconstructible": "Elliptic.SecondKind",
+    "hasDerivAt_ellipticF": "Elliptic.FirstKind",
+    "pi_div_two_Pconstructible": "Elementary.Pi",
+}
+DROPPED = {"Hypergeometric.Gauss": ["hyp_one_Pconstructible_of_den_24"]}
 
 # Deleted: `Basic` is split; the others only collect imports, or are an unfinished draft.
 DELETED = {"TotallyReal", "Taylor.Main", "ThirdKindCirc"}
 
 RENAMES = {
     "Curves": "Defs.Curves", "TextBox": "Defs.TextBox",
-    "Box": "Geometry.BoundingBox", "BoxGraph": "Shapes.BoundingBox.PolynomialGraph",
-    "BoxSine": "Shapes.BoundingBox.SineCheck", "Offset": "Shapes.Offset.ParallelCurves",
-    "BoxOffset": "Shapes.Offset.BoundingBox", "OffsetInversion.Speed": "Shapes.Offset.Speed",
-    "OffsetInversion.Parabola": "Shapes.Offset.ParabolaInversion",
+    "Box": "Geometry.BoundingBox", "BoxGraph": "Shapes.GraphArcLength",
+    "BoxSine": "Shapes.SineArcLength", "Offset": "Shapes.OffsetCurves",
+    "BoxOffset": "Shapes.OffsetBoundingBox", "OffsetInversion.Speed": "Shapes.OffsetSpeed",
+    "OffsetInversion.Parabola": "Shapes.ParabolaOffset",
     "OffsetInversion.Projectile": "Elementary.ProjectileAngle",
-    "Warp.Bilinear": "Shapes.Warp.Bilinear",
+    "Warp.Bilinear": "Shapes.BilinearWarp",
     "Octic.Engine": "Algebraic.Octic.QuarticPowerLaw",
-    "Octic.Main": "Algebraic.Octic.AllOctics",
+    "Octic.Main": "Algebraic.AllOctics",
     "TotallyReal.Engines": "Algebraic.TotallyReal.RootExtraction",
-    "TotallyReal.Main": "Algebraic.TotallyReal.SepticsAndOctics",
-    "Nonic.Nonic": "Algebraic.Nonic.RationalNonics",
+    "Nonic.Nonic": "Algebraic.Nonic.NonrealRationalNonics",
     "Solvable.Basic": "Algebraic.Solvable.ComplexNumbers",
     "Solvable.Main": "Algebraic.Solvable.RealRoots",
     "Taylor.Engine": "Algebraic.Trinomial.Roots",
@@ -126,6 +141,22 @@ def strip_comments(text):
     return re.sub(r"--.*", "", text)
 
 
+def cut_out(rows, name):
+    """Remove the declaration `name`, with its comment and attribute lines, from `rows`."""
+    start = next((i for i, row in enumerate(rows) if re.match(
+        r"(?:private )?(?:theorem|lemma|def) %s(?![\w'])" % re.escape(name), row)), None)
+    if start is None:
+        raise SystemExit(f"declaration not found: {name}")
+    end = start
+    while end < len(rows) and rows[end].strip():
+        end += 1
+    while start and rows[start - 1].startswith(("--", "@[")):
+        start -= 1
+    block = rows[start:end]
+    rows[start:end] = [""] * (end - start)  # keep the line numbers of the cuts
+    return block
+
+
 def predict():
     old = read_modules()
     reach = closure(old)
@@ -141,18 +172,25 @@ def predict():
             continue
         if name not in SPLITS:
             pieces[name] = [new_name(name)]
-            code[new_name(name)] = strip_comments(text[name])
+            rows = text[name].split("\n")
+            for declaration in DROPPED.get(name, []):
+                cut_out(rows, declaration)
+            code[new_name(name)] = strip_comments("\n".join(rows))
             lines[new_name(name)] = old[name]["lines"]
             origin[new_name(name)] = name
             continue
         rows = text[name].split("\n")
+        moved = collections.defaultdict(list)
+        if name == "Basic":
+            for declaration, target in MOVES.items():
+                moved[target] += cut_out(rows, declaration) + [""]
         cuts = [line for _, line in SPLITS[name]] + [len(rows) + 1]
         pieces[name] = []
         for i, (piece, first) in enumerate(SPLITS[name]):
-            chunk = "\n".join(rows[first - 1:cuts[i + 1] - 1])
+            chunk = "\n".join(rows[first - 1:cuts[i + 1] - 1] + moved[piece])
             pieces[name].append(piece)
             code[piece] = strip_comments(chunk)
-            lines[piece] = cuts[i + 1] - first
+            lines[piece] = cuts[i + 1] - first + len(moved[piece])
             origin[piece] = name
 
     declared = collections.defaultdict(set)  # declaration -> modules
@@ -235,10 +273,36 @@ def main():
     for (a, b), pairs in sorted(links.items()):
         if a < b and (b, a) in links:
             print(f"both ways: {a} <-> {b}; e.g. {sorted(pairs)[0]} and {sorted(links[(b, a)])[0]}")
+    print("private across pieces:", private_across(origin))
+    for a, b in [("Elliptic.Jacobi", "Elliptic.ThirdKind.Complete"),
+                 ("Elliptic.JacobiAddition", "Elliptic.ThirdKind.Complete"),
+                 ("Gamma.Thirds", "Elementary.LaplaceLimit"),
+                 ("Hypergeometric.Gauss", "Gamma.TwentyFourths")]:
+        print(f"{a} still depends on {b}: {b in reach[a]}")
+    used_by = {d for info in mods.values() for d in info["imports"]}
+    print(f"modules that nothing imports: {len(set(mods) - used_by)}")
     for name in ["Geometry.Rationals", "Geometry.Bezier", "Geometry.Transforms",
-                 "Shapes.Offset.ParallelCurves", "Elementary.LaplaceLimit", "Gamma.Thirds",
-                 "Algebraic.DegreeSeven.Companion", "Elliptic.ThirdKind.Setup"]:
+                 "Shapes.OffsetCurves", "Elementary.LaplaceLimit", "Gamma.Thirds",
+                 "Algebraic.DegreeSeven.Companion", "Elliptic.ThirdKind.Incomplete"]:
         print(f"  {name} <- {mods[name]['imports']}")
+
+
+def private_across(origin):
+    """`private` declarations of a split file that another of its pieces mentions."""
+    old = read_modules()
+    found = []
+    for name, parts in SPLITS.items():
+        rows = open(old[name]["path"], encoding="utf-8").read().replace("\r", "").split("\n")
+        cuts = [line for _, line in parts] + [len(rows) + 1]
+        chunks = [strip_comments("\n".join(rows[cuts[i] - 1:cuts[i + 1] - 1]))
+                  for i in range(len(parts))]
+        for i, chunk in enumerate(chunks):
+            for decl in re.findall(r"(?m)^(?:@\[[^\]]*\]\s*)?private (?:noncomputable )?"
+                                   r"(?:theorem|lemma|def) ([^\s({\[:]+)", chunk):
+                use = r"(?<![\w'.])%s(?![\w'])" % re.escape(decl)
+                if any(j != i and re.search(use, other) for j, other in enumerate(chunks)):
+                    found.append(f"{name}: {decl}")
+    return found
 
 
 if __name__ == "__main__":
