@@ -46,7 +46,9 @@ standard name or symbol, the entry defines that symbol: `aᵇ`, `log₂ a`, `√
 `Power(a, b)` or `Log2(a)`. Readers already know these, and they keep later entries short.
 
 **Use function names for drawing operations.** Geometric steps have no standard symbol, so
-they get descriptive names with capitals: `Line(P, Q)`, `Crossing(C, D)`, `Crop(C, …)`.
+they get descriptive names with capitals: `Line(P, Q)`, `Crossing(C, D)`. Cropping is the
+exception: it is written as a subscript window, so $C_{[x_{\min},\,x_{\max}]\,[y_{\min},\,y_{\max}]}$
+is the part of C inside that rectangle.
 Curves are named the same way: `ExpGraph`, `UnitCircle`, `Parabola`.
 
 **Read coordinates with `.x` and `.y`.** `Crossing(C, D)` is a point; `Crossing(C, D).x` is its

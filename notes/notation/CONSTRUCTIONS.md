@@ -17,72 +17,59 @@ The notation is explained in `GUIDE.md`. Entries are in dependency order.
 
 | primitive | what it does | in PowerPoint | in `Defs.lean` |
 |---|---|---|---|
-| `+ − × ÷` | arithmetic on constructed numbers | taken as given | `add`, `sub`, `mul`, `div` |
-| `Line(P, Q)` | line segment from P to Q | Line tool | an edge of a `rectangle`, cropped |
-| `Circle(C, r)` | circle with centre C and radius r | Oval, width = height = 2r | `ellipse` |
-| `PolynomialGraph(p)` | the curve y = p(x); p of degree ≤ 6, rational coefficients | chart with a polynomial trendline | `poly_graph` |
-| `ExpGraph` | the curve y = 2ˣ | chart with an exponential trendline through (0, 1), (1, 2) | `exp_two` |
-| `Crop(C, xmin, xmax, ymin, ymax)` | the part of C inside that rectangle | taken as given | `restrict` |
-| `Length(C)` | the length of the curve C | taken as given | `arc_length` |
-| `Crossing(C, D)` | the single point where C and D cross | read the crossing point | `inter_x`, `inter_y` |
+| $+ \; - \; \times \; \div$ | arithmetic on constructed numbers | taken as given | `add`, `sub`, `mul`, `div` |
+| $\mathrm{Line}(P, Q)$ | line segment from P to Q | Line tool | an edge of a `rectangle`, cropped |
+| $\mathrm{Circle}(C, r)$ | circle with centre C and radius r | Oval, width = height = 2r | `ellipse` |
+| $\mathrm{PolynomialGraph}(p)$ | the curve $y = p(x)$; $p$ of degree $\le 6$, rational coefficients | chart with a polynomial trendline | `poly_graph` |
+| $\mathrm{ExpGraph}$ | the curve $y = 2^x$ | chart with an exponential trendline through $(0, 1)$, $(1, 2)$ | `exp_two` |
+| $C_{[x_{\min},\,x_{\max}]\,[y_{\min},\,y_{\max}]}$ | the part of C inside the rectangle $[x_{\min}, x_{\max}] \times [y_{\min}, y_{\max}]$ | taken as given | `restrict` |
+| $\mathrm{Length}(C)$ | the length of the curve C | taken as given | `arc_length` |
+| $\mathrm{Crossing}(C, D)$ | the single point where C and D cross | read the crossing point | `inter_x`, `inter_y` |
 
 ---
 
 ## π
 
-```
-UnitCircle := Circle((0, 0), 1)
+$\mathrm{UnitCircle} := \mathrm{Circle}\big((0, 0), 1\big)$
 
-π := Length( Crop(UnitCircle, xmin = −1, xmax = 1, ymin = 0, ymax = 1) )
-```
+$\pi := \mathrm{Length}\big(\mathrm{UnitCircle}_{[-1,\,1]\,[0,\,1]}\big)$
 
 ---
 
 ## √a
 
-```
-√a := Crossing( PolynomialGraph(x²), Line((0, a), (N, a)) ).x          a > 0
+$\sqrt{a} := \mathrm{Crossing}\big(\mathrm{PolynomialGraph}(x^2),\ \mathrm{Line}((0, a), (N, a))\big).x \qquad a > 0$
 
-  N : a whole number larger than √a
-```
+- $N$ : a whole number larger than $\sqrt{a}$
 
-Example: √2
+Example: $\sqrt{2}$
 
-```
-√2 = Crossing( PolynomialGraph(x²), Line((0, 2), (2, 2)) ).x           ≈ 1.414
-```
+$\sqrt{2} = \mathrm{Crossing}\big(\mathrm{PolynomialGraph}(x^2),\ \mathrm{Line}((0, 2), (2, 2))\big).x \approx 1.414$
 
 ---
 
 ## log₂ a
 
-```
-log₂ a := Crossing( ExpGraph, Line((−N, a), (N, a)) ).x                a > 0
+$\log_2 a := \mathrm{Crossing}\big(\mathrm{ExpGraph},\ \mathrm{Line}((-N, a), (N, a))\big).x \qquad a > 0$
 
-  N : a whole number larger than |log₂ a|
-```
+- $N$ : a whole number larger than $\lvert \log_2 a \rvert$
 
 ---
 
 ## 2ᶜ
 
-```
-2ᶜ := Crossing( ExpGraph, Line((c, 0), (c, N)) ).y
+$2^c := \mathrm{Crossing}\big(\mathrm{ExpGraph},\ \mathrm{Line}((c, 0), (c, N))\big).y$
 
-  N : a whole number larger than 2ᶜ
-```
+- $N$ : a whole number larger than $2^c$
 
 ---
 
 ## aᵇ
 
-```
-aᵇ := 2^(b · log₂ a)                                                   a > 0
-```
+$a^b := 2^{\,b \cdot \log_2 a} \qquad a > 0$
 
-Example: 3^(1/2)
+Example: $3^{1/2}$
 
-```
-log₂ 3   = Crossing( ExpGraph, Line((−2, 3), (2, 3)) ).x                         ≈ 1.585
-3^(1/2)  = 2^(½ log₂ 3) = Crossing( ExpGraph, Line((½ log₂ 3, 0), (½ log₂ 3, 2)) ).y   ≈ 1.732
-```
+$\log_2 3 = \mathrm{Crossing}\big(\mathrm{ExpGraph},\ \mathrm{Line}((-2, 3), (2, 3))\big).x \approx 1.585$
+
+$3^{1/2} = 2^{\frac{1}{2}\log_2 3} = \mathrm{Crossing}\big(\mathrm{ExpGraph},\ \mathrm{Line}((\tfrac{1}{2}\log_2 3, 0), (\tfrac{1}{2}\log_2 3, 2))\big).y \approx 1.732$

@@ -10,7 +10,7 @@ at `b < b`, and the docs/defect note are updated. See "Alignment work" at the en
 ## The problem
 
 As currently stated, `PConstructibleCurve.offset` (`Pptc/Defs.lean:430`) makes **every real
-number P-constructible**. The full write-up is `../notes/offset-inversion/DEFECT-defs-soundness.md`.
+number P-constructible**. The full write-up is `DEFECT-defs-soundness.md`.
 The old compiling proof is preserved as a documented negative test in
 `Pptc/Scratch/CollapseTest.lean`; it no longer compiles, by design.
 
@@ -251,6 +251,6 @@ initial repair.
 - `Pptc/Scratch/CollapseTest.lean` fails at exactly one goal, `b < b` in the singleton
   variant, as designed.
 - The constructor audit and the informal non-collapse argument are written up in
-  `../notes/offset-inversion/DEFECT-defs-soundness.md` §§7–8.
+  `DEFECT-defs-soundness.md` §§7–8.
 - `Pptc/Offset.lean` gains `ellipseOffset_PConstructibleCurve`, the first use of the closed
   branch of the constructor (`hseam` discharged by `2π`-periodicity).

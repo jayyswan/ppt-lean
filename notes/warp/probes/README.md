@@ -50,6 +50,13 @@ foreground; do not run it while someone else is using the screen.
 | `probe_nonsquare_ellipse.py` | probe 40b: `param` vs `visual` vs `arclen` on non-square ellipse guides |
 | `probe_nonsquare_handles.py [PRESET ...]` | probe 40c: handle stops in landscape and portrait boxes, before/after fitting `kT, kB` |
 | `probe_nonsquare_scan.py [PRESET ...]` | probe 40d: find non-square boxes with `kT, kB` near 1 |
+| `probe_svgfill.py [VARIANT ...]` | probe 41: curve → SVG → text picture fill → warp → Paste Special EMF → Ungroup, per-stage record (`svgfill.json`, `../SVGFILL.md`) |
+| `probe_svgfill_matrix.py [VARIANT ...]` | probe 41b: does any setting (tile, effects, PNG vs SVG) make the fill follow the warp? grid fill, screen/Export/EMF (takes the screen) |
+| `probe_svgfill_ui.py menu\|run PIC WARP` | probe 41c: the same route through the real UI (Text Fill ▸ Picture, Transform gallery, Paste Special, Ctrl+Shift+G) |
+| `emfparse.py` | helper: EMF / EMF+ record dissector (paths, brushes, images, nested metafiles) |
+| `probe_warp_carriers.py [TEST ...]` | probe 42: which text-engine geometry the warp bends: underline/strike, bullets, equation, fill exports (`warp_carriers.json`) |
+| `curvefont.py build\|install\|uninstall F` | helper: one-glyph CFF font whose outline carries a given curve; session-only load |
+| `probe_curve_routes.py [PRESET ...]` | probe 43: curve as a custom glyph (exact) vs dot sampling (paragraph per dot), scored against the model (`curve_routes.json`) |
 
 Results of the UI-input probe are in `ui_inputs.json`.
 

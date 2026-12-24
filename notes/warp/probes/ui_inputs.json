@@ -1,48 +1,82 @@
 {
- "size_spinners": {
-  "spinner #0 ShapeHeight": [
-   [
-    "4\"",
-    288.0,
-    288.0
-   ],
-   [
-    "4.1\"",
-    295.2,
-    288.0
-   ],
-   [
-    "4.2\"",
-    302.4,
-    288.0
-   ],
-   [
-    "4.3\"",
-    309.6,
-    288.0
-   ]
-  ],
-  "spinner #1 ShapeWidth": [
-   [
-    "4\"",
-    309.6,
-    288.0
-   ],
-   [
-    "4.1\"",
-    309.6,
-    295.2
-   ],
-   [
-    "4.2\"",
-    309.6,
-    302.4
-   ],
-   [
-    "4.3\"",
-    309.6,
-    309.6
-   ]
-  ]
+ "spacing_range": {
+  "Expanded 1583": {
+   "typed": "158",
+   "field_after_tab": "158",
+   "spacing": 158.0,
+   "dialog_text": []
+  },
+  "Expanded 1500": {
+   "typed": "150",
+   "field_after_tab": "150",
+   "spacing": 150.0,
+   "dialog_text": []
+  },
+  "Expanded 1400": {
+   "typed": "140",
+   "field_after_tab": "140",
+   "spacing": 140.0,
+   "dialog_text": []
+  },
+  "Expanded 1300": {
+   "typed": "130",
+   "field_after_tab": "130",
+   "spacing": 130.0,
+   "dialog_text": []
+  },
+  "Expanded 1200": {
+   "typed": "120",
+   "field_after_tab": "120",
+   "spacing": 120.0,
+   "dialog_text": []
+  },
+  "Expanded 1100": {
+   "typed": "110",
+   "field_after_tab": "110",
+   "spacing": 110.0,
+   "dialog_text": []
+  },
+  "Expanded 1050": {
+   "typed": "105",
+   "field_after_tab": "105",
+   "spacing": 105.0,
+   "dialog_text": []
+  },
+  "Expanded 1001": {
+   "typed": "100",
+   "field_after_tab": "100",
+   "spacing": 100.0,
+   "dialog_text": []
+  },
+  "Expanded 1000.1": {
+   "typed": "1000.",
+   "field_after_tab": "1,000",
+   "spacing": 1000.0,
+   "dialog_text": []
+  },
+  "Condensed 1583": {
+   "typed": "158",
+   "field_after_tab": "158",
+   "spacing": -158.0,
+   "dialog_text": []
+  },
+  "Condensed 1500": {
+   "typed": "150",
+   "field_after_tab": "150",
+   "spacing": -150.0,
+   "dialog_text": []
+  },
+  "Condensed 1200": {
+   "typed": "120",
+   "field_after_tab": "120",
+   "spacing": -120.0,
+   "dialog_text": []
+  },
+  "Condensed 1001": {
+   "typed": "100",
+   "field_after_tab": "100",
+   "spacing": -100.0,
+   "dialog_text": []
+  }
  }
 }
