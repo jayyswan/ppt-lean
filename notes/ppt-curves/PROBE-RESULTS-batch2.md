@@ -193,3 +193,34 @@ Graph's data is done in the UI, and nothing is read off.
   legend box's right edge is 2 px inside the clamped bar's end (aim from outside); a bar beyond a frozen axis
   is clipped and cannot be dragged again (re-freeze the axis after calibration); hidden shapes still attract
   snaps (delete finished segments); moving shapes far off the slide scrolls the view.
+
+### Taking the trendline out as the graph of P, by mouse (`_f5_extract.py`, run by `probe_f5_nt_full.py --squares`; `dev_f5_extract.py`)
+
+The trendline is V(s) = hi(1 + β + αP(s)) over s ∈ [−1, 1]. The last step undoes the stretch and shift in the UI.
+Every placement is a snap, and every new length is a rational multiple of the unit (a shortcut shape).
+
+1. Bake the final chart, with value-axis labels on. Keep the trendline and the two gridlines that bracket it,
+   v1 = 150 and v2 = 250. Hide the live chart, and move the three pieces up as one block so that no target
+   lands near the hidden chart's edges.
+2. Group the three pieces. Snap V's top (V is (v2 − v1)/(α·hi) = 88/21 units tall) onto the group's top. Drag
+   the group's bottom handle until it snaps onto V's bottom. Ungroup.
+3. Snap S's left side (S is 2 units wide) onto the trendline's left end. Drag the trendline's right handle onto
+   S's right side.
+4. Snap A1 and A2 side by side onto the lower gridline, starting at the trendline's left end. Each is 1 unit
+   wide and (hi(1 + β) − v1)/(α·hi) = 110/127 units tall. Their top edge is P = 0, and the side between them
+   is s = 0.
+5. Copy square b0 from slide 2 and snap it onto the axis at s = 0.
+
+Result of the recorded run (`f5_nt_full_squares_fast_video.json`, `extract`):
+- All snaps landed on the first try.
+- The extracted curve runs from s = −1.0000 to 1.0000, and A2's right side meets the curve's right end exactly.
+- In unit squares, against P(s): max 0.018, rms 0.0069, over P's range of 1.19. This is the same as the
+  Python read-off of the bake (0.015 / 0.0065).
+- At s = 0 the curve is at 0.7019. Square b0 is 0.7071.
+
+Gotchas:
+- A group whose top and bottom are lines has its handles drawn about 8 px outside them. A press on the line
+  itself moves the group.
+- The hidden live chart's edges still attract snaps.
+- Moving a square onto two sides at once often snaps only one axis, with a competing guide pulling the other
+  under 1 pt off. Re-drag along the axis that is still off.

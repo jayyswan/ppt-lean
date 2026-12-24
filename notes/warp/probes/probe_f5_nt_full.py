@@ -35,7 +35,10 @@ drag. Data reads by COM are for checking only; the final read-off only verifies 
 --squares: the input is a unit square and seven coefficient squares on slide 2 (blue +, red -), giving
 P(s) = sum b_i s^i with s = (x - 4)/3 (s runs over [-1, 1] across the 7 categories). The 7 values
 p_k = P((k - 4)/3) and the rational affine map u = ALPHA p + BETA into the clamp's range are shortcut
-arithmetic on the square sides.
+arithmetic on the square sides. After the read-off, _f5_extract.py takes the baked trendline out as the graph
+of P by mouse: grouped with the two gridlines that bracket it and stretched by a snap to (v2 - v1)/(alpha hi)
+units tall, stretched to 2 units wide, with the axis P = 0 snapped in as the top of two rectangles of height
+(hi(1 + beta) - v1)/(alpha hi) units, and square b0 (copied from slide 2) snapped onto the axis at s = 0 as a check.
 
 --video <out.mp4> <imageio-ffmpeg dir>: record the run with _f5_video.Recorder in raw mode (cursor, click ring,
 edge zoom; no captions) to <out>.raw.mp4, with the caption timeline in <out>.raw.captions.json, then render
@@ -112,7 +115,8 @@ try:
         card("Seven squares in, their sextic out",
              "PowerPoint + Microsoft Graph. Seven squares whose sides are the coefficients b0..b6 of a sextic "
              "P(s) become seven data values, and Graph's order-6 trendline then draws P, stretched and shifted by "
-             "known rational amounts.\n"
+             "known rational amounts. The last step undoes the stretch and shift by mouse, leaving the graph of P "
+             "itself, measured in unit squares.\n"
              "Nothing is typed and no press has to hit an exact pixel: every length enters by a snap or by a "
              "resize that stops at the screen edge.\n"
              "Mouse actions are real. Menu picks and checkboxes are applied by script and named in the captions. "
@@ -437,13 +441,15 @@ try:
     save()
 
     # 5. trendline, bake, read off
-    say("4 · Read the sextic", "Tick Auto on the value axis, Chart Type: Column, Add Trendline > Polynomial, order 6, "
-        "on East (applied by script). The trendline is hi(1 + β + α P((x - 4)/3)): P itself, stretched and shifted by "
-        "known amounts.")
+    say("4 · Read the sextic", "Tick Auto on the value axis, Chart Type: Column, value axis tick labels on, Add "
+        "Trendline > Polynomial, order 6, on East (applied by script). The trendline is hi(1 + β + α P((x - 4)/3)): P "
+        "itself, stretched and shifted by known amounts.")
     auto(); ch.ChartType = 51
+    N.put(N.g(ch, "Axes", 2), "TickLabelPosition", 4)            # next to axis: the gridline values show
     s1 = N.g(ch, "SeriesCollection", 1)
     tl = N.g(N.g(s1, "Trendlines"), "Add", 3, 6)
     N.refresh(sh); time.sleep(5 if VID else 0)
+    out["axis_final"] = (N.g(ax, "MinimumScale"), N.g(ax, "MaximumScale"), N.g(ax, "MajorUnit")); save()
     bf, parts, info = bake_bars("final", horizontal=False)
     for i, p in enumerate(parts): p.Name = f"P{i}"
     lab.p.SaveCopyAs(lab.tmp); out["slide_copy"] = lab.tmp; save()
@@ -487,12 +493,23 @@ try:
           (lambda x, cc=[float(v) for v in cT]: float(np.polyval(cc, x)))
     out["readoff"] = readoff(lab.tmp, out, level=float(np.mean(T)), target=tgt); save()
     print("readoff", {k: v for k, v in out["readoff"].items() if k != "curve_xy"}, flush=True)
+    if SQUARES:   # 6. take the trendline out as the graph of P, by mouse (_f5_extract.py)
+        from _f5_extract import extract
+        ex_ = extract(lab, lab.s, s2, px, py, parts, sh, hi=hi_t, alpha=Fraction(ALPHA).limit_denominator(1000),
+                      beta=Fraction(BETA).limit_denominator(1000), vmax=out["axis_final"][1], b=out["squares"]["b"],
+                      U=out["squares"]["unit"], out=out, save=save, say=say, label=label,
+                      pause=lambda s_: time.sleep(s_ if VID else 0), tmp=lab.tmp.replace(".pptx", "_extract.pptx"))
+        out["seconds_after_setup_with_extract"] = time.time() - t_start; save()
+        print("extract", {k: v for k, v in ex_.items() if k != "curve_su"}, flush=True)
     if VID:
-        ro = out["readoff"]
+        ro = out["readoff"]; ex_ = out.get("extract", {})
         card("Result", "Stored values, mapped back, against the squares' sextic P((k - 4)/3):\n" + "\n".join(
             f"k = {k + 1}:  {tS[k]:.4f}  vs  {T[k]:.4f}   (error {tS[k] - T[k]:+.4f})" for k in range(7)) +
              f"\nBaked trendline vs P(s): max {ro['max_dev_vs_target']:.3f}, rms {ro['rms_dev_vs_target']:.4f}, "
-             f"on a range of {ro['target_range']:.2f}. Graph rounds stored values to 0.1, which allows about ±0.002.", 12)
+             f"on a range of {ro['target_range']:.2f}. Graph rounds stored values to 0.1, which allows about ±0.002." +
+             (f"\nExtracted graph, in unit squares: s from {ex_['s_range'][0]:.4f} to {ex_['s_range'][1]:.4f}; vs P(s): max "
+              f"{ex_['max_dev_units']:.3f}, rms {ex_['rms_dev_units']:.4f}. At s = 0 the curve is at "
+              f"{ex_['P0_curve']:.4f}; square b0 is {ex_['b0_square']:.4f}." if "max_dev_units" in ex_ else ""), 14)
 finally:
     save()
     if VID:
