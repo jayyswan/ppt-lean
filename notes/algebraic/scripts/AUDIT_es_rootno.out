@@ -1,0 +1,114 @@
+== Elliptic Shifts §1 root-number bookkeeping audit ==
+f = x^9 - 36*x^8 + 546*x^7 - 4536*x^6 + 22449*x^5 - 67284*x^4 + 118124*x^3 - 109584*x^2 + 40320*x + 1
+  n = 9, totally real, S_n certificate primes (n-cycle, (n-1,1), transposition) = [7, 19, 857]
+  l0 = 263533 [id, cycle type [1, 1, 1, 1, 1, 1, 1, 1, 1], g = 9],  l1 = 857 [tr, cycle type [1, 1, 1, 1, 1, 1, 1, 2], g = 8],  b = 225847781
+  conductor(E) = [2, 4; 5, 1; 857, 1; 1607, 1; 7027, 1; 263533, 1]
+  E at l0, l1 over Q: Kodaira codes [6, 6] (I_v = v+4), local root numbers [-1, -1] (split = -1)
+  w(E/Q) = 1,  w(E/K) = 1
+  twist S = []: q = 2142303238184599561, d = 2142303238184599561;  (w(E_d/Q), w(E_d/K)) = (1, 1)  predicted (1, 1),  change vector (0, 0)
+     Kodaira codes of E_d over K above the twisting primes: [-1]
+  twist S = [263533]: q = 4803556433677, d = 1265895637636200841;  (w(E_d/Q), w(E_d/K)) = (-1, -1)  predicted (-1, -1),  change vector (1, 1)
+     Kodaira codes of E_d over K above the twisting primes: [-6, -1]
+  twist S = [857]: q = 844090946212273, d = 723385940903917961;  (w(E_d/Q), w(E_d/K)) = (-1, 1)  predicted (-1, 1),  change vector (1, 0)
+     Kodaira codes of E_d over K above the twisting primes: [-6, -1]
+  twist S = [263533, 857]: q = 1580934461, d = 357050539923281041;  (w(E_d/Q), w(E_d/K)) = (1, -1)  predicted (1, -1),  change vector (0, 1)
+     Kodaira codes of E_d over K above the twisting primes: [-6, -1]
+  sign patterns realised: [[-1, -1], [-1, 1], [1, -1], [1, 1]];  selected twist S = [857], d = 723385940903917961
+  ellrank(E_d/Q), selected twist: [r, R, s] = [1, 1, 0], explicit independent points: 0
+f = x^9 - 36*x^8 + 546*x^7 - 4536*x^6 + 22449*x^5 - 67284*x^4 + 118124*x^3 - 109584*x^2 + 40320*x + 1
+  n = 9, totally real, S_n certificate primes (n-cycle, (n-1,1), transposition) = [7, 19, 857]
+  l0 = 263533 [id, cycle type [1, 1, 1, 1, 1, 1, 1, 1, 1], g = 9],  l1 = 857 [tr, cycle type [1, 1, 1, 1, 1, 1, 1, 2], g = 8],  b = 225847781/7
+  conductor(E) = [2, 5; 7, 2; 857, 1; 5861, 1; 19267, 1; 263533, 1]
+  E at l0, l1 over Q: Kodaira codes [6, 6] (I_v = v+4), local root numbers [-1, -1] (split = -1)
+  w(E/Q) = -1,  w(E/K) = -1
+  twist S = []: q = 49987074229655704121, d = 49987074229655704121;  (w(E_d/Q), w(E_d/K)) = (-1, -1)  predicted (-1, -1),  change vector (0, 0)
+     Kodaira codes of E_d over K above the twisting primes: [-1]
+  twist S = [263533]: q = 20317878764549, d = 5354431544457891617;  (w(E_d/Q), w(E_d/K)) = (1, 1)  predicted (1, 1),  change vector (1, 1)
+     Kodaira codes of E_d over K above the twisting primes: [-6, -1]
+  twist S = [857]: q = 7653905918116841, d = 6559397371826132737;  (w(E_d/Q), w(E_d/K)) = (1, -1)  predicted (1, -1),  change vector (1, 0)
+     Kodaira codes of E_d over K above the twisting primes: [-6, -1]
+  twist S = [263533, 857]: q = 40104111869, d = 9057424674589412689;  (w(E_d/Q), w(E_d/K)) = (-1, 1)  predicted (-1, 1),  change vector (0, 1)
+     Kodaira codes of E_d over K above the twisting primes: [-6, -1]
+  sign patterns realised: [[-1, -1], [-1, 1], [1, -1], [1, 1]];  selected twist S = [263533, 857], d = 9057424674589412689
+  ellrank(E_d/Q), selected twist: [r, R, s] = [1, 1, 0], explicit independent points: 0
+f = x^9 - 36*x^8 + 546*x^7 - 4536*x^6 + 22449*x^5 - 67284*x^4 + 118124*x^3 - 109584*x^2 + 40320*x + 1
+  n = 9, totally real, S_n certificate primes (n-cycle, (n-1,1), transposition) = [7, 19, 857]
+  l0 = 7 [even, cycle type [9], g = 1],  l1 = 5 [odd, cycle type [4, 5], g = 2],  b = 35
+  conductor(E) = [2, 5; 5, 1; 7, 1; 17, 1]
+  E at l0, l1 over Q: Kodaira codes [6, 6] (I_v = v+4), local root numbers [-1, -1] (split = -1)
+  w(E/Q) = 1,  w(E/K) = 1
+  twist S = []: q = 9521, d = 9521;  (w(E_d/Q), w(E_d/K)) = (1, 1)  predicted (1, 1),  change vector (0, 0)
+     Kodaira codes of E_d over K above the twisting primes: [-1]
+  twist S = [7]: q = 4663, d = 32641;  (w(E_d/Q), w(E_d/K)) = (-1, -1)  predicted (-1, -1),  change vector (1, 1)
+     Kodaira codes of E_d over K above the twisting primes: [-6, -1]
+  twist S = [5]: q = 9901, d = 49505;  (w(E_d/Q), w(E_d/K)) = (-1, 1)  predicted (-1, 1),  change vector (1, 0)
+     Kodaira codes of E_d over K above the twisting primes: [-6, -1]
+  twist S = [7, 5]: q = 307, d = 10745;  (w(E_d/Q), w(E_d/K)) = (1, -1)  predicted (1, -1),  change vector (0, 1)
+     Kodaira codes of E_d over K above the twisting primes: [-6, -1]
+  sign patterns realised: [[-1, -1], [-1, 1], [1, -1], [1, 1]];  selected twist S = [5], d = 49505
+  ellrank(E_d/Q), selected twist: [r, R, s] = [1, 1, 0], explicit independent points: 0
+f = x^9 - 36*x^8 + 546*x^7 - 4536*x^6 + 22449*x^5 - 67284*x^4 + 118124*x^3 - 109584*x^2 + 40320*x + 1
+  n = 9, totally real, S_n certificate primes (n-cycle, (n-1,1), transposition) = [7, 19, 857]
+  l0 = 7 [even, cycle type [9], g = 1],  l1 = 5 [odd, cycle type [4, 5], g = 2],  b = 35/11
+  conductor(E) = [2, 4; 3, 1; 5, 1; 7, 1; 11, 2]
+  E at l0, l1 over Q: Kodaira codes [6, 6] (I_v = v+4), local root numbers [-1, -1] (split = -1)
+  w(E/Q) = 1,  w(E/K) = -1
+  twist S = []: q = 9241, d = 9241;  (w(E_d/Q), w(E_d/K)) = (1, -1)  predicted (1, -1),  change vector (0, 0)
+     Kodaira codes of E_d over K above the twisting primes: [-1]
+  twist S = [7]: q = 3583, d = 25081;  (w(E_d/Q), w(E_d/K)) = (-1, 1)  predicted (-1, 1),  change vector (1, 1)
+     Kodaira codes of E_d over K above the twisting primes: [-6, -1]
+  twist S = [5]: q = 1109, d = 5545;  (w(E_d/Q), w(E_d/K)) = (-1, -1)  predicted (-1, -1),  change vector (1, 0)
+     Kodaira codes of E_d over K above the twisting primes: [-6, -1]
+  twist S = [7, 5]: q = 83, d = 2905;  (w(E_d/Q), w(E_d/K)) = (1, 1)  predicted (1, 1),  change vector (0, 1)
+     Kodaira codes of E_d over K above the twisting primes: [-6, -1]
+  sign patterns realised: [[-1, -1], [-1, 1], [1, -1], [1, 1]];  selected twist S = [7], d = 25081
+  ellrank(E_d/Q), selected twist: [r, R, s] = [1, 1, 0], explicit independent points: 0
+f = x^10 - 45*x^9 + 870*x^8 - 9450*x^7 + 63273*x^6 - 269325*x^5 + 723680*x^4 - 1172700*x^3 + 1026576*x^2 - 362879*x + 13
+  n = 10, totally real, S_n certificate primes (n-cycle, (n-1,1), transposition) = [29, 7, 3797]
+  l0 = 7 [even, cycle type [1, 9], g = 2],  l1 = 3797 [tr, cycle type [1, 1, 1, 1, 1, 1, 1, 1, 2], g = 9],  b = 26579
+  conductor(E) = [2, 5; 7, 1; 97, 1; 137, 1; 3797, 1]
+  E at l0, l1 over Q: Kodaira codes [6, 6] (I_v = v+4), local root numbers [-1, -1] (split = -1)
+  w(E/Q) = -1,  w(E/K) = 1
+  twist S = []: q = 33907999777, d = 33907999777;  (w(E_d/Q), w(E_d/K)) = (-1, 1)  predicted (-1, 1),  change vector (0, 0)
+     Kodaira codes of E_d over K above the twisting primes: [-1]
+  twist S = [7]: q = 2594999983, d = 18164999881;  (w(E_d/Q), w(E_d/K)) = (1, 1)  predicted (1, 1),  change vector (1, 0)
+     Kodaira codes of E_d over K above the twisting primes: [-6, -1]
+  twist S = [3797]: q = 5820589, d = 22100776433;  (w(E_d/Q), w(E_d/K)) = (1, -1)  predicted (1, -1),  change vector (1, 1)
+     Kodaira codes of E_d over K above the twisting primes: [-6, -1]
+  twist S = [7, 3797]: q = 558139, d = 14834776481;  (w(E_d/Q), w(E_d/K)) = (-1, -1)  predicted (-1, -1),  change vector (0, 1)
+     Kodaira codes of E_d over K above the twisting primes: [-6, -1]
+  sign patterns realised: [[-1, -1], [-1, 1], [1, -1], [1, 1]];  selected twist S = [], d = 33907999777
+  ellrank(E_d/Q), selected twist: [r, R, s] = [1, 1, 2], explicit independent points: 0
+f = x^10 - 45*x^9 + 870*x^8 - 9450*x^7 + 63273*x^6 - 269325*x^5 + 723680*x^4 - 1172700*x^3 + 1026576*x^2 - 362879*x + 13
+  n = 10, totally real, S_n certificate primes (n-cycle, (n-1,1), transposition) = [29, 7, 3797]
+  l0 = 7 [even, cycle type [1, 9], g = 2],  l1 = 5 [odd, cycle type [1, 4, 5], g = 3],  b = 35/11
+  conductor(E) = [2, 4; 3, 1; 5, 1; 7, 1; 11, 2]
+  E at l0, l1 over Q: Kodaira codes [6, 6] (I_v = v+4), local root numbers [-1, -1] (split = -1)
+  w(E/Q) = 1,  w(E/K) = 1
+  twist S = []: q = 9241, d = 9241;  (w(E_d/Q), w(E_d/K)) = (1, 1)  predicted (1, 1),  change vector (0, 0)
+     Kodaira codes of E_d over K above the twisting primes: [-1]
+  twist S = [7]: q = 3583, d = 25081;  (w(E_d/Q), w(E_d/K)) = (-1, 1)  predicted (-1, 1),  change vector (1, 0)
+     Kodaira codes of E_d over K above the twisting primes: [-6, -1]
+  twist S = [5]: q = 1109, d = 5545;  (w(E_d/Q), w(E_d/K)) = (-1, -1)  predicted (-1, -1),  change vector (1, 1)
+     Kodaira codes of E_d over K above the twisting primes: [-6, -1]
+  twist S = [7, 5]: q = 83, d = 2905;  (w(E_d/Q), w(E_d/K)) = (1, -1)  predicted (1, -1),  change vector (0, 1)
+     Kodaira codes of E_d over K above the twisting primes: [-6, -1]
+  sign patterns realised: [[-1, -1], [-1, 1], [1, -1], [1, 1]];  selected twist S = [7], d = 25081
+  ellrank(E_d/Q), selected twist: [r, R, s] = [1, 1, 0], explicit independent points: 0
+f = x^10 - 45*x^9 + 870*x^8 - 9450*x^7 + 63273*x^6 - 269325*x^5 + 723680*x^4 - 1172700*x^3 + 1026576*x^2 - 362879*x + 13
+  n = 10, totally real, S_n certificate primes (n-cycle, (n-1,1), transposition) = [29, 7, 3797]
+  l0 = 7 [even, cycle type [1, 9], g = 2],  l1 = 5 [odd, cycle type [1, 4, 5], g = 3],  b = 35
+  conductor(E) = [2, 5; 5, 1; 7, 1; 17, 1]
+  E at l0, l1 over Q: Kodaira codes [6, 6] (I_v = v+4), local root numbers [-1, -1] (split = -1)
+  w(E/Q) = 1,  w(E/K) = 1
+  twist S = []: q = 9521, d = 9521;  (w(E_d/Q), w(E_d/K)) = (1, 1)  predicted (1, 1),  change vector (0, 0)
+     Kodaira codes of E_d over K above the twisting primes: [-1]
+  twist S = [7]: q = 4663, d = 32641;  (w(E_d/Q), w(E_d/K)) = (-1, 1)  predicted (-1, 1),  change vector (1, 0)
+     Kodaira codes of E_d over K above the twisting primes: [-6, -1]
+  twist S = [5]: q = 9901, d = 49505;  (w(E_d/Q), w(E_d/K)) = (-1, -1)  predicted (-1, -1),  change vector (1, 1)
+     Kodaira codes of E_d over K above the twisting primes: [-6, -1]
+  twist S = [7, 5]: q = 307, d = 10745;  (w(E_d/Q), w(E_d/K)) = (1, -1)  predicted (1, -1),  change vector (0, 1)
+     Kodaira codes of E_d over K above the twisting primes: [-6, -1]
+  sign patterns realised: [[-1, -1], [-1, 1], [1, -1], [1, 1]];  selected twist S = [7], d = 32641
+  ellrank(E_d/Q), selected twist: [r, R, s] = [1, 1, 0], explicit independent points: 1
+ALL CHECKS PASSED

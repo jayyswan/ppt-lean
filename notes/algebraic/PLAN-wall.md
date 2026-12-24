@@ -773,6 +773,45 @@ candidate for an L2 invariant.
 >   rank growth for $E_t$ over $K$ (Odd Towers Prop. E); families with $r_0\le2$ (IDEAS lead (RU)); solvable points in genus one.
 >   Witness Traces Prop. 4.1 gives a one-factorization honesty test (signed distance sums) for checking proof steps; it is not
 >   a licence for a form census. Audit Witness Traces T2/T3 before building on them.
+>   *(2026-12-23: Witness Traces audited, [Audit-Witness-Traces](Audit-Witness-Traces.md): T, T1–T3, Prop. 4.1 pass; T2 needs $\ge m-3$ forms.)*
+> - **Done 2026-12-23 (eight parallel tracks, Claude Code with subagents; details in `ledger/FRONTS/trinomial-and-PRC.md` §4).** No missing
+>   root acquired. Two of the three ledger candidates for Arena B are decided in scope and the third, (RU), is reduced; infinite
+>   shift fields are decided too. All [proof-review]:
+>   - rank growth for $E_t$: [Rank Growth](Wall-Rank-Growth.md) Thm RS (row-separated families over Weil restrictions of abelian or rationally
+>     connected varieties carry only constant forms, at most two; $n\ge10$), Cor. MW (Mordell–Weil cosets: at most two forms, any rank),
+>     Prop. P (rational maps transport at most $2+(m-2)/d$ forms);
+>   - solvable points in genus one: [Solvable Points](Wall-Solvable-Points.md) Thm 3.7 (solvable-point theorems act only through genus $\le4$
+>     curves; subsumed by the gonality route for $n\ge12$ except moving generators of substitution degree $>n/12$, break point (GC$^{\rm hw}$));
+>   - infinite shift fields: [Infinite Bases](Wall-Infinite-Bases.md) Thm I (every non-entangled real base in $P$ reduces to projective witnesses
+>     over a number field; retired as a separate source); labelled repair: Lemma F's reading holds for honest witnesses only.
+>   - Also: [Fresh Mechanisms](Wall-Fresh-Mechanisms.md) settles (a) engine/trinomial steps in witness towers, (b) special generators, (c) forms
+>     at different generators, (d) norm tori, (e) the Pythagorean route (wall ⟺ $P_{\rm Alg}$ hereditarily Pythagorean; no leverage);
+>     [Toolkit Escape](Wall-Toolkit-Escape.md) (Front 5): arc length transfers torsion data and never creates it (Lemma D, Thm B); open only for
+>     offset∘affine words with an $\ell$-descent arc-length differential. Elliptic Shifts Thm 1 audited ([Audit-Elliptic-Shifts](Audit-Elliptic-Shifts.md)):
+>     PASS with repair R1; with the external Lean Sha theorem it is **unconditional** (user's decision, 2026-12-23: a checked Lean proof exists).
+>   - lead (RU), families at $r_0\le2$: [RU Families](Wall-RU-Families.md): the elliptic-surface mechanism fails (Prop. 5); Lemma 2 (no fixed-generator
+>     family for $k_t\gamma<2^{n-3}$, all $n\ge5$) and Theorem H (covering genus $\le1$ families need helper curves of genus $\ge2$) reduce (RU) to the
+>     covering-gonality statement (BP) for horizontal curves on the $r_0=3$ varieties. Reduced, not settled.
+> - ~~NEXT SESSION (set 2026-12-23): Offset Gonality for moving configurations.~~ *(Done 2026-12-23, [Moving Gonality](Wall-Moving-Gonality.md); see the next bullet.)* Rank Growth (break point BP1) and Solvable Points
+>   (break point (GC$^{\rm hw}$)) end independently at the question already named in [Helper Gonality](Wall-Helper-Gonality.md) §6: extend Offset
+>   Gonality Thm 1 from fixed slots to a moving configuration (relative $\mathcal X_b\to M_{0,n}$), in particular to slots coupled through symmetric
+>   functions of a point and to moving generators of high substitution degree. A proof would settle the family node of Arena B. Pre-registered
+>   failure: low-gonality curves created at collisions (Lemma Col). Write first. Do not reopen (a)–(e), Mordell–Weil cosets, solvable-point
+>   theorems on genus $\le4$ curves, or infinite shift fields. Pending audits (not run, by the user's choice): Infinite Bases Thm I and Prop. 4.4;
+>   Rank Growth Thm RS (Step 2 in shape (S2) and the CDJLZ coset step); the Witness Traces auditor's Lemma V; RU Families Lemmas 1, 2, 4
+>   and Theorem H. Alternative next target if the gonality attack stalls: (BP) of RU Families (horizontal curves).
+> - **Done 2026-12-23 ([Moving Gonality](Wall-Moving-Gonality.md), [proof-review], checks [exact]).** No missing root. **Theorem N:** the
+>   lemma as scheduled is false for $b\le4$. Over $\mathbb P^1$, for every $n$, non-isotrivial moving configurations carry one constant
+>   honest form (N1) or two honest positive definite forms with one moving (N2, Mordell–Weil multiples); over $\mathbb Q(\lambda)$ square
+>   slots carry (T1) for a degree-2 helper (N3). The pre-registered failure occurred globally, not at collisions. Labelled repair:
+>   Helper Gonality Thm A needs $k_t\ge4$ or $A+tB$ not a square (no downstream change). **Prop. D:** for honest forms the line is the
+>   genus of the curve of forms ($J\le2$: any $n$; $J\ge3$: finitely many slots per family; constant forms: gonality $\ge2^{J-3}$).
+> - **NEXT SESSION: (MOG$_3$; $F$)** (Moving Gonality §4.2): three honest forms on a curve of gonality $<F(n)$ are constant up to Möbius.
+>   With $F\to\infty$ it settles coupled slots and (GC$^{\rm hw}$); with $F(n)>(n-5)\operatorname{gon}\Gamma$ every ES helper family with both
+>   constant forms. Threshold three is sharp (Theorem N). Break point (MOG$_3^s$): sections of non-isotrivial genus-5 families
+>   $c_jw_j^2=Q_j$ ($j\le3$), uniformly in the number of singular fibres. Options: (a) counterexample search in the ES shape (genus-one
+>   quotient $E'$, square $Z(kP)$), time-boxed with outcomes stated first; (b) proof attempt using the split Jacobian. Do not reschedule
+>   the relative-$\mathcal X_b$ gonality bound for $b\le4$. Alternative: (BP) of RU Families.
 
 > **Previous target (set 2026-12-21 by Jason; superseded 2026-12-22 by the block above): the open positive step of [Elliptic Shifts](Wall-Elliptic-Shifts.md)** (§0.3, entry "2026-12-21, Elliptic Shifts" above).
 > - **Target:** for a general totally real $S_n$ input, either force the unramified quadratic character $d=t^{n\bmod2}(Y+t)$ to vanish on the quotient (9), or construct the needed projective square directly. Elliptic Shifts §6 gives a second route: make the characters of two helper orbits agree after pullback.

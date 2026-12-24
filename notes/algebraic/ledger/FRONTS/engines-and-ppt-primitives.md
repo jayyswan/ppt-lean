@@ -44,7 +44,7 @@ Do **not** build a route assuming any of the following — each was explicitly r
 | **Catenary $y = \cosh(p\phi)$ / hyperbolic Chebyshev readout** | Jason, Dec 6 | `S43.1′` $[-1,1]$ restriction is final (only `a = 0` covered via numbers $\cosh c, \sinh c$). |
 | **Nodal eggs** | Jason, Nov 20 | `M2` serves $r = 7$ only, not $r = 9$. |
 | **Serret curves** | Jason, Dec 1 | Arc-length elliptic division parked. |
-| **Elliptic-logarithm inverse (`jacobiAm`)** | Repo status (`Defs.lean`) | First-kind elliptic integral `ellipticF` is in $P$, but its inverse is open (dyadic multiples only), so no direct $\ell$-division. |
+| **Elliptic-logarithm inverse (`jacobiAm`)** | Repo status (`Defs.lean`) | First-kind elliptic integral `ellipticF` is in $P$, but its inverse is open (dyadic multiples only), so no direct $\ell$-division. *2026-12-23 ([Wall-Toolkit-Escape](../../Wall-Toolkit-Escape.md)):* "dyadic only" refers to the transcendental route (division by 3, 5, 7 is algebraic). Arc length transfers torsion data and never creates it: an arc step lands on a torsion translate only if its length already carries the $\mathrm{PSL}(2,\ell)$ data, unless the exact part of $ds$ has degree $\ge\ell^2-1$ (Lemma D, Thm B [proof-review]). Open only for offset∘affine words with an $\ell$-descent arc-length differential ($\ell\ge11$). |
 | **Smooth plane cubic graph $y = \sqrt{x^3 + x^2 + \epsilon}$ ($\epsilon \ne 0$)** | `nonic-levels.md` §5 | Not a primitive (at $\epsilon = 0$ it is a legal Bézier $(m^2-1, m(m^2-1))$; an ellipse offset substitutes only abstractly, for $\epsilon<0$; the embedding is `D3` §5's partner condition, `LeadC-smooth-cubic.md`). |
 
 ---

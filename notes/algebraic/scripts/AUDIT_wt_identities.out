@@ -1,0 +1,6 @@
+m = 2: sum_k s_i^k e_k(s_j) = delta_ij f'(s_j) for all i, j: True
+m = 3: sum_k s_i^k e_k(s_j) = delta_ij f'(s_j) for all i, j: True
+m = 4: sum_k s_i^k e_k(s_j) = delta_ij f'(s_j) for all i, j: True
+m = 5: sum_k s_i^k e_k(s_j) = delta_ij f'(s_j) for all i, j: True
+m = 6: sum_k s_i^k e_k(s_j) = delta_ij f'(s_j) for all i, j: True
+done

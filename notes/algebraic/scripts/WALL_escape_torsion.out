@@ -1,0 +1,8 @@
+j = 6912/31   conductor = 496
+omega1 = 3.749942978094342855851406868879239167681309703344519568606809584191206540441353309050568743825670051
+l=5: e(t)=0.865218026262443  |e-e_zeta|=5.18 e-116  |e-e_divpol|=1.52 e-115  |L(w+t)-L(w)+l^2 g|=3.25 e-114  |f0(P+t)-f0(P)-c g|=1.14 e-115
+l=11: e(t)=2.70764238550210  |e-e_zeta|=1.08 e-115  |e-e_divpol|=1.42 e-114  |L(w+t)-L(w)+l^2 g|=7.26 e-114  |f0(P+t)-f0(P)-c g|=2.75 e-115
+isogeny class matrix (ellisomat): Mat(1)
+Frobenius with a_p != 0 and a_p^2-4p nonzero square mod 11 (excludes N(C_ns)): p = 7
+Frobenius with a_p != 0 and a_p^2-4p non-square mod 11 (excludes N(C_s)):      p = 13
+Frobenius of projective order >= 6 (excludes A4, S4, A5):                     p = 5

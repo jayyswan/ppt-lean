@@ -1,0 +1,18 @@
+[1] g_m = sum_k C(m,k)(k-1) = 1 + 2^(m-1)(m-2) for m = 1..12; trivial character contributes g(P^1) = 0, so H^0(Omega^1)^V = 0: ok
+[2] T = [1, 2, 3]: single flips have 8 fixed points each, all 4 multi-flips none: ok
+[2] T = [1, 2, 3, 5]: single flips have 16 fixed points each, all 11 multi-flips none: ok
+[3] (m, c1^2, c2, c1^2 - c2) for the resolved Sigma_T:
+      (2, 0, 24, -24)
+      (3, 16, 80, -64)
+      (4, 128, 256, -128)
+      (5, 576, 768, -192)
+      (6, 2048, 2176, -128)
+      (7, 6400, 5888, 512)
+      (8, 18432, 15360, 3072)
+      (9, 50176, 38912, 11264)
+      (10, 131072, 96256, 34816)
+      (11, 331776, 233472, 98304)
+      (12, 819200, 557056, 262144)
+    closed forms match, chi(O) integral, c1^2 > c2 exactly for m >= 7: ok
+[4] degree-one Moebius maps preserving both classes [u^2 + t_j]: only mu = +-u (4 sample pairs of shifts): ok
+[5] 4555 (s, t, p) triples with p prime to 2 disc(K) t index(s): never all valuations odd: ok (all-odd occurrences at primes dividing the index: 1, allowed by the lemma)

@@ -1,0 +1,16 @@
+f = x^5-5x^3+4x-1: disc = 38569 ; g = x^5+20x+16: disc = 1024000000 = square
+x = s^2+1 (J_1 of Ex. 2.3), generic:  N(x) = 101; Phi factor degrees [32]; factors of degree <= 2: none;  expected [32]
+x = (s+1)^2+6, N(x) square (sum-zero):  N(x) = 44521 (square); Phi factor degrees [16, 16]; factors of degree <= 2: none;  expected [16,16]
+x = (s-1)^2+6, N(x) square (sum-zero):  N(x) = 43681 (square); Phi factor degrees [16, 16]; factors of degree <= 2: none;  expected [16,16]
+x = (s-1)^2+4, honest (Remark 4.1):  N(x) = 10201 (square); Phi factor degrees [1, 1, 5, 5, 10, 10]; factors of degree <= 2: ['x + (-3)', 'x + 3'];  expected [1,1,5,5,10,10]
+x = f'(s), N(x) = disc f nonsquare (sum-zero):  N(x) = 38569; Phi factor degrees [32]; factors of degree <= 2: none;  expected [32] (audit sharpening)
+x = 2 z^2, z = s^2+s+1 (projective, c = 2):  N(x) = 199712; Phi factor degrees [2, 10, 20]; factors of degree <= 2: ['x^2 + (-450)'];  expected factor X^2-450, no linear
+x = d z^2 (projective, c = d, Lambda class):  N(x) = 532655084125723255288141609; Phi factor degrees [2, 10, 20]; factors of degree <= 2: ['x^2 + (-8678025)'];  expected factor X^2-225d, no linear
+A5: x = s^2+1, generic:  N(x) = 697; Phi factor degrees [32]; factors of degree <= 2: none;  expected [32]
+A5: x = (s+3)^2+5, N(x) square (sum-zero):  N(x) = 473344 (square); Phi factor degrees [16, 16]; factors of degree <= 2: none;  expected [16,16]
+A5: x = g'(s), N(x) = disc g square (sum-zero):  N(x) = 1024000000 (square); Phi factor degrees [16, 16]; factors of degree <= 2: none;  expected [16,16] (audit sharpening)
+Lemma V, signs (1, 1, 1, 1, 1): |sum_k tau_k e_k(s_1)/f'(s_1) - y_1| < 1e-500: True
+Lemma V, signs (1, -1, 1, 1, -1): |sum_k tau_k e_k(s_1)/f'(s_1) - y_1| < 1e-500: True
+Lemma V, signs (-1, -1, 1, -1, 1): |sum_k tau_k e_k(s_1)/f'(s_1) - y_1| < 1e-500: True
+(B) recomputed: degree 40 ; factor degrees [40]
+done
