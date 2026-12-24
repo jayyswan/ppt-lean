@@ -183,7 +183,7 @@ theorem hypA_bounds {c n φ : ℝ} (hc : c < 1) (hn : 0 < n) (hnc : n < c)
     intro h
     have hs : Real.sin φ ^ 2 = 1 := by rw [← Real.sin_sq_add_cos_sq φ, h]; ring
     have hdiv : (1 : ℝ) < c / n := (one_lt_div hn).mpr hnc
-    nlinarith [hpole, hs, hdiv]
+    nlinarith only [hpole, hs, hdiv]
   have hE := ellipticEIntegrand_pos hc φ
   have hE2 := ellipticEIntegrand_sq hc φ
   have hsin := Real.sin_sq_add_cos_sq φ
@@ -213,7 +213,7 @@ theorem hasDerivAt_hypLog {c n t : ℝ} (hc : c < 1) (hn : 0 < n) (hnc : n < c)
     intro h
     have hs : Real.sin t ^ 2 = 1 := by rw [← Real.sin_sq_add_cos_sq t, h]; ring
     have hdiv : (1 : ℝ) < c / n := (one_lt_div hn).mpr hnc
-    nlinarith [hpole, hs, hdiv]
+    nlinarith only [hpole, hs, hdiv]
   have hE := ellipticEIntegrand_pos hc t
   have hE2 := ellipticEIntegrand_sq hc t
   have hsin := Real.sin_sq_add_cos_sq t
@@ -242,7 +242,7 @@ theorem hasDerivAt_hypLog {c n t : ℝ} (hc : c < 1) (hn : 0 < n) (hnc : n < c)
   have h1 : (1 : ℝ) - n * Real.sin t ^ 2 ≠ 0 := by
     have hnlt : n < 1 := by linarith
     have hs := Real.sin_sq_le_one t
-    nlinarith [hs, hnlt, hn]
+    nlinarith only [hs, hnlt, hn]
   have h2 : (1 : ℝ) - c / n * Real.sin t ^ 2 ≠ 0 := by linarith [hpole]
   have hlog := (hasDerivAt_artanh hb.1 hb.2).comp t hA'
   have hlogdiv := hlog.div_const (hypR c n)
@@ -253,7 +253,7 @@ theorem hasDerivAt_hypLog {c n t : ℝ} (hc : c < 1) (hn : 0 < n) (hnc : n < c)
   field_simp [hcos, hE.ne', hn.ne', h1, h2]
 
 /-- The derivative of the DLMF 19.7.8 right-hand side. -/
-theorem hasDerivAt_hypRHS {c n t : ℝ} (hc0 : 0 < c) (hc : c < 1)
+theorem hasDerivAt_hypRHS {c n t : ℝ} (_hc0 : 0 < c) (hc : c < 1)
     (hn : 0 < n) (hnc : n < c) (ht0 : 0 ≤ t) (htπ : t < Real.pi / 2)
     (hpole : (c / n) * Real.sin t ^ 2 < 1) :
     HasDerivAt (hypRHS c n) (ellipticPiIntegrand c n t) t := by
@@ -261,12 +261,12 @@ theorem hasDerivAt_hypRHS {c n t : ℝ} (hc0 : 0 < c) (hc : c < 1)
     intro h
     have hs : Real.sin t ^ 2 = 1 := by rw [← Real.sin_sq_add_cos_sq t, h]; ring
     have hdiv : (1 : ℝ) < c / n := (one_lt_div hn).mpr hnc
-    nlinarith [hpole, hs, hdiv]
+    nlinarith only [hpole, hs, hdiv]
   have hE := ellipticEIntegrand_pos hc t
   have hnu_gt : (1 : ℝ) < hypNu c n := by
     rw [hypNu]; exact (one_lt_div hn).mpr hnc
   have hnu_ne : 1 - hypNu c n * Real.sin t ^ 2 ≠ 0 := by
-    rw [hypNu]; nlinarith [hpole, hnu_gt]
+    rw [hypNu]; nlinarith only [hpole, hnu_gt]
   have hint : IntervalIntegrable (ellipticPiIntegrand c (hypNu c n))
       MeasureTheory.volume 0 t := by
     have hcont : ContinuousOn (ellipticPiIntegrand c (hypNu c n)) (Set.uIcc (0 : ℝ) t) := by
@@ -284,13 +284,13 @@ theorem hasDerivAt_hypRHS {c n t : ℝ} (hc0 : 0 < c) (hc : c < 1)
           nlinarith
         rw [hypNu]
         have hdiv : (1 : ℝ) < c / n := (one_lt_div hn).mpr hnc
-        exact mul_ne_zero (by nlinarith [hpole, hsinle, hdiv])
+        exact mul_ne_zero (by nlinarith only [hpole, hsinle, hdiv])
           (ellipticEIntegrand_pos hc x).ne'
     exact hcont.intervalIntegrable
   have h1 : (1 : ℝ) - n * Real.sin t ^ 2 ≠ 0 := by
     have hnlt : n < 1 := by linarith
     have hs := Real.sin_sq_le_one t
-    nlinarith [hs, hnlt, hn]
+    nlinarith only [hs, hnlt, hn]
   have h2 : (1 : ℝ) - c / n * Real.sin t ^ 2 ≠ 0 := by linarith [hpole]
   have hD2 : n - c * Real.sin t ^ 2 ≠ 0 := by
     intro h
@@ -341,11 +341,11 @@ theorem ellipticPiInc_eq_hyp_recip {c n φ : ℝ} (hc0 : 0 < c) (hc : c < 1)
         nlinarith
       have hsinφ_lt : Real.sin φ ^ 2 < 1 := by
         have hdiv : (1 : ℝ) < c / n := (one_lt_div hn).mpr hnc
-        nlinarith [hpole, hdiv]
+        nlinarith only [hpole, hdiv]
       have hsinx_lt : Real.sin x ^ 2 < 1 := lt_of_le_of_lt hsinle hsinφ_lt
       have hnlt : n < 1 := by linarith
       exact mul_ne_zero
-        (by nlinarith [hsinx_lt, hnlt, hn, sq_nonneg (Real.sin x)])
+        (by nlinarith only [hsinx_lt, hnlt, hn, sq_nonneg (Real.sin x)])
         (ellipticEIntegrand_pos hc x).ne'
   have hint : IntervalIntegrable (ellipticPiIntegrand c n) MeasureTheory.volume 0 φ :=
     hcont.intervalIntegrable
@@ -365,7 +365,7 @@ theorem ellipticPiInc_eq_hyp_recip {c n φ : ℝ} (hc0 : 0 < c) (hc : c < 1)
           have hdiv : 0 < c / n := div_pos (by linarith) hn
           have hsinle' : (c / n) * Real.sin t ^ 2 ≤ (c / n) * Real.sin φ ^ 2 :=
             mul_le_mul_of_nonneg_left hsinle hdiv.le
-          nlinarith [hpole, hsinle'])) hint
+          nlinarith only [hpole, hsinle'])) hint
   rw [ellipticPiInc, hkey, hypRHS_zero c n hrne, sub_zero]
 
 /-- The direct branch of `0 < n < c`, where `(c/n) sin²φ < 1`. -/
@@ -484,30 +484,30 @@ theorem ellipticPiInc_eq_exchange {c n φ : ℝ} (hc0 : 0 < c) (hc : c < 1)
   have hcn : c * Real.sin β ^ 2 = n := by
     rw [hβsin]
     field_simp [hc0.ne']
-  have hsin2pos : 0 < Real.sin φ ^ 2 := by nlinarith [hlt, hn, hc0]
+  have hsin2pos : 0 < Real.sin φ ^ 2 := by nlinarith only [hlt, hn, hc0]
   have hφpos : 0 < φ := by
     rcases eq_or_lt_of_le h0 with rfl | h
     · simp at hsin2pos
     · exact h
   have hn'pos : 0 < n' := by
     rw [hn'def]
-    nlinarith [hlt, hn, hc0]
+    nlinarith only [hlt, hn, hc0]
   have hn'lt : n' < c := by
     rw [hn'def]
     have hcos : 0 < Real.cos φ := Real.cos_pos_of_mem_Ioo ⟨by linarith [Real.pi_pos], hπ⟩
     have hs : Real.sin φ ^ 2 < 1 := by
-      nlinarith [Real.sin_sq_add_cos_sq φ, sq_pos_of_ne_zero hcos.ne']
+      nlinarith only [Real.sin_sq_add_cos_sq φ, sq_pos_of_ne_zero hcos.ne']
     nlinarith
   have hQβ : hypQ c β ≠ 0 := hypQ_ne_zero hc0 hβpos hβπ hc
   have hQφ : hypQ c φ ≠ 0 := hypQ_ne_zero hc0 hφpos hπ hc
   have hne_n : ∀ θ ∈ Set.uIcc (0 : ℝ) φ, 1 - n * Real.sin θ ^ 2 ≠ 0 := by
     intro θ _
     have hs := Real.sin_sq_le_one θ
-    nlinarith [hs, hn, hnc, hc]
+    nlinarith only [hs, hn, hnc, hc]
   have hne_n' : ∀ θ ∈ Set.uIcc (0 : ℝ) β, 1 - n' * Real.sin θ ^ 2 ≠ 0 := by
     intro θ _
     have hs := Real.sin_sq_le_one θ
-    nlinarith [hs, hn'pos, hn'lt, hc]
+    nlinarith only [hs, hn'pos, hn'lt, hc]
   have haux := ellipticPiInc_eq_aux_of_ne hc hne_n
   have haux' := ellipticPiInc_eq_aux_of_ne hc hne_n'
   have hinter := ellipticPiAux_interchange hc β φ
@@ -552,12 +552,12 @@ theorem ellipticPiInc_Pconstructible_hyp_exchange {c n φ : ℝ}
     pconstructible
   have hn'pos : 0 < n' := by
     rw [hn'def]
-    nlinarith [hlt, hn, hc0]
+    nlinarith only [hlt, hn, hc0]
   have hn'lt : n' < c := by
     rw [hn'def]
     have hcos : 0 < Real.cos φ := Real.cos_pos_of_mem_Ioo ⟨by linarith [Real.pi_pos], hπ⟩
     have hs : Real.sin φ ^ 2 < 1 := by
-      nlinarith [Real.sin_sq_add_cos_sq φ, sq_pos_of_ne_zero hcos.ne']
+      nlinarith only [Real.sin_sq_add_cos_sq φ, sq_pos_of_ne_zero hcos.ne']
     nlinarith
   have hpole' : c / n' * Real.sin β ^ 2 < 1 := by
     rw [hβsin]
@@ -650,10 +650,10 @@ theorem hypDB_sq_diag {c n φ : ℝ} (hc0 : 0 < c) (hc : c < 1)
   rw [hdiag]
   have hden : c - c * Real.sin φ ^ 2 ≠ 0 := by
     have hw2 : 0 < Real.cos φ ^ 2 := sq_pos_of_ne_zero hcos
-    nlinarith [hs, hw2, hc0]
+    nlinarith only [hs, hw2, hc0]
   have h1ms : 1 - Real.sin φ ^ 2 ≠ 0 := by
     have hw2 : 0 < Real.cos φ ^ 2 := sq_pos_of_ne_zero hcos
-    nlinarith [hs, hw2]
+    nlinarith only [hs, hw2]
   field_simp [hcos, hden, h1ms, hc0.ne']
   have hcos2 : Real.cos φ ^ 2 = 1 - Real.sin φ ^ 2 := by linarith [hs]
   rw [hcos2]
@@ -745,7 +745,7 @@ theorem hasDerivAt_hypDiagRHS {c n φ : ℝ} (hc0 : 0 < c) (hc : c < 1)
     have hdivpos : 0 < (1 - n * Real.sin φ ^ 2)
         * (1 - hypDom c n * Real.sin φ ^ 2) / Real.cos φ ^ 2 := by
       rw [← hBsub]
-      nlinarith [hB]
+      nlinarith only [hB]
     have hw2 : 0 < Real.cos φ ^ 2 := sq_pos_of_ne_zero hcos
     by_contra h
     have hle0 : 1 - hypDom c n * Real.sin φ ^ 2 ≤ 0 := le_of_not_gt h
@@ -758,9 +758,9 @@ theorem hasDerivAt_hypDiagRHS {c n φ : ℝ} (hc0 : 0 < c) (hc : c < 1)
     linarith
   have hω_ne : 1 - hypDom c n * Real.sin φ ^ 2 ≠ 0 := hω_pos.ne'
   have hB1 : -1 < hypDB c n φ := by
-    nlinarith [hB, sq_nonneg (hypDB c n φ - 1), sq_nonneg (hypDB c n φ + 1)]
+    nlinarith only [hB, sq_nonneg (hypDB c n φ - 1), sq_nonneg (hypDB c n φ + 1)]
   have hB2 : hypDB c n φ < 1 := by
-    nlinarith [hB, sq_nonneg (hypDB c n φ - 1), sq_nonneg (hypDB c n φ + 1)]
+    nlinarith only [hB, sq_nonneg (hypDB c n φ - 1), sq_nonneg (hypDB c n φ + 1)]
   have hcont : ContinuousOn (ellipticPiIntegrand c (hypDom c n))
       (Set.uIcc (0 : ℝ) φ) := by
     refine ContinuousOn.div continuousOn_const ?_ ?_
@@ -814,7 +814,7 @@ theorem hasDerivAt_hypDiagRHS {c n φ : ℝ} (hc0 : 0 < c) (hc : c < 1)
   ring_nf
   rw [hE2]
   ring_nf
-  nlinarith [hnum, hsin, hr, hq, hom]
+  nlinarith only [hnum, hsin, hr, hq, hom]
 
 /-- The simplified DLMF 19.7.10 identity on the `artanh` branch. -/
 theorem ellipticPiInc_eq_diag {c n φ : ℝ} (hc0 : 0 < c) (hc : c < 1)
@@ -835,7 +835,7 @@ theorem ellipticPiInc_eq_diag {c n φ : ℝ} (hc0 : 0 < c) (hc : c < 1)
     have hdivpos : 0 < (1 - n * Real.sin φ ^ 2)
         * (1 - hypDom c n * Real.sin φ ^ 2) / Real.cos φ ^ 2 := by
       rw [← hBsubφ]
-      nlinarith [hB]
+      nlinarith only [hB]
     have hw2 : 0 < Real.cos φ ^ 2 := sq_pos_of_ne_zero hcosφ
     by_contra h
     have hle0 : 1 - hypDom c n * Real.sin φ ^ 2 ≤ 0 := le_of_not_gt h
@@ -854,7 +854,7 @@ theorem ellipticPiInc_eq_diag {c n φ : ℝ} (hc0 : 0 < c) (hc : c < 1)
       exact mul_ne_zero
         (by
           have hs := Real.sin_sq_le_one t
-          nlinarith [hs, hn, hnc, hc])
+          nlinarith only [hs, hn, hnc, hc])
         (ellipticEIntegrand_pos hc t).ne'
   have hint : IntervalIntegrable (ellipticPiIntegrand c n) MeasureTheory.volume 0 φ :=
     hcont.intervalIntegrable
@@ -912,9 +912,9 @@ theorem ellipticPiInc_Pconstructible_hyp_diag {c n φ : ℝ}
       unfold hypDB
       pconstructible
     have hB1 : -1 < hypDB c n φ := by
-      nlinarith [hB, sq_nonneg (hypDB c n φ - 1), sq_nonneg (hypDB c n φ + 1)]
+      nlinarith only [hB, sq_nonneg (hypDB c n φ - 1), sq_nonneg (hypDB c n φ + 1)]
     have hB2 : hypDB c n φ < 1 := by
-      nlinarith [hB, sq_nonneg (hypDB c n φ - 1), sq_nonneg (hypDB c n φ + 1)]
+      nlinarith only [hB, sq_nonneg (hypDB c n φ - 1), sq_nonneg (hypDB c n φ + 1)]
     have hArtP : PConstructible (Real.artanh (hypDB c n φ)) :=
       artanh_Pconstructible hBP hB1 hB2
     have hcos : Real.cos φ ≠ 0 :=
@@ -931,7 +931,7 @@ theorem ellipticPiInc_Pconstructible_hyp_diag {c n φ : ℝ}
       have hdivpos : 0 < (1 - n * Real.sin φ ^ 2)
           * (1 - hypDom c n * Real.sin φ ^ 2) / Real.cos φ ^ 2 := by
         rw [← hBsub]
-        nlinarith [hB]
+        nlinarith only [hB]
       have hw2 : 0 < Real.cos φ ^ 2 := sq_pos_of_ne_zero hcos
       by_contra h
       have hle0 : 1 - hypDom c n * Real.sin φ ^ 2 ≤ 0 := le_of_not_gt h
@@ -958,7 +958,7 @@ theorem ellipticPiInc_Pconstructible_hyp_diag_gt {c n φ : ℝ}
   have hφpos : 0 < φ := by
     rcases eq_or_lt_of_le h0 with rfl | h
     · simp at hdiag
-      nlinarith [hdiag, hn]
+      nlinarith only [hdiag, hn]
     · exact h
   have hcos : Real.cos φ ≠ 0 :=
     (Real.cos_pos_of_mem_Ioo ⟨by linarith [Real.pi_pos, h0], hπ⟩).ne'
@@ -1034,9 +1034,9 @@ theorem ellipticPiInc_Pconstructible_hyp_diag_gt {c n φ : ℝ}
       positivity
     have hAlt : n1 * (1 - n1) / (c - n1) < 1 := by
       rw [div_lt_one (by linarith [hn1lt])]
-      nlinarith [hgt1]
+      nlinarith only [hgt1]
     rw [hdiagB]
-    nlinarith [hApos, hAlt]
+    nlinarith only [hApos, hAlt]
   have hPiP : PConstructible (ellipticPiInc c n1 p1) :=
     ellipticPiInc_Pconstructible_hyp_diag hcP hn1P hp1P hc0 hc hn1pos hn1lt
       hp1pos.le hp1lt hB1
@@ -1063,9 +1063,9 @@ theorem ellipticPiInc_Pconstructible_hyp_diag_all {c n φ : ℝ}
         rw [div_lt_one (by linarith)]
         nlinarith
       rw [hdiagB]
-      nlinarith [hApos, hAlt]
+      nlinarith only [hApos, hAlt]
     exact ellipticPiInc_Pconstructible_hyp_diag hcP hnP hφP hc0 hc hn hnc h0 hπ hB
-  · have hsquare : (1 - n) ^ 2 = 1 - c := by nlinarith [heq]
+  · have hsquare : (1 - n) ^ 2 = 1 - c := by nlinarith only [heq]
     have hsqrt : Real.sqrt (1 - c) = 1 - n := by
       rw [← hsquare]
       exact Real.sqrt_sq (by linarith)

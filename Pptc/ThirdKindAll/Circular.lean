@@ -152,7 +152,7 @@ theorem circK_lt_one {n : ℝ} (hn : n < 0) : circK n < 1 := by
   have hsum : 0 < circP n + circQ n - 1 := by nlinarith
   have hmul : (circP n + circQ n) * circK n = 1 := by
     rw [circK]; nlinarith
-  nlinarith [mul_pos hsum hk, hmul]
+  nlinarith only [mul_pos hsum hk, hmul]
 
 theorem circD_pos {c n : ℝ} (hc0 : 0 < c) (hn : n < 0) : 0 < circD c n := by
   rw [circD]; linarith
@@ -431,10 +431,10 @@ theorem circ_pointwise_alg {c k u : ℝ} (hc0 : 0 < c) (hc1 : c < 1) (hk0 : 0 < 
     rw [hadef, div_pow, Real.sq_sqrt hp2.le]
   have hsin_le : sinth ^ 2 ≤ 1 := by
     rw [hs, div_pow, div_le_one (by positivity)]
-    nlinarith [sq_nonneg (u ^ 2 - 1)]
+    nlinarith only [sq_nonneg (u ^ 2 - 1)]
   have hDelta2 : Delta ^ 2 = 1 - c * sinth ^ 2 := by
     rw [hDel]
-    exact Real.sq_sqrt (by nlinarith [hsin_le, hc0, hc1])
+    exact Real.sq_sqrt (by nlinarith only [hsin_le, hc0, hc1])
   have hDelta0 : 0 ≤ Delta := by rw [hDel]; positivity
   have hwpos : 0 < w := by rw [hw]; positivity
   have hspeed_sq : ((cosT - b) ^ 2 + a ^ 2)
@@ -594,11 +594,11 @@ theorem hasDerivAt_circG {c n : ℝ} (hc0 : 0 < c) (hc : c < 1) (hn : n < 0) (θ
     set W : ℝ := Real.sqrt (-n) with hW
     set X : ℝ := Real.sqrt (c - n) with hX
     have hU2 : U ^ 2 = 1 - c * Real.sin θ ^ 2 := by
-      rw [hU]; exact Real.sq_sqrt (by nlinarith [hsinle, hc0, hc])
+      rw [hU]; exact Real.sq_sqrt (by nlinarith only [hsinle, hc0, hc])
     have hV2 : V ^ 2 = 1 - n := by rw [hV]; exact Real.sq_sqrt (by linarith)
     have hW2 : W ^ 2 = -n := by rw [hW]; exact Real.sq_sqrt (by linarith)
     have hX2 : X ^ 2 = c - n := by rw [hX]; exact Real.sq_sqrt (by linarith)
-    have hUpos : 0 < U := by rw [hU]; exact Real.sqrt_pos.mpr (by nlinarith [hsinle, hc0, hc])
+    have hUpos : 0 < U := by rw [hU]; exact Real.sqrt_pos.mpr (by nlinarith only [hsinle, hc0, hc])
     have hVpos : 0 < V := by rw [hV]; exact Real.sqrt_pos.mpr (by linarith)
     have hWpos : 0 < W := by rw [hW]; exact Real.sqrt_pos.mpr (by linarith)
     have hXpos : 0 < X := by rw [hX]; exact Real.sqrt_pos.mpr (by linarith)
@@ -608,7 +608,7 @@ theorem hasDerivAt_circG {c n : ℝ} (hc0 : 0 < c) (hc : c < 1) (hn : n < 0) (θ
       linarith
     have hUinv : U⁻¹ = U / (1 - c * Real.sin θ ^ 2) := by
       have hden : 1 - c * Real.sin θ ^ 2 ≠ 0 := by
-        nlinarith [hsinle, hc0, hc]
+        nlinarith only [hsinle, hc0, hc]
       rw [eq_div_iff hden]
       field_simp [hUpos.ne']
       rw [hU2]
@@ -617,9 +617,9 @@ theorem hasDerivAt_circG {c n : ℝ} (hc0 : 0 < c) (hc : c < 1) (hn : n < 0) (θ
       rw [mul_comm]; exact hwpos.ne'
     rw [hUinv]
     field_simp [hUpos.ne', hVpos.ne', hWpos.ne', hXpos.ne', hwpos.ne', hwpos',
-      (by nlinarith [hsinle, hc0, hc] : 1 - c * Real.sin θ ^ 2 ≠ 0)]
+      (by nlinarith only [hsinle, hc0, hc] : 1 - c * Real.sin θ ^ 2 ≠ 0)]
     field_simp [hUpos.ne', hVpos.ne', hWpos.ne', hXpos.ne', hwpos.ne', hwpos',
-      (by nlinarith [hsinle, hc0, hc] : 1 - c * Real.sin θ ^ 2 ≠ 0)]
+      (by nlinarith only [hsinle, hc0, hc] : 1 - c * Real.sin θ ^ 2 ≠ 0)]
     have hU4 : U ^ 4 = (1 - c * Real.sin θ ^ 2) ^ 2 := by
       rw [show U ^ 4 = (U ^ 2) ^ 2 by ring, hU2]
     have hcos2 : Real.cos θ ^ 2 = 1 - Real.sin θ ^ 2 := by linarith [hsin]
