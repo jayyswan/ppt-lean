@@ -187,7 +187,7 @@ private lemma monomialArc_exists (n : ℕ)
       simpa using PConstructible.base_one
     · simpa [zero_pow hn] using zero_Pconstructible
   exact graphArcLength_inverse_Pconstructible
-    (PConstructibleCurve.poly_graph (Polynomial.X ^ n) hdeg)
+    (PConstructibleCurve.poly_graph_rat (Polynomial.X ^ n) hdeg)
     (fun t : ℝ => t ^ n) hmem hdiff hC1 zero_Pconstructible hfa hL hL0
 
 -- Theorem: the abscissa `b` with `arcLengthOf (fun t => (t, t²)) 0 b = 1/2` (N2). Its value

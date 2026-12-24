@@ -214,7 +214,7 @@ theorem halfParabola_PConstructibleCurve :
     simp only [Set.mem_ofPred_eq]
     rw [aeval_halfX2]
   rw [hset]
-  exact PConstructibleCurve.poly_graph _ (by compute_degree!)
+  exact PConstructibleCurve.poly_graph_rat _ (by compute_degree!)
 
 /-! ### The half-parabola as a cubic pair
 

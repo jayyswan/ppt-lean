@@ -87,6 +87,17 @@ theorem rat_Pconstructible (q : ℚ) : PConstructible (q : ℝ) := by
   convert PConstructible.div h1 h2
   exact Rat.cast_def q
 
+-- Theorem: the graph of a rational polynomial of degree at most 6 is constructible, the
+-- rational-coefficient case of `PConstructibleCurve.poly_graph`.
+theorem PConstructibleCurve.poly_graph_rat (p : Polynomial ℚ) (hdeg : p.natDegree ≤ 6) :
+    PConstructibleCurve {pt : ℝ × ℝ | pt.2 = Polynomial.aeval pt.1 p} := by
+  have h := PConstructibleCurve.poly_graph (p.map (algebraMap ℚ ℝ))
+    (fun n => by
+      rw [Polynomial.coeff_map]
+      exact rat_Pconstructible (p.coeff n))
+    (Polynomial.natDegree_map_le.trans hdeg)
+  simpa only [Polynomial.eval_map_algebraMap] using h
+
 -- Theorem: the old three-stop text constructor, recovered from the general constructor at
 -- the stored handle settings and spinner box size.
 theorem PConstructibleCurve.text_of_wellFormed (T : TextBox) (hT : T.WellFormed) :
@@ -454,7 +465,7 @@ theorem root_Pconstructible_le_six {x : ℝ} {p : Polynomial ℚ} (hp : p ≠ 0)
   have huniq : ∀ t : ℝ, Polynomial.aeval t p = 0 → (q₁ : ℝ) ≤ t → t ≤ (q₂ : ℝ) → t = x :=
     fun t ht hlo hhi => hunroot t (by rw [Polynomial.IsRoot, ← heval]; exact ht) hlo hhi
   -- The graph of `p`, cropped to that window, meets the horizontal axis exactly once.
-  have hS := PConstructibleCurve.restrict (PConstructibleCurve.poly_graph p hdeg)
+  have hS := PConstructibleCurve.restrict (PConstructibleCurve.poly_graph_rat p hdeg)
     (q₁ : ℝ) (q₂ : ℝ) (-1) 1 (rat_Pconstructible q₁) (rat_Pconstructible q₂)
     (neg_Pconstructible PConstructible.base_one) PConstructible.base_one
   refine abscissa_Pconstructible hS zero_Pconstructible ?_
@@ -546,7 +557,7 @@ theorem powerLaw_root_pos_Pconstructible {n : ℕ} (hn : 6 < n) {a : ℚ} (ha : 
   have hS := PConstructibleCurve.restrict (PConstructibleCurve.power_law a (n : ℚ))
     (q₁ : ℝ) (q₂ : ℝ) (-(M : ℝ)) (M : ℝ) (rat_Pconstructible q₁) (rat_Pconstructible q₂)
     (neg_Pconstructible (nat_Pconstructible M)) (nat_Pconstructible M)
-  refine PConstructible.inter_x hS (PConstructibleCurve.poly_graph p hdeg)
+  refine PConstructible.inter_x hS (PConstructibleCurve.poly_graph_rat p hdeg)
     (x := β) (y := (a : ℝ) * β ^ n) ?_
   have hpow : ∀ u : ℝ, u ^ (((n : ℚ) : ℝ)) = u ^ n := by
     intro u
@@ -826,8 +837,8 @@ theorem segment_PConstructibleCurve (p q : ℝ × ℝ)
 
 /-! ### Polynomials with P-constructible coefficients
 
-Everything above solves polynomials with *rational* coefficients, because that is all
-`poly_graph` will draw. `cubic_bezier` will draw more: its control points are
+Everything above solves polynomials with *rational* coefficients. `cubic_bezier` handles
+more: its control points are
 P-constructible, and the Bernstein basis is an invertible rational change of basis, so
 choosing the four abscissae in arithmetic progression makes the curve the graph of an
 *arbitrary* cubic with P-constructible coefficients, over any interval with P-constructible
@@ -848,10 +859,11 @@ the coefficients between the tail and the leading term to vanish, so with a grap
 
   `n ≤ d + r + 1`.
 
-Over ℚ that reads `6 + 1 + 1 = 8`: `poly_graph` gives `d = 6`, and only the depression is
-rational. Here it reads `3 + 1 + 1 = 5`: the Bézier gives `d = 3`, and the depression again
-gives `r = 1`. The Bézier is a cubic graph, so `d` cannot be pushed higher without a new
-curve family, and one shift removes one coefficient.
+Over ℚ that reads `6 + 1 + 1 = 8`: `poly_graph_rat` gives `d = 6`, and only the depression
+is rational. Here it reads `3 + 1 + 1 = 5`: the Bézier gives `d = 3`, and the depression again
+gives `r = 1`. The Bézier is a cubic graph, so this argument stops at `d = 3`; `poly_graph`
+itself now draws P-constructible coefficients up to `d = 6`, which this section does not
+use.
 
 Unlike the degree-8 theorem this one takes P-constructible coefficients, so it iterates:
 the P-constructible reals are closed under solving any polynomial of degree at most 5 over
@@ -1454,13 +1466,13 @@ theorem root_Pconstructible_le_six_coeffs {p : Polynomial ℝ} (hp : p ≠ 0)
 /-! ### Nonics: the Bézout ceiling of the cubic Bézier
 
 Two cubic Béziers cross in `3 × 3 = 9` points, and `9` is as far as this argument reaches.
-Among the drawable families that carry P-constructible parameters rather than merely
-rational ones, the implicit equations on offer have degree `2` (the conics: `ellipse`, and
-`power_law (-1)` once an affine map has been applied) or degree `3` (`cubic_bezier`).
-`poly_graph` and `power_law` go higher, but only with rational coefficients, and `offset`
-draws higher-degree curves whose implicit equations are not in usable form. So `9` is the
-largest Bézout number available here, and reaching it needs *both* curves to be genuine
-cubics.
+Among the drawable families used here, the implicit equations on offer have degree `2`
+(the conics: `ellipse`, and `power_law (-1)` once an affine map has been applied) or
+degree `3` (`cubic_bezier`). `power_law` goes higher, but only with rational coefficients,
+`poly_graph` (degree `≤ 6`, P-constructible coefficients) is not used in this section, and
+`offset` draws higher-degree curves whose implicit equations are not in usable form. So
+`9` is the largest Bézout number available here, and reaching it needs *both* curves to be
+genuine cubics.
 
 That is a real restriction, and it is what fixes the shape of this section. A cubic Bézier
 is a pair of cubics `(x t, y t)`, so its projective parametrization `[s : w] ↦ [x* : y* :
@@ -1863,7 +1875,7 @@ theorem arcLengthOf_parabolaParam (u v : ℝ) :
 theorem parabola_PConstructibleCurve :
     PConstructibleCurve
       {pt : ℝ × ℝ | pt.2 = Polynomial.aeval pt.1 ((Polynomial.X : Polynomial ℚ) ^ 2)} :=
-  PConstructibleCurve.poly_graph (Polynomial.X ^ 2) (by simp)
+  PConstructibleCurve.poly_graph_rat (Polynomial.X ^ 2) (by simp)
 
 theorem parabolaArc_Pconstructible {u v : ℝ} (hu : PConstructible u) (hv : PConstructible v)
     (huv : u ≤ v) : PConstructible (arcLengthOf parabolaParam u v) := by
@@ -2744,7 +2756,7 @@ theorem cos_graph_PConstructibleCurve :
 -- Theorem: the diagonal `y = x` is a P-constructible curve.
 theorem diagonal_PConstructibleCurve :
     PConstructibleCurve {p : ℝ × ℝ | p.2 = p.1} := by
-  simpa using PConstructibleCurve.poly_graph (Polynomial.X : Polynomial ℚ) (by simp)
+  simpa using PConstructibleCurve.poly_graph_rat (Polynomial.X : Polynomial ℚ) (by simp)
 
 -- Theorem: the cosine has a fixed point, and it lies in `[0, 1]`.
 --

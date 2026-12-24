@@ -35,7 +35,7 @@ arithmetic operations (`+ - * /`) from `1`, together with intersecting a point o
 of two constructible curves or reading off a coordinate extreme of a compact curve,
 and `PConstructibleCurve : Set (ℝ × ℝ) → Prop` for
 point-sets reachable from a finite sequence of curve constructions (axis-aligned
-ellipses, axis-aligned rectangles, degree-≤6 polynomial graphs with rational
+ellipses, axis-aligned rectangles, degree-≤6 polynomial graphs with P-constructible
 coefficients, power laws, the exponential `y = 2 ^ x`, the sine curve `y = sin x`,
 cubic Bézier curves with P-constructible control points) and the geometric operations of
 translating along either axis, scaling either axis, rotating by whole-degree increments,
@@ -224,10 +224,21 @@ inductive PConstructibleCurve : Set (ℝ × ℝ) → Prop
             (p.2 = cy - height / 2 ∨ p.2 = cy + height / 2)) ∨
           (cy - height / 2 ≤ p.2 ∧ p.2 ≤ cy + height / 2 ∧
             (p.1 = cx - width / 2 ∨ p.1 = cx + width / 2))}
-  -- The graph of a polynomial of degree ≤ 6 with rational (not merely
-  -- `PConstructible`) coefficients.
-  | poly_graph (p : Polynomial ℚ) (hdeg : p.natDegree ≤ 6) :
-      PConstructibleCurve {pt : ℝ × ℝ | pt.2 = Polynomial.aeval pt.1 p}
+  -- The graph of a polynomial of degree ≤ 6 with `PConstructible` coefficients.
+  -- Modelling: an order-6 polynomial trendline through seven points at `x = 1, …, 7` is
+  -- the interpolant of the seven values, and in Microsoft Graph each value can be set by
+  -- dragging its column to a constructed level. Interpolation at seven fixed nodes is
+  -- invertible, so every such coefficient vector is reached; any finite window of the graph
+  -- follows by rescaling.
+  --
+  -- This idealizes the dragged value (and the pixels) as exact, although the program stores
+  -- a rounded number. See `notes/ppt-curves/PROBE-RESULTS-batch2.md`, probe F5.
+  --
+  -- The degree bound is the largest order of trendline the program offers. The rational
+  -- coefficient case is `PConstructibleCurve.poly_graph_rat` in `Pptc/Basic.lean`.
+  | poly_graph (p : Polynomial ℝ) (hp : ∀ n, PConstructible (p.coeff n))
+      (hdeg : p.natDegree ≤ 6) :
+      PConstructibleCurve {pt : ℝ × ℝ | pt.2 = p.eval pt.1}
   -- A power-law curve `y = a * x ^ b` for `x > 0`, with rational `a`, `b`. When the
   -- exponent is positive the curve is drawn all the way down to the origin, so the point
   -- `(0, 0)` is included: a positive-exponent power law is continuous at `0` with value
@@ -262,10 +273,9 @@ inductive PConstructibleCurve : Set (ℝ × ℝ) → Prop
   -- over the parameter interval `[0, 1]`. This is the curve tool of the drawing program:
   -- two endpoints (`p₁`, `p₄`) plus two handles (`p₂`, `p₃`).
   --
-  -- Unlike `poly_graph` this is a *parametric* curve, so it is genuinely new in two ways:
-  -- its coefficients are `PConstructible` rather than rational, and it need not be the
-  -- graph of a function of `x` (both coordinates move cubically in `t`, so the curve may
-  -- double back over an abscissa, or close up into a loop).
+  -- Unlike `poly_graph` this is a *parametric* curve: it need not be the graph of a
+  -- function of `x` (both coordinates move cubically in `t`, so the curve may double back
+  -- over an abscissa, or close up into a loop).
   --
   -- No non-degeneracy hypothesis is imposed. Coincident control points are legal input to
   -- the drawing program and still produce a drawable stroke; with all four equal the image

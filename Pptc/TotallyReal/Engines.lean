@@ -47,9 +47,9 @@ quartic) with a drawable power law. Isolating the crossing with `restrict` and
 
 ## The quartic graph
 
-`poly_graph` only draws polynomials of degree `≤ 6` with *rational* coefficients, and a
-cubic Bézier cannot trace a quartic graph, so the quartic graph of Lemma Q is not
-available directly. It is reached instead by depressing the quartic and rescaling: with
+`poly_graph` now draws the quartic graph of Lemma Q directly. The construction below does
+not rely on that: it uses only rational coefficients, reaching the graph by depressing the
+quartic and rescaling: with
 `z = x + c₃/4` the monic quartic becomes `z⁴ + a z² + b z + c`, and if `a ≠ 0` then with
 `λ = √|a|` the substitution `z = λ w` turns `z⁴ + a z²` into `λ⁴ (w⁴ ± w²)`, which is
 `poly_graph (X⁴ + X²)` or `poly_graph (X⁴ − X²)` pushed through `scale_x λ` and
@@ -137,7 +137,7 @@ theorem quarticGraph_PConstructibleCurve {c₀ c₁ c₂ c₃ : ℝ}
       PConstructibleCurve (quarticGraph c₀ c₁ c₂ c₃ 1) := by
     intro sigma lam hlam hlam0 hkey
     have hlam4 : PConstructible (lam ^ 4) := pow_Pconstructible hlam 4
-    have hbase := PConstructibleCurve.poly_graph (X ^ 4 + C sigma * X ^ 2) (hdeg sigma)
+    have hbase := PConstructibleCurve.poly_graph_rat (X ^ 4 + C sigma * X ^ 2) (hdeg sigma)
     have hshear := linearMap_PConstructibleCurve ((hbase.scale_x hlam).scale_y hlam4)
       PConstructible.base_one zero_Pconstructible hb PConstructible.base_one
     have hcurve := translate_PConstructibleCurve hshear (neg_Pconstructible he) hc

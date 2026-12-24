@@ -383,7 +383,7 @@ theorem hyp_neg_half_arcLength_Pconstructible {n : ℕ} (hn : 2 ≤ n) (hn6 : n 
   have hdeg : (Polynomial.X ^ n : Polynomial ℚ).natDegree ≤ 6 := by
     rw [Polynomial.natDegree_X_pow]; exact hn6
   have hcurve := PConstructibleCurve.scale_y
-    (PConstructibleCurve.poly_graph (Polynomial.X ^ n) hdeg)
+    (PConstructibleCurve.poly_graph_rat (Polynomial.X ^ n) hdeg)
     (PConstructible.div hb (nat_Pconstructible n))
   have hlen : PConstructible (arcLengthOf (fun t : ℝ => (t, (b / n) * t ^ n)) 0 X) := by
     refine PConstructible.arc_length hcurve (fun t : ℝ => (t, (b / n) * t ^ n)) hX0.le
@@ -495,7 +495,7 @@ theorem arcLengthOf_affineImageGraph_pow_Pconstructible {n : ℕ} (hn : 2 ≤ n)
   have hcurve := PConstructibleCurve.translate_y
     (PConstructibleCurve.translate_x
       (linearMap_PConstructibleCurve
-        (PConstructibleCurve.poly_graph (Polynomial.X ^ n) hdeg) ha hb hc hd) he) hf
+        (PConstructibleCurve.poly_graph_rat (Polynomial.X ^ n) hdeg) ha hb hc hd) he) hf
   refine PConstructible.arc_length hcurve
     (fun t : ℝ => (a * t + b * t ^ n + e, c * t + d * t ^ n + f)) hX0 ?_ hinj
       ?_ ?_ ?_ ?_ ?_ ?_

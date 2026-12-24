@@ -95,7 +95,7 @@ private theorem affineLine_PConstructibleCurve {a b : ℝ} (ha : PConstructible 
     (hb : PConstructible b) : PConstructibleCurve (affineLine a b) := by
   -- The graph of the identity.
   have hgraph : PConstructibleCurve {pt : ℝ × ℝ | pt.2 = pt.1} := by
-    have h := PConstructibleCurve.poly_graph (Polynomial.X : Polynomial ℚ) (by simp)
+    have h := PConstructibleCurve.poly_graph_rat (Polynomial.X : Polynomial ℚ) (by simp)
     simpa [Polynomial.aeval_X] using h
   -- Scaling the `y` axis by `-a`.
   have hscaled : PConstructibleCurve {pt : ℝ × ℝ | pt.2 = -(a * pt.1)} := by
