@@ -1,6 +1,6 @@
 # Plan: file layout of `Pptc/`
 
-Status: **revision 2, 2026-12-24. Nothing has been moved.**
+Status: **revision 3, 2026-12-24. Nothing has been moved.**
 
 Decided with the user: folders are by subject, `Basic.lean` goes away, and the layout must
 fix four things: results are hard to find, the top level is cluttered, some files are huge,
@@ -27,18 +27,21 @@ Pptc/
   Defs/                  Curves, TextBox
   Tactic.lean, Tactic/   unchanged
 
-  Geometry/              what the drawing operations give
+  Geometry/              tools that the other folders build on
     Rationals            [Basic 1–172]
     Coordinates          [Basic 173–282]   coordinates, square roots, distances
     Intersections        [Basic 283–424]
-    Bezier               [Basic 783–837]
+    Bezier               [Basic 720–837]   segments and cubic Béziers
     Translation          [translate_PConstructibleCurve, from Basic 2207–2243]
     Transforms           [Basic 2892–3331]
-    BoundingBox/         Edges (was Box), PolynomialGraph (was BoxGraph),
-                         SineCheck (was BoxSine)
+    BoundingBox          (was Box)
+
+  Shapes/                results about particular figures, built on the folders above
+                         and below
     Offset/              ParallelCurves (was Offset), BoundingBox (was BoxOffset),
                          Speed, ParabolaInversion (was OffsetInversion/*)
     Warp/                Bilinear
+    BoundingBox/         PolynomialGraph (was BoxGraph), SineCheck (was BoxSine)
 
   Elementary/            reachable transcendentals
     Pi                   [Basic 1660–1747]   π and arccos
@@ -52,7 +55,7 @@ Pptc/
 
   Algebraic/             which roots are reachable
     DegreeAtMost6        [Basic 425–487]
-    DegreeAtMost8        [Basic 488–782]
+    DegreeAtMost8        [Basic 488–719]
     Polynomials          [Basic 838–1204]   constructible coefficients
     Sextics              [Basic 1205–1465]
     BezierCeiling        [Basic 1466–1659]
@@ -118,7 +121,15 @@ see instances or `simp` attributes, so the build is the real test.
 23 modules and `Pptc.lean` import it. Each gets the pieces it uses; a section scan gives a
 first list and the compiler finishes it. The algebraic files that import it use nothing
 elliptic, so editing elliptic integrals should stop rebuilding `DegreeSeven`, `Octic` and
-the rest. `Geometry/Offset` does use `Elliptic/SecondKind`.
+the rest. `Shapes/Offset` does use `Elliptic/SecondKind`.
+
+**Links between folders.** `Geometry` and `Shapes` are separate so that the tools do not
+depend on what is built with them; with one folder, `Geometry` depended both ways on
+`Algebraic`, `Elementary` and `Elliptic`. The segment lemmas (`Basic` 720–782) sit after
+`end AlgebraicNumbers` and move to `Geometry/Bezier` for the same reason. One two-way link
+is left and accepted: `Geometry/Transforms` uses sine, cosine and arccos from
+`Elementary`, which in turn uses `Geometry`. `depgraph_after.py` predicts the graph and
+reports these links.
 
 ## 5. Finding things
 

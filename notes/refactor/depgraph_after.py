@@ -18,7 +18,7 @@ SPLITS = {
     "Basic": [
         ("Geometry.Rationals", 1), ("Geometry.Coordinates", 173),
         ("Geometry.Intersections", 283), ("Algebraic.DegreeAtMost6", 425),
-        ("Algebraic.DegreeAtMost8", 488), ("Geometry.Bezier", 783),
+        ("Algebraic.DegreeAtMost8", 488), ("Geometry.Bezier", 720),
         ("Algebraic.Polynomials", 838), ("Algebraic.Sextics", 1205),
         ("Algebraic.BezierCeiling", 1466), ("Elementary.Pi", 1660),
         ("Elementary.ExpLog", 1748), ("Elementary.LambertW", 1975),
@@ -51,12 +51,12 @@ DELETED = {"TotallyReal", "Taylor.Main", "ThirdKindCirc"}
 
 RENAMES = {
     "Curves": "Defs.Curves", "TextBox": "Defs.TextBox",
-    "Box": "Geometry.BoundingBox.Edges", "BoxGraph": "Geometry.BoundingBox.PolynomialGraph",
-    "BoxSine": "Geometry.BoundingBox.SineCheck", "Offset": "Geometry.Offset.ParallelCurves",
-    "BoxOffset": "Geometry.Offset.BoundingBox", "OffsetInversion.Speed": "Geometry.Offset.Speed",
-    "OffsetInversion.Parabola": "Geometry.Offset.ParabolaInversion",
+    "Box": "Geometry.BoundingBox", "BoxGraph": "Shapes.BoundingBox.PolynomialGraph",
+    "BoxSine": "Shapes.BoundingBox.SineCheck", "Offset": "Shapes.Offset.ParallelCurves",
+    "BoxOffset": "Shapes.Offset.BoundingBox", "OffsetInversion.Speed": "Shapes.Offset.Speed",
+    "OffsetInversion.Parabola": "Shapes.Offset.ParabolaInversion",
     "OffsetInversion.Projectile": "Elementary.ProjectileAngle",
-    "Warp.Bilinear": "Geometry.Warp.Bilinear",
+    "Warp.Bilinear": "Shapes.Warp.Bilinear",
     "Octic.Engine": "Algebraic.Octic.QuarticPowerLaw",
     "Octic.Main": "Algebraic.Octic.AllOctics",
     "TotallyReal.Engines": "Algebraic.TotallyReal.RootExtraction",
@@ -94,6 +94,7 @@ GROUPS = {
     "Defs": ("Defs and Tactic", "#e9ecef"),
     "Tactic": ("Defs and Tactic", "#e9ecef"),
     "Geometry": ("Geometry", "#ffc9c9"),
+    "Shapes": ("Shapes", "#99e9f2"),
     "Elementary": ("Elementary", "#ffec99"),
     "Algebraic": ("Algebraic", "#b2f2bb"),
     "Elliptic": ("Elliptic", "#a5d8ff"),
@@ -235,7 +236,7 @@ def main():
         if a < b and (b, a) in links:
             print(f"both ways: {a} <-> {b}; e.g. {sorted(pairs)[0]} and {sorted(links[(b, a)])[0]}")
     for name in ["Geometry.Rationals", "Geometry.Bezier", "Geometry.Transforms",
-                 "Geometry.Offset.ParallelCurves", "Elementary.LaplaceLimit", "Gamma.Thirds",
+                 "Shapes.Offset.ParallelCurves", "Elementary.LaplaceLimit", "Gamma.Thirds",
                  "Algebraic.DegreeSeven.Companion", "Elliptic.ThirdKind.Setup"]:
         print(f"  {name} <- {mods[name]['imports']}")
 
