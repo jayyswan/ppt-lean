@@ -556,9 +556,45 @@ reachable ranges. -/
 def WarpPreset.HandleInRange (k : WarpPreset) (a b : ℝ) : Prop :=
   a ∈ k.handleRange 0 ∧ b ∈ k.handleRange 1
 
-set_option maxHeartbeats 1000000 in
--- Finite case split over all 32 presets and their three settings; the default limit is not
--- enough for the `simp_all` normalization below. This raises the budget for this lookup only.
+/-! The range check below is a case split over all 32 presets. It is one lemma per handle and
+setting, rather than one proof, so that Lean can elaborate the six cases in parallel. -/
+
+local macro "warp_range_case" k:ident : tactic =>
+  `(tactic| (cases $k:ident <;>
+    simp_all [WarpPreset.handleValue, WarpPreset.stops, WarpPreset.handleRange,
+      WarpPreset.stopRange] <;>
+    norm_num))
+
+private theorem WarpPreset.mem_range_first_default (k : WarpPreset)
+    (h : (k.handleValue 0 .default).isSome) :
+    ((k.handleValue 0 .default).getD 0 : ℝ) ∈ k.handleRange 0 := by
+  warp_range_case k
+
+private theorem WarpPreset.mem_range_first_min (k : WarpPreset)
+    (h : (k.handleValue 0 .min).isSome) :
+    ((k.handleValue 0 .min).getD 0 : ℝ) ∈ k.handleRange 0 := by
+  warp_range_case k
+
+private theorem WarpPreset.mem_range_first_max (k : WarpPreset)
+    (h : (k.handleValue 0 .max).isSome) :
+    ((k.handleValue 0 .max).getD 0 : ℝ) ∈ k.handleRange 0 := by
+  warp_range_case k
+
+private theorem WarpPreset.mem_range_second_default (k : WarpPreset)
+    (h : (k.handleValue 1 .default).isSome) :
+    ((k.handleValue 1 .default).getD 0 : ℝ) ∈ k.handleRange 1 := by
+  warp_range_case k
+
+private theorem WarpPreset.mem_range_second_min (k : WarpPreset)
+    (h : (k.handleValue 1 .min).isSome) :
+    ((k.handleValue 1 .min).getD 0 : ℝ) ∈ k.handleRange 1 := by
+  warp_range_case k
+
+private theorem WarpPreset.mem_range_second_max (k : WarpPreset)
+    (h : (k.handleValue 1 .max).isSome) :
+    ((k.handleValue 1 .max).getD 0 : ℝ) ∈ k.handleRange 1 := by
+  warp_range_case k
+
 /-- Every value a three-stop setting can select lies in the handle's reachable range. This is
 what lets the old `HandleSetting` outlines be recovered as special cases of `outlineAt`. -/
 theorem WarpPreset.handleValue_mem_handleRange {k : WarpPreset} {i : ℕ} {s : HandleSetting}
@@ -566,17 +602,17 @@ theorem WarpPreset.handleValue_mem_handleRange {k : WarpPreset} {i : ℕ} {s : H
     ((k.handleValue i s).getD 0 : ℝ) ∈ k.handleRange i := by
   cases i with
   | zero =>
-      cases k <;> cases s <;>
-        simp_all [WarpPreset.handleValue, WarpPreset.stops, WarpPreset.handleRange,
-          WarpPreset.stopRange] <;>
-        norm_num
+      cases s
+      · exact mem_range_first_default k h
+      · exact mem_range_first_min k h
+      · exact mem_range_first_max k h
   | succ i =>
       cases i with
       | zero =>
-          cases k <;> cases s <;>
-            simp_all [WarpPreset.handleValue, WarpPreset.stops, WarpPreset.handleRange,
-              WarpPreset.stopRange] <;>
-            norm_num
+          cases s
+          · exact mem_range_second_default k h
+          · exact mem_range_second_min k h
+          · exact mem_range_second_max k h
       | succ i =>
           cases s <;>
             simp_all [WarpPreset.handleValue, WarpPreset.stops, WarpPreset.handleRange]
