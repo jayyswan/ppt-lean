@@ -1,97 +1,149 @@
 # Plan: file layout of `Pptc/`
 
-Status: **proposal, 2026-12-24. Nothing has been moved.** Three decisions are open (§6).
+Status: **revision 2, 2026-12-24. Nothing has been moved.**
 
-## 1. What is wrong now
-
-- 133 modules, 65k lines (not counting `Scratch/`). 43 modules are not reachable from
-  `Pptc.lean`, so a plain `lake build` never checks them: all of `Hypergeometric/` (30),
-  `GammaRational` (8), `JacobiAddition`, `JacobiHalving`, `ThirdKindCirc`, the
-  `TotallyReal.lean` aggregator and `Warp/Bilinear`. `Hypergeometric/GraphsClass.lean`
-  currently fails with a heartbeat timeout.
-- `Basic.lean` is 5254 lines and 43 sections. In the editor, re-checking it after an edit
-  took 10 s (near the end), 19 s (middle) and 26 s (near the top), measured with stock Lean.
-- The top level holds 25 files that mix the core (`Defs`, `Tactic`) with single topics.
-  Third-kind integrals are spread over `ThirdKind.lean`, `ThirdKindCirc.lean`,
-  `ThirdKindAll/` and the last third of `Basic.lean`.
-- Every algebraic development imports `Basic`, so an edit to the elliptic integrals there
-  rebuilds `DegreeSeven`, `Octic`, `Nonic`, `TotallyReal`, `Solvable` and `Taylor`.
-
-## 2. Target layout
+Decided with the user: folders are by subject, `Basic.lean` goes away, and the layout must
+fix four things: results are hard to find, the top level is cluttered, some files are huge,
+and many names are vague. The specific folders and names below are a proposal.
 
 Declaration names do not change (everything stays in `namespace Pconstructible`). Only
 module names and `import` lines change.
 
+## 1. Naming rules
+
+1. A file is named for the result or object it covers. No `Basic`, `Main` or `Engine`.
+   (`Defs` stays.)
+2. A module docstring opens with one line stating its headline result.
+3. A file over about 1000 lines gets a second look. It is split if it has natural parts.
+
+## 2. Layout
+
+`(was …)` gives the current file. `[a–b]` gives line ranges of `Basic.lean` or of the file
+named, in the working copy of 2026-12-24.
+
 ```
 Pptc/
-  Defs.lean            unchanged (cited about 127 times in notes/)
-  Tactic.lean, Tactic/ unchanged
-  Basic.lean           becomes an umbrella: imports Basic/* and the two Elliptic files
-  Basic/               split of the current Basic.lean (§3)
-  Core/                Curves, TextBox, Box
-  Drawing/             BoxGraph, BoxOffset, BoxSine, Offset, OffsetInversion/, Warp/
-  Algebraic/           DegreeSeven, Octic/, Nonic/, NonicReal/, TotallyReal(/),
-                       Solvable/, Taylor/
-  Elliptic/            SecondKind, FirstKind, ThirdKindClosed (from Basic),
-                       ThirdKind, ThirdKindCirc, ThirdKindAll/,
-                       Jacobi, JacobiAddition, JacobiHalving, AGM,
-                       EllipticFSecondSingular, Level24, Level24Alg
-  Gamma/               Gamma, GammaFunctional, GaussMultiplicationK3, GammaRational(/)
-  Hypergeometric/      unchanged
-  HasseMinkowski/      unchanged (imports nothing else from Pptc)
+  Defs.lean              what can be drawn
+  Defs/                  Curves, TextBox
+  Tactic.lean, Tactic/   unchanged
+
+  Geometry/              what the drawing operations give
+    Rationals            [Basic 1–172]
+    Coordinates          [Basic 173–282]   coordinates, square roots, distances
+    Intersections        [Basic 283–424]
+    Bezier               [Basic 783–837]
+    Translation          [translate_PConstructibleCurve, from Basic 2207–2243]
+    Transforms           [Basic 2892–3331]
+    BoundingBox/         Edges (was Box), PolynomialGraph (was BoxGraph),
+                         SineCheck (was BoxSine)
+    Offset/              ParallelCurves (was Offset), BoundingBox (was BoxOffset),
+                         Speed, ParabolaInversion (was OffsetInversion/*)
+    Warp/                Bilinear
+
+  Elementary/            reachable transcendentals
+    Pi                   [Basic 1660–1747]   π and arccos
+    ExpLog               [Basic 1748–1974]
+    LambertW             [Basic 1975–2206]
+    LaplaceLimit         [Basic 2207–2504]
+    SineCosine           [Basic 2505–2703]
+    Dottie               [Basic 2704–2839]
+    InverseTrig          [Basic 2840–2891]
+    ProjectileAngle      (was OffsetInversion/Projectile)
+
+  Algebraic/             which roots are reachable
+    DegreeAtMost6        [Basic 425–487]
+    DegreeAtMost8        [Basic 488–782]
+    Polynomials          [Basic 838–1204]   constructible coefficients
+    Sextics              [Basic 1205–1465]
+    BezierCeiling        [Basic 1466–1659]
+    DegreeSeven/         split, see §3
+    Octic/               QuarticPowerLaw (was Engine), AllOctics (was Main),
+                         others unchanged
+    TotallyReal/         RootExtraction (was Engines), SepticsAndOctics (was Main),
+                         Chain/ (was Certificate, see §3), others unchanged
+    Nonic/               RationalNonics (was Nonic); drop the `Nonic` prefix on the rest
+    Solvable/            ComplexNumbers (was Basic), RealRoots (was Main)
+    Trinomial/           (was Taylor/) Roots (was Engine), Field, Lift,
+                         TaylorHypothesis (was Statement)
+
+  Elliptic/
+    SecondKind           [Basic 3332–3553]
+    FirstKind            [Basic 3554–4282]   includes the lemniscate constant
+    ThirdKind/           Complete [Basic 4283–5254],
+                         Setup [ThirdKind 1–396], AboveOne [ThirdKind 397–end],
+                         NegativeCharacteristic (was ThirdKindCirc),
+                         AllModuli (was ThirdKindAll/Main), rest of ThirdKindAll/
+    Jacobi, JacobiAddition, JacobiHalving
+    ArithmeticGeometricMean   (was AGM)
+    SecondSingularValue       (was EllipticFSecondSingular)
+
+  Gamma/                 one file per denominator
+    Functional           (was GammaFunctional)
+    Multiplication3      (was GaussMultiplicationK3)
+    Thirds, Quarters, Twelfths, TwentyFourths   (were Gamma, see §3)
+    Level24, Level24Identities                  (was Level24Alg)
+    AllRationals, AllRationals/                 (was GammaRational)
+
+  Hypergeometric/        Series (was Basic), RamanujanSignatures (was Signatures),
+                         GoursatQuartic/ (was V7, V7Eval, V7MobiusEval, V7Real),
+                         others unchanged
+  HasseMinkowski/        QuadraticForms (was Basic), Theorem (was Main), others unchanged
 ```
 
-## 3. Splitting `Basic.lean`
+`Basic.lean`, `TotallyReal.lean` and `Taylor/Main.lean` are deleted. The last two only
+collect imports. `NonicReal/` holds only notes and is not covered here.
 
-Checked by a text scan of declaration names: sections only depend on earlier ones, and no
-`private` declaration is used outside its own section. The compiler is the real test,
-since instances, `simp` sets and `@[pconstructible]` tags do not show up in such a scan.
+## 3. Splitting the large files
 
-| New file | Current lines | Content |
-|---|---|---|
-| `Basic/Engines` | 1–782 | reading coordinates, isolation, degree ≤ 6 and ≤ 8 |
-| `Basic/Polynomials` | 783–1659 | Bézier, constructible coefficients, sextics, nonics |
-| `Basic/ExpLog` | 1660–2504 | π, arccos, exp, ln, Lambert W, translation, Laplace limit |
-| `Basic/Trig` | 2505–2891 | sine, cosine, Dottie number, inverse trig |
-| `Basic/Transforms` | 2892–3331 | linear maps of the plane |
-| `Elliptic/SecondKind` | 3332–3553 | incomplete second kind |
-| `Elliptic/FirstKind` | 3554–4282 | incomplete first kind, lemniscate constant |
-| `Elliptic/ThirdKindClosed` | 4283–5254 | `Π(n, c)` |
+| Now | Becomes (line ranges of the current file) |
+|---|---|
+| `Basic` (5254) | the ranges in §2 |
+| `DegreeSeven` (4533) | `Companion` 1–575, `BringJerrard` 576–951, `PowerSums` 952–1229, `HermiteForm` 1230–2052, `NonSeparable` 2053–2443, `ConePoint` 2444–2664, `Certificate` 2665–3296, `StereographicLine` 3297–3957, `OnePair` 3958–end |
+| `TotallyReal/Certificate` (3561) | `Chain/Steps` 1–529, `Continuity` 530–1052, `SignChanges` 1053–1918, `Inputs` 1919–2578, `StepPolynomials` 2579–3200, `Density` 3201–end |
+| `Gamma` (1489) | `Thirds` 1–630, `Quarters` 631–985, `Twelfths` 986–1119, `TwentyFourths` 1120–end |
+| `ThirdKind` (1403) | `Setup`, `AboveOne` |
 
-Line numbers are for the working copy of 2026-12-24, which has uncommitted edits.
+Left whole, because each is one topic: `HilbertSymbol/Two` (1598), `Reciprocity`,
+`HyperbolicLower`, `YSpace`, `Existence`, `Octic/OnePair`, `Hypergeometric/Quadratic`
+(all 1000–1150).
 
-## 4. Order of work
+A text scan for `private` declarations used across the cuts found some in two files:
+`vecOf_polyOfVec` and `eval_map_ofReal` in `DegreeSeven`, and in `Certificate` three
+helpers from `Steps` plus the continuity lemmas. Those lose `private`. The scan does not
+see instances or `simp` attributes, so the build is the real test.
 
-Each step ends with a full build of what it touched and one commit.
+## 4. Removing `Basic`
+
+23 modules and `Pptc.lean` import it. Each gets the pieces it uses; a section scan gives a
+first list and the compiler finishes it. The algebraic files that import it use nothing
+elliptic, so editing elliptic integrals should stop rebuilding `DegreeSeven`, `Octic` and
+the rest. `Geometry/Offset` does use `Elliptic/SecondKind`.
+
+## 5. Finding things
+
+Add `Pptc/INDEX.md`: one line per module with its headline, generated by a script from the
+module docstrings, so that it can be regenerated and checked for drift.
+
+## 6. Order of work
+
+Each step ends with a build of what it touched and a commit.
 
 0. Wait until the uncommitted work in `Basic`, `Defs`, `BoxGraph`, `Offset`,
    `Hypergeometric/Graphs`, `OffsetInversion/Parabola`, `Taylor/Engine`,
-   `TotallyReal/Engines`, `NonicReal/` and `ThirdKindCirc` is committed.
-1. **Build coverage.** Fix `GraphsClass`, then make every module part of the default build
-   (§6, question 1). This goes first so that every later move is checked.
-2. **Split `Basic`** behind the umbrella. No importer changes.
-3. **Move folders**, one folder per commit, with `git mv`.
-4. **Narrow imports.** The algebraic files should import `Basic/*` pieces and not the
-   umbrella, so elliptic edits stop rebuilding them.
+   `TotallyReal/Engines` and `ThirdKindCirc` is committed. Line ranges are rechecked then.
+1. **Build coverage.** 43 modules are not reachable from `Pptc.lean`. Fix
+   `Hypergeometric/GraphsClass` (it times out), move `Scratch/` out of `Pptc/`, and set
+   `globs` on the library in `lakefile.toml` (exact glob still to be checked).
+2. **Split and remove `Basic`,** creating the pieces at their final paths.
+3. **Split** `DegreeSeven`, `Certificate`, `Gamma`, `ThirdKind`, one commit each.
+4. **Move and rename,** one folder per commit, with `git mv`.
+5. **Index and references.**
 
-## 5. Costs and risks
+## 7. Costs and risks
 
-- `notes/` cites `Pptc/*.lean` paths about a thousand times. Frozen notes must not be
-  rewritten, so keep an old → new path table in this file and update only live ledger
-  pages, `CLAUDE.md` and `AGENTS.md`.
+- `notes/` cites `Pptc/*.lean` paths about a thousand times. Frozen notes are not
+  rewritten; §2 serves as the old → new table. Update live ledger pages, `CLAUDE.md` and
+  `AGENTS.md`.
 - Every step forces a large rebuild, and this machine must not run a whole-project
   `lake build`. Build a few targets at a time.
 - Other sessions must not be editing during a move.
-
-## 6. Open decisions
-
-1. **How to guarantee coverage.** Recommended: move `Scratch/` out of `Pptc/`, then set
-   `globs` on the library in `lakefile.toml` so that new files cannot be forgotten
-   (the exact glob still needs checking). Alternative: list all modules in `Pptc.lean`.
-2. **Keep `Defs.lean` and `Tactic.lean` where they are?** Recommended: yes.
-3. **`HasseMinkowski` as its own library?** Recommended: not now.
-
-## Not part of this plan
-
-`Defs` needs the preset geometry from `TextBox`, but not the range lemmas at its end.
-Moving those downstream would take their check time off every clean build.
