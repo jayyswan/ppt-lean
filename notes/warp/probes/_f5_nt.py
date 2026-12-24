@@ -81,18 +81,22 @@ def graph_child():
     return found
 
 
-def bar_drag(idx, x_release, x_press=None, y_release=None, steps=60):
-    """Select East bar `idx` (sorted top to bottom) with the recipe's three clicks, then drag its end."""
+def bar_drag(idx, x_release, x_press=None, y_release=None, steps=60, jit=None):
+    """Select East bar `idx` (sorted top to bottom) with the recipe's three clicks, then drag its end.
+    jit = (dx, dy, f): press dx, dy px off the bar end (third click and drag), select clicks at fraction f of the bar."""
     a = H.grab("nt_bd")
     bs = H.screen_bars(a)
     if bs:                                                   # bars share the axis; legend keys do not
         x0 = min(b["left"] for b in bs); bs = [b for b in bs if b["left"] <= x0 + 2]
     bs = sorted(bs, key=lambda b: b["yc"]); b = bs[idx]
     y = int(round(b["yc"])); xm = (b["left"] + b["right"]) // 2
+    dx, dy = 0, 0
+    if jit: dx, dy = jit[0], jit[1]; xm = b["left"] + int(round((b["right"] - b["left"]) * jit[2]))
     # gaps stay above the double-click time, or Graph opens Format Data Point
-    H.gclick(xm, y); W(1.5, 0.7); H.gclick(xm, y); W(1.5, 0.7); H.gclick(b["right"] - 1, y); W(1.5, 0.7)
-    xp = b["right"] if x_press is None else x_press
-    drag(xp, y, x_release, y if y_release is None else y_release, steps=steps); W(2, 0.5)
+    H.gclick(xm, y); W(1.5, 0.7); H.gclick(xm, y); W(1.5, 0.7); H.gclick(b["right"] - 1 + dx, y + dy); W(1.5, 0.7)
+    xp = (b["right"] if x_press is None else x_press) + dx
+    drag(xp, y + dy, x_release, (y if y_release is None else y_release) + dy, steps=steps); W(2, 0.5)
+    b = dict(b, press=(xp, y + dy), select_x=xm)
     return b
 
 
@@ -117,12 +121,24 @@ def refresh(sh):
     activate(sh); H.esc(); H.esc()
 
 
-def inplace_resize(x_release):
-    """Drag the right-middle handle of Graph's in-place hatched border to x_release (absolute)."""
+def inplace_resize(x_release, jit=None):
+    """Drag the right-middle handle of Graph's in-place hatched border to x_release (absolute).
+    jit = (fx, fy) in [0, 1]: press at that point of the handle's measured box (default: its centre row)."""
     r = rects(); a = H.grab("nt_rs")
     x0, y0, x1, y1 = r["GRAPH9"]; ym = (y0 + y1) // 2
     row = a[ym, x1 - 8:x1 + 2].mean(1)
     xs = [x1 - 8 + i for i, v in enumerate(row) if v < 60]
     p = (xs[0] + xs[-1]) // 2 if xs else x1 - 3
-    drag(p, ym, x_release, ym, steps=50); W(2, 0.6)
-    return rects()
+    col = a[ym - 8:ym + 9, p].mean(1) if xs else []
+    ys = []                                  # the unbroken dark run through the centre row: the 5x5 handle
+    if len(col) and col[8] < 60:            # (the hatching resumes after one blank row above and below it)
+        lo_ = hi_ = 8
+        while lo_ > 0 and col[lo_ - 1] < 60: lo_ -= 1
+        while hi_ < len(col) - 1 and col[hi_ + 1] < 60: hi_ += 1
+        ys = [ym - 8 + lo_, ym - 8 + hi_]
+    box = (xs[0], ys[0], xs[-1], ys[-1]) if xs and ys else (p, ym, p, ym)       # the handle's dark square, px
+    if jit:                                  # jit = (fx, fy) in [0, 1]: press at that point of the handle's box
+        px_, py_ = int(round(box[0] + jit[0] * (box[2] - box[0]))), int(round(box[1] + jit[1] * (box[3] - box[1])))
+    else: px_, py_ = p, ym
+    drag(px_, py_, x_release, py_, steps=50); W(2, 0.6)
+    return dict(rects(), press=(px_, py_), handle=box)

@@ -57,7 +57,10 @@ import _f5_nt as N, _f5_lock as H
 SW = H.SW
 N.FAST = "--fast" in sys.argv
 SQUARES = "--squares" in sys.argv
-OUTN = "f5_nt_full" + ("_squares" if SQUARES else "") + ("_fast" if N.FAST else "") + ("_video" if "--video" in sys.argv else "") + ".json"
+JIT = int(sys.argv[sys.argv.index("--jitter") + 1]) if "--jitter" in sys.argv else None   # press offsets, seeded
+AUDIT = "--audit" in sys.argv          # repeat the calibration clamp's push and drag at spread press offsets
+OUTN = "f5_nt_full" + ("_squares" if SQUARES else "") + ("_fast" if N.FAST else "") + ("_video" if "--video" in sys.argv else "") + \
+       (f"_jit{JIT}" if JIT is not None else "") + ("_audit" if AUDIT else "") + ".json"
 from fractions import Fraction
 # coefficient squares (--squares): b_0..b_6 of P(s); all P-constructible (e via exp_two/log, ln 5 via log)
 B_IN = [math.sqrt(2) / 2, -math.pi / 3, math.sqrt(3) / 2, 2 ** (1 / 3), -math.e / 2, -(1 + math.sqrt(5)) / 4,
@@ -70,7 +73,10 @@ CAL_CAT, CAL_UNITS = 1, 7                              # one calibration clamp a
 # Legend on with font autoscale off: for chart widths >= 345 pt the legend is a fixed 92 pt, the plot is the
 # chart width minus a constant, and the clamp sits ~103 pt past the plot (f5_nt_fixedplot_legend.json).
 out = dict(targets=T, alpha=ALPHA, beta=BETA, cal=[], clamps=[])
-random.seed(7)
+random.seed(7 if JIT is None else JIT)
+JR = random.Random(1000 + (JIT or 0))
+pj = lambda: (JR.random(), JR.random()) if JIT is not None else None              # anywhere on the border handle
+bj = lambda: (JR.randint(-3, 2), JR.randint(-2, 2), JR.uniform(0.2, 0.8)) if JIT is not None else None   # bar end
 
 
 def save(): json.dump(out, open(OUTN, "w"), indent=1, default=str)
@@ -136,10 +142,16 @@ try:
     rect = lab.s.Shapes.AddShape(1, ptx(SW - 40), 20, 12, 30); rect.Fill.ForeColor.RGB = 0x00C000   # narrow: its left side stays clear of chart edges
     H.focus(); rect.Select(); time.sleep(0.8)
     hx, hy = px(rect.Left + rect.Width), py(rect.Top + rect.Height / 2)
-    H.gdrag(hx, hy, SW + 300, hy, steps=60)
+    ej = (JR.randint(-4, 4), JR.randint(-4, 4)) if JIT is not None else (0, 0)
+    out["edge_press_offset"] = ej
+    H.gdrag(hx + ej[0], hy + ej[1], SW + 300, hy + ej[1], steps=60)
     R = rect.Left + rect.Width
     out["edge"] = dict(R=R, px=px(R)); save()
-    if abs(px(R) - (SW - 1)) > 1: raise RuntimeError(f"edge rectangle at {px(R)}")
+    # R need not be at the screen edge: it is only a reference line, and it cancels (c absorbs R - E, where E is
+    # Graph's own edge stop). The press and drag speed can leave it short of the edge (the view may autoscroll),
+    # so record it. What must hold is that the view does not move between clamps: checked at every clamp.
+    out["edge"]["at_screen_edge"] = abs(px(R) - (SW - 1)) <= 1
+    VIEW0 = (px(0), win.View.Zoom); out["view0"] = VIEW0       # horizontal only: in-place activation scrolls vertically
     H.esc(); say(None, None, f"R at screen px {px(R)}"); time.sleep(1.5 if VID else 0)
 
     if SQUARES:   # input slide (shortcut shapes): unit square, then the seven coefficient squares
@@ -214,15 +226,23 @@ try:
     def snap_move(S, side, x_target, tag):
         """Drag S (by a point 30 pt in from its left) until side 'L'/'R' snaps onto x_target."""
         tries = []
-        for attempt in range(5):
+        for attempt in range(8):             # after 5 tries, finer aims: another edge can sit within ~1 pt
             H.focus(); gx, gy = px(S.Left + 30), py(S.Top + S.Height / 2)
             H.gclick(gx, gy); N.W(1.0, 0.4)
             xs = S.Left if side == "L" else S.Left + S.Width
-            miss = random.choice([-3, -2, 2, 3])
+            miss = random.choice([-3, -2, 2, 3]) if attempt < 5 else (0, -1, 1)[attempt - 5]
             N.drag(gx, gy, gx + px(x_target) - px(xs) + miss, gy, steps=60, dwell=0.5); N.W(1.0, 0.4); H.esc()
             got = S.Left if side == "L" else S.Left + S.Width
             tries.append(dict(miss=miss, got=got))
             if abs(got - x_target) < 1e-3: return tries
+        near = []
+        for z in lab.s.Shapes:
+            for k_, v_ in (("L", z.Left), ("R", z.Left + z.Width), ("C", z.Left + z.Width / 2)):
+                for t_ in tries:
+                    for e_, w_ in (("R", t_["got"]), ("L", t_["got"] - S.Width)):
+                        if abs(v_ - w_) < 3: near.append((z.Name, z.Type, z.Visible, k_, v_, "G" + e_, w_))
+        out.setdefault("snap_fail_debug", {})[tag] = dict(S=(S.Left, S.Width), target=x_target, near=sorted(set(near)))
+        save()
         raise RuntimeError(f"{tag}: move did not snap to {x_target}: {tries}")
 
     def snap_resize(S, side, x_target, tag, misses=(-2, 2), alts=()):
@@ -293,18 +313,39 @@ try:
         say(CUR["t"] + ": push the border to the edge", "Double-click the chart and drag the hatched border's right "
             "handle far past the screen edge. It stops at the edge, so the chart's width is now set by D alone.",
             f"D = {D:.2f} pt")
+        if AUDIT and tag == "cal":            # the real chart state: push again and again from spread presses
+            aud = out.setdefault("audit", {"push": [], "drag": []})
+            for dx, dy in [(0, 0), (1, 1), (0, 1), (1, 0), (.5, .5), (0, .5), (1, .5), (.5, 0), (.5, 1)]:   # corners, sides, centre
+                N.activate(sh); N.inplace_resize(px(sh.Left) + 330); H.esc(); H.esc()
+                N.activate(sh); rr = N.inplace_resize(SW + 300, jit=(dx, dy))
+                aud["push"].append(dict(dx=dx, dy=dy, press=rr["press"], handle=rr["handle"], graph=rr.get("GRAPH:"), graph9=rr.get("GRAPH9"),
+                                        CA=N.g(N.g(ch, "ChartArea"), "Width"), IW=N.g(N.g(ch, "PlotArea"), "InsideWidth")))
+                aud["push"][-1]["chart_left_moved"] = abs(sh.Left - L) > 1e-3
+                print("audit push", aud["push"][-1], flush=True); H.esc(); H.esc(); save()
+                if abs(sh.Left - L) > 1e-3: raise RuntimeError(f"audit push {dx, dy} moved the chart: {sh.Left} vs {L}")
         N.activate(sh)
-        r1 = N.inplace_resize(SW + 300)
+        pjk = pj(); r1 = N.inplace_resize(SW + 300, jit=pjk)
         before = ds.Cells(2, cat + 1).Value
+        if AUDIT and tag == "cal":            # drags from spread presses and releases; value reset by COM between
+            for dx, dy, f, xr in [(0, 0, .5, SW + 300), (-3, 0, .3, SW + 20), (-2, 2, .7, SW + 1200), (-1, -2, .2, SW + 300),
+                                  (1, 0, .8, SW + 300), (2, -1, .5, SW + 20), (0, 2, .4, SW + 1200), (-3, -2, .6, SW + 300)]:
+                bb = N.bar_drag(7 - cat, xr, jit=(dx, dy, f)); st = ds.Cells(2, cat + 1).Value
+                aud["drag"].append(dict(dx=dx, dy=dy, f=f, release=xr, press=bb["press"], select_x=bb["select_x"],
+                                        stored=st, changed=st != before, IW=N.g(N.g(ch, "PlotArea"), "InsideWidth")))
+                print("audit drag", aud["drag"][-1], flush=True); save()
+                ds.Cells(2, cat + 1).Value = before; H.esc(); H.esc(); N.activate(sh)
         say(CUR["t"] + f": drag bar {cat} off the chart", "Click the bar, click it again, click its end; drag far "
             "right and release anywhere past the chart. Graph stores a fixed clamp value: hi x (1 + m/(D - c)).",
             f"D = {D:.2f} pt")
-        b = N.bar_drag(7 - cat, SW + 300)
+        bjk = bj(); b = N.bar_drag(7 - cat, SW + 300, jit=bjk)
         for redo in range(2):                 # a drag Graph missed leaves the bar where it was: do it again
             if ds.Cells(2, cat + 1).Value != before: break
-            H.esc(); H.esc(); N.activate(sh); N.inplace_resize(SW + 300); b = N.bar_drag(7 - cat, SW + 300)
+            H.esc(); H.esc(); N.activate(sh); N.inplace_resize(SW + 300, jit=pjk); b = N.bar_drag(7 - cat, SW + 300, jit=bjk)
             out.setdefault("bar_redos", []).append(tag)
-        rec = dict(tag=tag, cat=cat, D=D, L=L, D_built=R - L, helper_tries=htries, snap_tries=tries, graph=r1["GRAPH:"], frame_w=sh.Width,
+        view = (px(0), win.View.Zoom)
+        if view != VIEW0: raise RuntimeError(f"{tag}: the view moved: {view} vs {VIEW0}")
+        rec = dict(tag=tag, cat=cat, view=view, view_y=py(0), D=D, L=L, push_handle=r1.get("handle"), D_built=R - L, helper_tries=htries, snap_tries=tries, graph=r1["GRAPH:"], frame_w=sh.Width,
+                   push_press=r1["press"], push_jit=pjk, bar_press=b["press"], bar_jit=bjk,
                    CA=N.g(N.g(ch, "ChartArea"), "Width"), IW=N.g(N.g(ch, "PlotArea"), "InsideWidth"),
                    stored=ds.Cells(2, cat + 1).Value)
         say(None, None, f"stored {rec['stored']}"); time.sleep(1.5 if VID else 0)

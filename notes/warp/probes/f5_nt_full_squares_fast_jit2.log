@@ -1,0 +1,8 @@
+{'tag': 'cal', 'cat': 1, 'view': (742, 100), 'view_y': 195, 'D': 504.0, 'L': 375.75, 'push_handle': (1568, 597, 1572, 601), 'D_built': 503.99992179870605, 'helper_tries': [{'miss': -3, 'right': 879.7499084472656, 'top': 56.0}], 'snap_tries': [{'miss': -3, 'left': 375.75}], 'graph': (1243, 315, 1914, 884), 'frame_w': 503.25, 'push_press': (1572, 598), 'push_jit': (0.8993032367597905, 0.14380011804653015), 'bar_press': (1361, 849), 'bar_jit': (-1, 1, 0.27620270532111363), 'CA': 496.0, 'IW': 386.0, 'stored': 126.7, 'helper': <win32com.gen_py.Microsoft PowerPoint 16.0 Object Library.Shape instance at 0x2243848237952>}
+Traceback (most recent call last):
+  File "C:\dev\Powerpoint\lean\pptc\notes\warp\probes\probe_f5_nt_full.py", line 428, in <module>
+    seg["G_move"] = snap_move(G, "R", R, "G to R")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\dev\Powerpoint\lean\pptc\notes\warp\probes\probe_f5_nt_full.py", line 246, in snap_move
+    raise RuntimeError(f"{tag}: move did not snap to {x_target}: {tries}")
+RuntimeError: G to R: move did not snap to 879.749921798706: [{'miss': 2, 'got': 880.6250305175781}, {'miss': -2, 'got': 878.3750305175781}, {'miss': -3, 'got': 878.3750305175781}, {'miss': -2, 'got': 878.3750305175781}, {'miss': 3, 'got': 880.6250305175781}, {'miss': 0, 'got': 880.6250305175781}, {'miss': -1, 'got': 880.6250305175781}, {'miss': 1, 'got': 880.6250305175781}]

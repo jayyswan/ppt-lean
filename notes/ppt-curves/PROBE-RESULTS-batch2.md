@@ -98,7 +98,7 @@ sample data and automatic axis are allowed; snapping is exact. Display at 100 %,
 | Finding | Detail |
 |---|---|
 | Frame resize in PowerPoint only zooms | Resizing the OLE frame (COM or mouse) leaves Graph's chart area unchanged (530 pt); the in-place view is drawn zoomed to the frame. The clamp below works in Graph's own coordinates, so the zoom does not move it. |
-| In-place resize is absolute | Dragging the right handle of Graph's in-place hatched border puts the border's outer edge at the cursor (inner window edge 5 px inside), whatever part of the handle is pressed; it changes Graph's chart area. Pushed past the screen edge it stops 5 px inside the last column (1914 of 1919), every time. |
+| In-place resize is absolute | Dragging the right handle of Graph's in-place hatched border puts the border's outer edge at the cursor (inner window edge 5 px inside); it changes Graph's chart area. Pushed past the screen edge it stops 5 px inside the last column (1914 of 1919), every time. (When this row was written, the claim that this holds for any press on the handle had no data behind it. It is now checked: see the press audit at the end of this file.) |
 | Graph clamps a dragged bar at its frame | A bar dragged beyond Graph's window stores the value at a fixed position near the chart area's right edge: releases at 1400, 1600, 1800, 2300 px all stored 117.1 (`f5_nt_linear.json`). Values past the axis maximum are allowed up to that point; inside the window the value is linear in the release. |
 | The clamp ignores the press | Presses at the bar end −3, −2, −1, 0, +2 px all stored 117.1 (0.1 = 0.44 px at that scale), `f5_nt_clamp_offset.json`. So the press needs no aim: select the bar, press anywhere on its end handle, drag past the frame. |
 | Exact layout without legend and tick labels | Menu picks: Bar, no legend, no tick labels, value axis Auto unticked (frozen at the automatic 0–100). Then plot inside width = chart-area width − 15 pt exactly (7 widths, residual 0), inside left 8 pt, and the clamp sits 7.5 pt right of the plot's inside right edge: stored value V = 100·(1 + 7.5 / (CA − 15)) within Graph's rounding (`f5_nt_clamp.json`). With the legend on, fonts autoscale and the layout is not affine (residuals ±4 pt, `f5_nt_legend.json`). |
@@ -224,3 +224,42 @@ Gotchas:
 - The hidden live chart's edges still attract snaps.
 - Moving a square onto two sides at once often snaps only one axis, with a competing guide pulling the other
   under 1 pt off. Re-drag along the axis that is still off.
+
+### Press audit: which screen-edge stops depend on where the mouse is pressed (2026-12-24; `probe_f5_nt_full.py --jitter SEED [--audit]`)
+
+Question (owner): could any edge stop come out differently depending on where on its handle the mouse is pressed?
+Earlier screen-lock routes failed on exactly that.
+
+The two earlier squares runs are no evidence on this. They are identical press for press: the random misses are
+seeded, and the edge stops always use the computed handle centre. Two new options:
+- `--jitter SEED` presses every non-snap action at a random point: the edge rectangle (±4 px), the border handle
+  (anywhere on its 5×5 px square) and the bar end (−3…+2, ±2 px, with the select clicks at 20–80 % of the bar).
+- `--audit` repeats the calibration clamp's push and drag from spread presses, in the real chart state. The value
+  is reset by COM between drags; that is test harness only.
+
+All at 100 % display scaling (at 125 % the automation's coordinates do not apply).
+
+| Step | Result |
+|---|---|
+| Graph's in-place border pushed past the screen edge | Press-independent. Pressed at the 4 corners, 4 side midpoints and centre of the 5×5 handle: all 9 stopped at px 1914, chart area 494, plot inside width 383. A press 6 px off centre misses the handle and moves the chart instead: a different, visible action. |
+| Bar dragged off the chart (legend layout) | Press-independent. 8 drags with press −3…+2 px across and −2…+2 px down, select clicks at 20–80 % along the bar, releases at 1940/2220/3120 px: all stored 126.8 (and 167.4 at another width, earlier the same day). |
+| Snaps (helper, chart, G, C, M, extraction) | Exact onto the intended edge in every run; no near-coincident alternative and no equal-size match was used. The extraction's A1 check accepted anything within 0.75 pt; it is now exact. |
+| Edge rectangle pushed past the screen edge → R | **Press-dependent.** Its side stopped at px 1913, 1915, 1916, 1918 or 1919 depending on the press. In a probe at 125 % scaling it also depended on drag speed. |
+
+Seed 1 with the audit (R at 1918, every non-snap press jittered) ran end to end:
+- The calibration c came out 120.75 instead of 121.5: R moved by −0.75 pt and c moved with it, as the
+  cancellation says.
+- The seven stored values were identical to the baseline (209.2, 202.3, 196.8, 187.6, 182.2, 181.7, 180.8), and so
+  were the stored-value errors, the read-off and the extraction.
+
+Why R cancels: c = D_cal − IW_cal = R − E + k, where E is Graph's stop and k a layout constant. Each target then has
+inside width IW_k = E − (R − D_k) − k = m/u_k. So R can be any fixed line, provided the view does not scroll
+horizontally between clamps. The probe now checks that at every clamp. Opening the chart in place scrolls the view
+vertically, which is harmless for horizontal lengths.
+
+Flaw found (seed 2, R at 1915): R landed within 1 pt of other snap targets near the screen edge. These were the
+bake's outer edges (880.625, 879.125) and the hidden chart's right side (879.0). Sliding G onto R then snapped onto
+those every time, even with an exact aim. A person cannot pick between snap targets about 1 px apart without an
+aimed press, so the recipe as written is not safe for every press on the edge rectangle. Since R need not be at the
+screen edge, the fix is to take the reference line from a shape placed well clear of the chart's edges instead of
+pushing it against the screen edge. Not yet run.

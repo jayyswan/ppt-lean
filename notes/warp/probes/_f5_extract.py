@@ -169,9 +169,9 @@ def extract(lab, slide, s2, px, py, parts, live, hi, alpha, beta, vmax, b, U, ou
     say(f"{T0}: the axis P = 0", f"Rectangles A1 and A2 are 1 unit wide and (hi(1 + β) - v1)/(α·hi) = {ha} units "
         f"tall. Snap A1 onto the lower gridline at the trendline's left end, and A2 next to it. Their top edge is "
         f"P = 0 from s = -1 to 1, and the side between them is s = 0.", f"A = {float(ha):.4f} u")
-    gy = g1.Top + g1.Height / 2
+    gy = g1.Top + g1.Height                     # the lower gridline's bottom edge: the group's bottom, which V fixed
     A1 = rect(slide, trend.Left + 30, gy + 40, U, ha * U, 0x707070, "A1\ns -1 to 0", label, transp=0.35)
-    rec["A1"] = ms.move(A1, "A1", x=("L", trend.Left), y=("B", gy), tol=0.75)
+    rec["A1"] = ms.move(A1, "A1", x=("L", trend.Left), y=("B", gy))
     A2 = rect(slide, A1.Left + U + 40, gy + 40, U, ha * U, 0x909090, "A2\ns 0 to 1", label, transp=0.35)
     rec["A2"] = ms.move(A2, "A2", x=("L", A1.Left + A1.Width), y=("B", A1.Top + A1.Height))
     trend.ZOrder(0); g1.Delete(); g2.Delete()
