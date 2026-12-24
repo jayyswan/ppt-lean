@@ -273,6 +273,12 @@ So, given P-sextic graphs, (D9) would hold for every nonic over P with a nonreal
 the open cases A₉ r = 5 and S₉ r = 7. Only totally real nonics (r = 9, positive-definite trace form) would
 remain. It does not help the wall: the dials stay bounded, and totally real nonics are untouched.
 
+> **Correction 2026-12-24 (Claude Code).** "Only totally real nonics would remain" is wrong. It holds for the
+> power-curve engine x⁹ = sextic alone (Rolle). Row B5 (cubic Bézier (t², e₇t³ + e₉t) × P-quintic graph) reaches
+> every signature. With P-coefficient *quintic* graphs, every nonic and decic over P closes, totally real included
+> [proof-review]: `../beyond-octics/D9-D10-quintic-graphs.md` (route due to the user's friend). Still no effect on
+> the wall.
+
 **Open questions before relying on this** (for Jason):
 1. Does a construction done in an older PowerPoint (e.g. 2003, Microsoft Graph), with the file then opened
    in a current version, count as "inside PowerPoint"?
