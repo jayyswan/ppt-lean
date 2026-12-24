@@ -30,8 +30,10 @@ import _f5_nt as N, _f5_lock as H
 SW = H.SW
 r2, r3, c2 = math.sqrt(2), math.sqrt(3), 2 ** (1 / 3)
 T = [2 + r2 / 2, math.pi, 2 + r3, 4 + c2 / 4, 3 * r3, 4 + r2, math.sqrt(30)]
-ALPHA, BETA = 1 / 175, -11 / 2000
-CAL_D = [(5, 760.0), (6, 520.0), (7, 360.0)]          # (category, constructed distance D in pt)
+ALPHA, BETA = 1 / 14, 1 / 160                       # u in [0.20, 0.40]
+CAL_D = [(5, 650.0), (6, 500.0), (7, 380.0)]          # (category, constructed distance D in pt)
+# Legend on with font autoscale off: for chart widths >= 345 pt the legend is a fixed 92 pt, the plot is the
+# chart width minus a constant, and the clamp sits ~103 pt past the plot (f5_nt_fixedplot_legend.json).
 out = dict(targets=T, alpha=ALPHA, beta=BETA, cal=[], clamps=[])
 random.seed(7)
 
@@ -82,7 +84,7 @@ try:
     out["east_sample"] = east; save()
     if any(v is None for v in east): raise RuntimeError(f"datasheet paste failed: {east}")
     H.hide_datasheets(); H.esc(); H.esc()
-    ch.ChartType = 57; N.put(ch, "HasLegend", False)
+    ch.ChartType = 57; N.put(ch, "HasLegend", True); N.put(N.g(ch, "ChartArea"), "AutoScaleFont", False)
     for a_ in (1, 2): N.put(N.g(ch, "Axes", a_), "TickLabelPosition", -4142)
     ax = N.g(ch, "Axes", 2)
     def freeze():
@@ -119,17 +121,33 @@ try:
         return rec
 
     def bake_bars(tag, horizontal=True):
-        H.refresh(sh)
-        size, parts, info = H.bake(lab, sh)
-        east = [d for d in info if d["fill"] and d["rgb"] == col_e]
-        west = [d for d in info if d["fill"] and d["rgb"] == col_w]
+        for attempt in range(3):
+            H.refresh(sh)
+            size, parts, info = H.bake(lab, sh)
+            thr = 9 if horizontal else 3                     # columns can be ~8 pt wide
+            big = lambda d: d["fill"] and d["W"] > thr and d["H"] > thr
+            cand = [d for d in info if big(d) and d["rgb"] in (col_e, col_w)]
+            if cand:                                       # bars share the axis line; legend keys do not
+                if horizontal:
+                    x0 = min(d["L"] for d in cand); cand = [d for d in cand if abs(d["L"] - x0) < 1.5]
+                else:
+                    y0 = max(d["T"] + d["H"] for d in cand); cand = [d for d in cand if abs(d["T"] + d["H"] - y0) < 1.5]
+            east = [d for d in cand if d["rgb"] == col_e]; west = [d for d in cand if d["rgb"] == col_w]
+            if len(east) == 7 and west: break
+            out.setdefault("bake_retries", []).append(dict(tag=tag, n_east=len(east), n_west=len(west), n=len(info)))
+            for p in parts:
+                try: p.Delete()
+                except Exception: pass
+        else: raise RuntimeError(f"bake {tag}: found {len(east)} East bars")
         key = (lambda d: -d["T"]) if horizontal else (lambda d: d["L"])     # category 1 first
         east.sort(key=key); west.sort(key=key)
         ln = (lambda d: d["W"]) if horizontal else (lambda d: d["H"])
         res = dict(east=[ln(d) for d in east], ref=ln(west[0]) if west else None, n_parts=len(parts))
         if horizontal and east:
             x0 = min(d["L"] for d in east)
-            vl = [d["L"] for d in info if not d["fill"] and d["W"] < 0.6 and d["H"] > 50]
+            lines = [d for d in info if not d["fill"] and d["W"] < 0.6 and d["H"] > 20]
+            hmax = max((d["H"] for d in lines), default=0)
+            vl = [d["L"] for d in lines if d["H"] > 0.8 * hmax]                    # gridlines span the plot
             res["IW_grid"] = (max(vl) - x0) if vl else None
         out.setdefault("bakes", {})[tag] = res; save()
         return res, parts, info
@@ -148,8 +166,13 @@ try:
     bb, parts, _ = bake_bars("cal_auto"); drop(parts)
     cal = []
     for cat, D in CAL_D:
-        q = (bb["east"][cat - 1] / bb["ref"]) * (bc["ref"] / IWc)            # V/hi_c from geometry only
-        cal.append(dict(cat=cat, D=D, ratio=q, r=q - 1, clipped=bc["east"][cat - 1]))
+        q_ref = (bb["east"][cat - 1] / bb["ref"]) * (bc["ref"] / IWc)        # via the reference bar
+        q = bc["east"][cat - 1] / bc["IW_grid"]                              # baked bars are not clipped
+        cal.append(dict(cat=cat, D=D, ratio=q, r=q - 1, ratio_via_ref=q_ref, len=bc["east"][cat - 1]))
+    hi_c = out["axis_c"][1]
+    for c_r in cal:
+        st = [r for r in out["clamps"] if r["tag"] == f"cal{c_r['cat']}"][0]["stored"]
+        c_r["r_stored_check"] = st / hi_c - 1                                   # COM read, check only
     out["cal"] = cal; out["IW_c_bake"] = IWc
     rs = np.array([c_["r"] for c_ in cal]); Ds = np.array([c_["D"] for c_ in cal])
     # r (D - c) = m  ->  r*D = m + r*c : linear least squares in (m, c)
@@ -162,10 +185,10 @@ try:
     U = [ALPHA * t + BETA for t in T]
     Dk = [c_ + m_ / u for u in U]
     out["U"], out["Dk"] = U, Dk; save()
-    if min(Dk) < 300 or max(Dk) > 1050: raise RuntimeError(f"distances out of range: {Dk}")
+    if min(Dk) < 360 or max(Dk) > 700: raise RuntimeError(f"distances out of range: {Dk}")
     for k in range(7): clamp(k + 1, Dk[k], f"t{k + 1}")
     bt, parts, _ = bake_bars("t_frozen"); drop(parts)
-    IWt = float(np.median(bt["east"])) if max(bt["east"]) - min(bt["east"]) < 0.5 else bt["IW_grid"]
+    IWt = bt["IW_grid"]
     out["IW_t_bake"] = IWt
     hi_t = out["axis_t"][1]
     S = [ds.Cells(2, c).Value for c in range(2, 9)]
@@ -188,12 +211,18 @@ try:
             subs = _parse_geom(mm.group(0))
             if subs: geo[nm] = np.vstack([nodes(sb) for sb in subs])
     tn = max(geo, key=lambda k: len(geo[k])); TR = geo[tn]
-    cols = sorted([d for d in info if d["fill"] and d["rgb"] == col_e], key=lambda d: d["L"])
-    refc = sorted([d for d in info if d["fill"] and d["rgb"] == col_w], key=lambda d: d["L"])[0]
+    cand = [d for d in info if d["fill"] and d["W"] > 3 and d["H"] > 3 and d["rgb"] in (col_e, col_w)]
+    y0b = max(d["T"] + d["H"] for d in cand); cand = [d for d in cand if abs(d["T"] + d["H"] - y0b) < 1.5]
+    cols = sorted([d for d in cand if d["rgb"] == col_e], key=lambda d: d["L"])
+    refc = sorted([d for d in cand if d["rgb"] == col_w], key=lambda d: d["L"])[0]
     base = refc["T"] + refc["H"]
     xc = np.array([d["L"] + d["W"] / 2 for d in cols])
     kxs, bxs = np.polyfit(np.arange(1, 8), xc, 1)
-    to_t = lambda y: (((base - y) / refc["H"]) * (bt["ref"] / IWt) - 1 - BETA) / ALPHA
+    # V/hi_t of a height h in the final bake: the 7 East bars appear in both the frozen bake (length/IW_t =
+    # V/hi_t) and the final one (height), so their ratio converts; averaged over the 7.
+    K = float(np.mean([(bt["east"][k] / IWt) / bf["east"][k] for k in range(7)]))
+    out["K_spread"] = float(np.std([(bt["east"][k] / IWt) / bf["east"][k] for k in range(7)]) / K)
+    to_t = lambda y: (((base - y) * K) - 1 - BETA) / ALPHA
     xs = (TR[:, 0] - bxs) / kxs; ts = np.array([to_t(y) for y in TR[:, 1]])
     out["curve_at_nodes"] = [float(np.interp(k, xs, ts)) for k in range(1, 8)] if np.all(np.diff(xs) > 0) else None
     cT = H.lagrange(list(range(1, 8)), [H.Fr(v) for v in T])

@@ -65,7 +65,10 @@ def graph_child():
 def bar_drag(idx, x_release, x_press=None, y_release=None, steps=60):
     """Select East bar `idx` (sorted top to bottom) with the recipe's three clicks, then drag its end."""
     a = H.grab("nt_bd")
-    bs = sorted(H.screen_bars(a), key=lambda b: b["yc"]); b = bs[idx]
+    bs = H.screen_bars(a)
+    if bs:                                                   # bars share the axis; legend keys do not
+        x0 = min(b["left"] for b in bs); bs = [b for b in bs if b["left"] <= x0 + 2]
+    bs = sorted(bs, key=lambda b: b["yc"]); b = bs[idx]
     y = int(round(b["yc"])); xm = (b["left"] + b["right"]) // 2
     H.gclick(xm, y); time.sleep(1.5); H.gclick(xm, y); time.sleep(1.5); H.gclick(b["right"] - 1, y); time.sleep(1.5)
     xp = b["right"] if x_press is None else x_press

@@ -133,3 +133,24 @@ the mouse.
 - Zoom 200/300 does not help directly: the chart (7 categories) then does not fit on screen.
 - Next idea, not working yet: a hand-shrunk (fixed) plot area would make the clamp margin hundreds of px, with c, m
   still measured by the calibration. The first attempt did not select the plot area (no change).
+
+### Legend layout: the full self-calibrated sextic works (`probe_f5_nt_full.py`, `f5_nt_full.json`, `f5_nt_readoff.py`, `f5_nt_readoff.json`; `probe_f5_nt_fixedplot.py`)
+
+- A hand-sized (fixed) plot area does not stay fixed: Graph keeps it at the same fraction of the chart (~0.32), so the
+  clamp gap still scales with the chart (`f5_nt_fixedplot_200.json`). No gain.
+- Legend on with font autoscale off (a checkbox): for chart-area widths >= 345 pt the legend is a fixed 92 pt, the plot
+  inside width is CA − 110.5 pt (whole-point rounding), and the clamp sits ~102.8 pt past the plot (at the chart
+  area's edge), steady to ±0.2 pt (`f5_nt_fixedplot_legend.json`). Gap 14× the no-legend 7.5 pt.
+- Full run (calibration D = 650, 500, 380; legend layout; ALPHA = 1/14, BETA = 1/160):
+  - calibration read from baked lengths only (bar length / gridline span; EMF bars are not clipped): r = 0.19364,
+    0.27168, 0.39595 vs stored 0.194, 0.271, 0.396; fit c = 121.21, m = 102.59 (residuals ≤ 0.32 pt).
+  - 7 targets: stored value/hi − 1 vs designed u: 0.2000/0.1996, 0.2305/0.2306, 0.2730/0.2728, 0.3140/0.3145,
+    0.3775/0.3774, 0.3925/0.3930, 0.3970/0.3975; as sextic values p(k): errors +0.0054, −0.0021, +0.0024,
+    −0.0065, +0.0013, −0.0067, −0.0067. Two runs gave identical stored values.
+  - Trendline (order 6) baked; read as ratios against the East bars (frozen-axis lengths vs final heights). With
+    three series the trendline runs through the category centres (the West columns), not the East columns.
+    Curve at k = 1..7 within 0.03 of the stored values; crosses y = 4 at 3.5433 (exact sextic 3.5452, stored
+    interpolant 3.5521).
+- All 10 clamps by mouse: snaps 1–2 tries, every in-place border at 1914. No typed values, no aimed press, no
+  assumed constants. Remaining stand-ins (COM for menu picks and checkboxes, helper placement for its
+  P-construction) as listed in the script's docstring. Takes ~15 min, mostly fixed waits.

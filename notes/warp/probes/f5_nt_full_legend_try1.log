@@ -1,0 +1,18 @@
+{'tag': 'cal5', 'cat': 5, 'D': 650.0, 'L': 231.9999237060547, 'snap_tries': [{'miss': 2, 'left': 231.9999237060547}], 'graph': (1051, 315, 1914, 884), 'frame_w': 647.25, 'CA': 640.0, 'IW': 530.0, 'stored': 119.4}
+{'tag': 'cal6', 'cat': 6, 'D': 500.0, 'L': 381.9999237060547, 'snap_tries': [{'miss': 3, 'left': 381.9999084472656}], 'graph': (1251, 315, 1914, 884), 'frame_w': 497.25, 'CA': 490.0, 'IW': 380.0, 'stored': 127.10000000000001}
+{'tag': 'cal7', 'cat': 7, 'D': 380.0, 'L': 501.9999237060547, 'snap_tries': [{'miss': -3, 'left': 501.9999084472656}], 'graph': (1411, 315, 1914, 884), 'frame_w': 377.25, 'CA': 370.0, 'IW': 260.0, 'stored': 139.6}
+calibration [{'cat': 5, 'D': 650.0, 'ratio': 0.2023121387283237, 'r': -0.7976878612716762, 'clipped': 53.25, 'r_stored_check': 0.19399999999999995}, {'cat': 6, 'D': 500.0, 'ratio': 1.1965317919075145, 'r': 0.19653179190751446, 'clipped': 309.75, 'r_stored_check': 0.27100000000000013}, {'cat': 7, 'D': 380.0, 'ratio': 1.2716763005780347, 'r': 0.2716763005780347, 'clipped': 330.0, 'r_stored_check': 0.3959999999999999}] {'c': 598.0521429241302, 'm': -39.9827126268296, 'resid': [-1.455462381667644, 20.712349277578582, -19.25688689591098]}
+{'tag': 't1', 'cat': 1, 'D': 397.75277324395296, 'L': 484.24715046210173, 'snap_tries': [{'miss': -3, 'left': 484.2471618652344}], 'graph': (1388, 315, 1914, 884), 'frame_w': 394.5, 'CA': 387.0, 'IW': 277.0, 'stored': 274.3}
+{'tag': 't2', 'cat': 2, 'D': 424.70376403716034, 'L': 457.29615966889435, 'snap_tries': [{'miss': -3, 'left': 457.296142578125}], 'graph': (1352, 315, 1914, 884), 'frame_w': 421.5, 'CA': 414.0, 'IW': 304.0, 'stored': 267.7}
+{'tag': 't3', 'cat': 3, 'D': 451.50140830204055, 'L': 430.49851540401414, 'snap_tries': [{'miss': -2, 'left': 430.4985046386719}], 'graph': (1316, 315, 1914, 884), 'frame_w': 448.5, 'CA': 441.0, 'IW': 331.0, 'stored': 262.1}
+{'tag': 't4', 'cat': 4, 'D': 470.9060926517569, 'L': 411.09383105429777, 'snap_tries': [{'miss': 3, 'left': 411.0938720703125}], 'graph': (1290, 315, 1914, 884), 'frame_w': 468.0, 'CA': 461.0, 'IW': 350.0, 'stored': 258.7}
+{'tag': 't5', 'cat': 5, 'D': 492.11065926974743, 'L': 389.88926443630726, 'snap_tries': [{'miss': -2, 'left': 389.88922119140625}], 'graph': (1262, 315, 1914, 884), 'frame_w': 489.0, 'CA': 482.0, 'IW': 371.0, 'stored': 255.4}
+{'tag': 't6', 'cat': 6, 'D': 496.3096638892584, 'L': 385.6902598167963, 'snap_tries': [{'miss': 3, 'left': 385.69024658203125}], 'graph': (1256, 315, 1914, 884), 'frame_w': 493.5, 'CA': 486.0, 'IW': 376.0, 'stored': 254.70000000000002}
+{'tag': 't7', 'cat': 7, 'D': 497.46174197333073, 'L': 384.53818173272396, 'snap_tries': [{'miss': -3, 'left': 384.5381774902344}], 'graph': (1255, 315, 1914, 884), 'frame_w': 494.25, 'CA': 487.0, 'IW': 377.0, 'stored': 254.60000000000002}
+Traceback (most recent call last):
+  File "C:\dev\Powerpoint\lean\pptc\notes\warp\probes\probe_f5_nt_full.py", line 204, in <module>
+    kxs, bxs = np.polyfit(np.arange(1, 8), xc, 1)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jason\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\lib\polynomial.py", line 643, in polyfit
+    raise TypeError("expected x and y to have same length")
+TypeError: expected x and y to have same length
