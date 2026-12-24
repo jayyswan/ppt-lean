@@ -20,7 +20,7 @@ every chart move (snapped), every in-place resize, every bar drag. Data reads by
 
 Usage: py probe_f5_nt_full.py -> f5_nt_full.json
 """
-import ctypes, json, math, random, re, time, zipfile
+import ctypes, json, math, random, re, sys, time, zipfile
 ctypes.windll.shcore.SetProcessDpiAwareness(2)
 import numpy as np
 import win32gui
@@ -28,6 +28,8 @@ from warplab import _parse_geom, nodes
 import _f5_nt as N, _f5_lock as H
 
 SW = H.SW
+N.FAST = "--fast" in sys.argv
+OUTN = "f5_nt_full_fast.json" if N.FAST else "f5_nt_full.json"
 r2, r3, c2 = math.sqrt(2), math.sqrt(3), 2 ** (1 / 3)
 T = [2 + r2 / 2, math.pi, 2 + r3, 4 + c2 / 4, 3 * r3, 4 + r2, math.sqrt(30)]
 ALPHA, BETA = 1 / 14, 1 / 160                       # u in [0.20, 0.40]
@@ -38,7 +40,7 @@ out = dict(targets=T, alpha=ALPHA, beta=BETA, cal=[], clamps=[])
 random.seed(7)
 
 
-def save(): json.dump(out, open("f5_nt_full.json", "w"), indent=1, default=str)
+def save(): json.dump(out, open(OUTN, "w"), indent=1, default=str)
 
 
 lab, win, hw = N.new(rect=(420, 0, 1940, H.SH - 40))
@@ -52,7 +54,7 @@ try:
     if not cb.GetPressedMso("SnapToShapes"): cb.ExecuteMso("SnapToShapes")
 
     # 1. edge rectangle, drawn first
-    rect = lab.s.Shapes.AddShape(1, ptx(SW - 200), 20, 60, 30); rect.Fill.ForeColor.RGB = 0x00C000
+    rect = lab.s.Shapes.AddShape(1, ptx(SW - 40), 20, 12, 30); rect.Fill.ForeColor.RGB = 0x00C000   # narrow: its left side stays clear of chart edges
     H.focus(); rect.Select(); time.sleep(0.8)
     hx, hy = px(rect.Left + rect.Width), py(rect.Top + rect.Height / 2)
     H.gdrag(hx, hy, SW + 300, hy, steps=60)
@@ -94,19 +96,21 @@ try:
         N.put(ax, "MinimumScaleIsAuto", True); N.put(ax, "MaximumScaleIsAuto", True)
     col_e = int(N.g(N.g(N.g(ch, "SeriesCollection", 1), "Interior"), "Color"))
     col_w = int(N.g(N.g(N.g(ch, "SeriesCollection", 2), "Interior"), "Color"))
-    out["axis_c"] = freeze(); H.refresh(sh); save()
+    out["axis_c"] = freeze(); N.refresh(sh); save()
+    t_start = time.time()
 
     def clamp(cat, D, tag):
         L = R - D
         helper = lab.s.Shapes.AddShape(1, L, sh.Top + sh.Height + 30, 40, 25); helper.Fill.ForeColor.RGB = 0xC08000
-        N.activate(sh); N.inplace_resize(px(sh.Left) + 330); H.esc(); H.esc(); H.refresh(sh)
+        N.activate(sh); N.inplace_resize(px(sh.Left) + 330); H.esc(); H.esc()
+        if not N.FAST: H.refresh(sh)
         snapped, tries = False, []
         for attempt in range(4):
             H.focus(); gx, gy = px(sh.Left + 40), py(sh.Top + 40)
-            H.gclick(gx, gy); time.sleep(1.0)
+            H.gclick(gx, gy); N.W(1.0, 0.4)
             miss = random.choice([-3, -2, 2, 3]); jx, jy = random.randint(-15, 15), random.randint(-15, 15)
             dx = px(L) - px(sh.Left) + miss
-            H.gdrag(gx + jx, gy + jy, gx + jx + dx, gy + jy, steps=60); time.sleep(1.0)
+            N.drag(gx + jx, gy + jy, gx + jx + dx, gy + jy, steps=60, dwell=0.5); N.W(1.0, 0.4)
             tries.append(dict(miss=miss, left=sh.Left)); H.esc()
             if abs(sh.Left - L) < 1e-3: snapped = True; break
         if not snapped: raise RuntimeError(f"{tag}: chart did not snap to helper at {L}: {tries}")
@@ -122,7 +126,7 @@ try:
 
     def bake_bars(tag, horizontal=True):
         for attempt in range(3):
-            H.refresh(sh)
+            N.refresh(sh)
             size, parts, info = H.bake(lab, sh)
             thr = 9 if horizontal else 3                     # columns can be ~8 pt wide
             big = lambda d: d["fill"] and d["W"] > thr and d["H"] > thr
@@ -181,7 +185,7 @@ try:
     print("calibration", out["cal"], out["fit"], flush=True)
 
     # 4. targets, axis frozen at its new automatic bounds
-    out["axis_t"] = freeze(); H.refresh(sh)
+    out["axis_t"] = freeze(); N.refresh(sh)
     U = [ALPHA * t + BETA for t in T]
     Dk = [c_ + m_ / u for u in U]
     out["U"], out["Dk"] = U, Dk; save()
@@ -202,7 +206,7 @@ try:
     tl = N.g(N.g(s1, "Trendlines"), "Add", 3, 6)
     bf, parts, info = bake_bars("final", horizontal=False)
     for i, p in enumerate(parts): p.Name = f"P{i}"
-    lab.p.SaveCopyAs(lab.tmp)
+    lab.p.SaveCopyAs(lab.tmp); out["slide_copy"] = lab.tmp; save()
     xml = zipfile.ZipFile(lab.tmp).read("ppt/slides/slide1.xml").decode()
     geo = {}
     for mm in re.finditer(r"<p:sp>.*?</p:sp>", xml, re.S):
@@ -234,6 +238,7 @@ try:
     cS = H.lagrange(list(range(1, 8)), [H.Fr(v) for v in tS])
     exS = sorted(r.real for r in np.roots(np.array([float(x) for x in cS]) - np.r_[np.zeros(6), 4.0])
                  if abs(r.imag) < 1e-9 and 1 <= r.real <= 7)
+    out["seconds_after_setup"] = time.time() - t_start
     out.update(trend_nodes=len(TR), baked_crossings=cr, exact_crossings=ex, stored_t=tS, stored_crossings=exS)
     save()
     print("stored t", tS, "\nbaked crossings", cr, "exact", ex, "stored-interpolant", exS, flush=True)

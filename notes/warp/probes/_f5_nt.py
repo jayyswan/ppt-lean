@@ -9,6 +9,25 @@ import _f5_lock as H
 from _f5_common import getm as _g
 
 STATE = "f5_nt_state.json"
+FAST = False          # shorter waits: poll for Graph's window, quicker drags (set by the probe's --fast flag)
+
+
+def W(slow, fast):
+    time.sleep(fast if FAST else slow)
+
+
+def drag(x0, y0, x1, y1, steps=60, dwell=0.0):
+    """Guarded drag; in FAST mode 15 steps and short settles (the edge stop, snapping and the clamp do not
+    depend on drag speed)."""
+    if not FAST: return H.gdrag(x0, y0, x1, y1, steps=steps)
+    H.guard(x0, y0); u = H.u
+    u.SetCursorPos(int(x0), int(y0)); time.sleep(0.15); u.mouse_event(2, 0, 0, 0, 0); time.sleep(0.2)
+    n = 15
+    for k in range(1, n + 1):
+        u.SetCursorPos(int(round(x0 + (x1 - x0) * k / n)), int(round(y0 + (y1 - y0) * k / n))); time.sleep(0.015)
+    if dwell:                                  # let smart guides settle: nudge and wait before release
+        u.SetCursorPos(int(x1) + 1, int(y1)); time.sleep(0.1); u.SetCursorPos(int(x1), int(y1)); time.sleep(dwell)
+    time.sleep(0.2); u.mouse_event(4, 0, 0, 0, 0); time.sleep(0.3)
 
 
 def g(o, name, *a):
@@ -70,9 +89,10 @@ def bar_drag(idx, x_release, x_press=None, y_release=None, steps=60):
         x0 = min(b["left"] for b in bs); bs = [b for b in bs if b["left"] <= x0 + 2]
     bs = sorted(bs, key=lambda b: b["yc"]); b = bs[idx]
     y = int(round(b["yc"])); xm = (b["left"] + b["right"]) // 2
-    H.gclick(xm, y); time.sleep(1.5); H.gclick(xm, y); time.sleep(1.5); H.gclick(b["right"] - 1, y); time.sleep(1.5)
+    # gaps stay above the double-click time, or Graph opens Format Data Point
+    H.gclick(xm, y); W(1.5, 0.7); H.gclick(xm, y); W(1.5, 0.7); H.gclick(b["right"] - 1, y); W(1.5, 0.7)
     xp = b["right"] if x_press is None else x_press
-    H.gdrag(xp, y, x_release, y if y_release is None else y_release, steps=steps); time.sleep(2)
+    drag(xp, y, x_release, y if y_release is None else y_release, steps=steps); W(2, 0.5)
     return b
 
 
@@ -81,7 +101,20 @@ def rects():
 
 
 def activate(sh):
-    H.focus(); sh.OLEFormat.DoVerb(1); time.sleep(3); H.hide_datasheets(); time.sleep(0.8); H.focus()
+    H.focus(); sh.OLEFormat.DoVerb(1)
+    if FAST:
+        t0 = time.time()
+        while "GRAPH:" not in rects() and time.time() - t0 < 6: time.sleep(0.1)
+        time.sleep(0.4); H.hide_datasheets(); time.sleep(0.2)
+    else:
+        time.sleep(3); H.hide_datasheets(); time.sleep(0.8)
+    H.focus()
+
+
+def refresh(sh):
+    """Activate and leave, so the slide picture is redrawn."""
+    if not FAST: return H.refresh(sh)
+    activate(sh); H.esc(); H.esc()
 
 
 def inplace_resize(x_release):
@@ -91,5 +124,5 @@ def inplace_resize(x_release):
     row = a[ym, x1 - 8:x1 + 2].mean(1)
     xs = [x1 - 8 + i for i, v in enumerate(row) if v < 60]
     p = (xs[0] + xs[-1]) // 2 if xs else x1 - 3
-    H.gdrag(p, ym, x_release, ym, steps=50); time.sleep(2)
+    drag(p, ym, x_release, ym, steps=50); W(2, 0.6)
     return rects()

@@ -151,6 +151,16 @@ the mouse.
     three series the trendline runs through the category centres (the West columns), not the East columns.
     Curve at k = 1..7 within 0.03 of the stored values; crosses y = 4 at 3.5433 (exact sextic 3.5452, stored
     interpolant 3.5521).
-- All 10 clamps by mouse: snaps 1–2 tries, every in-place border at 1914. No typed values, no aimed press, no
-  assumed constants. Remaining stand-ins (COM for menu picks and checkboxes, helper placement for its
-  P-construction) as listed in the script's docstring. Takes ~15 min, mostly fixed waits.
+- All 10 clamps by mouse: snaps 1–2 tries, every in-place border at 1914. No typed values, no aimed press.
+- **What this run does not show.** It tests the step "constructed distance D on the slide → stored value"
+  only. The distances themselves were not constructed: Python read the calibration bakes (lengths in pt),
+  fitted c and m numerically, computed each D = c + m/u from floating-point targets, and placed the helper
+  rectangle at R − D by COM. A person working in the UI has no such step; for an end-to-end demonstration,
+  every D must be built from the input lengths by shape operations (snapped sums and differences, and a
+  product/quotient construction still to be found and tested), and so must the calibration. Menu picks and
+  checkboxes (chart type, legend, font autoscale, axis Auto) were also set by COM; those are allowed UI
+  actions and are only stand-ins for clicking them.
+- Fast mode (`--fast`: polling waits, 15-step drags, a 0.5 s dwell before releasing a snap; narrow edge
+  rectangle): 194 s after setup against ~15 min, `f5_nt_full_fast.json`. Same mechanics (stored − designed u
+  within 0.0011); its own bakes gave a slightly different fit (c = 122.08), so the stored values differ from
+  the slow run by up to 0.3.
