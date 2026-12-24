@@ -21,8 +21,8 @@ import Pptc.Basic
 /-! # Pptc.Offset — the parallel-copy constructor put to work
 
 `PConstructibleCurve.offset` is the drawing program's parallel copy: every point of a
-traced arc is pushed a fixed signed distance `d` along its unit normal. It is the only
-constructor that *leaves* the curve it is given — `restrict` shrinks, `arc_of_length`
+whole traced curve is pushed a fixed signed distance `d` along its unit normal. It is the
+only constructor that *leaves* the curve it is given — `restrict` shrinks, `arc_of_length`
 stays inside, and translate / scale / rotate are affine — and it is the only one that
 raises the degree of the implicit equation without bound. Until this file it had no uses.
 

@@ -16,10 +16,12 @@ collapses were:
 1. **Sub-arc collapse.** Trace the parabola, offset only the single point `γ b` by `d = 0`,
    and read the endpoint with `box_xmax`. Since the piece was merely a subset of the drawn
    shape, a point of an arbitrary shape could be used to reach an arbitrary real.
-2. **Singleton collapse.** Crop the parabola to the single point `(b, b ^ 2)` with a
-   degenerate `restrict` window, then offset it with `a = b`. The normal at a singleton is
-   not determined by the singleton: it depends on the tracing away from that point, and the
-   offset lands anywhere on a circle of radius `d` around it.
+2. **Singleton collapse.** Take a constructible singleton, for instance `{(0, 0)}` from a
+   degenerate `restrict` window with bounds `0, 0, 0, 0`, and trace it with `a = b`. The
+   normal at a singleton is not determined by the singleton: it depends on the tracing away
+   from that point. A tracing through `(0, 0)` whose derivative there is an arbitrary unit
+   vector lets `offset` by `d = 1` reach any point of the unit circle, so every real in
+   `[-1, 1]` becomes constructible; by translation, every real does.
 
 The new constructor asks for
 
@@ -27,15 +29,13 @@ The new constructor asks for
 * `hab : a < b` — the window must be nondegenerate, so the one-sided derivatives at the
   endpoints determine the normal from inside the curve.
 
-The live theorem below is the singleton variant. Its only failing step is `b < b`; there is
-no proof of that proposition, so the collapse is closed. The old sub-arc call is shown in a
-comment afterwards.
-
-The singleton curve itself is legitimately constructible: start from
-`parabola_PConstructibleCurve` and crop it with
-`PConstructibleCurve.restrict hS b b (b ^ 2) (b ^ 2) ...`, whose bounds are all
-`PConstructible`. The degenerate window really is a singleton. What fails is only the
-`offset` step.
+The live theorem below is a conditional version of the singleton variant: `hS` is the
+singleton `testGamma '' Icc b b`, and the offset is attempted with `a = b`. Its only failing
+step is `b < b`; there is no proof of that proposition, so the offset call is blocked. (When
+`b` itself is constructible, `hS` is available by a degenerate `restrict`; the live test is
+about the offset gate, not about constructing the singleton.) The sharp collapse uses the
+fixed constructible point `(0, 0)` and an arbitrary normal, as described in item 2 above;
+the old sub-arc call is shown in a comment afterwards.
 -/
 
 namespace Pconstructible
@@ -45,8 +45,9 @@ open Set
 /-- The parabola as a tracing. -/
 def testGamma (t : ℝ) : ℝ × ℝ := (t, t ^ 2)
 
-/-- If this compiled, every real would be P-constructible. It fails at `b < b`, the
-nondegeneracy condition added to `PConstructibleCurve.offset`. -/
+/-- Conditional singleton test: if the offset call with `a = b` were accepted, this would
+extract `b` from the singleton tracing. It fails at `b < b`, the nondegeneracy condition
+added to `PConstructibleCurve.offset`. -/
 theorem all_real_Pconstructible_test (b : ℝ)
     (hS : PConstructibleCurve (testGamma '' Set.Icc b b)) : PConstructible b := by
   have hdiff : ∀ t ∈ Set.Icc b b,
