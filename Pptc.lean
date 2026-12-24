@@ -21,3 +21,14 @@ import Pptc.OffsetInversion.Parabola
 import Pptc.Octic.Main
 import Pptc.Solvable.Main
 import Pptc.Taylor.Main
+import Pptc.TotallyReal
+import Pptc.Warp.Bilinear
+import Pptc.JacobiHalving
+import Pptc.Hypergeometric.Clausen
+import Pptc.Hypergeometric.CubicRHS
+import Pptc.Hypergeometric.CubicUnique
+import Pptc.Hypergeometric.EllipticClass
+import Pptc.Hypergeometric.Graphs
+import Pptc.Hypergeometric.KummerBailey
+import Pptc.Hypergeometric.Polya
+import Pptc.Hypergeometric.Signatures

@@ -60,7 +60,7 @@ Before ending a research or formalization session:
 ## 4. Lean 4 Workflow Notes
 
 - Use `lean-lsp` MCP tools (`lean_diagnostic_messages`, `lean_goal`, `lean_hover_info`, `lean_multi_attempt`) while iterating; run `lake build <Module>` as the final verification step.
-- Keep `Pptc/` sorry-free outside `Pptc/Scratch/`.
+- Keep `Pptc/` sorry-free. Experiments go in `Scratch/`, at the package root; check one with `lake env lean Scratch/Foo.lean`.
 - Never push commits authored with a personal email address; verify git author/committer before pushing.
 
 ## 5. Wall Discipline (Relevance Gate) — added 2026-12-17 at the user's direction

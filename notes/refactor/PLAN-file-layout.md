@@ -1,6 +1,6 @@
 # Plan: file layout of `Pptc/`
 
-Status: **revision 4, 2026-12-24. Nothing has been moved.** This revision takes in all the
+Status: **revision 4, 2026-12-24. Step 1 of §6 is done; no file in §2 has moved yet.** This revision takes in all the
 suggestions of an independent review (Claude Opus 5.6, read-only, nothing compiled).
 
 Decided with the user: folders are by subject, `Basic.lean` goes away, and the layout must
@@ -173,16 +173,13 @@ kept for their closed forms.
 Each step ends with a build of what it touched and a commit.
 
 0. Done: the work from other sessions is committed. Recheck line ranges before cutting.
-1. **Build coverage.** 43 modules are not reachable from `Pptc.lean`.
-   - `derivative_X_sq` is defined publicly in both `Hypergeometric/CubicUnique` (137) and
-     `Hypergeometric/Heun` (72), so no file can import both. Delete one.
-   - Have `Pptc.lean` import every module that nothing else imports, except
-     `Hypergeometric/GraphsClass`, which times out. Fixing it does not block the rest.
-   - Move `Scratch/` out of `Pptc/`, fix the imports there, and update
-     `.opencode/tools/axiom_check.ts` (lines 94–96), which writes into it.
-     `Scratch/CollapseTest` fails on purpose.
-   - Once `GraphsClass` is fixed, set `globs = ["Pptc.*"]` on the library in
-     `lakefile.toml` (the root and every submodule) and drop the extra imports.
+1. Done 2026-12-24: **build coverage.** `Pptc.lean` reaches every module except
+   `Hypergeometric/GraphsClass`, which times out, and the untracked `ThirdKindCirc`.
+   `derivative_X_sq` moved to `Hypergeometric/Goursat`, and `Scratch/` is now at the package
+   root. All 131 modules built one at a time, and `Pptc` uses only the three standard axioms.
+   Left over: once `GraphsClass` is fixed and `ThirdKindCirc` is out of `Pptc/`, set
+   `globs = ["Pptc.*"]` on the library in `lakefile.toml` (the root and every submodule)
+   and drop the extra imports.
 2. **Split `Basic`,** creating the pieces at their final paths.
 3. **Split** `DegreeSeven`, `Certificate`, `TotallyReal/Main`, `Gamma`, `ThirdKind`, one
    commit each. The script that cuts must keep CRLF line endings (`core.autocrlf` is true

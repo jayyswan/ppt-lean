@@ -50,6 +50,14 @@ namespace Pconstructible
 
 noncomputable section
 
+/-- The derivative of the squaring substitution: `(X²)' = 2X`. -/
+-- Theorem: the derivative of `X ^ 2` is `2 * X`.
+theorem derivative_X_sq :
+    PowerSeries.derivative ℝ (PowerSeries.X ^ 2 : PowerSeries ℝ) = 2 * PowerSeries.X := by
+  rw [pow_two, Derivation.leibniz]
+  simp only [PowerSeries.derivative_X, smul_eq_mul, mul_one]
+  ring
+
 /-! ### The general hypergeometric equation
 
 The residual `X(1−X) H'' + (c − (a+b+1) X) H' − ab H` vanishes coefficient by coefficient: at

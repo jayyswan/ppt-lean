@@ -1,5 +1,5 @@
 /-
-  Pptc/Scratch/OffsetB2.lean  —  scratch file for task B2 (offset research programme).
+  Scratch/OffsetB2.lean  —  scratch file for task B2 (offset research programme).
 
   Nothing imports this file.  It pins the *positivity half* of Hermite's trace-form
   obstruction used in `septicpaper_revised.tex` (Section 4, Lemma "Hermite"):

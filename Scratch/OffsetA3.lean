@@ -1,6 +1,6 @@
 import Pptc.Offset
 
-/-! # Pptc.Scratch.OffsetA3 — scratch for task A3 (offset × offset, self-crossings, cusps)
+/-! # Scratch.OffsetA3 — scratch for task A3 (offset × offset, self-crossings, cusps)
 
 This file is a private scratch file for the offset research programme task A3. It is imported
 by nothing. Nothing here is needed by the library; the goal is to *pin the headline claims as

@@ -67,14 +67,6 @@ noncomputable section
 theorem hasSubst_X_sq : PowerSeries.HasSubst (PowerSeries.X ^ 2 : PowerSeries ℝ) :=
   PowerSeries.HasSubst.of_constantCoeff_zero' (by simp)
 
-/-- The derivative of the squaring substitution: `(X²)' = 2X`. -/
--- Theorem: the derivative of `X ^ 2` is `2 * X`.
-theorem derivative_X_sq :
-    PowerSeries.derivative ℝ (PowerSeries.X ^ 2 : PowerSeries ℝ) = 2 * PowerSeries.X := by
-  rw [pow_two, Derivation.leibniz]
-  simp only [PowerSeries.derivative_X, smul_eq_mul, mul_one]
-  ring
-
 /-- The second derivative of the squaring substitution: `(X²)'' = 2`. -/
 -- Theorem: the second derivative of `X ^ 2` is the constant `2`.
 theorem derivative_derivative_X_sq :

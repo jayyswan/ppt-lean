@@ -133,13 +133,6 @@ theorem coeff_zero_betaVp : PowerSeries.coeff 0 betaVp = 729 / 8 := by
 
 /-! ### Derivatives of `β` in factored form -/
 
--- Theorem: `(X^2)' = 2X`.
-theorem derivative_X_sq :
-    PowerSeries.derivative ℝ (PowerSeries.X ^ 2 : PowerSeries ℝ) = 2 * PowerSeries.X := by
-  rw [pow_two, Derivation.leibniz]
-  simp only [PowerSeries.derivative_X, smul_eq_mul, mul_one]
-  ring
-
 -- Theorem: `betaSeries' = X * betaV`.
 theorem derivative_betaSeries_eq :
     PowerSeries.derivative ℝ betaSeries = PowerSeries.X * betaV := by

@@ -3,7 +3,7 @@ import Mathlib.Tactic.Ring
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 
-/-! # Pptc/Scratch/OffsetZ.lean — synthesis scratch certificates (imported by nothing)
+/-! # Scratch/OffsetZ.lean — synthesis scratch certificates (imported by nothing)
 
 Independent [Lean] certification of the algebraic identities on which the wave-1 offset
 results rest. These deliberately avoid importing `Pptc.*` (so the file is cheap to
