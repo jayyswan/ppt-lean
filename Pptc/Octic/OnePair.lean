@@ -689,8 +689,6 @@ theorem exists_direction_of_value8 {q : ℝ[X]} (hmon : q.Monic) (hnat : q.natDe
 -- Theorem: the real arithmetic behind the sign certificate.  If `y₁² + y₂² ≤ S` and
 -- `γ² = α² + S/2`, then either one of the products `b_j = (y_j - α)² - 3γ²` is negative,
 -- or `S = α = γ = 0` (the degenerate case excluded by `F₀ ≠ 0`).
-set_option maxHeartbeats 400000 in
--- the `nlinarith` chain on the products `(y - α)² - 3γ²` needs more than the default budget
 private lemma sign_neg_aux {y1 y2 α γ S b1 b2 : ℝ}
     (hS : y1 ^ 2 + y2 ^ 2 ≤ S) (hg : γ ^ 2 = α ^ 2 + S / 2)
     (h1 : b1 = (y1 - α) ^ 2 - 3 * γ ^ 2) (h2 : b2 = (y2 - α) ^ 2 - 3 * γ ^ 2) :
@@ -703,25 +701,25 @@ private lemma sign_neg_aux {y1 y2 α γ S b1 b2 : ℝ}
   have hb1' : b1 = y1 ^ 2 - 2 * α * y1 - 2 * α ^ 2 - (3 / 2) * S := by rw [h1, hg]; ring
   have hb2' : b2 = y2 ^ 2 - 2 * α * y2 - 2 * α ^ 2 - (3 / 2) * S := by rw [h2, hg]; ring
   have hbd1 : b1 ≤ -((1 / 2) * (y1 + 2 * α) ^ 2 + (3 / 2) * y2 ^ 2) := by
-    rw [hb1']; nlinarith [hS]
+    rw [hb1']; linarith only [hS]
   have hbd2 : b2 ≤ -((1 / 2) * (y2 + 2 * α) ^ 2 + (3 / 2) * y1 ^ 2) := by
-    rw [hb2']; nlinarith [hS]
+    rw [hb2']; linarith only [hS]
   have e1 : (1 / 2) * (y1 + 2 * α) ^ 2 + (3 / 2) * y2 ^ 2 = 0 := by
-    nlinarith [hb1, hbd1, sq_nonneg (y1 + 2 * α), sq_nonneg y2]
+    linarith only [hb1, hbd1, sq_nonneg (y1 + 2 * α), sq_nonneg y2]
   have e2 : (1 / 2) * (y2 + 2 * α) ^ 2 + (3 / 2) * y1 ^ 2 = 0 := by
-    nlinarith [hb2, hbd2, sq_nonneg (y2 + 2 * α), sq_nonneg y1]
+    linarith only [hb2, hbd2, sq_nonneg (y2 + 2 * α), sq_nonneg y1]
   have hy1 : y1 = 0 := by
-    have h2' : y1 ^ 2 = 0 := by nlinarith [e2, sq_nonneg (y2 + 2 * α), sq_nonneg y1]
+    have h2' : y1 ^ 2 = 0 := by linarith only [e2, sq_nonneg (y2 + 2 * α), sq_nonneg y1]
     exact sq_eq_zero_iff.mp h2'
   have hy2 : y2 = 0 := by
-    have h2' : y2 ^ 2 = 0 := by nlinarith [e1, sq_nonneg (y1 + 2 * α), sq_nonneg y2]
+    have h2' : y2 ^ 2 = 0 := by linarith only [e1, sq_nonneg (y1 + 2 * α), sq_nonneg y2]
     exact sq_eq_zero_iff.mp h2'
   have hα0 : α = 0 := by
-    have h2' : (2 * α) ^ 2 = 0 := by nlinarith [e1, hy1, hy2]
+    have h2' : (2 * α) ^ 2 = 0 := by rw [hy1, hy2] at e1; linarith only [e1]
     have h3 : 2 * α = 0 := sq_eq_zero_iff.mp h2'
     linarith
-  have hb1zero : b1 = 0 := by nlinarith [hb1, hbd1, e1]
-  have hS0 : S = 0 := by nlinarith [hb1', hb1zero, hy1, hy2, hα0]
+  have hb1zero : b1 = 0 := by linarith only [hb1, hbd1, e1]
+  have hS0 : S = 0 := by rw [hy1, hα0] at hb1'; linarith only [hb1', hb1zero]
   have hγ0 : γ = 0 := by
     have h1' : γ ^ 2 = 0 := by rw [hg, hS0, hα0]; ring
     exact sq_eq_zero_iff.mp h1'
@@ -876,9 +874,14 @@ theorem exists_sign_change8 {q : ℝ[X]} (hmon : q.Monic) (hnat : q.natDegree = 
             rw [← hrw, eval_map_ofReal, hFr r hr]; simp
       exact hF0ne hF00
   have key1 : ∀ b : ℝ, b < 0 → (0 : ℝ) < -24 * b ^ 3 := by
-    intro b hb; nlinarith [hb, sq_pos_of_ne_zero (ne_of_lt hb)]
+    intro b hb
+    have h := pow_pos (neg_pos.mpr hb) 3
+    rw [Odd.neg_pow (by decide)] at h
+    linarith only [h]
   have key2 : ∀ b : ℝ, 0 < b → -24 * b ^ 3 < 0 := by
-    intro b hb; nlinarith [hb, sq_pos_of_ne_zero (ne_of_gt hb)]
+    intro b hb
+    have h := pow_pos hb 3
+    linarith only [h]
   rcases hsome with hneg | hneg
   · rcases mul_neg_iff.mp hneg with ⟨hbw, hbc⟩ | ⟨hbw, hbc⟩
     · refine ⟨d1c, d1w, ?_, ?_⟩

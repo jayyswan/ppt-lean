@@ -527,6 +527,95 @@ private lemma exists_box_triple {ψ : ℝ × ℝ × ℝ → ℝ} {a b c : ℝ}
     have hmem : (lam, (x, mu)) ∈ U ×ˢ V := ⟨hU' lam hl, hV₁₂ ⟨hV₁' x hx, hV₂' mu hm⟩⟩
     exact hUV hmem⟩
 
+/-! #### One continuity lemma per building block of the chain
+
+Proving continuity of a whole chain step by unfolding it and calling `fun_prop` once takes
+tens of seconds, because the unfolded rational function is very large. These lemmas follow
+the way the chain is built, so no definition above the block in hand is ever unfolded. -/
+
+section ContinuityBlocks
+
+variable {X : Type*} [TopologicalSpace X] {x₀ : X} {I : X → ChainYInputs n}
+  {l x mu : X → ℝ} {P u v g w q d : X → Fin n → ℝ}
+
+private lemma contAt_ymoment2Y (hu : ContinuousAt u x₀) (hv : ContinuousAt v x₀) (a b : ℕ) :
+    ContinuousAt (fun t => ymoment2Y (u t) (v t) a b) x₀ := by
+  unfold ymoment2Y
+  exact tendsto_finsetSum _ fun i _ =>
+    ((continuousAt_pi.1 hu i).pow a).mul ((continuousAt_pi.1 hv i).pow b)
+
+private lemma contAt_yNBY (hP : ContinuousAt P x₀) (hv : ContinuousAt v x₀) :
+    ContinuousAt (fun t => yNBY (P t) (v t)) x₀ := contAt_ymoment2Y hP hv 2 1
+
+private lemma contAt_yBdotY (hP : ContinuousAt P x₀) (hu : ContinuousAt u x₀)
+    (hv : ContinuousAt v x₀) : ContinuousAt (fun t => yBdotY (P t) (u t) (v t)) x₀ := by
+  unfold yBdotY ymoment3Y
+  exact tendsto_finsetSum _ fun i _ =>
+    (((continuousAt_pi.1 hP i).pow 1).mul ((continuousAt_pi.1 hu i).pow 1)).mul
+      ((continuousAt_pi.1 hv i).pow 1)
+
+private lemma contAt_psumY (hu : ContinuousAt u x₀) (m : ℕ) :
+    ContinuousAt (fun t => psumY (u t) m) x₀ := by
+  unfold psumY psumFinY
+  exact tendsto_finsetSum _ fun i _ => (continuousAt_pi.1 hu i).pow m
+
+private lemma contAt_chainProjN (hP : ContinuousAt P x₀) (hg : ContinuousAt g x₀)
+    (hw : ContinuousAt w x₀) (h : yNBY (P x₀) (g x₀) ≠ 0) :
+    ContinuousAt (fun t => chainProjN (P t) (g t) (w t)) x₀ :=
+  hw.sub (((contAt_yNBY hP hw).div (contAt_yNBY hP hg) h).smul hg)
+
+private lemma contAt_chainConicPt (hP : ContinuousAt P x₀) (hq : ContinuousAt q x₀)
+    (hd : ContinuousAt d x₀) (h : yBdotY (P x₀) (d x₀) (d x₀) ≠ 0) :
+    ContinuousAt (fun t => chainConicPt (P t) (q t) (d t)) x₀ :=
+  hq.sub (((continuousAt_const.mul (contAt_yBdotY hP hq hd)).div
+    (contAt_yBdotY hP hd hd) h).smul hd)
+
+private lemma contAt_chainP (hI : ContinuousAt I x₀) (hl : ContinuousAt l x₀) :
+    ContinuousAt (fun t => chainP (I t) (l t)) x₀ := by
+  unfold chainP ChainYInputs.a ChainYInputs.b; fun_prop
+
+private lemma contAt_inputG (hI : ContinuousAt I x₀) :
+    ContinuousAt (fun t => (I t).g) x₀ := by
+  unfold ChainYInputs.g; fun_prop
+
+private lemma contAt_chainW1 (hI : ContinuousAt I x₀) (hl : ContinuousAt l x₀)
+    (h : yNBY (chainP (I x₀) (l x₀)) (I x₀).g ≠ 0) :
+    ContinuousAt (fun t => chainW1 (I t) (l t)) x₀ :=
+  contAt_chainProjN (w := fun t => (I t).w1) (contAt_chainP hI hl) (contAt_inputG hI)
+    (by unfold ChainYInputs.w1; fun_prop) h
+
+private lemma contAt_chainW2 (hI : ContinuousAt I x₀) (hl : ContinuousAt l x₀)
+    (h : yNBY (chainP (I x₀) (l x₀)) (I x₀).g ≠ 0) :
+    ContinuousAt (fun t => chainW2 (I t) (l t)) x₀ :=
+  contAt_chainProjN (w := fun t => (I t).w2) (contAt_chainP hI hl) (contAt_inputG hI)
+    (by unfold ChainYInputs.w2; fun_prop) h
+
+private lemma contAt_chainW3 (hI : ContinuousAt I x₀) (hl : ContinuousAt l x₀)
+    (h : yNBY (chainP (I x₀) (l x₀)) (I x₀).g ≠ 0) :
+    ContinuousAt (fun t => chainW3 (I t) (l t)) x₀ :=
+  contAt_chainProjN (w := fun t => (I t).w3) (contAt_chainP hI hl) (contAt_inputG hI)
+    (by unfold ChainYInputs.w3; fun_prop) h
+
+private lemma contAt_chainQ0 (hI : ContinuousAt I x₀) (hl : ContinuousAt l x₀)
+    (hx : ContinuousAt x x₀) (h : yNBY (chainP (I x₀) (l x₀)) (I x₀).g ≠ 0) :
+    ContinuousAt (fun t => chainQ0 (I t) (l t) (x t)) x₀ :=
+  (contAt_chainW1 hI hl h).add (hx.smul (contAt_chainW2 hI hl h))
+
+private lemma contAt_chainD (hI : ContinuousAt I x₀) (hl : ContinuousAt l x₀)
+    (hmu : ContinuousAt mu x₀) (h : yNBY (chainP (I x₀) (l x₀)) (I x₀).g ≠ 0) :
+    ContinuousAt (fun t => chainD (I t) (l t) (mu t)) x₀ :=
+  (hmu.smul (contAt_chainW1 hI hl h)).add (contAt_chainW3 hI hl h)
+
+private lemma contAt_chainStep3Cleared (hP : ContinuousAt P x₀) (hq : ContinuousAt q x₀)
+    (hd : ContinuousAt d x₀) :
+    ContinuousAt (fun t => chainStep3Cleared (P t) (q t) (d t)) x₀ := by
+  unfold chainStep3Cleared
+  exact tendsto_finsetSum _ fun i _ =>
+    (((continuousAt_pi.1 hq i).mul (contAt_yBdotY hP hd hd)).sub
+      ((continuousAt_const.mul (contAt_yBdotY hP hq hd)).mul (continuousAt_pi.1 hd i))).pow 3
+
+end ContinuityBlocks
+
 /-- The step-1 denominator `yNBY (chainP I lam) I.g`, jointly continuous in `(I, lam)`. -/
 private lemma continuous_joint_den1 :
     Continuous (fun p : ChainYInputs n × ℝ => yNBY (chainP p.1 p.2) p.1.g) := by
@@ -537,10 +626,13 @@ private lemma continuous_joint_den1 :
 private lemma continuousAt_chainStep2'_fixed (I₀ : ChainYInputs n) (lam x : ℝ)
     (h : yNBY (chainP I₀ lam) I₀.g ≠ 0) :
     ContinuousAt (fun p : ChainYInputs n × ℝ => chainStep2' p.1 p.2 x) (I₀, lam) := by
-  simp only [chainStep2', chainStep2, chainProjN, chainP, chainW1, chainW2, chainWt,
-    ChainYInputs.g, ChainYInputs.a, ChainYInputs.b, ChainYInputs.w1, ChainYInputs.w2,
-    yConicY, ymoment2Y, yNBY]
-  fun_prop (disch := assumption)
+  have hI : ContinuousAt (fun p : ChainYInputs n × ℝ => p.1) (I₀, lam) := by fun_prop
+  have hl : ContinuousAt (fun p : ChainYInputs n × ℝ => p.2) (I₀, lam) := by fun_prop
+  have hP := contAt_chainP hI hl
+  have hg := contAt_inputG hI
+  have h1 := contAt_chainProjN hP hg (contAt_chainW1 hI hl h) h
+  have h2 := contAt_chainProjN hP hg (contAt_chainW2 hI hl h) h
+  exact contAt_ymoment2Y hP (h1.add ((continuousAt_const (y := x)).smul h2)) 1 2
 
 /-- `chainStep3' I lam x mu`, continuous at a point where both denominators are nonzero. -/
 private lemma continuousAt_chainStep3'_fixed (I₀ : ChainYInputs n) (lam x mu : ℝ)
@@ -548,11 +640,14 @@ private lemma continuousAt_chainStep3'_fixed (I₀ : ChainYInputs n) (lam x mu :
     (h2 : yBdotY (chainP I₀ lam) (chainD I₀ lam mu) (chainD I₀ lam mu) ≠ 0) :
     ContinuousAt (fun q : ChainYInputs n × (ℝ × ℝ) =>
       chainStep3' q.1 q.2.1 q.2.2 mu) (I₀, (lam, x)) := by
-  simp only [chainStep3', chainStep3, chainConicPt, chainQ0, chainW1, chainW2,
-    chainW3, chainWt, chainProjN, chainP, ChainYInputs.g, ChainYInputs.a, ChainYInputs.b,
-    ChainYInputs.w1, ChainYInputs.w2, ChainYInputs.w3, psumY, psumFinY, ymoment2Y,
-    yBdotY, ymoment3Y, yNBY]
-  fun_prop (disch := assumption)
+  have hI : ContinuousAt (fun q : ChainYInputs n × (ℝ × ℝ) => q.1) (I₀, (lam, x)) := by
+    fun_prop
+  have hl : ContinuousAt (fun q : ChainYInputs n × (ℝ × ℝ) => q.2.1) (I₀, (lam, x)) := by
+    fun_prop
+  have hx : ContinuousAt (fun q : ChainYInputs n × (ℝ × ℝ) => q.2.2) (I₀, (lam, x)) := by
+    fun_prop
+  exact contAt_psumY (contAt_chainConicPt (contAt_chainP hI hl) (contAt_chainQ0 hI hl hx h1)
+    (contAt_chainD (mu := fun _ => mu) hI hl continuousAt_const h1) h2) 3
 
 /-- `chainStep4' I lam x mu kappa`, continuous at a point where both denominators are
 nonzero. -/
@@ -561,11 +656,17 @@ private lemma continuousAt_chainStep4'_fixed (I₀ : ChainYInputs n) (lam x mu k
     (h2 : yBdotY (chainP I₀ lam) (chainD I₀ lam mu) (chainD I₀ lam mu) ≠ 0) :
     ContinuousAt (fun q : ChainYInputs n × (ℝ × ℝ × ℝ) =>
       chainStep4' q.1 q.2.1 q.2.2.1 q.2.2.2 kappa) (I₀, (lam, x, mu)) := by
-  simp only [chainStep4', chainStep4, chainV, chainConicPt, chainD, chainQ0, chainW1,
-    chainW2, chainW3, chainWt, chainProjN, chainP, ChainYInputs.g, ChainYInputs.a,
-    ChainYInputs.b, ChainYInputs.w1, ChainYInputs.w2, ChainYInputs.w3, psumY, psumFinY,
-    ymoment2Y, yBdotY, ymoment3Y, yNBY]
-  fun_prop (disch := assumption)
+  have hI : ContinuousAt (fun q : ChainYInputs n × (ℝ × ℝ × ℝ) => q.1)
+      (I₀, (lam, x, mu)) := by fun_prop
+  have hl : ContinuousAt (fun q : ChainYInputs n × (ℝ × ℝ × ℝ) => q.2.1)
+      (I₀, (lam, x, mu)) := by fun_prop
+  have hx : ContinuousAt (fun q : ChainYInputs n × (ℝ × ℝ × ℝ) => q.2.2.1)
+      (I₀, (lam, x, mu)) := by fun_prop
+  have hm : ContinuousAt (fun q : ChainYInputs n × (ℝ × ℝ × ℝ) => q.2.2.2)
+      (I₀, (lam, x, mu)) := by fun_prop
+  have hP := contAt_chainP hI hl
+  have hV := contAt_chainConicPt hP (contAt_chainQ0 hI hl hx h1) (contAt_chainD hI hl hm h1) h2
+  exact contAt_psumY (hP.add ((continuousAt_const (y := kappa)).smul hV)) 5
 
 /-- The step-3 denominator expression, continuous at points where `yNBY (chainP I lam) I.g`
 is nonzero. -/
@@ -574,10 +675,14 @@ private lemma continuousAt_den2 (I₀ : ChainYInputs n) (lam mu : ℝ)
     ContinuousAt (fun q : ChainYInputs n × (ℝ × ℝ) =>
       yBdotY (chainP q.1 q.2.1) (chainD q.1 q.2.1 q.2.2)
         (chainD q.1 q.2.1 q.2.2)) (I₀, (lam, mu)) := by
-  simp only [yBdotY, ymoment3Y, chainD, chainP, ChainYInputs.g, ChainYInputs.a,
-    ChainYInputs.b, ChainYInputs.w1, ChainYInputs.w3, chainW1, chainW3, chainWt,
-    chainProjN, yNBY, ymoment2Y, Pi.add_apply, Pi.smul_apply]
-  fun_prop (disch := assumption)
+  have hI : ContinuousAt (fun q : ChainYInputs n × (ℝ × ℝ) => q.1) (I₀, (lam, mu)) := by
+    fun_prop
+  have hl : ContinuousAt (fun q : ChainYInputs n × (ℝ × ℝ) => q.2.1) (I₀, (lam, mu)) := by
+    fun_prop
+  have hm : ContinuousAt (fun q : ChainYInputs n × (ℝ × ℝ) => q.2.2) (I₀, (lam, mu)) := by
+    fun_prop
+  have hD := contAt_chainD hI hl hm h
+  exact contAt_yBdotY (contAt_chainP hI hl) hD hD
 
 /-- `exists_nhds_forall_ne` with only *pointwise* continuity at the points `(x₀, y)`,
 `y ∈ K`; the nonvanishing counterpart of `exists_nhds_forall_lt_of_continuousAt`. -/
@@ -652,11 +757,11 @@ theorem exists_chain_roots_local (I₀ : ChainYInputs n)
   have hcont4 : ContinuousAt (fun y : ℝ × ℝ × ℝ =>
       chainStep4' I₀ y.1 y.2.1 y.2.2 (c₄ - δ₄) *
         chainStep4' I₀ y.1 y.2.1 y.2.2 (c₄ + δ₄)) (c₁, c₂, c₃) := by
-    simp only [chainStep4', chainStep4, chainV, chainConicPt, chainD, chainQ0, chainW1,
-      chainW2, chainW3, chainWt, chainProjN, chainP, ChainYInputs.g, ChainYInputs.a,
-      ChainYInputs.b, ChainYInputs.w1, ChainYInputs.w2, ChainYInputs.w3, psumY, psumFinY,
-      ymoment2Y, yBdotY, ymoment3Y, yNBY]
-    fun_prop (disch := assumption)
+    have h : ∀ κ, ContinuousAt (fun y : ℝ × ℝ × ℝ => chainStep4' I₀ y.1 y.2.1 y.2.2 κ)
+        (c₁, c₂, c₃) := fun κ =>
+      (continuousAt_chainStep4'_fixed I₀ c₁ c₂ c₃ κ hden1 hden2).comp
+        (x := (c₁, c₂, c₃)) (continuousAt_const.prodMk continuousAt_id)
+    exact (h _).mul (h _)
   obtain ⟨re1, hre1pos, re2, hre2pos, re3, hre3pos, hbox4⟩ :=
     exists_box_triple (a := c₁) (b := c₂) (c := c₃)
       (ψ := fun y : ℝ × ℝ × ℝ => chainStep4' I₀ y.1 y.2.1 y.2.2 (c₄ - δ₄) *
@@ -697,13 +802,11 @@ theorem exists_chain_roots_local (I₀ : ChainYInputs n)
     exact hδ₃ltr2
   have hcont3 : ContinuousAt (Function.uncurry (fun lam x : ℝ =>
       chainStep3' I₀ lam x (c₃ - δ₃) * chainStep3' I₀ lam x (c₃ + δ₃))) (c₁, c₂) := by
-    change ContinuousAt (fun p : ℝ × ℝ =>
-      chainStep3' I₀ p.1 p.2 (c₃ - δ₃) * chainStep3' I₀ p.1 p.2 (c₃ + δ₃)) (c₁, c₂)
-    simp only [chainStep3', chainStep3, chainConicPt, chainQ0, chainW1, chainW2,
-      chainW3, chainWt, chainProjN, chainP, ChainYInputs.g, ChainYInputs.a, ChainYInputs.b,
-      ChainYInputs.w1, ChainYInputs.w2, ChainYInputs.w3, psumY, psumFinY, ymoment2Y,
-      yBdotY, ymoment3Y, yNBY]
-    fun_prop (disch := assumption)
+    have h : ∀ mu, yBdotY (chainP I₀ c₁) (chainD I₀ c₁ mu) (chainD I₀ c₁ mu) ≠ 0 →
+        ContinuousAt (fun p : ℝ × ℝ => chainStep3' I₀ p.1 p.2 mu) (c₁, c₂) := fun mu hmu =>
+      (continuousAt_chainStep3'_fixed I₀ c₁ c₂ mu hden1 hmu).comp
+        (x := (c₁, c₂)) (continuousAt_const.prodMk continuousAt_id)
+    exact (h _ hden2m).mul (h _ hden2p)
   obtain ⟨rd1, hrd1pos, rd2, hrd2pos, hbox3⟩ :=
     exists_box_pair (a := c₁) (b := c₂)
       (φ := fun lam x : ℝ => chainStep3' I₀ lam x (c₃ - δ₃) *
@@ -731,10 +834,10 @@ theorem exists_chain_roots_local (I₀ : ChainYInputs n)
   -- ## The step-2 sign neighbourhood at the centre
   have hstep2_cont : ContinuousAt (fun lam : ℝ =>
       chainStep2' I₀ lam (c₂ - δ₂) * chainStep2' I₀ lam (c₂ + δ₂)) c₁ := by
-    simp only [chainStep2', chainStep2, chainProjN, chainP, chainW1, chainW2, chainWt,
-      ChainYInputs.g, ChainYInputs.a, ChainYInputs.b, ChainYInputs.w1, ChainYInputs.w2,
-      yConicY, ymoment2Y, yNBY]
-    fun_prop (disch := assumption)
+    have h : ∀ x, ContinuousAt (fun lam : ℝ => chainStep2' I₀ lam x) c₁ := fun x =>
+      (continuousAt_chainStep2'_fixed I₀ c₁ x hden1).comp
+        (x := c₁) (continuousAt_const.prodMk continuousAt_id)
+    exact (h _).mul (h _)
   have hstep2_val : chainStep2' I₀ c₁ (c₂ - δ₂) * chainStep2' I₀ c₁ (c₂ + δ₂) < 0 :=
     hs2 δ₂ hδ₂pos hδ₂ltε
   have hU2s : {lam : ℝ |
@@ -747,12 +850,8 @@ theorem exists_chain_roots_local (I₀ : ChainYInputs n)
       (φ := fun lam mu => yBdotY (chainP I₀ lam) (chainD I₀ lam mu) (chainD I₀ lam mu))
       (x₀ := c₁)
       (fun mu hmu => by
-        change ContinuousAt (fun p : ℝ × ℝ =>
-          yBdotY (chainP I₀ p.1) (chainD I₀ p.1 p.2) (chainD I₀ p.1 p.2)) (c₁, mu)
-        simp only [yBdotY, ymoment3Y, chainD, chainP, ChainYInputs.g, ChainYInputs.a,
-          ChainYInputs.b, ChainYInputs.w1, ChainYInputs.w3, chainW1, chainW3, chainWt,
-          chainProjN, yNBY, ymoment2Y, Pi.add_apply, Pi.smul_apply]
-        fun_prop (disch := assumption))
+        exact (continuousAt_den2 I₀ c₁ mu hden1).comp
+          (x := (c₁, mu)) (continuousAt_const.prodMk continuousAt_id))
       (fun mu hmu => hr2 mu (lt_of_le_of_lt ((mem_Icc_abs hδ₃nn).mp hmu) hδ₃ltr2))
   obtain ⟨rt1, hrt1pos, hrt1⟩ := nhds_real_ball hUt
   -- ## The first radius `δ₁`
@@ -1036,14 +1135,15 @@ theorem centre7_solves :
       chainStep3' centre7 centre7roots.1 centre7roots.2.1 centre7roots.2.2.1 = 0 ∧
       chainStep4' centre7 centre7roots.1 centre7roots.2.1 centre7roots.2.2.1
         centre7roots.2.2.2 = 0 := by
+  -- unfold the vector operations first, so each scalar pairing is evaluated once
   refine ⟨?_, ?_, ?_, ?_⟩ <;>
-    norm_num [chainStep1', chainStep1, chainStep2', chainStep2, chainStep3', chainStep3,
-      chainStep4', chainStep4, psumY, psumFinY, yConicY, yNBY, yBdotY, ymoment2Y, ymoment3Y,
-      chainProjN, chainConicPt, chainP, chainQ0, chainD, chainV, chainY, chainW1, chainW2,
-      chainW3, chainWt, ChainYInputs.a, ChainYInputs.b, ChainYInputs.g, ChainYInputs.w1,
-      ChainYInputs.w2, ChainYInputs.w3, centre7, centre7roots, centre7a, centre7b, centre7g,
-      centre7w1, centre7w2, centre7w3, Fin.sum_univ_succ, Pi.add_apply, Pi.smul_apply,
-      Pi.sub_apply, smul_eq_mul]
+    simp only [chainStep1', chainStep1, chainStep2', chainStep2, chainStep3', chainStep3,
+      chainStep4', chainStep4, chainV, chainConicPt, chainD, chainQ0, chainW1, chainW2,
+      chainW3, chainWt, chainProjN] <;>
+    norm_num [psumY, psumFinY, yConicY, yNBY, yBdotY, ymoment2Y, ymoment3Y, chainP,
+      ChainYInputs.a, ChainYInputs.b, ChainYInputs.g, ChainYInputs.w1, ChainYInputs.w2,
+      ChainYInputs.w3, centre7, centre7roots, centre7a, centre7b, centre7g,
+      centre7w1, centre7w2, centre7w3, Fin.sum_univ_succ]
 
 
 
@@ -1085,14 +1185,13 @@ theorem centre7_inj : Function.Injective (chainY centre7 centre7roots.1 centre7r
     centre7roots.2.2.1 centre7roots.2.2.2) := by
   have key : chainY centre7 centre7roots.1 centre7roots.2.1 centre7roots.2.2.1
       centre7roots.2.2.2 = (![(1 : ℝ), -1, 2, -2, 3, -3, 0] : Fin 7 → ℝ) := by
-    funext i
-    fin_cases i <;>
-      norm_num [chainY, chainP, chainV, chainConicPt, yBdotY, ymoment3Y, yNBY, ymoment2Y,
-        chainQ0, chainD, chainW1, chainW2, chainW3, chainWt, chainProjN, psumFinY,
-        ChainYInputs.a, ChainYInputs.b, ChainYInputs.g, ChainYInputs.w1, ChainYInputs.w2,
-        ChainYInputs.w3, centre7, centre7a, centre7b, centre7g, centre7w1, centre7w2,
-        centre7w3, centre7roots, Fin.sum_univ_succ, Pi.add_apply, Pi.smul_apply, Pi.sub_apply,
-        smul_eq_mul]
+    -- unfold the vector operations first, so each scalar pairing is evaluated once
+    simp only [chainY, chainV, chainConicPt, chainD, chainQ0, chainW1, chainW2, chainW3,
+      chainWt, chainProjN]
+    norm_num [chainP, yBdotY, ymoment3Y, yNBY, ymoment2Y,
+      ChainYInputs.a, ChainYInputs.b, ChainYInputs.g, ChainYInputs.w1, ChainYInputs.w2,
+      ChainYInputs.w3, centre7, centre7a, centre7b, centre7g, centre7w1, centre7w2,
+      centre7w3, centre7roots, Fin.sum_univ_succ]
   rw [key]
   intro x y hxy
   fin_cases x <;> fin_cases y <;> first | rfl | (norm_num at hxy)
@@ -1160,14 +1259,15 @@ theorem centre8_solves :
       chainStep3' centre8 centre8roots.1 centre8roots.2.1 centre8roots.2.2.1 = 0 ∧
       chainStep4' centre8 centre8roots.1 centre8roots.2.1 centre8roots.2.2.1
         centre8roots.2.2.2 = 0 := by
+  -- unfold the vector operations first, so each scalar pairing is evaluated once
   refine ⟨?_, ?_, ?_, ?_⟩ <;>
-    norm_num [chainStep1', chainStep1, chainStep2', chainStep2, chainStep3', chainStep3,
-      chainStep4', chainStep4, psumY, psumFinY, yConicY, yNBY, yBdotY, ymoment2Y, ymoment3Y,
-      chainProjN, chainConicPt, chainP, chainQ0, chainD, chainV, chainY, chainW1, chainW2,
-      chainW3, chainWt, ChainYInputs.a, ChainYInputs.b, ChainYInputs.g, ChainYInputs.w1,
-      ChainYInputs.w2, ChainYInputs.w3, centre8, centre8roots, centre8a, centre8b, centre8g,
-      centre8w1, centre8w2, centre8w3, Fin.sum_univ_succ, Pi.add_apply, Pi.smul_apply,
-      Pi.sub_apply, smul_eq_mul]
+    simp only [chainStep1', chainStep1, chainStep2', chainStep2, chainStep3', chainStep3,
+      chainStep4', chainStep4, chainV, chainConicPt, chainD, chainQ0, chainW1, chainW2,
+      chainW3, chainWt, chainProjN] <;>
+    norm_num [psumY, psumFinY, yConicY, yNBY, yBdotY, ymoment2Y, ymoment3Y, chainP,
+      ChainYInputs.a, ChainYInputs.b, ChainYInputs.g, ChainYInputs.w1, ChainYInputs.w2,
+      ChainYInputs.w3, centre8, centre8roots, centre8a, centre8b, centre8g,
+      centre8w1, centre8w2, centre8w3, Fin.sum_univ_succ]
 
 
 
@@ -1198,14 +1298,13 @@ theorem centre8_inj : Function.Injective (chainY centre8 centre8roots.1 centre8r
     centre8roots.2.2.1 centre8roots.2.2.2) := by
   have key : chainY centre8 centre8roots.1 centre8roots.2.1 centre8roots.2.2.1
       centre8roots.2.2.2 = (![(1 : ℝ), 2, 3, 4, -1, -2, -3, -4] : Fin 8 → ℝ) := by
-    funext i
-    fin_cases i <;>
-      norm_num [chainY, chainP, chainV, chainConicPt, yBdotY, ymoment3Y, yNBY, ymoment2Y,
-        chainQ0, chainD, chainW1, chainW2, chainW3, chainWt, chainProjN, psumFinY,
-        ChainYInputs.a, ChainYInputs.b, ChainYInputs.g, ChainYInputs.w1, ChainYInputs.w2,
-        ChainYInputs.w3, centre8, centre8a, centre8b, centre8g, centre8w1, centre8w2,
-        centre8w3, centre8roots, Fin.sum_univ_succ, Pi.add_apply, Pi.smul_apply, Pi.sub_apply,
-        smul_eq_mul]
+    -- unfold the vector operations first, so each scalar pairing is evaluated once
+    simp only [chainY, chainV, chainConicPt, chainD, chainQ0, chainW1, chainW2, chainW3,
+      chainWt, chainProjN]
+    norm_num [chainP, yBdotY, ymoment3Y, yNBY, ymoment2Y,
+      ChainYInputs.a, ChainYInputs.b, ChainYInputs.g, ChainYInputs.w1, ChainYInputs.w2,
+      ChainYInputs.w3, centre8, centre8a, centre8b, centre8g, centre8w1, centre8w2,
+      centre8w3, centre8roots, Fin.sum_univ_succ]
   rw [key]
   intro x y hxy
   fin_cases x <;> fin_cases y <;> first | rfl | (norm_num at hxy)
@@ -2086,10 +2185,8 @@ private theorem exists_open_good_of_centre
   -- a radius on which the step-3 denominator is nonzero near `(c₁, c₃)`
   have hden2cont : ContinuousAt (fun y : ℝ × ℝ =>
       yBdotY (chainP I₀ y.1) (chainD I₀ y.1 y.2) (chainD I₀ y.1 y.2)) (c₁, c₃) := by
-    simp only [yBdotY, ymoment3Y, chainD, chainP, ChainYInputs.g, ChainYInputs.a,
-      ChainYInputs.b, ChainYInputs.w1, ChainYInputs.w3, chainW1, chainW3, chainWt,
-      chainProjN, yNBY, ymoment2Y, Pi.add_apply, Pi.smul_apply]
-    fun_prop (disch := assumption)
+    exact (continuousAt_den2 I₀ c₁ c₃ hden1).comp
+      (x := (c₁, c₃)) (continuousAt_const.prodMk continuousAt_id)
   obtain ⟨ρ₂, hρ₂pos, hρ₂⟩ := Metric.mem_nhds_iff.mp
     (hden2cont.preimage_mem_nhds (isOpen_compl_singleton.mem_nhds hden2))
   -- the fixed one-sided witness offset
@@ -2102,6 +2199,17 @@ private theorem exists_open_good_of_centre
     rw [hδdef]; have h := min_le_right ε₀ ρ₂; linarith
   let P₀ : ChainYInputs n × (ℝ × ℝ × ℝ × ℝ) := (I₀, (c₁, (c₂, (c₃, c₄))))
   -- continuity of the five functions at the centre
+  have hI : ContinuousAt (fun p : ChainYInputs n × (ℝ × ℝ × ℝ × ℝ) => p.1) P₀ := by fun_prop
+  have hl : ContinuousAt (fun p : ChainYInputs n × (ℝ × ℝ × ℝ × ℝ) => p.2.1) P₀ := by fun_prop
+  have hx : ContinuousAt (fun p : ChainYInputs n × (ℝ × ℝ × ℝ × ℝ) => p.2.2.1) P₀ := by
+    fun_prop
+  have hm : ContinuousAt (fun p : ChainYInputs n × (ℝ × ℝ × ℝ × ℝ) => p.2.2.2.1) P₀ := by
+    fun_prop
+  have hk : ContinuousAt (fun p : ChainYInputs n × (ℝ × ℝ × ℝ × ℝ) => p.2.2.2.2) P₀ := by
+    fun_prop
+  have hP := contAt_chainP hI hl
+  have hV := contAt_chainConicPt hP (contAt_chainQ0 hI hl hx hden1)
+    (contAt_chainD hI hl hm hden1) hden2
   have hcont1 : ContinuousAt (fun p : ChainYInputs n × (ℝ × ℝ × ℝ × ℝ) =>
       chainStep1' p.1 (c₁ - δ)) P₀ := by
     simp only [chainStep1', chainStep1, psumY, psumFinY, ChainYInputs.a, ChainYInputs.b,
@@ -2109,33 +2217,21 @@ private theorem exists_open_good_of_centre
     fun_prop
   have hcont2 : ContinuousAt (fun p : ChainYInputs n × (ℝ × ℝ × ℝ × ℝ) =>
       chainStep2' p.1 p.2.1 (c₂ - δ)) P₀ := by
-    simp only [chainStep2', chainStep2, chainProjN, chainP, chainW1, chainW2, chainWt,
-      ChainYInputs.g, ChainYInputs.a, ChainYInputs.b, ChainYInputs.w1, ChainYInputs.w2,
-      yConicY, ymoment2Y, yNBY, Pi.add_apply, Pi.smul_apply]
-    fun_prop (disch := assumption)
+    have hg := contAt_inputG hI
+    have h1 := contAt_chainProjN hP hg (contAt_chainW1 hI hl hden1) hden1
+    have h2 := contAt_chainProjN hP hg (contAt_chainW2 hI hl hden1) hden1
+    exact contAt_ymoment2Y hP (h1.add ((continuousAt_const (y := c₂ - δ)).smul h2)) 1 2
   have hcont3 : ContinuousAt (fun p : ChainYInputs n × (ℝ × ℝ × ℝ × ℝ) =>
       chainStep3Cleared (chainP p.1 p.2.1) (chainQ0 p.1 p.2.1 p.2.2.1)
         ((c₃ - δ) • chainW1 p.1 p.2.1 + chainW3 p.1 p.2.1)) P₀ := by
-    simp only [chainStep3Cleared, chainQ0, chainW1, chainW2, chainW3, chainWt, chainProjN,
-      chainP, ChainYInputs.g, ChainYInputs.a, ChainYInputs.b, ChainYInputs.w1,
-      ChainYInputs.w2, ChainYInputs.w3, yNBY, ymoment2Y, yBdotY, ymoment3Y, Pi.add_apply,
-      Pi.sub_apply, Pi.smul_apply, smul_eq_mul]
-    fun_prop (disch := assumption)
+    exact contAt_chainStep3Cleared hP (contAt_chainQ0 hI hl hx hden1)
+      (contAt_chainD (mu := fun _ => c₃ - δ) hI hl continuousAt_const hden1)
   have hcont4 : ContinuousAt (fun p : ChainYInputs n × (ℝ × ℝ × ℝ × ℝ) =>
       chainStep4' p.1 p.2.1 p.2.2.1 p.2.2.2.1 (c₄ - δ)) P₀ := by
-    simp only [chainStep4', chainStep4, chainV, chainConicPt, chainD, chainQ0, chainW1,
-      chainW2, chainW3, chainWt, chainProjN, chainP, ChainYInputs.g, ChainYInputs.a,
-      ChainYInputs.b, ChainYInputs.w1, ChainYInputs.w2, ChainYInputs.w3, psumY, psumFinY,
-      ymoment2Y, yBdotY, ymoment3Y, yNBY, Pi.add_apply, Pi.sub_apply, Pi.smul_apply,
-      smul_eq_mul]
-    fun_prop (disch := assumption)
+    exact contAt_psumY (hP.add ((continuousAt_const (y := c₄ - δ)).smul hV)) 5
   have hcontY : ContinuousAt (fun p : ChainYInputs n × (ℝ × ℝ × ℝ × ℝ) =>
       chainY p.1 p.2.1 p.2.2.1 p.2.2.2.1 p.2.2.2.2) P₀ := by
-    simp only [chainY, chainP, chainV, chainConicPt, chainD, chainQ0, chainW1, chainW2,
-      chainW3, chainWt, chainProjN, ChainYInputs.g, ChainYInputs.a, ChainYInputs.b,
-      ChainYInputs.w1, ChainYInputs.w2, ChainYInputs.w3, ymoment2Y, yBdotY, ymoment3Y,
-      yNBY, Pi.add_apply, Pi.sub_apply, Pi.smul_apply, smul_eq_mul]
-    fun_prop (disch := assumption)
+    exact hP.add (hk.smul hV)
   -- the values at the centre
   have h1₀ : chainStep1' P₀.1 (c₁ - δ) ≠ 0 :=
     left_ne_zero_of_mul (ne_of_lt (hs1 δ hδpos hδε))
