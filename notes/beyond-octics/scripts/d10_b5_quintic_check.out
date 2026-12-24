@@ -1,0 +1,190 @@
+##### Part A: random starting points (real block adjusted, complex coordinates generic)
+
+=== totally real nonic: degree 9, real roots 9, f = x**9 - 55*x**8 + 638*x**7 + 12666*x**6 - 306794*x**5 + 875303*x**4 + 23986475*x**3 - 238183595*x**2 + 817508162*x - 963144000
+step 1: u in V(p1,p3): T(u)=-3.03e-57, T(u^3)=-5.64e-60, lambda=-2.6108e-9, real signs +5/-4
+step 2: Q_u on S (dim 7): signature (3,3), radical dim 1 (contains u); Witt index on S/<u> = 3
+        isotropy / membership residuals: max 1.28e-50
+step 3: line <u,v> in V(p1,p3): max |T|,|T(.^3)| on 4 points = 1.64e-49
+step 4: w in V(p1,p3,p5): p1,p3,p5 = -1.14e-51, -1.96e-48, -5.15e-55;  p2 = 2726.37
+        min distance between conjugates of w = 0.67511 (primitive iff > 0)
+step 5: sigma_1, sigma_3, sigma_5 = -1.14e-51, 8.95e-49, 1.35e-46
+        crossing y=E(x) with (t^2, s7 t^3 + s9 t): max residual at the 9 real t = 1.79e-39
+step 6: Psi has real coefficients (max imag 0.0); max |Psi(t) - alpha| over real roots = 2.02e-58
+
+=== totally real nonic (5 positive): degree 9, real roots 9, f = x**9 - 931*x**7 + 850*x**6 + 226275*x**5 - 198461*x**4 - 13589631*x**3 + 6882287*x**2 + 170192960*x + 150143999
+step 1: u in V(p1,p3): T(u)=1.54e-59, T(u^3)=-6.81e-62, lambda=-7.4714e-11, real signs +5/-4
+step 2: Q_u on S (dim 7): signature (3,3), radical dim 1 (contains u); Witt index on S/<u> = 3
+        isotropy / membership residuals: max 3.0e-51
+step 3: line <u,v> in V(p1,p3): max |T|,|T(.^3)| on 4 points = 3.12e-50
+step 4: w in V(p1,p3,p5): p1,p3,p5 = -4.17e-52, -8.46e-49, -9.43e-56;  p2 = 946.631
+        min distance between conjugates of w = 1.5878 (primitive iff > 0)
+step 5: sigma_1, sigma_3, sigma_5 = -4.17e-52, -8.45e-50, 1.08e-46
+        crossing y=E(x) with (t^2, s7 t^3 + s9 t): max residual at the 9 real t = 7.06e-41
+step 6: Psi has real coefficients (max imag 0.0); max |Psi(t) - alpha| over real roots = 8.04e-58
+
+=== totally real decic: degree 10, real roots 10, f = x**10 + 42*x**9 - 538*x**8 - 40416*x**7 - 137232*x**6 + 11685869*x**5 + 104541551*x**4 - 912589941*x**3 - 12464157053*x**2 - 19486198269*x + 94097203197
+step 1: u in V(p1,p3): T(u)=-7.44e-59, T(u^3)=-1.56e-61, lambda=3.0524e-11, real signs +5/-5
+step 2: Q_u on S (dim 8): signature (4,3), radical dim 1 (contains u); Witt index on S/<u> = 3
+        isotropy / membership residuals: max 3.65e-44
+step 3: line <u,v> in V(p1,p3): max |T|,|T(.^3)| on 4 points = 1.74e-42
+step 4: w in V(p1,p3,p5): p1,p3,p5 = 4.7e-48, 2.44e-41, -1.72e-52;  p2 = 11459.8
+        min distance between conjugates of w = 0.97632 (primitive iff > 0)
+step 5: sigma_1, sigma_3, sigma_5 = 4.7e-48, 8.11e-42, -4.66e-38
+        crossing y=E(x) with (t^2, s7 t^3 + s9 t): max residual at the 10 real t = 6.54e-30
+step 6: Psi has real coefficients (max imag 0.0); max |Psi(t) - alpha| over real roots = 8.2e-58
+
+=== nonic r=7: degree 9, real roots 7, f = x**9 - 15*x**8 - 567*x**7 + 7555*x**6 + 92069*x**5 - 771900*x**4 - 6942566*x**3 - 5105283*x**2 + 199064066*x + 1759600639
+step 1: u in V(p1,p3): T(u)=-3.58e-60, T(u^3)=0.0, lambda=-1.2224e-12, real signs +3/-4
+step 2: Q_u on S (dim 7): signature (2,4), radical dim 1 (contains u); Witt index on S/<u> = 2
+        isotropy / membership residuals: max 5.95e-56
+step 3: line <u,v> in V(p1,p3): max |T|,|T(.^3)| on 4 points = 5.21e-55
+step 4: w in V(p1,p3,p5): p1,p3,p5 = -8.22e-57, -7.86e-55, 2.25e-57;  p2 = 10.8798
+        min distance between conjugates of w = 0.079673 (primitive iff > 0)
+step 5: sigma_1, sigma_3, sigma_5 = -8.22e-57, -2.17e-55, 1.4e-54
+        crossing y=E(x) with (t^2, s7 t^3 + s9 t): max residual at the 7 real t = 1.28e-53
+step 6: Psi has real coefficients (max imag 1.31e-62); max |Psi(t) - alpha| over real roots = 3.11e-59
+
+=== nonic r=5: degree 9, real roots 5, f = x**9 + 23*x**8 - 615*x**7 - 11898*x**6 + 78024*x**5 + 182605*x**4 - 5980754*x**3 + 75514474*x**2 - 218198237*x + 558623997
+step 1: u in V(p1,p3): T(u)=-1.77e-59, T(u^3)=-1.24e-60, lambda=2.4131e-11, real signs +2/-3
+step 2: Q_u on S (dim 7): signature (3,3), radical dim 1 (contains u); Witt index on S/<u> = 3
+        isotropy / membership residuals: max 3.14e-46
+step 3: line <u,v> in V(p1,p3): max |T|,|T(.^3)| on 4 points = 4.06e-42
+step 4: w in V(p1,p3,p5): p1,p3,p5 = 2.99e-48, -8.66e-40, -1.36e-46;  p2 = 50700.8
+        min distance between conjugates of w = 1.0595 (primitive iff > 0)
+step 5: sigma_1, sigma_3, sigma_5 = 2.99e-48, -2.89e-40, 7.31e-36
+        crossing y=E(x) with (t^2, s7 t^3 + s9 t): max residual at the 5 real t = 8.74e-25
+step 6: Psi has real coefficients (max imag 2.13e-63); max |Psi(t) - alpha| over real roots = 3.24e-59
+
+=== decic r=8 (s=1): degree 10, real roots 8, f = x**10 + 12*x**9 - 605*x**8 - 6727*x**7 + 9168*x**6 + 55822*x**5 + 204799*x**4 + 5989168*x**3 - 13965365*x**2 - 31094278*x + 38808002
+step 1: u in V(p1,p3): T(u)=6.47e-57, T(u^3)=1.53e-60, lambda=7.2085e-10, real signs +4/-4
+step 2: Q_u on S (dim 8): signature (3,4), radical dim 1 (contains u); Witt index on S/<u> = 3
+        isotropy / membership residuals: max 1.73e-50
+step 3: line <u,v> in V(p1,p3): max |T|,|T(.^3)| on 4 points = 1.41e-48
+step 4: w in V(p1,p3,p5): p1,p3,p5 = -4.61e-50, 1.37e-45, -1.96e-50;  p2 = 144541.0
+        min distance between conjugates of w = 9.0492 (primitive iff > 0)
+step 5: sigma_1, sigma_3, sigma_5 = -4.61e-50, 3.78e-45, -1.17e-40
+        crossing y=E(x) with (t^2, s7 t^3 + s9 t): max residual at the 8 real t = 6.51e-30
+step 6: Psi has real coefficients (max imag 4.59e-63); max |Psi(t) - alpha| over real roots = 3.86e-58
+
+=== decic r=2: degree 10, real roots 2, f = x**10 - 3*x**9 + 79*x**8 - 645*x**7 + 3217*x**6 - 38883*x**5 + 72662*x**4 - 1074831*x**3 + 1666701*x**2 - 8594766*x + 7966465
+step 1: u in V(p1,p3): T(u)=2.33e-60, T(u^3)=-3.11e-61, lambda=2.0745e-11, real signs +1/-1
+step 2: Q_u on S (dim 8): signature (3,4), radical dim 1 (contains u); Witt index on S/<u> = 3
+        isotropy / membership residuals: max 1.57e-51
+step 3: line <u,v> in V(p1,p3): max |T|,|T(.^3)| on 4 points = 2.74e-50
+step 4: w in V(p1,p3,p5): p1,p3,p5 = 4.78e-55, 7.61e-50, 0.0;  p2 = -17.352
+        min distance between conjugates of w = 0.14956 (primitive iff > 0)
+step 5: sigma_1, sigma_3, sigma_5 = 4.78e-55, 2.54e-50, 2.2e-49
+        crossing y=E(x) with (t^2, s7 t^3 + s9 t): max residual at the 2 real t = 1.8e-45
+step 6: Psi has real coefficients (max imag 8.92e-63); max |Psi(t) - alpha| over real roots = 8.9e-59
+
+##### Part B: all signatures with a real root, exact smooth starting points
+
+=== n=9 (r,s)=(9,0), k=4: degree 9, real roots 9, f = x**9 - 22*x**8 - 724*x**7 + 17043*x**6 + 77522*x**5 - 2014446*x**4 - 7243101*x**3 + 41835599*x**2 + 134640001*x + 2
+step 1: u in V(p1,p3): T(u)=1.09e-60, T(u^3)=0.0, lambda=-2.4002e-11, real signs +4/-5
+step 2: Q_u on S (dim 7): signature (3,3), radical dim 1 (contains u); Witt index on S/<u> = 3
+        isotropy / membership residuals: max 4.56e-47
+step 3: line <u,v> in V(p1,p3): max |T|,|T(.^3)| on 4 points = 6.78e-48
+step 4: w in V(p1,p3,p5): p1,p3,p5 = 5.92e-54, -2.28e-48, -3.5e-61;  p2 = 4.33315
+        min distance between conjugates of w = 0.058507 (primitive iff > 0)
+step 5: sigma_1, sigma_3, sigma_5 = 5.92e-54, -7.61e-49, 1.65e-48
+        crossing y=E(x) with (t^2, s7 t^3 + s9 t): max residual at the 9 real t = 1.39e-48
+step 6: Psi has real coefficients (max imag 0.0); max |Psi(t) - alpha| over real roots = 2.15e-56
+
+=== n=9 (r,s)=(7,1), k=3: degree 9, real roots 7, f = x**9 + 69*x**8 + 1226*x**7 - 14156*x**6 - 650988*x**5 - 5090592*x**4 + 23921554*x**3 + 423570477*x**2 + 1552433806*x + 4421546997
+step 1: u in V(p1,p3): T(u)=2.04e-59, T(u^3)=-1.09e-61, lambda=-4.2694e-11, real signs +3/-4
+step 2: Q_u on S (dim 7): signature (3,3), radical dim 1 (contains u); Witt index on S/<u> = 3
+        isotropy / membership residuals: max 1.33e-49
+step 3: line <u,v> in V(p1,p3): max |T|,|T(.^3)| on 4 points = 5.36e-49
+step 4: w in V(p1,p3,p5): p1,p3,p5 = -1.28e-52, -2.09e-48, -4.46e-57;  p2 = 158.825
+        min distance between conjugates of w = 0.41234 (primitive iff > 0)
+step 5: sigma_1, sigma_3, sigma_5 = -1.28e-52, -6.85e-49, 5.52e-47
+        crossing y=E(x) with (t^2, s7 t^3 + s9 t): max residual at the 7 real t = 3.78e-43
+step 6: Psi has real coefficients (max imag 7.14e-63); max |Psi(t) - alpha| over real roots = 5.13e-58
+
+=== n=9 (r,s)=(5,2), k=2: degree 9, real roots 5, f = x**9 + 8*x**8 - 476*x**7 - 1388*x**6 + 32672*x**5 + 28715*x**4 + 2890606*x**3 - 3881593*x**2 + 60201858*x - 3
+step 1: u in V(p1,p3): T(u)=5.98e-59, T(u^3)=1.62e-60, lambda=7.4056e-12, real signs +2/-3
+step 2: Q_u on S (dim 7): signature (3,3), radical dim 1 (contains u); Witt index on S/<u> = 3
+        isotropy / membership residuals: max 1.37e-48
+step 3: line <u,v> in V(p1,p3): max |T|,|T(.^3)| on 4 points = 1.06e-48
+step 4: w in V(p1,p3,p5): p1,p3,p5 = -1.11e-52, -4.86e-49, 0.0;  p2 = 5.16357
+        min distance between conjugates of w = 0.31215 (primitive iff > 0)
+step 5: sigma_1, sigma_3, sigma_5 = -1.11e-52, -1.62e-49, 4.18e-49
+        crossing y=E(x) with (t^2, s7 t^3 + s9 t): max residual at the 5 real t = 5.24e-49
+step 6: Psi has real coefficients (max imag 3.35e-62); max |Psi(t) - alpha| over real roots = 7.97e-59
+
+=== n=9 (r,s)=(3,3), k=1: degree 9, real roots 3, f = x**9 - 37*x**8 + 422*x**7 - 3142*x**6 + 23230*x**5 - 106329*x**4 + 482502*x**3 - 1420107*x**2 + 3415825*x - 10261682
+step 1: u in V(p1,p3): T(u)=8.83e-58, T(u^3)=-2.51e-62, lambda=-2.5619e-10, real signs +1/-2
+step 2: Q_u on S (dim 7): signature (3,3), radical dim 1 (contains u); Witt index on S/<u> = 3
+        isotropy / membership residuals: max 2.36e-50
+step 3: line <u,v> in V(p1,p3): max |T|,|T(.^3)| on 4 points = 1.68e-50
+step 4: w in V(p1,p3,p5): p1,p3,p5 = -3.7e-52, -8.71e-51, 1.11e-60;  p2 = 4.25307
+        min distance between conjugates of w = 0.64009 (primitive iff > 0)
+step 5: sigma_1, sigma_3, sigma_5 = -3.7e-52, -2.12e-51, 1.0e-50
+        crossing y=E(x) with (t^2, s7 t^3 + s9 t): max residual at the 3 real t = 2.02e-49
+step 6: Psi has real coefficients (max imag 5.5e-64); max |Psi(t) - alpha| over real roots = 4.85e-59
+
+=== n=9 (r,s)=(1,4), k=1: degree 9, real roots 1, f = x**9 - 21*x**8 + 66*x**7 - 2369*x**6 + 388*x**5 - 109879*x**4 - 77604*x**3 - 2388768*x**2 - 1584849*x - 19010880
+step 1: u in V(p1,p3): T(u)=-9.09e-56, T(u^3)=-3.49e-61, lambda=7.1143e-7, real signs +1/-0
+step 2: Q_u on S (dim 7): signature (3,3), radical dim 1 (contains u); Witt index on S/<u> = 3
+        isotropy / membership residuals: max 4.07e-50
+step 3: line <u,v> in V(p1,p3): max |T|,|T(.^3)| on 4 points = 2.76e-51
+step 4: w in V(p1,p3,p5): p1,p3,p5 = -4.13e-54, -4.3e-52, 5.67e-63;  p2 = -0.307666
+        min distance between conjugates of w = 0.068431 (primitive iff > 0)
+step 5: sigma_1, sigma_3, sigma_5 = -4.13e-54, -1.44e-52, -2.22e-53
+        crossing y=E(x) with (t^2, s7 t^3 + s9 t): max residual at the 1 real t = 1.56e-62
+step 6: Psi has real coefficients (max imag 1.49e-57); max |Psi(t) - alpha| over real roots = 2.49e-60
+
+=== n=10 (r,s)=(10,0), k=4: degree 10, real roots 10, f = x**10 - 2*x**9 - 1427*x**8 + 5230*x**7 + 695733*x**6 - 2990293*x**5 - 130032948*x**4 + 401289064*x**3 + 7767098642*x**2 + 7239455997*x - 2
+step 1: u in V(p1,p3): T(u)=1.4e-60, T(u^3)=1.24e-60, lambda=4.3568e-11, real signs +4/-6
+step 2: Q_u on S (dim 8): signature (3,4), radical dim 1 (contains u); Witt index on S/<u> = 3
+        isotropy / membership residuals: max 3.36e-52
+step 3: line <u,v> in V(p1,p3): max |T|,|T(.^3)| on 4 points = 1.64e-51
+step 4: w in V(p1,p3,p5): p1,p3,p5 = 5.67e-53, 5.56e-51, -5.26e-57;  p2 = 34.8429
+        min distance between conjugates of w = 0.0054755 (primitive iff > 0)
+step 5: sigma_1, sigma_3, sigma_5 = 5.67e-53, 8.66e-52, -2.71e-50
+        crossing y=E(x) with (t^2, s7 t^3 + s9 t): max residual at the 10 real t = 3.88e-48
+step 6: Psi has real coefficients (max imag 0.0); max |Psi(t) - alpha| over real roots = 1.55e-57
+
+=== n=10 (r,s)=(8,1), k=3: degree 10, real roots 8, f = x**10 - 5*x**9 - 868*x**8 + 2609*x**7 + 223501*x**6 + 58741*x**5 - 17798408*x**4 - 68062750*x**3 + 6294243*x**2 + 3515111423*x + 27398891520
+step 1: u in V(p1,p3): T(u)=3.12e-59, T(u^3)=6.69e-61, lambda=6.0696e-11, real signs +3/-5
+step 2: Q_u on S (dim 8): signature (3,4), radical dim 1 (contains u); Witt index on S/<u> = 3
+        isotropy / membership residuals: max 1.55e-47
+step 3: line <u,v> in V(p1,p3): max |T|,|T(.^3)| on 4 points = 1.51e-48
+step 4: w in V(p1,p3,p5): p1,p3,p5 = 4.01e-53, 2.86e-48, -8.46e-58;  p2 = 21.9211
+        min distance between conjugates of w = 0.16438 (primitive iff > 0)
+step 5: sigma_1, sigma_3, sigma_5 = 4.01e-53, 9.51e-49, -1.04e-47
+        crossing y=E(x) with (t^2, s7 t^3 + s9 t): max residual at the 8 real t = 7.68e-46
+step 6: Psi has real coefficients (max imag 2.57e-62); max |Psi(t) - alpha| over real roots = 3.83e-58
+
+=== n=10 (r,s)=(6,2), k=2: degree 10, real roots 6, f = x**10 + 50*x**9 + 304*x**8 - 19857*x**7 - 365337*x**6 - 1898902*x**5 - 7364053*x**4 - 93707429*x**3 - 267053878*x**2 - 205786019*x - 5664978001
+step 1: u in V(p1,p3): T(u)=2.61e-58, T(u^3)=-1.22e-60, lambda=2.63e-10, real signs +2/-4
+step 2: Q_u on S (dim 8): signature (3,4), radical dim 1 (contains u); Witt index on S/<u> = 3
+        isotropy / membership residuals: max 4.45e-46
+step 3: line <u,v> in V(p1,p3): max |T|,|T(.^3)| on 4 points = 1.43e-45
+step 4: w in V(p1,p3,p5): p1,p3,p5 = 7.18e-51, 2.48e-45, -7.83e-56;  p2 = 0.860923
+        min distance between conjugates of w = 0.10303 (primitive iff > 0)
+step 5: sigma_1, sigma_3, sigma_5 = 7.18e-51, 8.26e-46, -3.56e-46
+        crossing y=E(x) with (t^2, s7 t^3 + s9 t): max residual at the 6 real t = 1.46e-45
+step 6: Psi has real coefficients (max imag 4.2e-62); max |Psi(t) - alpha| over real roots = 5.73e-59
+
+=== n=10 (r,s)=(4,3), k=2: degree 10, real roots 4, f = x**10 + 16*x**9 - 161*x**8 - 1203*x**7 + 559*x**6 - 135659*x**5 + 250366*x**4 - 3271081*x**3 + 3117598*x**2 - 12527999*x + 2
+step 1: u in V(p1,p3): T(u)=-5.1e-58, T(u^3)=4.06e-62, lambda=2.1312e-9, real signs +2/-2
+step 2: Q_u on S (dim 8): signature (4,3), radical dim 1 (contains u); Witt index on S/<u> = 3
+        isotropy / membership residuals: max 8.37e-40
+step 3: line <u,v> in V(p1,p3): max |T|,|T(.^3)| on 4 points = 4.49e-42
+step 4: w in V(p1,p3,p5): p1,p3,p5 = 3.48e-48, -1.73e-39, 1.61e-47;  p2 = -3.97378e+6
+        min distance between conjugates of w = 0.98082 (primitive iff > 0)
+step 5: sigma_1, sigma_3, sigma_5 = 3.48e-48, -5.7e-40, -1.14e-33
+        crossing y=E(x) with (t^2, s7 t^3 + s9 t): max residual at the 4 real t = 6.96e-20
+step 6: Psi has real coefficients (max imag 2.46e-57); max |Psi(t) - alpha| over real roots = 1.72e-57
+
+=== n=10 (r,s)=(2,4), k=1: degree 10, real roots 2, f = x**10 - 17*x**9 - 36*x**8 - 1969*x**7 - 5052*x**6 - 75318*x**5 - 133944*x**4 - 1291505*x**3 - 1535312*x**2 - 9867648*x - 9562115
+step 1: u in V(p1,p3): T(u)=2.3e-57, T(u^3)=2.12e-61, lambda=-1.8086e-8, real signs +1/-1
+step 2: Q_u on S (dim 8): signature (3,4), radical dim 1 (contains u); Witt index on S/<u> = 3
+        isotropy / membership residuals: max 1.02e-49
+step 3: line <u,v> in V(p1,p3): max |T|,|T(.^3)| on 4 points = 1.17e-48
+step 4: w in V(p1,p3,p5): p1,p3,p5 = -8.02e-51, 1.84e-49, -1.56e-61;  p2 = -5.94547
+        min distance between conjugates of w = 0.14984 (primitive iff > 0)
+step 5: sigma_1, sigma_3, sigma_5 = -8.02e-51, 3.76e-50, 1.84e-49
+        crossing y=E(x) with (t^2, s7 t^3 + s9 t): max residual at the 2 real t = 4.35e-55
+step 6: Psi has real coefficients (max imag 6.12e-62); max |Psi(t) - alpha| over real roots = 2.49e-60

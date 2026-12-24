@@ -1,0 +1,35 @@
+Part 1: allowed k (number of positive real coordinates of u) from (*)
+  n= 9 (r,s)=(9,0): allowed k = [4, 5]   [needs r+2s>=8 and r+s>=4: ok]
+  n= 9 (r,s)=(7,1): allowed k = [3, 4]   [needs r+2s>=8 and r+s>=4: ok]
+  n= 9 (r,s)=(5,2): allowed k = [2, 3]   [needs r+2s>=8 and r+s>=4: ok]
+  n= 9 (r,s)=(3,3): allowed k = [1, 2]   [needs r+2s>=8 and r+s>=4: ok]
+  n= 9 (r,s)=(1,4): allowed k = [0, 1]   [needs r+2s>=8 and r+s>=4: ok]
+  n=10 (r,s)=(10,0): allowed k = [4, 5, 6]   [needs r+2s>=8 and r+s>=4: ok]
+  n=10 (r,s)=(8,1): allowed k = [3, 4, 5]   [needs r+2s>=8 and r+s>=4: ok]
+  n=10 (r,s)=(6,2): allowed k = [2, 3, 4]   [needs r+2s>=8 and r+s>=4: ok]
+  n=10 (r,s)=(4,3): allowed k = [1, 2, 3]   [needs r+2s>=8 and r+s>=4: ok]
+  n=10 (r,s)=(2,4): allowed k = [0, 1, 2]   [needs r+2s>=8 and r+s>=4: ok]
+
+Part 2: explicit smooth real points of C with an allowed sign pattern (exact)
+  n= 9 (r,s)=(9,0) k=4: reals=[sqrt(33)/12 + 3/4, 3/4 - sqrt(33)/12, 1, 1, -1/2, -1/2, -1/2, -1/2, -3/2], cplx=[]
+        T=0, T3=0, all nonzero=True, square non-scalar=True, #positive real=4 -> OK
+  n= 9 (r,s)=(7,1) k=3: reals=[sqrt(2)/4 + 1, 1 - sqrt(2)/4, 1, -1/2, -1/2, -1/2, -3/2], cplx=[I]
+        T=0, T3=0, all nonzero=True, square non-scalar=True, #positive real=3 -> OK
+  n= 9 (r,s)=(5,2) k=2: reals=[sqrt(6)/6 + 3/2, 3/2 - sqrt(6)/6, -1/2, -1/2, -2], cplx=[I, I]
+        T=0, T3=0, all nonzero=True, square non-scalar=True, #positive real=2 -> OK
+  n= 9 (r,s)=(3,3) k=1: reals=[3/2, -1, -1], cplx=[1/4 + sqrt(15)*I/4, I, I]
+        T=0, T3=0, all nonzero=True, square non-scalar=True, #positive real=1 -> OK
+  n= 9 (r,s)=(1,4) k=1: reals=[1], cplx=[-1 + sqrt(10)*I/4, 1/2 + I, I, I]
+        T=0, T3=0, all nonzero=True, square non-scalar=True, #positive real=1 -> OK
+  n=10 (r,s)=(10,0) k=4: reals=[sqrt(145)/20 + 5/4, 5/4 - sqrt(145)/20, 1, 1, -1/2, -1/2, -1/2, -1/2, -1/2, -2], cplx=[]
+        T=0, T3=0, all nonzero=True, square non-scalar=True, #positive real=4 -> OK
+  n=10 (r,s)=(8,1) k=3: reals=[sqrt(3)/6 + 3/2, 3/2 - sqrt(3)/6, 1, -1/2, -1/2, -1/2, -1/2, -2], cplx=[I]
+        T=0, T3=0, all nonzero=True, square non-scalar=True, #positive real=3 -> OK
+  n=10 (r,s)=(6,2) k=2: reals=[17/6, 5/3, -1/2, -1/2, -1/2, -3], cplx=[I, I]
+        T=0, T3=0, all nonzero=True, square non-scalar=True, #positive real=2 -> OK
+  n=10 (r,s)=(4,3) k=2: reals=[1, 1/2, -1/2, -1], cplx=[I, I, I]
+        T=0, T3=0, all nonzero=True, square non-scalar=True, #positive real=2 -> OK
+  n=10 (r,s)=(2,4) k=1: reals=[1, -1], cplx=[I, I, I, I]
+        T=0, T3=0, all nonzero=True, square non-scalar=True, #positive real=1 -> OK
+
+ALL OK

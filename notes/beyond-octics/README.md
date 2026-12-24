@@ -38,8 +38,17 @@ More generally **(Dn)** for degree $n$. (D9) would extend the current degree-8 t
   `[proof-review][interval]`. Follow-ups: `Nonic-five-twisted-cubic.md`, `Nonic-five-eckardt.md`.
 - **$r=7$**: open. The trace quadric $\{p_1=p_2=0\}$ has signature $(7,1)$ and no real lines (`S44.1`),
   and $x^9=$ quartic has at most 5 real roots (Rolle). Surviving engines: old `nonics-over-P.md` §3.
-- **Toolkit-conditional route for $r\le7$ (2026-12-22)** `[proof-review]` sketch: if $P$-coefficient sextic graphs become drawable (chart data-point drag in PowerPoint ≤ 2003 plus screenlocking; ruling pending), then $V_2$ has $P$-points whenever $r\le7$ (indefinite trace form over a Euclidean field), and $x^9=$ sextic closes $r=5,7$. See `../ppt-curves/PLAN-probes-screenlock.md` §4.
-- **$r=9$ (totally real)**: open, even over ℚ. Old `FRONTS/totally-real-nonics.md`.
+- **(D9) and (D10) from $P$-coefficient quintic graphs (2026-12-24)** `[proof-review]`, checks `[exact]` + `[numerical]`
+  (all 10 signatures with a real root): if graphs $y=E(x)$ with $E\in P[x]$, $\deg E\le5$, are drawable (realized
+  in the UI by probe F5 under Jason's Q7 rulings; adding it to `Defs.lean` is his call; equivalently one extra dial $b$ in $y=x^5\pm x^3+bx^2$), then every real root of
+  every polynomial of degree $\le10$ over $P$ lies in $P$, **every signature, totally real included**. Route (the user's
+  friend's): a $P$-point $u\in V(p_1,p_3)$ with balanced signs, a $Q_u$-isotropic plane in $S=\{T(v)=T(u^2v)=0\}$, a
+  binary cubic gives a $P$-line in $V(p_1,p_3)$, a binary quintic gives $w\in V(p_1,p_3,p_5)$, and row B5 (cubic Bézier
+  $(t^2,e_7t^3+e_9t)$ × quintic graph) draws $w$. That contradicts $T(w)=0$, $w\ne0$ when $\deg_P\alpha\in\{9,10\}$.
+  Written proof, Lean plan and corrections to the friend's write-up: `D9-D10-quintic-graphs.md`. Supersedes the next line.
+- *(Superseded 2026-12-24 by the line above, which needs only quintic graphs and reaches $r=9$ and decics.)*
+  **Toolkit-conditional route for $r\le7$ (2026-12-22)** `[proof-review]` sketch: if $P$-coefficient sextic graphs become drawable (chart data-point drag in PowerPoint ≤ 2003 plus screenlocking; ruling pending), then $V_2$ has $P$-points whenever $r\le7$ (indefinite trace form over a Euclidean field), and $x^9=$ sextic closes $r=5,7$. See `../ppt-curves/PLAN-probes-screenlock.md` §4.
+- **$r=9$ (totally real)**: open under the current toolkit, even over ℚ. Old `FRONTS/totally-real-nonics.md`. Closed under (R5) (the 2026-12-24 line above).
 
 ## Structural remarks
 
@@ -107,6 +116,10 @@ More generally **(Dn)** for degree $n$. (D9) would extend the current degree-8 t
 
 ## Next steps
 
+0. **Toolkit decision (2026-12-24).** Under (R5) (P-coefficient quintic graphs) (D9) and (D10) hold
+   (`D9-D10-quintic-graphs.md`). F5 already realizes P-coefficient sextic graphs in the UI under Jason's rulings. Ask
+   Jason to add (R5) or P-coefficient `poly_graph` to `Defs.lean`, and get an independent audit of the note. Items 1–4
+   below matter only if the rule stays out.
 1. Prove (C7): find a nonlinear real certificate, e.g. through the local real structure of $F(H_4)$ along the
    4-dimensional family of lines through $\operatorname{Sing}H_4$ (`D9-session-3.md` §4.4).
 2. Run the real-dimension test on the other line targets: lines on $Q_5$ (S122.4) at $r=7,9$, and lines in $L_{135}$ (T2).
