@@ -16,10 +16,10 @@ This file is part of the Pptc (PowerPoint Constructibility) project.
 -/
 
 -- Targeted imports rather than `import Mathlib`; see the note in `Pptc.Defs`.
--- `Pptc.Gamma` supplies the four level-`24` Gamma values, and it is heavy — the whole
+-- `Gamma/TwentyFourths` supplies the four level-`24` Gamma values, and it is heavy — the whole
 -- `Γ(1/24), Γ(5/24), Γ(7/24), Γ(11/24)` package lives there; that cost is expected.
-import Pptc.Basic
-import Pptc.Gamma
+import Pptc.Algebraic.DegreeAtMost5
+import Pptc.Gamma.TwentyFourths
 
 /-! # Pptc.Hypergeometric.Polya
 
@@ -46,7 +46,7 @@ theorems `polyaReturn3_Pconstructible` and `polyaReturn3K_Pconstructible` record
 docstrings name the classical result so a reader knows the two definitions denote the
 same real number.
 
-The Gamma product is reached through the level-`24` Gamma package in `Pptc.Gamma`; the
+The Gamma product is reached through the level-`24` Gamma package in `Gamma/TwentyFourths`; the
 K-form through `ellipticF_pi_div_two_Pconstructible` for the complete integral, with the
 side condition `k₆² < 1` discharged below by elementary estimates on `√2`, `√3`.
 

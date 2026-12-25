@@ -19,7 +19,7 @@ This file is part of the Pptc (PowerPoint Constructibility) project.
 -- `Gauss` supplies the lifted summation theorem `hyp_one_eq_Gamma'`; `GammaRational`
 -- the unconditional P-constructibility of `Γ(q)` at every rational `q`.
 import Pptc.Hypergeometric.Gauss
-import Pptc.GammaRational
+import Pptc.Gamma.AllRationals
 
 /-! # Pptc.Hypergeometric.GaussRational
 
@@ -29,10 +29,7 @@ Gauss's summation theorem at rational parameters,
 
 turns the value at `z = 1` into a quotient of four `Γ` values. At rational `a, b, c` all four
 arguments are rational, so `Gamma_rat_Pconstructible` makes every factor P-constructible, and
-`PConstructible.div` finishes the job. This is the same argument as the denominator-`24`
-family `hyp_one_Pconstructible_of_den_24` in `Gauss.lean`; the only change is that rational
-`Γ` values are now available unconditionally rather than just at multiples of `1/24`.
-
+`PConstructible.div` finishes the job. 
 The hypotheses are exactly those of `hyp_one_eq_Gamma'`: `c − a − b > 0` for convergence at
 the summation point, and `c`, `c − a`, `c − b` not nonpositive integers so that the four
 Gamma values are finite and nonzero.

@@ -16,12 +16,12 @@ This file is part of the Pptc (PowerPoint Constructibility) project.
 -/
 
 -- Targeted imports rather than `import Mathlib`; see the note in `Pptc.Defs`.
--- `Pptc.Hypergeometric.Basic` supplies `hyp`, `hypCoeff`, `hasSum_hyp` and the
+-- `Pptc.Hypergeometric.Series` supplies `hyp`, `hypCoeff`, `hasSum_hyp` and the
 -- identification lemma `hyp_self_eq_rpow`. `Gamma.Beta` supplies the Beta integral
 -- `Complex.betaIntegral` and its Gamma evaluation; `Pow.Real` / `Integrability.Basic`
 -- the real-power integral and its integrability; `DominatedConvergence` the termwise
 -- integration lemma used to pass from the series to the integral.
-import Pptc.Hypergeometric.Basic
+import Pptc.Hypergeometric.Series
 import Mathlib.Analysis.SpecialFunctions.Gamma.Beta
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import Mathlib.Analysis.SpecialFunctions.Pow.Real

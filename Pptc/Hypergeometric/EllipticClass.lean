@@ -19,7 +19,7 @@ Everything is proved by the `Contiguous` method: produce a `HasSum` for both sid
 compare coefficients, or combine two already-landed contiguous relations algebraically.
 -/
 
-import Pptc.Hypergeometric.Basic
+import Pptc.Hypergeometric.Series
 import Pptc.Hypergeometric.Contiguous
 import Pptc.Hypergeometric.Elliptic
 

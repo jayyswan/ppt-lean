@@ -9,9 +9,9 @@
 ## 1. Verified Toolkit Rules (What Is Allowed in $P$)
 
 ### 1.1 Algebraic & Analytic Facts (1–7)
-1. $P$ is a field containing $L = \mathbb{R} \cap \mathbb{Q}^{\mathrm{solv}}$ (`[Lean]`, `Pptc/Solvable/Main.lean`).
-2. Real roots of trinomials $x^D + ax + b$ ($a, b \in P$, any $D \ge 2$) lie in $P$ (`[Lean]`, `Pptc/Taylor/Engine.lean`).
-3. Real roots of every polynomial of degree $\le 8$ with coefficients in $P$ lie in $P$ (`[Lean]`, `Pptc/Octic/Main.lean`, `Pptc/TotallyReal/Main.lean`).
+1. $P$ is a field containing $L = \mathbb{R} \cap \mathbb{Q}^{\mathrm{solv}}$ (`[Lean]`, `Pptc/Algebraic/Solvable/RealRoots.lean`).
+2. Real roots of trinomials $x^D + ax + b$ ($a, b \in P$, any $D \ge 2$) lie in $P$ (`[Lean]`, `Pptc/Algebraic/Trinomial/Roots.lean`).
+3. Real roots of every polynomial of degree $\le 8$ with coefficients in $P$ lie in $P$ (`[Lean]`, `Pptc/Algebraic/AllOctics.lean`, `Pptc/Algebraic/AllSeptics.lean`).
 4. Real roots of $x^D = c_3 x^3 + c_2 x^2 + c_1 x + c_0$ ($D > 3$, 4 $P$-dials; and $x^D = \text{quartic}$ via `T1`).
 5. Bézier $\times$ Bézier: $U(t)^3 + \lambda U(t)^2 + V(t)^2 = 0$ (degree 9, 8 dials, 1 condition; locus $Z_K$ of degree 108).
 6. Fact-6 decics (12 parameters; parked).
@@ -27,7 +27,7 @@
 7. Created on $x \ge 0$ **including the origin** (restriction applies at creation only; reflections give all real branches; the cusp $(0,0)$ is a $P$-point on every power curve).
 8. **Arc-length tracing and measuring** on any drawable curve between $P$-points (use only when a construction needs it; do not steer research toward arc lengths).
 9. **Offsets** of any drawable curve at any $P$-distance (including genus-1 curves like ellipse offsets and parabola offsets; PH cubic Bézier offset gives a rational quintic curve!).
-10. **Text-warp curves (`Pptc/Warp/Bilinear.lean` `[Lean]`):** rational quartics including **genuine eggs** ($a^2(D(x)-2y)^2 = D(x)^2 x(2a-x)$, 5 $P$-parameters) and **piriforms**.
+10. **Text-warp curves (`Pptc/Shapes/BilinearWarp.lean` `[Lean]`):** rational quartics including **genuine eggs** ($a^2(D(x)-2y)^2 = D(x)^2 x(2a-x)$, 5 $P$-parameters) and **piriforms**.
 
 ---
 

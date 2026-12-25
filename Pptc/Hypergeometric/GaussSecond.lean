@@ -22,7 +22,7 @@ This file is part of the Pptc (PowerPoint Constructibility) project.
 -- and `GammaFunctional` the P-constructibility of `√π`.
 import Pptc.Hypergeometric.GoursatGeneral
 import Pptc.Hypergeometric.GaussRational
-import Pptc.GammaFunctional
+import Pptc.Gamma.Functional
 
 /-! # Gauss's second theorem
 

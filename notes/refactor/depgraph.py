@@ -15,19 +15,17 @@ DOT = shutil.which("dot") or r"C:\Program Files\Graphviz\bin\dot.exe"
 
 # Folder -> (legend name, fill colour)
 GROUPS = {
-    "": ("top level", "#e9ecef"),
-    "Tactic": ("top level", "#e9ecef"),
-    "Warp": ("top level", "#e9ecef"),
-    "HasseMinkowski": ("HasseMinkowski", "#ffd8a8"),
+    "": ("Defs and Tactic", "#e9ecef"),
+    "Defs": ("Defs and Tactic", "#e9ecef"),
+    "Tactic": ("Defs and Tactic", "#e9ecef"),
+    "Geometry": ("Geometry", "#ffc9c9"),
+    "Shapes": ("Shapes", "#99e9f2"),
+    "Elementary": ("Elementary", "#ffec99"),
+    "Algebraic": ("Algebraic", "#b2f2bb"),
+    "Elliptic": ("Elliptic", "#a5d8ff"),
+    "Gamma": ("Gamma", "#fcc2d7"),
     "Hypergeometric": ("Hypergeometric", "#d0bfff"),
-    "GammaRational": ("GammaRational", "#fcc2d7"),
-    "TotallyReal": ("TotallyReal", "#b2f2bb"),
-    "Octic": ("Octic", "#96f2d7"),
-    "Nonic": ("Nonic", "#99e9f2"),
-    "Solvable": ("Solvable", "#d8f5a2"),
-    "Taylor": ("Taylor", "#ffec99"),
-    "ThirdKindAll": ("ThirdKindAll", "#a5d8ff"),
-    "OffsetInversion": ("OffsetInversion", "#ffc9c9"),
+    "HasseMinkowski": ("HasseMinkowski", "#ffd8a8"),
 }
 
 

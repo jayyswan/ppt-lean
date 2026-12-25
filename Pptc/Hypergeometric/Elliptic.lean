@@ -16,8 +16,8 @@ This file is part of the Pptc (PowerPoint Constructibility) project.
 -/
 
 -- Targeted imports rather than `import Mathlib`; see the note in `Pptc.Defs`.
-import Pptc.Basic
-import Pptc.Hypergeometric.Basic
+import Pptc.Hypergeometric.Series
+import Pptc.Elliptic.FirstKind
 import Mathlib.Analysis.SpecialFunctions.OrdinaryHypergeometric
 import Mathlib.Analysis.Analytic.Binomial
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
@@ -56,7 +56,7 @@ noncomputable section
 /-! ### Coefficients and the Wallis half-integral
 
 The two coefficient facts behind the bridge. `(1/2)ₙ/n! = C(2n,n)/4ⁿ` is
-`ascPochhammer_one_div_two` already in `Pptc.Hypergeometric.Basic`; here we record what it
+`ascPochhammer_one_div_two` already in `Pptc.Hypergeometric.Series`; here we record what it
 gives for the hypergeometric coefficients of `(1/2,1/2;1;·)` and `(-1/2,1/2;1;·)`, and the
 integral `∫₀^{π/2} sin^{2n} = (π/2) (1/2)ₙ/n!`, which is the `π/2`-restriction of
 `integral_sin_pow_even`. -/

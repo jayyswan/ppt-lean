@@ -25,6 +25,9 @@ import Mathlib.RingTheory.PowerSeries.Substitution
 
 /-! # Pptc.Hypergeometric.Heun
 
+The pullback of `₂F₁(1/4, 3/4; 1; ·)` along squaring satisfies a Heun equation with a
+unique power series solution.
+
 V7 of `PLAN-hypergeometric-00-overview.md` reads
 
 `₂F₁(1/4, 3/4; 1; z) = (1 + √z)^(−1/2) · ₂F₁(1/2, 1/2; 1; 2√z / (1 + √z))`

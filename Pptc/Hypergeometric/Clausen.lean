@@ -18,11 +18,10 @@ This file is part of the Pptc (PowerPoint Constructibility) project.
 -- Targeted imports rather than `import Mathlib`; see the note in `Pptc.Defs`.
 -- `Quadratic` supplies the quadratic transformation `hyp_quadratic` (V6) and the power-series
 -- machinery (`hypSeries`, `hypSeries_quarter_ode`) that a proof of Clausen would build on;
--- `Elliptic` supplies `hyp_half_half_one_Pconstructible`; `Pptc.Basic` supplies
+-- `Elliptic` supplies `hyp_half_half_one_Pconstructible`; `Geometry/Coordinates` supplies
 -- `sqrt_Pconstructible` and `sq_Pconstructible`.
 import Pptc.Hypergeometric.Quadratic
 import Pptc.Hypergeometric.Elliptic
-import Pptc.Basic
 import Mathlib.Analysis.Real.Sqrt
 
 /-! # Pptc.Hypergeometric.Clausen

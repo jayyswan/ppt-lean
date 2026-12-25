@@ -25,6 +25,9 @@ import Mathlib.RingTheory.PowerSeries.Substitution
 
 /-! # Pptc.Hypergeometric.Goursat
 
+The general hypergeometric differential equation for the formal series, the tool for
+Goursat's quartic transformation.
+
 The quadratic transformation of Goursat (V7 of `PLAN-hypergeometric-00-overview.md`),
 
 `₂F₁(1/4, 3/4; 1; z) = (1 + √z)^(−1/2) · ₂F₁(1/2, 1/2; 1; 2√z / (1 + √z))`   for `0 ≤ z < 1`,

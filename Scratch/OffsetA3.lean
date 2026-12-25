@@ -1,4 +1,4 @@
-import Pptc.Offset
+import Pptc.Shapes.OffsetCurves
 
 /-! # Scratch.OffsetA3 — scratch for task A3 (offset × offset, self-crossings, cusps)
 

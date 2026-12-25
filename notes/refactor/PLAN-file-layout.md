@@ -1,7 +1,7 @@
 # Plan: file layout of `Pptc/`
 
-Status: **revision 4, 2026-12-24. Step 1 of §6 is done; no file in §2 has moved yet.** This revision takes in all the
-suggestions of an independent review (Claude Opus 5.6, read-only, nothing compiled).
+Status: **carried out 2026-12-24** (steps 1–6 of §6). All 169 modules build and `Pptc` uses only
+the three standard axioms. §2 is now the old → new table for reading older notes. Left over: §7.
 
 Decided with the user: folders are by subject, `Basic.lean` goes away, and the layout must
 fix four things: results are hard to find, the top level is cluttered, some files are huge,
@@ -168,36 +168,24 @@ the docstrings, so that it can be regenerated and checked for drift. It should s
 `Gamma_rat_Pconstructible` covers every denominator, and that the per-denominator files are
 kept for their closed forms.
 
-## 6. Order of work
+## 6. What was done
 
-Each step ends with a build of what it touched and a commit.
+Step 1 was built and pushed on its own. Steps 2–6 were made together and built once.
 
-0. Done: the work from other sessions is committed. Recheck line ranges before cutting.
-1. Done 2026-12-24: **build coverage.** `Pptc.lean` reaches every module except
-   `Hypergeometric/GraphsClass`, which times out, and the untracked `ThirdKindCirc`.
-   `derivative_X_sq` moved to `Hypergeometric/Goursat`, and `Scratch/` is now at the package
-   root. All 131 modules built one at a time, and `Pptc` uses only the three standard axioms.
-   Left over: once `GraphsClass` is fixed and `ThirdKindCirc` is out of `Pptc/`, set
-   `globs = ["Pptc.*"]` on the library in `lakefile.toml` (the root and every submodule)
-   and drop the extra imports.
-2. **Split `Basic`,** creating the pieces at their final paths.
-3. **Split** `DegreeSeven`, `Certificate`, `TotallyReal/Main`, `Gamma`, `ThirdKind`, one
-   commit each. The script that cuts must keep CRLF line endings (`core.autocrlf` is true
-   and there is no `.gitattributes`).
-4. **Move and rename,** one folder per commit, with `git mv`.
-5. **Delete** what is superseded: the import-only files (`Basic`, `TotallyReal`,
-   `Taylor/Main` and the other split files), and `hyp_one_Pconstructible_of_den_24`
-   (`Hypergeometric/Gauss` 573), which nothing calls and `hyp_one_rat_Pconstructible`
-   covers. Update the docstring in `Hypergeometric/GaussRational` that mentions it.
-6. **Docstrings, index and references** (§5, §7).
+- Build coverage, the splits of §3, the moves and renames of §2, the deletions, the headline
+  docstrings, `Pptc/INDEX.md` and the path updates.
+- Imports that only the `pconstructible` tactic needs are invisible to a text scan:
+  `ProjectileAngle`, `Polya` and `RamanujanSignatures` needed one added after the build.
+- Every declaration's type was compared before and after. The only removal is
+  `hyp_one_Pconstructible_of_den_24`; 14 helpers stopped being `private`; the copy of
+  `eval_map_ofReal` in `Octic/OnePair` went.
+- `ThirdKindCirc` went to `Scratch/`. It failed to compile before the move and still does.
 
-## 7. Costs and risks
+## 7. Left over
 
-- `notes/` cites `Pptc/*.lean` paths about a thousand times. Frozen notes are not
-  rewritten; §2 serves as the old → new table. Update live ledger pages, `CLAUDE.md` and
-  `AGENTS.md`.
-- Every step forces a large rebuild, and this machine must not run a whole-project
-  `lake build`. Build a few targets at a time.
-- Other sessions must not be editing during a move.
-- Not part of this plan: `companion7`, `companion9` and `companionN` look mergeable
-  (unchecked).
+- `Hypergeometric/GraphsClass` still times out, so `Pptc.lean` lists the modules that nothing
+  imports. Once it is fixed, set `globs = ["Pptc.*"]` in `lakefile.toml` instead.
+- `pow_Pconstructible` sits in `Algebraic/DegreeAtMost5` and belongs beside `sq_Pconstructible` in
+  `Geometry/Coordinates`. Move it with the next change that rebuilds everything anyway.
+- `notes/` outside the live ledger still cites old paths.
+- `companion7`, `companion9` and `companionN` look mergeable (unchecked).

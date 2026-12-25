@@ -2,6 +2,11 @@ import Mathlib.Algebra.Field.Defs
 import Mathlib.Data.Int.Basic
 import Mathlib.Tactic
 
+/-! # Pptc.HasseMinkowski.HilbertSymbol.Defs
+
+The Hilbert symbol `(a, b)_k` over a field, and its first properties.
+-/
+
 set_option linter.style.openClassical false
 
 namespace Pptc.HasseMinkowski

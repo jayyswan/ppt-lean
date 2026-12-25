@@ -1,7 +1,26 @@
-import Pptc.Basic
-import Pptc.Box
-import Pptc.Offset
-import Pptc.OffsetInversion.Projectile
+import Pptc.Geometry.Rationals
+import Pptc.Geometry.Coordinates
+import Pptc.Geometry.Intersections
+import Pptc.Algebraic.RationalDegreeAtMost8
+import Pptc.Geometry.Bezier
+import Pptc.Algebraic.DegreeAtMost5
+import Pptc.Algebraic.DegreeAtMost6
+import Pptc.Algebraic.BezierCeiling
+import Pptc.Elementary.Pi
+import Pptc.Elementary.ExpLog
+import Pptc.Elementary.LambertW
+import Pptc.Geometry.Translation
+import Pptc.Elementary.LaplaceLimit
+import Pptc.Elementary.SineCosine
+import Pptc.Elementary.Dottie
+import Pptc.Elementary.InverseTrig
+import Pptc.Geometry.Transforms
+import Pptc.Elliptic.SecondKind
+import Pptc.Elliptic.FirstKind
+import Pptc.Elliptic.ThirdKind.Complete
+import Pptc.Geometry.BoundingBox
+import Pptc.Shapes.OffsetCurves
+import Pptc.Elementary.ProjectileAngle
 
 /-!
 # Scratch: negative test for the `offset` soundness holes

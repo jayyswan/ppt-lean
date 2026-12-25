@@ -18,12 +18,10 @@ This file is part of the Pptc (PowerPoint Constructibility) project.
 -- Targeted imports rather than `import Mathlib`; see the note in `Pptc.Defs`.
 -- `Pptc.Hypergeometric.Euler` supplies the Beta integral `integral_rpow_mul_one_sub_rpow`,
 -- the term integral `integral_term` and the Beta weight's interval integrability
--- `intervalIntegrable_weight`; `Pptc.Gamma` the twenty-fourth-denominator family of
--- P-constructible `Γ` values.
-import Pptc.Hypergeometric.Basic
+-- `intervalIntegrable_weight`.
+import Pptc.Hypergeometric.Series
 import Pptc.Hypergeometric.Euler
 import Pptc.Hypergeometric.Contiguous
-import Pptc.Gamma
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Analysis.PSeries
 import Mathlib.Analysis.Complex.AbelLimit
@@ -36,9 +34,7 @@ Gauss's summation theorem for the Gauss hypergeometric function at the argument 
 `₂F₁(a, b; c; 1) = Γ(c) Γ(c − a − b) / (Γ(c − a) Γ(c − b))` for `a, b > 0`, `c > b`,
 `c − a − b > 0`,
 
-and the resulting P-constructible family: whenever `24a`, `24b`, `24c` are integers in the
-range where the theorem applies, `₂F₁(a, b; c; 1)` is P-constructible, because the three
-`Γ` values on the right are P-constructible by `Gamma_intCast_div_twentyfour_Pconstructible`.
+The P-constructible values it gives at rational parameters are in `GaussRational`.
 
 ## Why the integral cannot be evaluated directly at `z = 1`
 
@@ -567,27 +563,6 @@ Instantiating Gauss's theorem at `a = m/24`, `b = n/24`, `c = l/24` turns the su
 quotient of four `Γ` values whose arguments all have denominator `24`
 (`l/24`, `(l − m − n)/24`, `(l − m)/24`, `(l − n)/24`). Every one is P-constructible by
 `Gamma_intCast_div_twentyfour_Pconstructible`, so their product and quotient are too. -/
-
--- Theorem: `₂F₁(m/24, n/24; l/24; 1)` is P-constructible for integers `m, n, l` with
--- `m, n > 0`, `l − m − n > 0` and `l/24 ∉ -ℕ`.
-theorem hyp_one_Pconstructible_of_den_24 {m n l : ℤ}
-    (hm : 0 < (m : ℝ)) (hn : 0 < (n : ℝ))
-    (h : 0 < (l : ℝ) / 24 - (m : ℝ) / 24 - (n : ℝ) / 24)
-    (hc : ∀ k : ℕ, (l : ℝ) / 24 ≠ -(k : ℝ)) :
-    PConstructible (hyp ((m : ℝ) / 24) ((n : ℝ) / 24) ((l : ℝ) / 24) 1) := by
-  have ha : 0 < (m : ℝ) / 24 := by positivity
-  have hb : 0 < (n : ℝ) / 24 := by positivity
-  have hbc : (n : ℝ) / 24 < (l : ℝ) / 24 := by linarith
-  rw [hyp_one_eq_Gamma ha hb hbc h hc]
-  rw [show (l : ℝ) / 24 - (m : ℝ) / 24 - (n : ℝ) / 24 =
-        (((l - m - n : ℤ) : ℝ)) / 24 by push_cast; ring,
-      show (l : ℝ) / 24 - (m : ℝ) / 24 = (((l - m : ℤ) : ℝ)) / 24 by push_cast; ring,
-      show (l : ℝ) / 24 - (n : ℝ) / 24 = (((l - n : ℤ) : ℝ)) / 24 by push_cast; ring]
-  exact PConstructible.div
-    (PConstructible.mul (Gamma_intCast_div_twentyfour_Pconstructible l)
-      (Gamma_intCast_div_twentyfour_Pconstructible (l - m - n)))
-    (PConstructible.mul (Gamma_intCast_div_twentyfour_Pconstructible (l - m))
-      (Gamma_intCast_div_twentyfour_Pconstructible (l - n)))
 
 /-! ### Lifting the positivity hypotheses of Gauss's theorem
 

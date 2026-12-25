@@ -11,6 +11,9 @@ import Mathlib.Data.Rat.Lemmas
 import Mathlib.Tactic
 
 /-!
+
+Hasse–Minkowski in rank three over `ℚ` (`isotropic_of_rank_three'`).
+
 # WP1 1.1 — norm transfer for the Hilbert symbol
 
 The Hilbert symbol `(a, b)_k` depends on `b` only through its class in `kˣ / kˣ²`, but in the

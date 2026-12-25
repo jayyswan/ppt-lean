@@ -16,9 +16,11 @@ This file is part of the Pptc (PowerPoint Constructibility) project.
 -/
 
 -- Targeted imports rather than `import Mathlib`; see the note in `Pptc.Defs`.
--- `Pptc.Hypergeometric.Basic` supplies the ₂F₁ API and already brings in the binomial
+-- `Pptc.Hypergeometric.Series` supplies the ₂F₁ API and already brings in the binomial
 -- series (`Mathlib.Analysis.Analytic.Binomial`) and the interval-integral toolkit.
-import Pptc.Hypergeometric.Basic
+import Pptc.Hypergeometric.Series
+import Pptc.Algebraic.DegreeAtMost5
+import Pptc.Geometry.Transforms
 import Mathlib.Analysis.Calculus.Deriv.Pow
 
 /-! # Pptc.Hypergeometric.Graphs
@@ -30,7 +32,7 @@ The verified identity (V4 of `PLAN-hypergeometric-00-overview`) is
 `∫₀^X √(1 + b² xᵐ) dx = X · ₂F₁(−½, 1/m; 1 + 1/m; −b² Xᵐ)`,
 
 valid when `|b² Xᵐ| < 1`. Its proof is a termwise integration exactly parallel to
-`hasSum_arcsin` in `Pptc.Hypergeometric.Basic`: expand `√(1 + u)` by the binomial series
+`hasSum_arcsin` in `Pptc.Hypergeometric.Series`: expand `√(1 + u)` by the binomial series
 `∑ₖ Ring.choose (1/2) k uᵏ`, integrate `u = b² xᵐ` term by term on `0..X` with
 `intervalIntegral.hasSum_integral_of_dominated_convergence`, and match
 

@@ -1,4 +1,23 @@
-import Pptc.Basic
+import Pptc.Geometry.Rationals
+import Pptc.Geometry.Coordinates
+import Pptc.Geometry.Intersections
+import Pptc.Algebraic.RationalDegreeAtMost8
+import Pptc.Geometry.Bezier
+import Pptc.Algebraic.DegreeAtMost5
+import Pptc.Algebraic.DegreeAtMost6
+import Pptc.Algebraic.BezierCeiling
+import Pptc.Elementary.Pi
+import Pptc.Elementary.ExpLog
+import Pptc.Elementary.LambertW
+import Pptc.Geometry.Translation
+import Pptc.Elementary.LaplaceLimit
+import Pptc.Elementary.SineCosine
+import Pptc.Elementary.Dottie
+import Pptc.Elementary.InverseTrig
+import Pptc.Geometry.Transforms
+import Pptc.Elliptic.SecondKind
+import Pptc.Elliptic.FirstKind
+import Pptc.Elliptic.ThirdKind.Complete
 
 /-! # Scratch: real roots of rational nonics with a nonreal root
 

@@ -18,14 +18,14 @@ This file is part of the Pptc (PowerPoint Constructibility) project.
 -- Targeted imports rather than `import Mathlib`: the latter pulls in all 8317 Mathlib
 -- modules and roughly doubles the time to check this file. If a future addition needs a
 -- Mathlib result that is not in scope, add the specific module here.
+import Pptc.Defs.Curves
+import Pptc.Defs.TextBox
 import Mathlib.Algebra.Polynomial.AlgebraMap
 import Mathlib.Analysis.Calculus.Deriv.Basic
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
-import Pptc.Curves
-import Pptc.TextBox
 
 /-! # Pptc.Defs
 
@@ -63,14 +63,14 @@ a fixed signed distance along the
 that parametrization to be regular (nonvanishing `speed`) for the normal to exist at all.
 
 Text enters through the single constructor `PConstructibleCurve.text`, which draws the
-outline of a `TextBox` (`Pptc.TextBox`). A text box stores plain rational data, not a third
+outline of a `TextBox` (`Pptc.Defs.TextBox`). A text box stores plain rational data, not a third
 mutual inductive; the constructor additionally takes the current handle positions and drawn
 box size, which are `PConstructible` reals. Nothing turns a curve back into text.
 -/
 
 namespace Pconstructible
 
--- `speed`, `arcLengthOf` and `bezierParam` live in `Pptc.Curves`.
+-- `speed`, `arcLengthOf` and `bezierParam` live in `Pptc.Defs.Curves`.
 
 /-- The unit normal of a plane curve `γ` at parameter `t`: the velocity vector turned a
 quarter turn counterclockwise and rescaled to length one.
@@ -185,7 +185,7 @@ inductive PConstructible : ℝ → Prop
   --
   -- Only the two maxima are taken as axioms. The left and bottom edges follow from them
   -- by reflection — `scale_x` and `scale_y` carry no positivity hypothesis, so scaling by
-  -- `-1` is legal and turns an infimum into a supremum — and are derived in `Pptc.Box`
+  -- `-1` is legal and turns an infimum into a supremum — and are derived in `Pptc.Geometry.BoundingBox`
   -- rather than assumed here.
   | box_xmax {A : Set (ℝ × ℝ)} (hA : PConstructibleCurve A)
       (hcomp : IsCompact A) (hne : A.Nonempty) :
@@ -235,7 +235,7 @@ inductive PConstructibleCurve : Set (ℝ × ℝ) → Prop
   -- a rounded number. See `notes/ppt-curves/PROBE-RESULTS-batch2.md`, probe F5.
   --
   -- The degree bound is the largest order of trendline the program offers. The rational
-  -- coefficient case is `PConstructibleCurve.poly_graph_rat` in `Pptc/Basic.lean`.
+  -- coefficient case is `PConstructibleCurve.poly_graph_rat` in `Pptc/Geometry/Rationals.lean`.
   | poly_graph (p : Polynomial ℝ) (hp : ∀ n, PConstructible (p.coeff n))
       (hdeg : p.natDegree ≤ 6) :
       PConstructibleCurve {pt : ℝ × ℝ | pt.2 = p.eval pt.1}
@@ -262,7 +262,7 @@ inductive PConstructibleCurve : Set (ℝ × ℝ) → Prop
   -- constructor together with the closure operations below.
   --
   -- Individual values `Real.sin x` are already reachable without this: `sin_Pconstructible`
-  -- in `Pptc.Basic` gets them one at a time off a circular arc. But a point is not a curve,
+  -- in `Pptc.Elementary.SineCosine` gets them one at a time off a circular arc. But a point is not a curve,
   -- and only a curve can be crossed by `inter_x` / `inter_y` or measured by `arc_length`.
   -- What this adds is the whole graph at once — the transcendental counterpart of
   -- `poly_graph` — bringing solutions of mixed equations such as `sin x = x / 2` within
@@ -360,7 +360,7 @@ inductive PConstructibleCurve : Set (ℝ × ℝ) → Prop
   -- the far endpoint `γ b` is emphatically not required to be `PConstructible`: that is
   -- the whole point, since intersecting the resulting arc against another curve is what
   -- makes the far endpoint's coordinates reachable in turn (this is how `Real.cos` and
-  -- `Real.sin` become P-constructible; see `Pptc.Basic`).
+  -- `Real.sin` become P-constructible; see `Pptc.Elementary.SineCosine`).
   --
   -- The side conditions on `γ` are exactly those of `PConstructible.arc_length`, and for
   -- the same reasons: `hsub` and `hinj` make `γ` a genuine non-retracing tracing of a
@@ -412,7 +412,7 @@ inductive PConstructibleCurve : Set (ℝ × ℝ) → Prop
   -- it then close smoothly, with the same normal at both ends, so the offset is the closed
   -- parallel curve that is drawn, not one with a gap where a line join would go. An open
   -- arc injective on all of `Icc a b` meets both conditions trivially (`offset_open`, the
-  -- open-arc form of this constructor in `Pptc/Offset.lean`).
+  -- open-arc form of this constructor in `Pptc/Shapes/OffsetCurves.lean`).
   --
   -- Nothing is integrated here, so `hint` is absent. Two hypotheses take its place, both
   -- about the *velocity*, which is what the offset moves with:
@@ -454,7 +454,7 @@ inductive PConstructibleCurve : Set (ℝ × ℝ) → Prop
       PConstructibleCurve (offsetParam γ d '' Set.Icc a b)
 
   -- The outline of a text box, as Merge Shapes ▸ Fragment turns it into a freeform. This is
-  -- the only way text enters the class, and it goes one way: a `TextBox` (`Pptc.TextBox`)
+  -- the only way text enters the class, and it goes one way: a `TextBox` (`Pptc.Defs.TextBox`)
   -- is built from rational data alone, so no curve can be turned back into text, and its
   -- single `warp` field means each box is transformed once. Placing the box on the slide is
   -- left to `translate_x` / `translate_y`; the outline sits in the box's own frame.

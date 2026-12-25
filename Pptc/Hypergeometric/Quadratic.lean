@@ -17,7 +17,7 @@ This file is part of the Pptc (PowerPoint Constructibility) project.
 
 -- Targeted imports rather than `import Mathlib`; see the note in `Pptc.Defs`.
 -- `Basic` supplies the `hyp`/`hypCoeff` API; `Pochhammer` the lemma `(1)ₙ = n!`.
-import Pptc.Hypergeometric.Basic
+import Pptc.Hypergeometric.Series
 import Pptc.Hypergeometric.Contiguous
 import Mathlib.RingTheory.Polynomial.Pochhammer
 import Mathlib.RingTheory.PowerSeries.Derivative

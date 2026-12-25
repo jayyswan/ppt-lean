@@ -25,6 +25,8 @@ import Mathlib.RingTheory.PowerSeries.Inverse
 
 /-! # Pptc.Hypergeometric.HeunMobius
 
+The right-hand side of Goursat's quadratic transformation satisfies the same Heun equation.
+
 The right-hand side of Goursat's quadratic transformation (V7),
 
 `₂F₁(1/4, 3/4; 1; z) = (1 + √z)^(−1/2) · ₂F₁(1/2, 1/2; 1; 2√z / (1 + √z))`,

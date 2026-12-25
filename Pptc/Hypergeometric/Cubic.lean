@@ -38,7 +38,7 @@ parameter `p`:
 with `β(p) = 27p²(1+p)²/(4(1+p+p²)³)`, `α(p) = p³(2+p)/(1+2p)` and
 `γ(p) = (1+p+p²)/√(1+2p)`.
 
-The proof follows the same pattern as Goursat's quartic transformation (`Pptc.Hypergeometric.V7`):
+The proof follows the same pattern as Goursat's quartic transformation (`Pptc.Hypergeometric.GoursatQuartic.FormalIdentity`):
 both sides satisfy one shared second-order linear ODE, so they are equal once their constant
 terms agree. The shared operator is the pullback of the `(1/3, 2/3; 1)` hypergeometric equation
 along `β`, multiplied through by `(β')³` so that no division by `β'` (which vanishes at `p = 0`)

@@ -22,7 +22,7 @@ This file is part of the Pptc (PowerPoint Constructibility) project.
 -- P-constructibility of `Γ` at rationals (which pulls in `GammaFunctional`).
 import Pptc.Hypergeometric.GaussSecond
 import Pptc.Hypergeometric.Pfaff
-import Pptc.GammaRational
+import Pptc.Gamma.AllRationals
 
 /-! # Kummer's and Bailey's summation theorems
 

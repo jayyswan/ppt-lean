@@ -10,7 +10,7 @@ Sections:
  5. Analytic finiteness for two arcs (stated).
  6. Headline statement shapes (stated).
 -/
-import Pptc.Offset
+import Pptc.Shapes.OffsetCurves
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import Mathlib.Topology.Compactness.Compact
 

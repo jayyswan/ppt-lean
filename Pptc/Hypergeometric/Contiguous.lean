@@ -19,7 +19,7 @@ This file is part of the Pptc (PowerPoint Constructibility) project.
 -- `Hypergeometric.Basic` is the fixed L1 API; `FDeriv.Analytic` supplies
 -- `HasFPowerSeriesOnBall.fderiv`, which turns the hypergeometric power series into its
 -- derivative series.
-import Pptc.Hypergeometric.Basic
+import Pptc.Hypergeometric.Series
 import Mathlib.Analysis.Calculus.FDeriv.Analytic
 
 /-! # Pptc.Hypergeometric.Contiguous

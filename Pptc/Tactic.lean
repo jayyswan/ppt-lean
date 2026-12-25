@@ -48,10 +48,10 @@ back out of. That is what keeps the search linear in the size of the expression,
 is why a failing goal fails promptly instead of thrashing.
 
 Leaves come from two places. Values that are P-constructible outright — `Real.pi`,
-`Real.cos x` for constructible `x`, each `Real.Gamma (p / q)` that `Pptc.Gamma`
+`Real.cos x` for constructible `x`, each `Real.Gamma (p / q)` that `Gamma/`
 reaches — are registered with the `@[pconstructible]` attribute at the point where they
 are proved, so the tactic grows as the project does. Numeric literals are handled by
-`Pconstructible.numTac` in `Pptc.Basic`, which reads the literal off the goal and
+`Pconstructible.numTac` in `Pptc.Geometry.Rationals`, which reads the literal off the goal and
 discharges it through `rat_Pconstructible`; that rule cannot live here because it needs
 a lemma this module is imported by.
 

@@ -61,6 +61,6 @@ Note that **$A_{10}\ r = 2$** is the very first open case of the minimal-signatu
 
 ## 4. Next Concrete Moves
 
-- **Worked example (not a formalization target; formalization is parked):** The $S_{10}$ decic $q = x^{10} - 10x^8 + 35x^6 - 50x^4 + 25x^2 - x - 3$ (`H5.md`) is a degree-10 Galois-generic number in $P$ via `Pptc/Octic/Main.lean` + `power_law 10` × rational sextic.
+- **Worked example (not a formalization target; formalization is parked):** The $S_{10}$ decic $q = x^{10} - 10x^8 + 35x^6 - 50x^4 + 25x^2 - x - 3$ (`H5.md`) is a degree-10 Galois-generic number in $P$ via `Pptc/Algebraic/AllOctics.lean` + `power_law 10` × rational sextic.
 - **Over $\mathbb{Q}$:** Look for an auxiliary variety $Y \dashrightarrow V_A$ or $Y \dashrightarrow V_3$ carrying an RC fibration with cubic-type fibres (`S108` survivor), or test whether `V_3` has special ℚ-planes where the plane cubic discriminant is forced to vanish (`S71.5`).
 - **Over $P$:** Rational curves of degree $\ge 2$ inside the rational-curve locus $R(V_4)$ (`S95.4`), or treat $A_{10}\ r = 2$ as the testbed for all-degree `(MS-2)` / unrestricted-trinomial ideas (`FRONTS/trinomial-and-PRC.md`).
