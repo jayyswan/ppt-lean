@@ -1,0 +1,97 @@
+{
+ "x": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "y": [
+  2,
+  5,
+  3,
+  3,
+  5,
+  2,
+  1,
+  4,
+  6,
+  2
+ ],
+ "log": [
+  "start {'order': '6', 'period': '2', 'type': 'Polynomial'}",
+  "D1 hold up 3 s {'order': '6', 'period': '2', 'type': 'Polynomial'}",
+  "D2 wheel up x6 {'order': '6', 'period': '2', 'type': 'Polynomial'}",
+  "D3 set {'order': '6', 'period': '9', 'type': 'Moving Average'}",
+  "D3 after OK {'order': '2', 'period': '9', 'type': 'Moving Average'}",
+  "D3 undo {'order': '2', 'period': '9', 'type': 'Moving Average'}",
+  "D3 redo {'order': '2', 'period': '9', 'type': 'Moving Average'}",
+  "D3 undo2 {'order': '2', 'period': '9', 'type': 'Moving Average'}",
+  "D4 {'order': '2', 'period': '9', 'type': 'Moving Average'} -> {'order': '2', 'period': '9', 'type': 'Polynomial'}",
+  "D4 COM {'Type': 3, 'Order': 2, 'Period': 2, 'label': 'y = -3.787879E-03x2 + 5.984848E-02x + 3.116667E+00', 'degree_from_label': 2}"
+ ],
+ "D": {
+  "start": {
+   "order": "6",
+   "period": "2",
+   "type": "Polynomial"
+  },
+  "D1_hold": {
+   "order": "6",
+   "period": "2",
+   "type": "Polynomial"
+  },
+  "D2_wheel": {
+   "order": "6",
+   "period": "2",
+   "type": "Polynomial"
+  },
+  "D3_set": {
+   "order": "6",
+   "period": "9",
+   "type": "Moving Average"
+  },
+  "D3_after_ok": {
+   "order": "2",
+   "period": "9",
+   "type": "Moving Average"
+  },
+  "D3_undo": {
+   "order": "2",
+   "period": "9",
+   "type": "Moving Average"
+  },
+  "D3_redo": {
+   "order": "2",
+   "period": "9",
+   "type": "Moving Average"
+  },
+  "D3_undo2": {
+   "order": "2",
+   "period": "9",
+   "type": "Moving Average"
+  },
+  "D4_before": {
+   "order": "2",
+   "period": "9",
+   "type": "Moving Average"
+  },
+  "D4_shown": {
+   "order": "2",
+   "period": "9",
+   "type": "Polynomial"
+  },
+  "D4_com": {
+   "Type": 3,
+   "Order": 2,
+   "Period": 2,
+   "label": "y = -3.787879E-03x2 + 5.984848E-02x + 3.116667E+00",
+   "degree_from_label": 2
+  }
+ }
+}

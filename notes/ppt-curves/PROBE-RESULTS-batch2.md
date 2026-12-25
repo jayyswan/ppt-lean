@@ -339,3 +339,15 @@ tested (object model, dialog spinner) and does not carry the period into the ord
 rules anyway: a saved file with the order byte edited to 7+ (it would only show whether the renderer can draw it).
 Untested UI corners: undo/redo across a type change, changing the chart type with a trendline in place. Given that
 the engine's own setter rejects 7, these are unlikely to differ.
+
+Follow-up the same day (`probe_order7_modern.py`, `probe_graph_order7_corners.py`; `order7_modern.json`,
+`graph_order7_corners.json`):
+- PowerPoint's modern (Excel-engine) chart, by COM: `Order = 7, 8, 9` all rejected ("Parameter not valid"), even
+  though Excel's documentation only says "greater than 1". Both chart engines cap the order internally.
+- Graph dialog: holding the Order up arrow for 3 s (autorepeat) stays at 6; six mouse-wheel notches over the
+  spinner stay at 6.
+- Moving average, period 9, OK: reopening shows Order 2 (Graph reset it), Period 9. Ctrl+Z, Ctrl+Y, Ctrl+Z in
+  Graph changed nothing visible in the dialog. Picking Polynomial from there and OK gives order 2 by COM.
+
+Every route that copies a trendline (copy/paste, chart type change, custom chart types) can only carry a value that
+already passed this check, so those were not run.

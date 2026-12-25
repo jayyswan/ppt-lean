@@ -1,0 +1,58 @@
+{
+ "x": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "y": [
+  2,
+  5,
+  3,
+  3,
+  5,
+  2,
+  1,
+  4,
+  6,
+  2
+ ],
+ "poly6": {
+  "Type": 3,
+  "Order": 6,
+  "Period": 2,
+  "label": "y = -1.818182E+00x2 + 5.000000E+00x + 9.090909E-02",
+  "degree_from_label": 2
+ },
+ "set7": {
+  "set": "ERR (-2147352567, 'Exception occurred.', (0, 'S', 'Parameter not valid', None, 0, -2146827284), None)",
+  "Type": 3,
+  "Order": 6,
+  "Period": 2,
+  "label": "y = -1.818182E+00x2 + 5.000000E+00x + 9.090909E-02",
+  "degree_from_label": 2
+ },
+ "set8": {
+  "set": "ERR (-2147352567, 'Exception occurred.', (0, 'S', 'Parameter not valid', None, 0, -2146827284), None)",
+  "Type": 3,
+  "Order": 6,
+  "Period": 2,
+  "label": "y = -1.818182E+00x2 + 5.000000E+00x + 9.090909E-02",
+  "degree_from_label": 2
+ },
+ "set9": {
+  "set": "ERR (-2147352567, 'Exception occurred.', (0, 'S', 'Parameter not valid', None, 0, -2146827284), None)",
+  "Type": 3,
+  "Order": 6,
+  "Period": 2,
+  "label": "y = -1.818182E+00x2 + 5.000000E+00x + 9.090909E-02",
+  "degree_from_label": 2
+ },
+ "add9": "ERR (-2147352567, 'Exception occurred.', (0, 'S', 'This object is no longer valid.', None, 0, -2146827284), None)"
+}
