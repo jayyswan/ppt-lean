@@ -19,6 +19,15 @@ $P_{\mathrm{all}}$ for $P$.
   degree-eleven endpoint. Nine and eleven real roots are open even
   over $\mathbb Q$. Smooth plane curves of degree eleven have dense
   $P$-points and, for coefficients in $P_{\rm Alg}$, dense $P_{\rm Alg}$-points.
+- **Degrees eleven and twelve with four odd traces [proof-review, exact].**
+  [Odd traces](Odd-traces-11-12.md) gives a rank-104 test on the input
+  coefficients, a separate padded fractional linear family in degree
+  eleven, and specialization at smooth points and odd multiplicities
+  through nine. Both methods reach totally real inputs. The
+  [certificates](scripts/odd_sections.py) [exact mod p] give $S_{105}$
+  for the quartic and padded cubic systems on totally real rational
+  examples. The obstruction is specific to those changes and towers.
+  The general degree-eleven and degree-twelve problems remain open.
 - **Higher-genus lengths [proof-review, exact].** [Sextic Abel](../generalization/SEXTIC-ABEL.md)
   gives a first-kind integral on a genus-two curve with absolutely
   simple Jacobian and a Lauricella specialization.

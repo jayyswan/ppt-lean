@@ -10,7 +10,7 @@
 4. Collaborator notes on Row E for nonics, `notes/imports/collaborator-2026-12-14/` (2 PDFs), checked in `notes/algebraic/Collab-nonic-rowE.md`. **Their $M$ is our $P$.**
 
 **Separate tracks** (opened by the user; not wall research, so `AGENTS.md` §5 does not apply):
-- [Beyond octics](../../beyond-octics/README.md) (opened 2026-12-22). `Pptc/Defs.lean` now accepts $P$-coefficient graphs of degree at most six. [D9 and D10](../../beyond-octics/D9-D10-quintic-graphs.md) hold in every signature [proof-review]. [Degree eleven](../../beyond-octics/Sextic-reach.md) holds with at least two nonreal conjugate pairs [proof-review, interval, exact]. The unqualified degree theorem in Lean is still degree eight.
+- [Beyond octics](../../beyond-octics/README.md) (opened 2026-12-22). `Pptc/Defs.lean` now accepts $P$-coefficient graphs of degree at most six. [D9 and D10](../../beyond-octics/D9-D10-quintic-graphs.md) hold in every signature [proof-review]. [Degree eleven](../../beyond-octics/Sextic-reach.md) holds with at least two nonreal conjugate pairs [proof-review, interval, exact]. The unqualified degree theorem in Lean is still degree eight. [Four odd traces](../../beyond-octics/Odd-traces-11-12.md) cover hypersurfaces in degrees eleven and twelve including totally real inputs [proof-review, exact]. The $S_{105}$ obstruction concerns specific changes of variable [proof-review, exact mod p]. Both unrestricted problems remain open.
 
 ---
 
