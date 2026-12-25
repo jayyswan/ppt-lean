@@ -551,7 +551,86 @@ rational, since the conditions persist locally. The input coefficients
 then belong to $P_{\rm Alg}$ by the supported crossing and the
 removal of the real spare slot.
 
-## 5. What is left
+### 4.3. A totally real $S_{11}$ input separating the methods [exact, proof-review]
+
+Take
+$$
+ G(Y)=\prod_{j=1}^6(Y^2-j^2)+Y^3+Y-2,\qquad
+ D(Y)=G(Y)/(Y-1),\qquad f(X)=X^{11}D(1/X)/D(0).
+$$
+The script [odd_sections.py](scripts/odd_sections.py) checks that
+$D$ has eleven distinct real roots, $D(0)\ne0$, and its reductions
+at $37,19,79$ have cycle types $(11),(1,10),(1,1,2,7)$, respectively.
+Thus $f$ is totally real with group $S_{11}$ as in §2.1. Its
+centered cubic matrix has rank 105 modulo $1000003$, so **no**
+centered cubic change exists even over $\mathbb C$. Yet $1/x$ with
+spare entry $1$ works. The actual degrees of $G$ are
+$12,10,8,6,4,3,2,1,0$. This verifies that padding and a pole can
+recover an input missed by §1. The same script checks that the
+original two supported seeds of §1.3 have group $S_n$ over
+$\mathbb Q$.
+
+## 5. Specialization without an analytic limit operation [proof-review]
+
+**Theorem.** On **either** the cubic hypersurface of §1 or the
+padded fractional linear hypersurface of §4, every separable input
+over $P$ of local hypersurface multiplicity $1,3,5,7$ or $9$ has all
+its real roots in $P$. In particular the cubic result covers every
+smooth point even if the rank test degenerates. At any smooth point
+over $F\subseteq P$ the specialization below can be taken over $F$
+itself. Multiplicity here refers to a reduced defining equation,
+not the order of any chosen determinant.
+
+**Slice.** Let $H$ be an irreducible defining equation and $c$ the
+input coefficient vector in $\mathbb A^n$. Let $Z$ be a proper
+closed subset of $H=0$ off which the rational recovery is defined.
+Choose $b$ so that the initial homogeneous part at $c$ of degree $m$
+and the highest homogeneous part of $H$ are both nonzero at $b$.
+Project parallel to $b$. The closure of the projection of $Z$ has
+dimension at most $n-2$ in $\mathbb A^{n-1}$. Choose $a$ so the
+projected line through $c$ in direction $a$ is not contained in it.
+These choices require only a nonempty Zariski open over an infinite
+field. Up to a constant,
+$$
+ H(c+t a+z b)
+$$
+is monic in $z$, reducing at $t=0$ to $z^m$ times a polynomial
+nonvanishing at zero. By [Hensel factorization over a complete local
+ring](https://stacks.math.columbia.edu/tag/04GE) it has a monic factor
+of degree $m$ over $P[[t]]$ reducing to $z^m$.
+
+Order $P((t))$ by positive infinitesimal $t$. For odd $m$, choose
+a root of this factor in a real closure. The resulting ordered
+extension has degree at most $m$. Its finite elements modulo the
+infinitesimals have residue field of degree at most $m$ over $P$.
+Indeed lift linearly independent residues. In any proposed relation
+over $P((t))$, divide the coefficients by their lowest power of $t$
+and reduce to contradict independence. The residue field is
+Archimedean, so embeds in $\mathbb R$ fixing $P$. By
+[D9–D10](D9-D10-quintic-graphs.md) [proof-review] it equals $P$ for
+the listed $m$. The chosen root is finite by the monic equation
+with finite coefficients, and has residue zero. For $m=1$ one can
+work throughout with $F[[t]]$ and $F((t))$, so the residues lie
+in $F$.
+
+**Recover and reduce.** The slice now gives a point outside $Z$
+specializing to $c$. Use the generic rational recovery. In the
+cubic case normalize $[a:b:c]$ of §1 by the coordinate of greatest
+absolute value, independently of the slice notation. The residual
+triple is nonzero and solves all three forms, which are polynomial
+in the input. In the padded case similarly normalize the two
+coefficients of $q$. If the residual denominator has a zero at a
+slot then it gives a root in the residue field, leaving degree ten.
+Otherwise its value is invertible in the specialized quotient algebra.
+Normalize the generic numerator of $\phi$ independently. The four
+moments are homogeneous in its scale, so still vanish after reduction
+in the quotient with the extra entry. A constant residual map is
+impossible by the $11-11^3$ argument and the nonzero numerator.
+In both cases §1.1 concludes. All field operations on Laurent series
+are used only to prove existence of coefficients in the original
+field. There is no new PowerPoint rule.
+
+## 6. What is left
 
 The two hypersurface arguments detect input families. The finite
 obstructions in `2–3 leave open **both** all-input problems. For

@@ -8,7 +8,7 @@ import itertools
 import math
 import numpy as np
 import sympy as s
-from odd_traces import seed, powers, triples
+from odd_traces import seed, powers, triples, forms, macaulay, rref, support
 
 
 def example(n):
@@ -151,6 +151,32 @@ def orbit_sizes(c):
     return possible
 
 
+def positive_examples():
+    # Irreducible input, an (n-1)-cycle, and a transposition after
+    # powering by the lcm of the odd cycles imply the full S_n.
+    g = seed(12)
+    assert sum(g) == 2
+    g[-1] -= 2
+    assert support(g) == [12, 10, 8, 6, 4, 3, 2, 1, 0]
+    d = [1]
+    for c in g[1:-1]:
+        d.append(c+d[-1])
+    assert d[-1] != 0 and -d[-1] == g[-1]
+    for f, tests in [
+        (seed(11), {29: [11], 19: [1, 10], 17: [1, 1, 2, 7]}),
+        (seed(12), {23: [12], 59: [1, 11], 19: [1, 2, 9]}),
+        (d, {37: [11], 19: [1, 10], 79: [1, 1, 2, 7]})
+    ]:
+        assert s.Poly.from_list(f, s.Symbol("X")).count_roots(-s.oo, s.oo) == len(f)-1
+        assert all(s.isprime(p) and cycles(f, p) == c for p, c in tests.items())
+        print("totally real S_n", f, tests, flush=True)
+    p = 1000003
+    assert s.isprime(p)
+    inverse = [v*pow(d[-1], -1, p) % p for v in reversed(d)]
+    assert len(rref(macaulay(forms(inverse), 13), p)[1]) == 105
+    print("padded inverse succeeds with support", support(g), "centered cubic rank 105", flush=True)
+
+
 def check(n, pad, expected):
     f = example(n)
     z = s.Symbol("z")
@@ -184,6 +210,7 @@ def check(n, pad, expected):
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Enable assertions.")
+    positive_examples()
     check(11, False, {1013: [1, 6, 98], 1039: [2, 11, 25, 67]})
     check(11, True, {1009: [1, 1, 12, 91], 1013: [3, 17, 22, 63],
                      1069: [1, 4, 7, 15, 19, 59]})
