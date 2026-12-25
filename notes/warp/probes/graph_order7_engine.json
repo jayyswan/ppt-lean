@@ -1,0 +1,98 @@
+{
+ "x": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "y": [
+  2,
+  5,
+  3,
+  3,
+  5,
+  2,
+  1,
+  4,
+  6,
+  2
+ ],
+ "A1_add": {
+  "7": "ERR (-2147352567, 'Exception occurred.', (0, 'Microsoft Graph', 'Unable to get the Add property of the Trendlines class', 'graph10.chm', 0, -2146827284), None)",
+  "9": "ERR (-2147352567, 'Exception occurred.', (0, 'Microsoft Graph', 'Unable to get the Add property of the Trendlines class', 'graph10.chm', 0, -2146827284), None)"
+ },
+ "A2_set_order": {
+  "7": {
+   "set": "ERR (-2147352567, 'Exception occurred.', (0, 'Microsoft Graph', 'Unable to set the Order property of the Trendline class', 'graph10.chm', 0, -2146827284), None)",
+   "Type": 3,
+   "Order": 6,
+   "Period": 2,
+   "label": "y = -4.930556E-03x6 + 1.559135E-01x5 - 1.921661E+00x4 + 1.170420E+01x3 - 3.671694E+01x2 + 5.515090E+01x - 2.630000E+01",
+   "degree_from_label": 6
+  },
+  "9": {
+   "set": "ERR (-2147352567, 'Exception occurred.', (0, 'Microsoft Graph', 'Unable to set the Order property of the Trendline class', 'graph10.chm', 0, -2146827284), None)",
+   "Type": 3,
+   "Order": 6,
+   "Period": 2,
+   "label": "y = -4.930556E-03x6 + 1.559135E-01x5 - 1.921661E+00x4 + 1.170420E+01x3 - 3.671694E+01x2 + 5.515090E+01x - 2.630000E+01",
+   "degree_from_label": 6
+  }
+ },
+ "A3_movavg_to_poly": {
+  "period9": {
+   "Type": 6,
+   "Order": 2,
+   "Period": 9,
+   "label": "ERR (-2147352567, 'Exception occurred.', (0, 'Microsoft Graph', 'Unable to set the NumberFormat property of the DataLabel cl"
+  },
+  "to_poly": {
+   "Type": 3,
+   "Order": 2,
+   "Period": 2,
+   "label": "y = -3.787879E-03x2 + 5.984848E-02x + 3.116667E+00",
+   "degree_from_label": 2
+  }
+ },
+ "A4_poly_movavg_poly": {
+  "poly6": {
+   "Type": 3,
+   "Order": 6,
+   "Period": 2,
+   "label": "y = -4.930556E-03x6 + 1.559135E-01x5 - 1.921661E+00x4 + 1.170420E+01x3 - 3.671694E+01x2 + 5.515090E+01x - 2.630000E+01",
+   "degree_from_label": 6
+  },
+  "to_movavg": {
+   "Type": 6,
+   "Order": 2,
+   "Period": 2,
+   "label": "ERR (-2147352567, 'Exception occurred.', (0, 'Microsoft Graph', 'Unable to set the NumberFormat property of the DataLabel cl"
+  },
+  "period9": {
+   "Type": 6,
+   "Order": 2,
+   "Period": 9,
+   "label": "ERR (-2147352567, 'Exception occurred.', (0, 'Microsoft Graph', 'Unable to set the NumberFormat property of the DataLabel cl"
+  },
+  "back_to_poly": {
+   "Type": 3,
+   "Order": 2,
+   "Period": 2,
+   "label": "y = -3.787879E-03x2 + 5.984848E-02x + 3.116667E+00",
+   "degree_from_label": 2
+  }
+ },
+ "final_after_redraw": {
+  "Type": 3,
+  "Order": 2,
+  "Period": 2,
+  "label": "y = -3.787879E-03x2 + 5.984848E-02x + 3.116667E+00",
+  "degree_from_label": 2
+ }
+}

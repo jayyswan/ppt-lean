@@ -312,3 +312,30 @@ resize actually behaves:
 - a release further away does not snap at all, which is visibly a miss.
 
 The earlier extraction succeeded only because its seeded miss happened to fall inside that radius.
+
+## Can Graph's trendline go above order 6? No path found (2026-12-24; `probe_graph_order7_engine.py`, `probe_graph_order7_dialog.py`; `graph_order7_engine.json`, `graph_order7_dialog.json`)
+
+Why it was worth a look: a polynomial trendline of unbounded degree with P coefficients would make P_Alg real
+closed outright (cut the graph at y = 0), and degree 9 alone would settle nonics over P. The lead: in the old
+binary chart record the polynomial order and the moving-average period share one byte, and the period can exceed 6.
+
+Data: XY scatter, x = 1..10, so a degree-9 fit would be determined and visible in the equation label.
+
+Engine, by COM (observation only):
+- `Trendlines.Add(xlPolynomial, 7)` and `Add(..., 9)`: rejected ("Unable to get the Add property").
+- Setting `Order = 7` or `9` on an order-6 trendline: rejected ("Unable to set the Order property"); it stays 6.
+- Moving average with Period 9, then Type := polynomial: Order and Period both reset to 2 (label is a quadratic).
+  Polynomial 6 -> moving average -> Period 9 -> polynomial: the same reset. In memory, order and period are
+  separate values, and a type change resets them.
+
+Dialog, by mouse on the dialog's own spinner arrows and radio buttons (Format Trendline, Type tab; values read by
+UIA):
+- Order up arrow, 5 clicks from 6: stays 6. Down arrow: 5, 4, 3, 2, then stays 2. No wrap-around.
+- Moving Average, Period up arrow to 9, then Polynomial: Order shows 2 (its own spinner), Period still shows 9.
+  Order up arrow: 3, 4, 5. OK: COM reads Type polynomial, Order 5, Period 2; label degree 5.
+
+Verdict [numerical/observed, PowerPoint 365 16.0.20625, Graph 8]: Graph validates the order at every entry point
+tested (object model, dialog spinner) and does not carry the period into the order. Not tested and outside the
+rules anyway: a saved file with the order byte edited to 7+ (it would only show whether the renderer can draw it).
+Untested UI corners: undo/redo across a type change, changing the chart type with a trendline in place. Given that
+the engine's own setter rejects 7, these are unlikely to differ.
