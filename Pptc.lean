@@ -13,6 +13,7 @@ import Pptc.Hypergeometric.CubicRHS
 import Pptc.Hypergeometric.CubicUnique
 import Pptc.Hypergeometric.EllipticClass
 import Pptc.Hypergeometric.Graphs
+import Pptc.Hypergeometric.GraphsClass
 import Pptc.Hypergeometric.KummerBailey
 import Pptc.Hypergeometric.Polya
 import Pptc.Hypergeometric.RamanujanSignatures

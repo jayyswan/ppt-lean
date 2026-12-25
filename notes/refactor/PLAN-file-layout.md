@@ -172,6 +172,8 @@ kept for their closed forms.
 
 Step 1 was built and pushed on its own. Steps 2–6 were made together and built once.
 
+- `Pptc.lean` reaches every module, `GraphsClass` included (it builds in about 100 s; the
+  earlier note that it timed out did not reproduce), so `globs` in `lakefile.toml` is not needed.
 - Build coverage, the splits of §3, the moves and renames of §2, the deletions, the headline
   docstrings, `Pptc/INDEX.md` and the path updates.
 - Imports that only the `pconstructible` tactic needs are invisible to a text scan:
@@ -183,8 +185,6 @@ Step 1 was built and pushed on its own. Steps 2–6 were made together and built
 
 ## 7. Left over
 
-- `Hypergeometric/GraphsClass` still times out, so `Pptc.lean` lists the modules that nothing
-  imports. Once it is fixed, set `globs = ["Pptc.*"]` in `lakefile.toml` instead.
 - `pow_Pconstructible` sits in `Algebraic/DegreeAtMost5` and belongs beside `sq_Pconstructible` in
   `Geometry/Coordinates`. Move it with the next change that rebuilds everything anyway.
 - `notes/` outside the live ledger still cites old paths.
