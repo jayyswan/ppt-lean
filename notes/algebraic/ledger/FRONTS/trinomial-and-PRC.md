@@ -13,6 +13,17 @@
 
 ## 1. Equivalent Forms of Real Closedness (The Frontier Ladder)
 
+**2026-12-25 UTC · A class of (MS-C) curves [proof-review].**
+[Sextic reach §2](../../../beyond-octics/Sextic-reach.md) proves density
+over $P_{\rm Alg}$ and $P$ on every smooth projective plane curve of
+degree eleven. A real line with two nonreal pairs exists in every
+smooth plane degree at least five. In degree eleven, oddness and the
+new root theorem (§1, [interval] and [exact] [checks](../../../beyond-octics/scripts/sextic_reach.py))
+give a point, and projection has residual degree ten. This leaves the
+general (MS-C) and the totally real symmetric criterion open. Over
+$M_8$ only the four-trace reduction transfers. There is no new root
+conclusion for $M_8$ or $M$.
+
 Every one of these is **equivalent** to real closedness of $P$ (and the starred ones hold for $M$ and $M_8$ too, using only `F1` + `F2` trinomials!):
 
 1. **`(MS-tr)`:** $\mathbb{Q}^{\mathrm{tr}} \subseteq P$ (`S81.1`, audited confirmed `S92.1`; `S92.2` proves $(B) \Rightarrow (A)$ using only `F1, F2` `*`).

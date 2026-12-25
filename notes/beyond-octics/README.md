@@ -8,13 +8,32 @@ Notation (`AGENTS.md` §2.1, from 2026-12-22): $P$ = all `PConstructible` reals 
 included), $P_{\mathrm{Alg}} = P\cap\overline{\mathbb Q}$. Older notes write $P$ for $P_{\mathrm{Alg}}$ and
 $P_{\mathrm{all}}$ for $P$.
 
-## Goal
+## Current results (2026-12-25 UTC)
+
+- **Through ten, every signature [proof-review].** The hypothesis of
+  [D9–D10](D9-D10-quintic-graphs.md) holds in
+  [Defs](../../Pptc/Defs.lean#L239), commit `0c0cf1d`. The uniform
+  [Lean] theorem remains [degree eight](../../Pptc/Algebraic/AllOctics.lean).
+- **Degree eleven with two or more nonreal pairs [proof-review, interval, exact].**
+  [Sextic reach](Sextic-reach.md) gives the two-pair argument and the
+  degree-eleven endpoint. Nine and eleven real roots are open even
+  over $\mathbb Q$. Smooth plane curves of degree eleven have dense
+  $P$-points and, for coefficients in $P_{\rm Alg}$, dense $P_{\rm Alg}$-points.
+- **Higher-genus lengths [proof-review, exact].** [Sextic Abel](../generalization/SEXTIC-ABEL.md)
+  gives a first-kind integral on a genus-two curve with absolutely
+  simple Jacobian and a Lauricella specialization.
+
+The original research summary below predates the change to `poly_graph`.
+Its open nonic and decic cases and statements that the graph rule is pending
+are superseded.
+
+## Original goal
 
 **(D9)** Every real root of a polynomial of degree 9 with coefficients in $P$ lies in $P$.
 
 More generally **(Dn)** for degree $n$. (D9) would extend the current degree-8 theorem from 8 to 9.
 
-## What is known
+## Historical status through 2026-12-24
 
 - **(D8) holds** `[Lean]`: `root_Pconstructible_deg8_coeffs` (`Pptc/Octic/Main.lean`) assumes only
   `PConstructible` coefficients, so it is already a statement over $P$, not only over $P_{\mathrm{Alg}}$.
