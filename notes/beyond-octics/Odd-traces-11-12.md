@@ -182,3 +182,115 @@ identity $u^3-3u=v^3-3v$ gives the exact upper rank bound and the
 characteristic polynomial check over $\mathbb Q$. The surviving
 degrees are $12,10,8,6,4,2$ and $12,10,8,6,4,2,0$. These split
 examples test recovery. The seeds above test the nonzero cubic ordinate.
+
+## 2. Three finite systems with full symmetric group [proof-review, exact mod p]
+
+**Theorem.** There are totally real rational inputs with Galois group
+$S_n$ for which the following projective systems of changes have 105
+distinct geometric solutions and Galois group **$S_{105}$**.
+
+| Input degree | The four directions for the first $n$ slots | Additional slot |
+|---|---|---|
+| 11 or 12 | $n x^j-s_j$ for $j=1,2,3,4$ | none |
+| 11 | $x,x^2,x^3,1$ | minus the sum of the first eleven entries |
+
+In each case $p_1$ vanishes automatically. In the four coefficients
+up to scale impose $p_3=p_5=p_7=0$. For degree eleven **the same input**
+works for both systems. A real solution always exists for these examples,
+by conjugation and odd cardinality. No solution can be prepared over
+$\mathbb Q$ by a tower of extensions of individual degrees at most
+104, even interspersed with arbitrary finite solvable Galois extensions.
+In particular the fourth direction cannot be handled uniformly by
+degree-ten steps. These examples also exclude a centered cubic, since
+its solutions would lie at infinity in the first system.
+
+**This is a restriction on the change of variable.** The original roots
+themselves are accessible by degree-$n$ steps. $P$ has unbounded
+operations, including unbounded trinomial degrees. This test does
+not rule out $P$-valued solutions, larger spaces of directions,
+or a different construction. No conclusion about closure of $M$ or
+$M_8$ follows.
+
+### 2.1. Certificates
+
+Use the seeds of §1.3, adding $7X^5-5X^4+10X^3+5X^2$ to each.
+[odd_sections.py](scripts/odd_sections.py) verifies $n$ distinct real
+roots by exact real-root counting, and the following squarefree
+input factorizations, listed by degrees.
+
+| $n$ | Transitivity | Cycle fixing one point | A power giving a transposition |
+|---|---|---|---|
+| 11 | $23:(11)$ | $37:(1,10)$ | $17:(2,9)$ |
+| 12 | $43:(12)$ | $109:(1,11)$ | $19:(1,1,2,3,5)$ |
+
+The first two columns give double transitivity, and conjugating the
+transposition gives $S_n$. The output certificates for the projective
+systems are as follows.
+
+| $n$ | Change | Prime | Squarefree cycle degrees |
+|---|---|---|---|
+| 11 | Quartic | 1013 | 1,6,98 |
+| 11 | Quartic | 1039 | 2,11,25,67 |
+| 11 | Cubic with extra entry | 1009 | 1,1,12,91 |
+| 11 | Cubic with extra entry | 1013 | 3,17,22,63 |
+| 11 | Cubic with extra entry | 1069 | 1,4,7,15,19,59 |
+| 12 | Quartic | 1019 | 3,33,69 |
+| 12 | Quartic | 1033 | 1,20,23,61 |
+
+**Verifying the schemes.** Write the projective coordinates as
+$a,b,c,z$. Take all monomial multiples of the three equations in
+degree 13. In each reduction the matrix has rank 455 with 560
+columns. Every column of $z$-exponent zero is a pivot when placed
+first. Modulo $z$ the whole degree-13 space therefore vanishes in
+the quotient, so no geometric point lies on $z=0$. A positive
+dimensional projective component would meet that plane. The three
+equations form a complete intersection of length $3\cdot5\cdot7=105$.
+Its homogeneous quotient has Hilbert series
+$\prod_{j=3,5,7}(1+t+\dots+t^{j-1})/(1-t)$, constant Hilbert function
+105 from degree 12 on. The parameter $z$ is a nonzerodivisor by
+Cohen–Macaulayness.
+
+Hence the 105 free monomials divided by $z^{13}$ give a basis in
+the affine chart. All have a factor $z$ before division. Replacing
+one such factor by $a$ and reducing computes multiplication by $a/z$.
+The code checks the relations on this basis, evaluates the
+characteristic polynomial by two independent methods, and checks
+squarefreeness and distinct-degree factors using Frobenius and gcd.
+Squarefreeness of this polynomial of degree 105 gives 105 simple
+points separated by $a/z$. For each prime, the pivot minor excluding
+infinity also works in characteristic zero. Each simple point lifts
+uniquely by Hensel over the corresponding unramified extension.
+Bézout exhausts the characteristic-zero points, so Frobenius acts with
+exactly the stated cycle lengths.
+
+**From the table to the group.** The size of an invariant subset
+must be a subset sum in every row for that system. The script checks
+that the common possibilities are just 0 and 105. Each last row
+has an isolated prime cycle of length 67, 59 or 61 after powering
+away the smaller cycles. In a transitive imprimitive action both
+block size and number of blocks are at most 52, incompatible with
+this prime order. Apply Jordan's theorem as stated in
+[Jones, Theorem 1.1](https://arxiv.org/abs/1209.5169) to obtain
+$A_{105}$. The last row in each group also has an even number of
+cycles, hence odd sign in degree 105. This proves $S_{105}$.
+
+**Tower consequence.** The field of any one projective solution
+has normal closure with group $S_{105}$, since the intersection of
+the conjugate point stabilizers is trivial. For a tower as in the
+theorem, pass to successive normal closures over $\mathbb Q$. Above
+each preceding normal closure the new group embeds in a product of
+groups of order at most $104!$ or in a product of solvable groups,
+by adjoining all conjugate steps. The successive projection kernels
+for a subgroup of such a product have factors inside the individual
+groups. None has a composition factor $A_{105}$, whose order exceeds
+$104!$. The whole normal closure cannot surject onto $S_{105}$.
+
+**Size of the obstruction.** The modular assertions hold on a
+Euclidean dense set of rational inputs in every signature. Choose
+monic coefficients congruent to the example at the finite list of
+primes. With $B$ their product, adding $B k_i/D$ to each coefficient
+with $D$ arbitrarily large and coprime to $B$ gives arbitrarily good
+real approximations. The root signatures of separable real polynomials
+are open. In particular the same obstruction is possible in degree
+eleven when [Sextic reach §1](Sextic-reach.md) already gives all real
+roots in $P$ by a different route.
