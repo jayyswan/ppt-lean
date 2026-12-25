@@ -126,3 +126,17 @@ A construction for degree-12 fields with two real roots would put both
 real roots of every level-11 equation over $P$ into $P$. That is
 11-division for every modulus in $P$, and in particular real
 fields of degree 12 with group $\mathrm{PGL}(2,11)$ inside $P$. Untested [lead].
+
+## Open (left for later, 2026-12-25)
+
+1. **Degree twelve, two real roots.** Is every real root of a degree-12
+   polynomial over $P$ with exactly two real roots in $P$? A positive answer
+   solves every level-11 modular equation over $P$. The candidate mechanism
+   is a $P$-line in $V(p_1,p_3,p_5)$, followed by a binary septic and the
+   Bézier crossing. The first test: does the Witt-index-5 isotropic geometry
+   give such a line?
+2. **Field-level landing.** Does *some* generator of the level-11 field
+   (a Tschirnhaus change, not just the modular invariants tested here) lie
+   on the egg or the odd-trace hypersurface, at a point in $P$?
+3. **The power-$5/2$ row** of Sextic interactions §2.1 was not tested.
+   It has codimension three, so a whole family inside it is unlikely.
