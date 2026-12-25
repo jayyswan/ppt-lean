@@ -19,20 +19,37 @@ Tags: proof `[proof-review]` (this note, unaudited). Signature table and explici
 (`scripts/d10_b5_sign_points.py`). End-to-end run of Steps 1–6 `[numerical]`, 60 digits, 17 runs covering all 10
 signatures with a real root (`scripts/d10_b5_quintic_check.py`, `.out`).
 
-**Scope.**
-- The theorem is conditional on a **toolkit rule**, not on a conjecture. Under `Pptc/Defs.lean` as it stands
-  (`poly_graph` has ℚ coefficients) it proves nothing new. Jason disallowed $P$-coefficient graphs of degree $\ge5$ on
+**Lean status (2026-12-24, Claude Code).** The theorem is **proved unconditionally** in Lean `[Lean]`:
+`Pconstructible.root_Pconstructible_deg10_coeffs` (`Pptc/Algebraic/Decic/AllDecics.lean`): every real root of a
+nonzero polynomial of degree $\le10$ with P-constructible coefficients is P-constructible. Axioms: `propext`,
+`Classical.choice`, `Quot.sound`. The toolkit rule is already in `Defs.lean`: `poly_graph` takes P-constructible
+coefficients (commit `0c0cf1d`; the old rational form is `poly_graph_rat`), so (R5) is a theorem, not a hypothesis.
+The "Scope" and "Toolkit status" statements below describe the situation when the note was written and are stale.
+
+**Scope (as written, now superseded).**
+- The theorem is conditional on a **toolkit rule**, not on a conjecture. Under `Pptc/Defs.lean` as it stood
+  (`poly_graph` had ℚ coefficients) it proved nothing new. Jason disallowed $P$-coefficient graphs of degree $\ge5$ on
   Nov 19 (`FRONTS/engines-and-ppt-primitives.md` §2).
 - **Toolkit status (2026-12-22/23, on `main`).** The UI side is realized: probe F5
   (`../ppt-curves/PROBE-RESULTS-batch2.md`) builds $P$-coefficient **sextic** graphs in PowerPoint 365 by Microsoft
   Graph data-point drags, by mouse with no typed values, under Jason's idealization rulings (`IDEAS.md` §3 Q7). Quintic
-  graphs are a special case. The open step is Jason's decision to add the rule to `Defs.lean`.
+  graphs are a special case. `Defs.lean` now has the rule (see the Lean status above).
 - Only **quintic** graphs are needed, not sextics, so (R5) is weaker than what F5 provides.
 - It **supersedes** the README line "toolkit-conditional route for $r\le7$". It also corrects
   `../ppt-curves/PLAN-probes-screenlock.md` §4 ("only totally real nonics would remain"): with (R5) every signature
   closes, $r=9$ included, and so do decics.
-- **Not wall progress.** This is one degree pair on a separate track, under a conditional toolkit, and it moves no node of
+- **Not wall progress.** This is one degree pair on a separate track, and it moves no node of
   `PLAN-wall.md` §3. Degree $\ge 11$ is not examined (§7).
+
+**Lean route actually taken** (differs from §8 in the middle step). The point $u$ of Steps 1–2 is built from a value
+pattern at the complex roots rather than a table of signatures: with $s$ the number of upper-half-plane roots and
+$m=4-s$, take $x_0$ with values $+1$ on $m$ real roots, $-1$ on $m$ others, $0$ on the remaining $n-8\ge1$ real
+roots and $\pm i$ on the conjugate pairs. Then $T(x_0)=T(x_0^3)=0$ and the direction $e=x_0^2-T(x_0^2)/n$ gives
+$T(x_0^2e)=8-(8-4s)^2/n>0$ since $n\ge9$, so $T(\cdot^3)$ changes sign. Rational points corrected back to
+$T=0$ are $P$-points, and the cubic along their segment has a root in $P$. The definite 4-dimensional subspaces
+$D_\pm$ are explicit kernels of linear conditions on the root values, so no case split by signature is needed
+(`ConePoint`, `ConeSets`, `RootClasses`). The plane is `IsotropicPlane` (with the Witt count `WittCount`), and the
+binary quintic is `BinaryQuintic`.
 
 **What is old and what is new.**
 - *Old.*

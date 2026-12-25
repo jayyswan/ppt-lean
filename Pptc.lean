@@ -1,4 +1,5 @@
 import Pptc.Algebraic.BezierCeiling
+import Pptc.Algebraic.Decic.AllDecics
 import Pptc.Algebraic.Nonic.NonrealRationalNonics
 import Pptc.Algebraic.TotallyReal.SignChange
 import Pptc.Algebraic.Trinomial.Roots
