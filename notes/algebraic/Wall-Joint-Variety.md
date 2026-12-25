@@ -194,9 +194,17 @@ In particular, the mechanism of Elliptic Shifts Theorem 1 (rank growth on the ab
 same holds with the helper field varying, for $k\le12$ and $n\ge n_0$ of the table: in particular $n\ge2k+3$ projective,
 and every $k\le8$ once $n\ge13$ honest.
 
-**Corollary 5.2 [conditional on Bombieri–Lang].** In the same ranges, the solutions for a fixed input $K$ lie in a
-proper closed subset of the solution variety. This does not exclude a solution for every $K$. It is recorded as a
-conditional reduction, not as a negative result about the wall.
+**Corollary 5.2 [proof-review; input: OpenAI's strong Bombieri–Lang, unrefereed].** In the same ranges, the solutions for a
+fixed number field $K$ lie in a proper closed subset of the solution variety, and all but finitely many lie in the union of
+its positive-dimensional subvarieties not of general type. This does not exclude a solution for every $K$. It is recorded
+as a reduction, not as a negative result about the wall.
+
+*Relabelled 2026-12-25; before that, `[conditional on Bombieri–Lang]`.* The hypothesis is now OpenAI's Theorem C(i)
+("Vojta's conjecture and strong Bombieri–Lang", Dec 11 2026; finitely generated base fields). Apply it to a projective
+model of $X/S_k$ or $X/(N_h\rtimes S_k)$: general type is a birational property, and the solutions lie in a dense open
+subset. Limits: one fixed number field at a time, no uniformity in $K$, nothing over $P$ (not finitely generated), the
+special set is not identified and nothing is effective. The OpenAI proof has not been audited here; if it fails, this
+corollary reverts to conditional.
 
 **Scope.**
 - These are statements about families. Sporadic points and points on a proper special subvariety are untouched.
@@ -223,7 +231,7 @@ what is its special locus?
 1. A relative-theta certificate on ${\rm Sym}^k$ of the family $D_Y\to\mathbb P^{n-2}_Y$ combined with the flat conditions of §2.
    This would decide Theorem C at $k=n-5$.
 2. Audit the canonical-singularity step of Lemma 4.1 over the exceptional locus.
-3. The unconditional companion to Corollary 5.2: classify the curves of genus $\le1$ on $X_{n,4}$ (the fourth rational
+3. The companion to Corollary 5.2 (it identifies the special set that the strong form leaves unspecified): classify the curves of genus $\le1$ on $X_{n,4}$ (the fourth rational
    shift) off the degenerate locus $\{Y_i=Y_{i'}\}\cup\{z_j=z_l\}\cup\bigcup H_{ij}$. This is the analogue of G0
    (Certificate) for the joint variety. A curve family found there would be a candidate mechanism. A proof that none
    exists would turn Corollary 5.1 into hyperbolicity modulo degenerations.
