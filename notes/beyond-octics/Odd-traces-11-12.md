@@ -294,3 +294,273 @@ real approximations. The root signatures of separable real polynomials
 are open. In particular the same obstruction is possible in degree
 eleven when [Sextic reach §1](Sextic-reach.md) already gives all real
 roots in $P$ by a different route.
+
+## 3. A quotient of quadratics [proof-review]
+
+**Theorem.** For a generic input with independent **labelled** slots
+$x_1,\ldots,x_n$ over $\mathbb C$, consider nonconstant
+$$
+ y_i=R(x_i),\qquad R=N/q,\qquad \deg N,\deg q\le 2
+$$
+without padding, poles at slots, or a specified numerator. Up to
+overall scale there are precisely **2115** changes in degree eleven
+and **2790** in degree twelve with the four odd traces zero. Each set
+forms one orbit over $\mathbb C(x_1,\ldots,x_n)$. In particular this
+generic preparation cannot be done by a tower of degrees at most ten.
+The statement concerns algebraic formulas over a function field,
+even granting the labelled slots in that field. It does not
+exclude pointwise constructions in $P$.
+
+### 3.1. Compactification and transitivity
+
+Let $[q]\in\mathbb P^2$ and $[y]\in\mathbb P^{n-2}$, the latter in
+the trace-zero hyperplane. Require
+$$
+ (q(x_i)y_i)_i\in\langle 1,x,x^2\rangle .
+$$
+These are $n-3$ bilinear equations. Add three homogeneous equations
+of degrees $3,5,7$ on the second factor. If the scheme is finite,
+the intersection number on the product is
+$$
+ [H^2 L^{n-2}](H+L)^{n-3}\,105L^3=105\binom{n-3}{2}.
+$$
+Here $H,L$ are the two hyperplane classes. Each solution has a
+unique numerator for chosen representatives of $q,y$.
+
+On the valid open set of degree exactly two, consider first the
+incidence with $x$ varying. Pick $y\in W_n$, a rational map $R$ of
+degree two (five parameters), and a choice of inverse for each
+$y_i$. Overall scaling of $y,R$ costs one. This has dimension $n$
+and at most one component dominating $x$-space. In detail, on the
+generic parameters the inverse choices give a connected cover by
+the argument of §1.2. Vary the additive constant in the target.
+The two finite simple branch values of a general degree-two map
+give disjoint pairs of branch values for the different $y_i$,
+and the loops interchange the two choices independently. The
+exceptional parameters have smaller dimension, since the choices
+are always finite. This open incidence is generically reduced by
+étaleness and §1.2. On the no-pole, coprime open set its equations
+are exactly the bilinear construction with the numerator eliminated
+by linear interpolation. A dominating component thus has a reduced
+finite generic fibre in characteristic zero, consisting of one
+Galois orbit.
+
+If the map has reduced degree one, there are only three map parameters.
+Even allowing one exceptional index where both $q,N$ vanish gives
+dimension at most $(n-4)+3+1-1=n-1$. The extra parameter is the
+unconstrained $x_i$ at that index. If the remaining entries are
+constant, there are at most two exceptional indices. Odd moments
+through five force cancellation within each nonzero square class
+by the Vandermonde matrix on at most three squares, weighting by
+the entries themselves. The repeated constant must be zero. Thus
+the only residual points are
+$$
+ [y]=[\mathbf e_i-\mathbf e_j],\qquad
+ [q]=[(X-x_i)(X-x_j)]\qquad (i<j).
+$$
+Here $\mathbf e_i$ are coordinate vectors. This proves generic
+finiteness including the boundary.
+
+### 3.2. Each excluded point costs fifteen
+
+Near one such point write $y_i=1+\delta$, $y_j=-1+\delta$,
+with remaining $m=n-2$ entries $r_k$ and $U_d=\sum r_k^d$.
+For monic $q$ nearby use $q(x_i),q(x_j)$ as coordinates. For
+given $\delta$ and $q$ the numerator is the linear interpolant with
+values $(1+\delta)q(x_i),(-1+\delta)q(x_j)$ plus a multiple of
+$(X-x_i)(X-x_j)$. Solve for this multiple by $2\delta+U_1=0$,
+since its coefficient is $m$ at the boundary. Thus the bilinear
+incidence is smooth there with three local coordinates.
+
+Now $p_3=6\delta+2\delta^3+U_3$ eliminates $\delta$, of order
+at least three. The linear parts of $r_k$ form the two-parameter
+family
+$$
+ A/(x_k-x_i)+B/(x_k-x_j)+C,
+$$
+where $C$ makes the sum zero. Indeed the two interpolated values
+vary independently to first order, yielding the two partial fractions.
+Write $U_d^{(d)}$ for the sum of the $d$th powers of these linear parts.
+The leading forms of $p_7$ and $p_5-(10/14)p_7$ are respectively
+$-(14/6)U_3^{(3)}$ and $U_5^{(5)}$, since the terms linear in
+$\delta$ have coefficients $14$ and $10$ and the next powers
+of $\delta$ have order at least nine.
+
+These binary forms have no common projective zero for generic slots.
+Otherwise set $z_k=(x_k-x_i)/(x_k-x_j)$ and write the tail as
+$a z_k+b/z_k+c$ with $(a,b)\ne(0,0)$. Its moments of degrees
+$1,3,5$ vanish. Such tails have dimension $m-3$ by Newton and
+finiteness of symmetric coordinates. The three parameters modulo
+simultaneous scaling with the tail add two, and the inverse choices
+for the $z_k$ are finite. This gives dimension at most $m-1$ for
+the $m$ independent $z_k$, a contradiction. Coprime leading forms
+give local length $3\cdot5=15$ by the plane intersection formula
+(equivalently their initial forms are a regular sequence).
+
+Consequently the valid length is
+$$
+ 105\binom{n-3}{2}-15\binom n2
+ =\begin{cases}2115=45\cdot47,&n=11,\\
+                2790=90\cdot31,&n=12.\end{cases}
+$$
+It is positive, forcing dominance in §3.1. A field giving a point
+must have degree divisible by the orbit size, impossible for a
+tower of degrees at most ten by the displayed prime divisors.
+In degree eleven odd cardinality ensures a real change on the good
+real locus by conjugation. Descent to the input field does not follow.
+
+## 4. Testing a free twelfth entry with a fractional linear change
+
+The padded degree-eleven fractional linear family has dimension at
+most $8+3-1=10$. Test whether the normal to its image recovers
+the pole. Under the inverse change its components should be a sextic
+divided by the eighth power of a linear form. A zero normal, a
+non-hypersurface image, or identically zero equations on the pole
+would defeat this test. If the pole can be obtained in degree eight
+then $p_3$ should recover the translation.
+
+### 4.1. A second hypersurface theorem [proof-review]
+
+Let $\mathcal H$ be the closure in monic degree-eleven coefficient
+space of
+$$
+ x_i=M(y_i),\quad 1\le i\le11,\qquad y\in W_{12},\quad
+ M\in\operatorname{PGL}_2 .
+$$
+This is an irreducible hypersurface over $\mathbb Q$. Generically
+the inverse fractional linear change and extra entry are **rational**
+in the coefficients up to scale. At **every smooth real point** of
+$\mathcal H$ with distinct roots and coefficients in $P$, all real
+roots are in $P$, even if a real presentation is not supplied.
+This includes real open pieces of $\mathcal H$ in every signature
+of degree eleven. One can define its equation by eliminating the
+displayed parameters on the open set of distinct slots and valid
+invertible maps. The proof does not require writing out that
+equation.
+
+**Dimension and normal.** Use ordered slots away from collisions,
+where the map to coefficients is étale. Irreducibility follows from
+§1.2 and the parametrization. At $M$ the identity, a normal covector
+to the image of the differential has components $h(y_i^2)$ for
+$i\le11$, for a polynomial $h$ of degree at most three. In fact,
+extend the covector by zero at slot twelve and annihilate the tangent
+space of $W_{12}$, whose defining gradients are independent there.
+Annihilating the three infinitesimal projective transformations
+$1,y,y^2$ thus requires
+$$
+ h(y_{12}^2)=0,\qquad
+ \sum_{i=1}^{12} h(y_i^2)=\sum_{i=1}^{12}y_i^2 h(y_i^2)=0.
+$$
+The omitted middle sum vanishes by the four odd moments. At the
+tuple $\pm1,\ldots,\pm6$ with last entry $6$, there is no nonzero
+solution of degree at most two. Such an $h$ would have the form
+$(U-36)\ell(U)$ for linear $\ell$, giving
+$\sum (y_i^2-36)\ell(y_i^2)^2=0$, impossible over the reals
+unless $\ell=0$ (and the matrix is real). Thus the normal space
+has dimension one and the image has dimension ten. Since scaling
+$y$ is redundant, this is also the upper bound.
+
+For general $M$ write $\phi=M^{-1}=(aX+b)/q(X)$ and
+$q=uX+v$. The normal at a generic point has components
+$$
+ g(x_i)=\phi'(x_i)\,h(\phi(x_i)^2).
+$$
+This is the covector transformation rule, since $d y_i=\phi'(x_i)d x_i$
+for fixed $M$. At any smooth separable input over $F\subseteq P$,
+take the gradient of a defining equation in the monic coefficients
+and pull it back to the ordered roots. Its entries are values of
+a **nonzero polynomial $g\in F[X]$ of degree at most ten**.
+Indeed the differential in slot $i$ differentiates $f$ to
+$-f(X)/(X-x_i)$, whose coefficients are polynomials in $x_i$ over
+$F$ by synthetic division.
+
+**Recovering the pole.** The denominator in the normal formula
+is $q^8$, the numerator has degree at most six. Consequently
+$$
+ [X^j]\big(g(X)(uX+v)^8\bmod f(X)\big)=0,\qquad j=7,8,9,10. \tag{4}
+$$
+These four binary octics cannot all vanish identically. Otherwise
+$g X^k\bmod f$ has degree at most six for $0\le k\le8$. First
+$\deg g\le6$, then $k=7-\deg g$ gives a contradiction.
+Hence every real candidate for $[q]$ is obtainable in $P$ by
+[degree eight](../../Pptc/Algebraic/AllOctics.lean) [Lean].
+
+In fact (4) generically determines a single pole. On the parameter
+space use the normal to the differential wherever this has dimension
+one, whether or not the image point is smooth. At the test tuple
+and $M=1$ the [exact check](scripts/odd_poles.py) gives
+$$
+ 163g=163X^6-9695X^4+149212X^2-411840,\qquad
+ \gcd\big((4)\big)=u
+$$
+up to units, with the gcd taken **homogeneously**. After dividing
+by the known linear factor corresponding to $q$ on parameter space,
+absence of further common zeros is open by projectivity. Thus the
+generic gcd is linear, computed over the input field.
+
+To see rationality of the remaining translation, choose a fractional
+linear $B$ with denominator $q$ over that field. Up to scale
+$\phi=B+d$. The polynomial of degree at most six in $B$ interpolating
+$g(x_i)/B'(x_i)$ is proportional to $h((B+d)^2)$ after absorbing
+scale in $h$. Its top coefficient is generically nonzero by the
+test tuple. The degree-five coefficient divided by six times the
+degree-six coefficient is $d$. Interpolation is over $F$ by
+reduction in $F[X]/f$. The twelfth entry is then forced. This proves
+the generic assertion.
+
+### 4.2. Smooth real points, including limits [proof-review]
+
+At a smooth real point with simple slots, approximate inside the
+real hypersurface by points in the generic open set just proved.
+This is possible since a proper algebraic subset of the irreducible
+hypersurface cannot contain a real smooth open patch. Real data there
+give real changes by the rational recovery. Label the continuously
+varying slots compatibly with conjugation. Normalize the real
+denominators to unit norm and the twelve-entry tuples separately
+to unit norm. Pass to a convergent subsequence. Only the existence
+of a real limiting presentation is used. No closure of $P$ under
+limits is assumed.
+
+The limiting $q$ satisfies (4), using the continuous gradient.
+If it vanishes at a slot, that slot is real and in $P$ by (4).
+Division leaves degree ten, settled by [D9–D10](D9-D10-quintic-graphs.md)
+[proof-review]. Otherwise the limiting $q(x_i)y_i$ are the values
+of a real linear polynomial, by interpolation at two distinct slots.
+The resulting change cannot be constant. Eleven equal entries $c$
+with the last $-11c$ give $p_3=(11-11^3)c^3$, forcing the zero
+tuple, contrary to normalization.
+
+Now choose $B$ over $P$ with denominator $q$ as above and scale the
+real change to $B+d$. The cubic
+$$
+ \sum_{i=1}^{11}(B(x_i)+d)^3-
+ \left(\sum_{i=1}^{11}B(x_i)+11d\right)^3=0
+$$
+has coefficients in $P$ and leading coefficient $11-11^3\ne0$.
+Therefore the required real $d$ lies in $P$. Apply §1.1 on the
+padded tuple, then invert the fractional linear change.
+
+For the signature assertion, choose a supported separable degree-twelve
+polynomial with the required number of real slots plus one, as in §1.3,
+and designate one real slot as the spare. The finite symmetric map is
+étale at such tuples. They form a real smooth patch of full dimension
+on $W_{12}$ for the corresponding conjugation pattern. Vary the map
+over the reals too. The generic open conditions above therefore occur
+in each signature. One may take the supported coefficients and map
+rational, since the conditions persist locally. The input coefficients
+then belong to $P_{\rm Alg}$ by the supported crossing and the
+removal of the real spare slot.
+
+## 5. What is left
+
+The two hypersurface arguments detect input families. The finite
+obstructions in `2–3 leave open **both** all-input problems. For
+a hypothetical irreducible input over $P$, it would suffice to find
+any nonzero trace-zero $w$ in the input field with the three remaining
+odd traces zero. Its real image would be in $P$ by §1.1 and trace
+zero would then force $w=0$. In degree eleven only the signatures
+with nine and eleven real roots still need such a construction or
+another endpoint, by [Sextic reach](Sextic-reach.md). In degree twelve
+one must also allow a reducible input with a degree-eleven factor.
+The uniform bound for all signatures, including rational inputs with
+output in $P_{\rm Alg}$, stays at ten [proof-review].
