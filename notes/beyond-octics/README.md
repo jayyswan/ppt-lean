@@ -31,6 +31,13 @@ $P_{\mathrm{all}}$ for $P$.
 - **Higher-genus lengths [proof-review, exact].** [Sextic Abel](../generalization/SEXTIC-ABEL.md)
   gives a first-kind integral on a genus-two curve with absolutely
   simple Jacobian and a Lauricella specialization.
+- **Level-11 modular equations vs the sextic families [exact mod p].**
+  [Level 11](Level11-modular.md): for $j$, nineteen other PARI invariants
+  and Legendre $\lambda$, the degree-12 equation lies on neither the egg
+  hypersurface (any pole) nor the odd-trace hypersurface, so neither solves
+  level 11 uniformly. The equation has two real roots over real moduli, and
+  its degree-11 resolvent is not real. Lead: degree twelve in signature
+  (2 real, 5 pairs) would give 11-division for every modulus in $P$.
 
 The original research summary below predates the change to `poly_graph`.
 Its open nonic and decic cases and statements that the graph rule is pending
