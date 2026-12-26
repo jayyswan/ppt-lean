@@ -8,12 +8,18 @@ Notation (`AGENTS.md` §2.1, from 2026-12-22): $P$ = all `PConstructible` reals 
 included), $P_{\mathrm{Alg}} = P\cap\overline{\mathbb Q}$. Older notes write $P$ for $P_{\mathrm{Alg}}$ and
 $P_{\mathrm{all}}$ for $P$.
 
-## Current results (2026-12-25 UTC)
+## Current results (2026-12-26 UTC)
 
-- **Through ten, every signature [proof-review].** The hypothesis of
-  [D9–D10](D9-D10-quintic-graphs.md) holds in
-  [Defs](../../Pptc/Defs.lean#L239), commit `0c0cf1d`. The uniform
-  [Lean] theorem remains [degree eight](../../Pptc/Algebraic/AllOctics.lean).
+- **Through ten, every signature [Lean].** [AllDecics](../../Pptc/Algebraic/Decic/AllDecics.lean)
+  proves the degree bound in [D9–D10](D9-D10-quintic-graphs.md).
+- **Sextic graphs and offsets [proof-review, exact].** [Sextic interactions](Sextic-interactions.md)
+  covers egg tests, the obstruction to freeing both parameters, recovery
+  from a plane equation and inverse lengths. [Offset inverse](Sextic-offset-inverse.md)
+  recovers square certificates from a coefficient family, including
+  sufficiently large factors of the crossing polynomial. For arbitrary
+  input fields in degree $n\ge11$, §§7–8 give a simple real solution
+  with $\lceil(n-1)/3\rceil$ forms and an extra relation over a finite
+  auxiliary field. Constructing its coefficients in $P$ is open.
 - **Degree eleven with two or more nonreal pairs [proof-review, interval, exact].**
   [Sextic reach](Sextic-reach.md) gives the two-pair argument and the
   degree-eleven endpoint. Nine and eleven real roots are open even
@@ -31,13 +37,13 @@ $P_{\mathrm{all}}$ for $P$.
 - **Higher-genus lengths [proof-review, exact].** [Sextic Abel](../generalization/SEXTIC-ABEL.md)
   gives a first-kind integral on a genus-two curve with absolutely
   simple Jacobian and a Lauricella specialization.
-- **Level-11 modular equations vs the sextic families [exact mod p].**
-  [Level 11](Level11-modular.md): for $j$, nineteen other PARI invariants
-  and Legendre $\lambda$, the degree-12 equation lies on neither the egg
-  hypersurface (any pole) nor the odd-trace hypersurface, so neither solves
-  level 11 uniformly. The equation has two real roots over real moduli, and
-  its degree-11 resolvent is not real. Lead: degree twelve in signature
-  (2 real, 5 pairs) would give 11-division for every modulus in $P$.
+- **Elliptic 11-division [proof-review, exact].** [Level 11 by a sextic](Level11-sextic.md)
+  gives all $11^r$-division for every elliptic curve over $P$ from one
+  sextic crossing per curve and radicals. The Atkin generator passes the
+  odd-trace test missed by the [earlier generators](Level11-modular.md).
+  [Exact checks](scripts/level11_sextic.py) cover collisions and read out
+  the Jacobi value at $c=3/10$. On an infinite family of rational moduli
+  the values at $K/11^r$ have degree $60\cdot121^{r-1}$ over $\mathbb Q$.
 
 The original research summary below predates the change to `poly_graph`.
 Its open nonic and decic cases and statements that the graph rule is pending

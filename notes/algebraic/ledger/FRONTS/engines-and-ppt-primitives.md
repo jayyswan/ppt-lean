@@ -11,7 +11,7 @@
 ### 1.1 Algebraic & Analytic Facts (1–7)
 1. $P$ is a field containing $L = \mathbb{R} \cap \mathbb{Q}^{\mathrm{solv}}$ (`[Lean]`, `Pptc/Algebraic/Solvable/RealRoots.lean`).
 2. Real roots of trinomials $x^D + ax + b$ ($a, b \in P$, any $D \ge 2$) lie in $P$ (`[Lean]`, `Pptc/Algebraic/Trinomial/Roots.lean`).
-3. Real roots of every polynomial of degree $\le 8$ with coefficients in $P$ lie in $P$ (`[Lean]`, `Pptc/Algebraic/AllOctics.lean`, `Pptc/Algebraic/AllSeptics.lean`).
+3. Real roots of every nonzero polynomial of degree $\le10$ over $P$ lie in $P$ ([AllDecics](../../../../Pptc/Algebraic/Decic/AllDecics.lean) [Lean]).
 4. Real roots of $x^D = c_3 x^3 + c_2 x^2 + c_1 x + c_0$ ($D > 3$, 4 $P$-dials; and $x^D = \text{quartic}$ via `T1`).
 5. Bézier $\times$ Bézier: $U(t)^3 + \lambda U(t)^2 + V(t)^2 = 0$ (degree 9, 8 dials, 1 condition; locus $Z_K$ of degree 108).
 6. Fact-6 decics (12 parameters; parked).
@@ -40,11 +40,11 @@ Do **not** build a route assuming any of the following — each was explicitly r
 | **Arbitrary $P$-polynomial graphs above degree six** | `Pptc/Defs.lean`, `poly_graph` | The cap is six. Special higher powers still have `power_law`. In particular, four consecutive vanishing traces in degree twelve leave a septic tail. |
 | **Rational-function graphs $y = A(x)/B(x)$ of degree $> 1/1$** | Jason, Dec 10 | Direct `S120.2` drawability of the `S119` $\mathrm{P\Gamma L}(2,8)$ family; only degree-1/1 hyperbolas exist. |
 | **Two-curve combining operations** (sum/product/quotient of curves) | `Z4`, `Y1c`, Jason Dec 1 | `W1` holds for the whole toolkit: curves interact only through $P$-numbers. |
-| **Unboundedly many $P$-parameters with linear degree growth** | `G2`, Jason Dec 1 | `Route 2` & Wooley `(BD)`: offset towers give $M_j \le 6 + 3j$ vs $D_j = (j+2)2^j$ ($M \approx 3\log_2 D$). |
+| **Unboundedly many $P$-parameters with linear degree growth** | G2, Jason Dec 1 | For general polynomial graph towers §4 gives dimension $d+2+3j$ and degree $(d+(d-1)j)2^j$, still logarithmic parameter growth in degree. |
 | **Catenary $y = \cosh(p\phi)$ / hyperbolic Chebyshev readout** | Jason, Dec 6 | `S43.1′` $[-1,1]$ restriction is final (only `a = 0` covered via numbers $\cosh c, \sinh c$). |
 | **Nodal eggs** | Jason, Nov 20 | `M2` serves $r = 7$ only, not $r = 9$. |
 | **Serret curves** | Jason, Dec 1 | Arc-length elliptic division parked. |
-| **Elliptic-logarithm inverse (`jacobiAm`)** | Repo status (`Defs.lean`) | First-kind elliptic integral `ellipticF` is in $P$, but its inverse is open (dyadic multiples only), so no direct $\ell$-division. *2026-12-23 ([Wall-Toolkit-Escape](../../Wall-Toolkit-Escape.md)):* "dyadic only" refers to the transcendental route (division by 3, 5, 7 is algebraic). Arc length transfers torsion data and never creates it: an arc step lands on a torsion translate only if its length already carries the $\mathrm{PSL}(2,\ell)$ data, unless the exact part of $ds$ has degree $\ge\ell^2-1$ (Lemma D, Thm B [proof-review]). Open only for offset∘affine words with an $\ell$-descent arc-length differential ($\ell\ge11$). |
+| **Elliptic-logarithm inverse (`jacobiAm`)** | Repo status (`Defs.lean`) | First-kind elliptic integral `ellipticF` is in $P$, but its inverse is open for arbitrary prescribed inputs. *2026-12-23 ([Wall-Toolkit-Escape](../../Wall-Toolkit-Escape.md)):* "dyadic only" refers to the transcendental route (division by 3, 5, 7 is algebraic). **2026-12-26** [Level 11 §5](../../../beyond-octics/Level11-sextic.md) [proof-review, exact] gives algebraic division by 11 as well, and all rational fractions of known real first-kind arcs with denominators supported on $2,3,5,7,11$. Arc length transfers torsion data and never creates it: an arc step lands on a torsion translate only if its length already carries the $\mathrm{PSL}(2,\ell)$ data, unless the exact part of $ds$ has degree $\ge\ell^2-1$ (Lemma D, Thm B [proof-review]). Open only for offset∘affine words with an $\ell$-descent arc-length differential ($\ell\ge11$). |
 | **Smooth plane cubic graph $y = \sqrt{x^3 + x^2 + \epsilon}$ ($\epsilon \ne 0$)** | `nonic-levels.md` §5 | Not a primitive (at $\epsilon = 0$ it is a legal Bézier $(m^2-1, m(m^2-1))$; an ellipse offset substitutes only abstractly, for $\epsilon<0$; the embedding is `D3` §5's partner condition, `LeadC-smooth-cubic.md`). |
 
 ---
@@ -58,6 +58,7 @@ Do **not** build a route assuming any of the following — each was explicitly r
 | **T2** (`n=7,8` `[Lean]`) | `power_law ±1/2` $\times$ quartic graph | $P$ | Odd engine $t R(t^2) - e_9$ | 1 $P$-line in $L_{135}$ off pairing $\mathbb{P}^3$'s closes $r = 9$ |
 | **Row B5** [proof-review] | $P$-quintic graph $\times$ cubic Bézier $(t^2,at^3+bt)$ | $P$ | $p_1=p_3=p_5=0$ | [D9 and D10](../../../beyond-octics/D9-D10-quintic-graphs.md), every signature. The old rational invariant restriction is gone. |
 | **Power eleven** [proof-review, interval] | $P$-sextic graph $\times$ $y=x^{11}$ | $P$ | $p_1=p_2=p_3=p_4=0$ | [Sextic reach §1](../../../beyond-octics/Sextic-reach.md) covers two or more complex pairs. At most seven distinct real crossings. |
+| **Elliptic 11-division** [proof-review, exact] | $P$-sextic graph $\times$ $y=x^{12}$ | Input curve $y^2=x^3+ax+b$ over $P$ | Atkin generator, $p_1=\cdots=p_5=p_7=0$ | [Level 11](../../../beyond-octics/Level11-sextic.md) gives all $11^r$-division after one crossing and radicals, including exceptional moduli. [Certificate](../../../beyond-octics/scripts/level11_sextic.py). |
 | **Four odd traces** [proof-review, exact] | $P$-sextic graph $\times$ cubic Bézier $(t^2,e_9t^3+e_{11}t)$ | $P$ | $p_1=p_3=p_5=p_7=0$ on twelve slots, including an optional spare for degree eleven | [Odd traces `1, 4–5](../../../beyond-octics/Odd-traces-11-12.md) gives cubic and fractional linear changes on hypersurfaces, including totally real families. `2–3 restrict specific preparation methods only. |
 | **Row E (`T6`)** (`D1E`) | $\mathbb{Q}$-sextic graph $\times$ Bézier $(t^2, \text{cubic})$ | $\mathbb{Q}$ ($F = 9, c_{\text{lin}} = 1$) | $25 p_3 p_7 = 21 p_5^2$ (deg **10**, contains $L_{135}$) | Normal form $\sigma(t)E(t^2)+r(t)$; dominated over $P$ |
 | **Row F** (`D0`) | $\mathbb{Q}$-sextic $\times$ egg | $\mathbb{Q}$ ($F = 9$) | Hypersurface deg **26** | Dominated by E |
@@ -77,7 +78,8 @@ Do **not** build a route assuming any of the following — each was explicitly r
 
 ## 4. Constructor Bottleneck (`Q3`, `G2`, `S111`)
 
-- Every algebraic curve in `Pptc/Defs.lean` has the form $\mathrm{Aff} \circ (\mathrm{offset} \circ \mathrm{Aff})^j(B)$, with parameter count $M_j \le 6 + 3j$ and degree $D_j = (j+2) 2^j$ (`G2.md`, `S111.3`).
+- **Correction (2026-12-25) [proof-review, exact].** [Sextic interactions §4](../../../beyond-octics/Sextic-interactions.md) gives dimension $d+2+3j$ and degree $(d+(d-1)j)2^j$ for a general degree-$d$ graph with $j$ generic affine offsets, $2\le d\le6$. The parabola gives $(j+2)2^j$. The former $6+3j$ estimate used fixed affine templates. [Plane inverse](../../../beyond-octics/scripts/sextic_plane_inverse.py) tests the tangent-slope trace method. Repeated displacements can cancel.
+- **Coefficient readout [proof-review, exact].** [Offset inverse](../../../beyond-octics/Sextic-offset-inverse.md) recovers the hidden slope and quadratics for vertical sections, generically even from one sufficiently large factor. A sextic uses degree $(5j+1)2^j$ in that projection. [§5 of Sextic interactions](../../../beyond-octics/Sextic-interactions.md) also inverts signed graph lengths with any number of ellipse terms.
 - Because every non-base offset summand adds a binary-quadratic square root $\sqrt{Q_j(t)}$, the circle-method / Wooley invariant is trapped at $\dim X / R \le 4/n + 1/e + o(1)$ (`Q3.md`). Breaking `W1` inside $P$ requires either **towers** (not single drawings) or a genuinely new curve constructor with $\ge c \cdot n$ $P$-parameters per $K$-condition (a `Defs.lean` change — Jason's decision only).
 
 ## 5. Probe plan for new primitives (2026-12-22)

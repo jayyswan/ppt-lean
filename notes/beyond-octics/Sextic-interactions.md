@@ -2,7 +2,26 @@
 
 2026-12-25 UTC · Codex · full $P$, beyond octics and curve operations
 
-**Main findings.** The extra degree has three distinct uses.
+**Direct acquisition (2026-12-26) [proof-review, exact].**
+[One sextic crossing gives elliptic 11-division](Level11-sextic.md).
+For every elliptic curve over $P$, a degree-twelve equation in the
+input coefficients supplies all $11^r$-division by radicals after one
+intersection. [The certificate](scripts/level11_sextic.py) bounds the
+number of candidate kernels by three even at exceptional inputs.
+This uses the power row of §1. It leaves the general offset question open.
+
+**Offset findings [proof-review, exact].** For an arbitrary degree-$n$
+input field with a real embedding, $n\ge11$, [Offset inverse
+§§7–8](Sextic-offset-inverse.md) gives a finite system for
+$\lceil(n-1)/3\rceil$ square witnesses **with a crossing relation**.
+It has a simple real solution in every signature. Over number
+fields the extra constants can preserve the whole target Galois
+group. Acquiring those constants in $P$ remains open.
+
+* [Offset inverse](Sextic-offset-inverse.md) recovers the quintic
+  slope and the individual square witnesses of a hidden offset
+  tower on a coefficient family of dimension $3k+5$ [proof-review,
+  exact]. §4.2 below gives a simpler inverse from a plane equation.
 
 * [§2](#2-the-egg-and-the-missing-quartic) gives a coefficient test
   for a sextic against an egg. It works on families of codimension
@@ -336,3 +355,369 @@ use $w_i=144x_i$ and both resultants are nonzero. This proves
 separation from [Odd traces §4](Odd-traces-11-12.md) as a method
 of preparing this input. It does not exclude other changes or say
 that the numbers themselves were previously inaccessible.
+
+## 3. What happens if we free both parameters?
+
+**Result [proof-review, exact mod p].** Allow an arbitrary pole and
+an arbitrary spare for the egg preparation of a degree-eleven input.
+The algebraic pole equation has generic degree **2724** and symmetric
+group. The obstruction already occurs for a totally real rational
+$S_{11}$ input. It applies only to preparing this presentation over
+the coefficient field by towers of extensions of degree at most ten
+and solvable extensions. It makes no assertion that other preparations
+fail, or that the poles cannot be drawn by full $P$.
+
+### 3.1. The degree, including the boundary [proof-review]
+
+Use the binary degree-eleven input $f$ and a pole $z$ with $f(z)\ne0$.
+The local pad is $1+uT$, including the root at infinity for $u=0$.
+With $A=f(z+T)(1+uT)/f(z)$ use §2.2 to form $B$ and $h_7$. For
+each of the seven roots $u$ of $h_7$ with multiplicity put
+$$
+ R_u(T)=(B^2-A)/T^8,\qquad
+ G_f(z)= f(z)^{324}\prod_{h_7(u)=0} 27\Delta_4(R_u).
+ \tag{2}
+$$
+The leading coefficient in $u$ of $h_7$ is the nonzero constant
+$\binom{1/2}{7}$. Thus the product is a resultant after making the
+septic monic. The five residual coefficients can be computed before
+specializing $u$ by just taking terms 8 through 12. Away from the
+zeros of $f$ this expression is regular, and vanishing is exactly
+the common-root test over algebraically closed constants. Shape
+and reality are still required for drawing.
+
+Here is the local check for exponent 324. At a simple root $\alpha$
+put $e=z-\alpha$, $T=eV$, $v=eu$. Then
+$$
+ A(eV)=(1+V)(1+vV)J(V),\quad
+ J(V)=g(z+eV)/g(z),\qquad f(X)=(X-\alpha)g(X).
+$$
+Use the $e$-adic order, allowing fractional orders in an algebraic
+closure. The rescaled seventh coefficient $e^7 h_7$ is a septic in
+$v$ with unit leading coefficient. All $v$ are integral. At $e=0$
+the root $v=1$ has multiplicity exactly two, by expansion of
+$\sqrt{(1+V)(1+vV)}$ to second order in $v-1$. Five roots stay
+away from 1. At each of the two roots tending to 1 we have
+$v-1=O(e^3)$. Indeed the constant and linear terms of the septic
+in $v-1$ have order at least six, since they come from
+$(1+V)\sqrt J$ and $V\sqrt J/2$. The quadratic coefficient is a
+unit. A smaller positive order would leave the quadratic term
+uncancelled.
+
+Write $\widehat R(V)=e^8 R_u(eV)$. This integral quartic has
+discriminant $e^{60}\Delta_4(R_u)$ by homogeneity and variable
+scaling. On the two exceptional sheets the coefficients of
+$B(eV)$ at orders $1\le j\le6$ have order at least $j-1$,
+using the same expansion and $(v-1)^2=O(e^6)$. The coefficient
+of $V^j$ in $\widehat R$ therefore has order at least $6+j$
+for $0\le j\le4$. Its discriminant has order at least
+$6\cdot6+12=48$. The total pole order in the product is at most
+$7\cdot60-2\cdot48=324$. This proves polynomiality for separable
+$f$. The boundary checks in the [script](scripts/sextic_interactions.py)
+also verify the ordinary limiting quartics. For $v=-1$ rescale
+to $1+V^2$. For $v\ne-1,0$ complete the square and rescale to
+$(1+V)^2+d$, where $d=-(v-1)^2/(1+v)^2$. Besides $d=0$ the
+septic condition is $5d^2-20d+8=0$ and the quartic discriminant
+is nonzero for those two values. At $v=0$ the limiting seventh
+coefficient is nonzero.
+
+To check infinity set $\widetilde f(Y)=Y^{11} f(1/Y)$ and
+$T'=-T/(z(z+T))$. The relation between normalized inputs is
+$A(T)=(1+T/z)^{12}\widetilde A(T')$ with
+$\tilde u=z-uz^2$. The transformation of the square root in
+§2.2 bijects the seven pads, and at $h_7=0$ it gives
+$$
+ R_u(T)=z^{-16}(1+T/z)^4\widetilde R_{\tilde u}(T').
+$$
+The binary quartic discriminant picks up $z^{-120}$, from scalar
+weight six and determinant weight twelve. Consequently
+$$
+ G_f(z)=z^{11\cdot324-7\cdot120}G_{\widetilde f}(1/z)
+       =z^{2724}G_{\widetilde f}(1/z).
+$$
+There are at most 2724 poles counted projectively unless the test
+vanishes identically. The same bounds hold at the good primes
+used below. They justify interpolation from 2725 values.
+
+### 3.2. A large orbit [proof-review, exact mod p]
+
+Take
+$$
+ f=X\prod_{j=1}^5(X^2-j^2)+7X^5-5X^4+10X^3+6X^2+1 .
+$$
+The [script](scripts/sextic_interactions.py) checks eleven real
+roots and factor degrees $(11),(1,10),(2,9)$ at $23,37,17$.
+It interpolates (2), checks extra evaluations, and verifies the
+factorizations by multiplication and Frobenius irreducibility.
+
+| prime | squarefree factor degrees of $G_f$ |
+|---:|---|
+| 3061 | 3, 3, 4, 22, 555, 2137 |
+| 3137 | 1, 20, 216, 292, 2195 |
+
+Both reductions retain degree 2724 and are coprime to $f$. Hence
+infinity and the excluded poles do not contribute. Each geometric
+zero has exactly one common pad, with common gcd of degree one
+since a larger gcd would give resultant multiplicity at least two
+by the determinant rank bound. The only common subset sums of the
+rows are 0 and 2724, so the group is transitive. The first row
+gives a 2137-cycle by powering. This prime exceeds half the degree,
+forcing primitivity. Indeed in a nontrivial block system it exceeds
+both the block size and the number of blocks. The group is even
+doubly transitive. Otherwise choose a smallest non-diagonal orbital
+of outdegree at most $(2724-1)/2$. The long cycle fixes the outgoing
+and incoming neighbours of each fixed point individually since
+both degrees are smaller than 2137. The underlying graph would
+be disconnected, contradicting primitivity.
+
+Power the first row by twice the least common multiple of
+$3,11,555,2137$ to obtain a double transposition. By double
+transitivity some conjugate shares exactly one letter of its
+support. Fix a common letter and average the number of additional
+matches over its stabilizer, obtaining $9/2723<1$. The commutator
+is a 3-cycle. The conjugate 3-cycles generate the alternating group.
+Indeed their support triples form a connected hypergraph by
+primitivity. Starting from one triple, adjoining a triple with two
+old letters generates the alternating group on the enlarged set
+by conjugation. With just one old letter, conjugate the new triple
+to change that letter and multiply by the inverse of the original
+to get a triple with two old letters, then add the remaining letter.
+The second row has odd sign. This proves $S_{2724}$, also generically
+by specialization on the simple locus (permutations on the fibre
+are a subgroup of the generic group).
+
+Already the irreducible degree $2724=12\cdot227$ bars a tower of
+steps through ten alone. With solvable steps allowed, take the
+normal closure of a finite tower. At each step over the previous
+normal closure the new group embeds in a product of solvable groups
+or groups of order dividing $10!$. Its order-227 part could come
+from solvable steps, but a simple factor $A_{2724}$ cannot occur
+by successively projecting to the factors. Any field containing
+a pole would force this factor in its normal closure. This is a
+restriction on one **preparation**, independent of real admissibility.
+
+## 4. Offsets of a sextic
+
+**Tower and inverse theorem [proof-review].** For a generic graph of
+degree $d=2,\ldots,6$ with $k$ independently placed affine offsets,
+the irreducible plane closure has
+$$
+ \boxed{\deg=2^k(d+(d-1)k),\qquad
+ g=1+2^{k-1}((d-1)k-2),\qquad
+ \dim=d+2+3k.}                                             \tag{3}
+$$
+Dimension here counts the family of plane curves **including**
+the final affine placement. There is also a rational inverse
+to the unordered graph and displacement data from the plane
+equation. For a sextic the three expressions are
+$2^k(6+5k),1+2^{k-1}(5k-2),8+3k$. The formula $(k+2)2^k$
+in [G2](../algebraic/G2.md) was the parabola calculation. The
+$6+3k$ upper bound there concerned affine orbits of fixed templates.
+Formula (3) uses the new graph rule and general position. Repeated
+offset shapes can combine or cancel.
+
+### 4.1. Normalization and degree
+
+Work first with the original graph direction vertical. For
+$E$ of degree $d$, $q=E'$, $m=d-1$, set
+$$
+ S=q(t),\quad w_i^2=Q_i(S)=(S-p_i)^2+b_i,\qquad
+ (X,Y)=(t,E(t))+\sum_i \frac{a_i}{w_i}
+    (S-p_i,\ p_i(S-p_i)-b_i).                              \tag{4}
+$$
+Take $b_i>0$, nonzero $a_i$ and disjoint simple branch pairs,
+all away from the critical values of $q$. Affine changes in a
+tower can be moved outside by conjugating the offsets. Indeed the
+normal displacement for a matrix $A$ is proportional to
+$AA^T(S,-1)^T/\|A^T(S,-1)^T\|$. Normalize the positive definite
+matrix by its upper left entry. Its off-diagonal entry becomes
+$p_i$, its determinant becomes $b_i$, and the remaining scale goes
+into $a_i$. All intervening slopes are unchanged in this frame since
+$$
+  (X',Y')=\left(1+q'(t)\sum_i a_i b_i/w_i^3\right)(1,S).
+ \tag{5}
+$$
+As usual a signed offset on a regular subarc accounts for either
+choice of normal. The guard proof in
+[Offset inverse §1.1](Sextic-offset-inverse.md) implements all
+the summands even if a partial sum would stop. It uses two extra
+ordinary circle offsets that cancel. On an interval avoiding
+partial stops no guard is necessary.
+
+Over $\mathbb C(t)$ the $k$ square classes are independent because
+each polynomial has $2m$ unshared simple zeros. There is no
+ramification at infinity. The $2mk$ simple branch values each
+contribute $2^{k-1}$ in Riemann–Hurwitz, giving the genus in (3).
+At the $2^k$ points over infinity $(1,X,Y)$ has maximum pole order
+$d$. At each point over a zero of a radicand the maximum is one.
+There are no other poles. Their total degree gives (3) once
+birationality is checked.
+
+The tangent slope recovers $S$ from $(X,Y)$ by (5), generically.
+Over a general $S$ there are $m$ values of $t$ and $2^k$ signs.
+The first coordinates distinguish these $m2^k$ choices. For fixed
+signs this follows from the $t$ term. Different signs would give
+an identity between a difference of two branches of $q^{-1}$
+and a nonempty signed sum of radical terms. At a branch value
+of a changed sign the left side is finite, whereas the right side
+has a pole. This argument takes place on a common finite cover
+and uses no independence assumption for the inverse branches.
+This proves birationality. The unique direction at infinity from
+the base graph is vertical. Each radical pole gives direction
+$[1:\zeta:0]$ with $Q_i(\zeta)=0$.
+
+### 4.2. Inverting a plane equation by tangent slopes
+
+Here the data are *only* the irreducible plane equation. Its unique
+real direction at infinity for real admissible data is the graph
+direction. It is characterized algebraically by its higher
+intersection multiplicity with the line at infinity, namely
+$d2^k$ versus $m2^{k-1}$ at each other direction. These follow
+from the pole orders on the normalization. Thus this direction
+is rational over the equation coefficients. Make it vertical by
+a fixed rational chart choice. The original base is again a graph
+of degree $d$ and the positive definite summands retain form (4).
+
+Take the finite algebra over $\mathbb C(S)$ of points with slope
+$S$. For an implicit polynomial $F$ use
+$F=F_X+S F_Y=0$ with $F_Y$ inverted, keeping only affine points.
+This removes the fixed singularities. It gives the generic fibre,
+separable of degree $m2^k$. Write $\langle\cdot\rangle$ for the
+trace divided by this degree. Compute
+$$
+ V(S)=\langle X^2\rangle-\langle X\rangle^2
+     =V_0(S)+\sum_i a_i^2\frac{(S-p_i)^2}{Q_i(S)} .          \tag{6}
+$$
+Indeed the signs are independent on this fibre. $V_0$ is the
+variance of the roots of $q(t)=S$, a polynomial by Newton sums.
+If $\zeta,\zeta'$ are the two roots of $Q_i$, their residues in
+$V$ are $a_i^2(\zeta-\zeta')/4$ and its negative. For general
+weights the only opposite residues are the intended pairs.
+This recovers each $Q_i$ and $a_i^2$ without a supplied pairing.
+The algorithm is rational on unordered data. For example, in
+the algebra of the squarefree denominator of $V$ compute the
+residue by numerator divided by denominator derivative. Interpolate
+$\zeta$ in the distinct residues by a change of power basis.
+Substitution of minus the residue gives its mate. Taking symmetric
+functions gives the degree-$k$ list of centres and interpolation
+of the other two entries in the centres. One need not solve for
+$2k$ nonreal roots.
+
+Finally let $D$ denote the displacement vector of (4). Its mixed
+moments over the signs are now known by retaining even powers of
+each radical. The identity
+$$
+ \langle X^aY^b\rangle
+ =\sum_{i=0}^a\sum_{j=0}^b
+ \binom ai\binom bj\langle D_x^iD_y^j\rangle
+                    \langle t^{a-i}E(t)^{b-j}\rangle
+$$
+recovers the moments of the base by induction on total degree.
+From the first $m$ pure moments in $t$ recover the monic equation
+$(q(T)-S)/\operatorname{lc}(q)$ by Newton sums. The coefficient
+of $S$ in its constant term fixes the leading coefficient, hence
+$q$. Integrate $q$ and use the first ordinate moment to fix the
+constant. This proves the inverse. The graph needs $d+1$
+coefficients in this frame and one direction, and each displacement
+needs three parameters. The inverse shows that all of them count,
+proving the dimension assertion. With real available centres one
+can redraw local pieces as in §4.1. The inverse concerns
+plane closures, not the endpoints of an unknown crop.
+
+**Check [exact].** [sextic_plane_inverse.py](scripts/sextic_plane_inverse.py)
+interpolates plane equations modulo 2003 and passes only those
+equations and the two sizes to the decoder. It takes directional
+resultants in both coordinates, removes their common fixed factors,
+and computes the moments from the remaining coefficients. For
+degrees 22 and 28 it recovers $X^6/6+X^2+5$ with one displacement
+and $X^3/3+X^2+5$ with two. Their $(p_i,b_i,a_i^2)$ are the
+first one or both of $(3,1,4),(7,4,25)$. The quadratics are
+irreducible at this prime, so factorization supplies the pairing
+for this check. The general pairing argument uses the residues.
+
+### 4.3. Intersections and the coefficient-only inverse
+
+For a polynomial partner of plane degree $e$ substitute (4) and
+take the product over signs. Multiplication by
+$\prod_i Q_i(q(t))^{e2^{k-1}}$ clears the poles for $k\ge1$.
+For a general placement the degree is $e\,2^k(d+mk)$, since
+the leading homogeneous piece misses the finite list of directions
+at infinity. Each real zero then lies on a real sign sheet, as
+all radicands are positive. More generally discard clearing artifacts
+and require an isolated equation on the selected sheet. For a
+nonzero norm every such equation has isolated roots. At a critical
+point of $q$ the parameter is already available. Otherwise use the
+guard, a small interval and the last circle readout of
+[Offset inverse §1.1](Sextic-offset-inverse.md). At a sign change
+of the scalar in (5), the compact final arc has a strict local
+abscissa extremum. A sufficiently small interval, the appropriate
+box constructor and a vertical line give the same point even in
+the absence of a partner. The guard still works there.
+
+For a vertical partner the degree drops to $(mk+1)2^k$ because
+the base abscissa has order one at infinity. Even when the graph
+and all offsets are **hidden**, [Offset inverse §§1–4](Sextic-offset-inverse.md)
+recovers the monic normalized $q$, the line, all the positive
+definite quadratics and squared weights from just this univariate
+polynomial, generically for $k\ge4$. One degree-$k$ equation
+separates the list. Its §5 recovers a different input in the
+slope coordinate using the forms but no supplied weights or
+square roots. This is where the square certificates enter.
+A relation is still necessary. The construction does not turn
+$k$ arbitrary square witnesses into a universal root rule.
+
+**Control [exact].** For $E=T_6$, $D=10000$, $q=E'$,
+$v=1+q^2$, put $X=t+q/(D\sqrt v)$, $Y=E-1/(D\sqrt v)$.
+The [script](scripts/sextic_interactions.py) checks $X-E(Y)$
+after multiplying by $(D\sqrt v)^6$ and taking the quadratic
+norm. The degree is 132, the norm is squarefree and coprime to
+$v$, and 72 roots are real by Sturm. The modular rows at
+$13,61,103$ are $(3,3,23,45,58),(1,131),(3,16,113)$.
+The middle row forces transitivity unless a singleton is fixed,
+excluded by the first, and then double transitivity. The last
+gives a 113-cycle. These are checks on the readout, not a claim
+that power counts alone recover any hidden presentation.
+
+## 5. Lengths and inverses
+
+**Theorem [proof-review].** Let $q$ be any polynomial over $P$ of
+degree at most five. For any finite list of $p_i,a_i,b_i\in P$ with
+$b_i>0$ set
+$$
+ \Phi_i(u)=\int_0^u\frac{b_i\sqrt{1+s^2}}
+                           {((s-p_i)^2+b_i)^{3/2}}\,ds,\qquad
+ L(t)=\int_0^t\sqrt{1+q(x)^2}\,dx+\sum_i a_i\Phi_i(q(t)).
+$$
+Then $L(P)\subset P$ and **every real solution of $L(t)=l$ for
+$l\in P$ lies in $P$**. There is no global monotonicity condition.
+The statement concerns inverse values of this sum. It gives no
+primitive for drawing its graph, or for inverting each elliptic
+integral in isolation.
+
+The first integral is the length of the primitive polynomial graph,
+as in [Sextic Abel §5](../generalization/SEXTIC-ABEL.md).
+Each $\Phi_i$ is the signed length of the ellipse displacement
+$(s-p_i,p_i(s-p_i)-b_i)/\sqrt{Q_i(s)}$ between two known slope
+values. Its derivative vector is $b_i(1,s)/Q_i(s)^{3/2}$, with
+positive first component. This proves the forward assertion.
+For constant $q$ the inverse is immediate. Otherwise $L'$ is
+$\sqrt{1+q^2}$ times the scalar of (5). That scalar is real
+analytic and tends to one at either infinity, so its zeros are
+isolated.
+
+Let $t_*$ be a desired solution. If $q'(t_*)=0$ the degree-four
+rule suffices. Draw (4) on a small rational interval about $t_*$
+using the guard. The norm of its velocity is $|L'|$. Where
+$L'(t_*)\ne0$, take a rational starting point $u<t_*$ close
+enough for the first coordinate to be strictly monotone up to
+$t_*$. If $L'(t_*)=0$ do the same on the left half-interval,
+ending at the zero. The first coordinate is still strictly
+monotone on the closed subarc. Its length is $|l-L(u)|\in P$,
+and both coordinates at $u$ are in $P$. Thus
+[arc_of_length](../../Pptc/Defs.lean) constructs that entire subarc
+without specifying the unknown endpoint as a constant. The box
+extreme and the unique point with this abscissa recover the
+endpoint. The guarded predecessor and circle then recover $q(t_*)$
+as in §4, including at a stop. The last polynomial for $t_*$ has
+no terms above degree five. This also covers tangential inverse
+levels. All arguments use full $P$.
