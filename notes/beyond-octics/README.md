@@ -44,6 +44,12 @@ $P_{\mathrm{all}}$ for $P$.
   [Exact checks](scripts/level11_sextic.py) cover collisions and read out
   the Jacobi value at $c=3/10$. On an infinite family of rational moduli
   the values at $K/11^r$ have degree $60\cdot121^{r-1}$ over $\mathbb Q$.
+- **Level 13: the modular route stops [proof-review, exact].**
+  [Level 13 landing](Level13-landing.md): free vanishing from the valence
+  formula never reaches $e_6$, at any prime level, so Atkin's route to
+  $X^{\ell+1}=$ sextic ends at $\ell=11$. No form in $M_4$ or
+  $M_6(\Gamma_0(13))$ lands on $X^{14}=$ sextic (Macaulay ranks). Per curve,
+  level 13 is degree 14 in signature (2, 6), three traces beyond the known four.
 
 The original research summary below predates the change to `poly_graph`.
 Its open nonic and decic cases and statements that the graph rule is pending
