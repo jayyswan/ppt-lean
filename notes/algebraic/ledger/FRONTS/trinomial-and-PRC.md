@@ -487,6 +487,13 @@ be known in $P$. Disjointness is not claimed for its normal closure.
 Nearby Poles still gives the $n-3$ rule for arbitrary supplied forms.
 No change to the wall status or the assertions for $M$ and $M_8$.
 
+### 2026-12-30 · (MOG$_3$) counterexample search, ES shape, gonality 1 (Claude Code)
+[MOG3 Search](../../Wall-MOG3-Search.md). Evidence only. (MOG$_3$), (MOG$_3^s$) and the wall are unchanged.
+* **Search (filter, then [exact] confirmation).** (M1) Mordell–Weil combinations on $E'$ with square $Z$: 5,954 random rational families with 1, 2 or 3 built-in slots, about 209,000 classes, plus 105 third forms on the Theorem N2 family. No unforced square $Z$.
+* **Lemma G** [proof-review]. Galois-orbit slots (base change) transpose the problem: $m$ conjugate slots are an $L$-point of the genus-5 curve of four shifts. The cyclic polynomial ansatz ($m=3..6$) gives at most two moving forms.
+* **Decided** [exact]. Six honest slots over $\mathbb P^1$ with non-Möbius-constant forms (a $4\times3$ array), so any $F$ has $F(6)\le1$. The first open instance is a $4\times4$ array over $\overline{\mathbb Q}(\mu)$.
+* **Next.** Do not extend the search (drift stop). Option (b) of Moving Gonality §5, the proof attempt of (MOG$_3^s$) via the split Jacobian, should explain why arrays stop at $N=3$.
+
 ### 2026-12-23 · Offset Gonality for moving configurations: false for two forms (Claude Code)
 [Moving Gonality](../../Wall-Moving-Gonality.md) [proof-review], checks [exact]. No missing root; wall status unchanged.
 * **Theorem N.** The scheduled lemma, Offset Gonality Thm 1 for curves in the relative $\mathcal X_b$ over a moving configuration, is false for $b\le4$. Over $\mathbb P^1$ and for every $n$: (N1) one constant honest form with adapted slots; (N2) two honest positive definite forms, one moving ($X^2+1$, $X^2+\lambda(\mu)$), slots from Mordell–Weil multiples on an elliptic curve over $\mathbb Q(\mu)$; (N3) square slots over $\mathbb Q(\lambda)$ with (T1) honest for a degree-2 helper, so the Helper Gonality §6 bound fails at $k_t=2$. The pre-registered failure occurred, but globally (Mordell–Weil), not at collisions. Geometric only: the slots are not Galois conjugate.

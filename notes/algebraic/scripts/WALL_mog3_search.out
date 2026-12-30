@@ -1,0 +1,13 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+  ***   Warning: new maximum stack size = 4000002048 (3814.699 Mbytes).
+control (constant forms 7,16,40; slot 3): all 12 Z-classes pass the filter, as they must
+control: square_class_const accepts 7*square, rejects 7*square*(m+1)
+F1 deg 1: families tested 2283, distinct Z-classes tested 26495, elapsed 3s
+F1 deg 2: families tested 1431, distinct Z-classes tested 17054, elapsed 6s
+F1 deg 3: families tested 492, distinct Z-classes tested 5904, elapsed 7s
+F2 deg 1: families tested 882, distinct Z-classes tested 51264, elapsed 14s
+F2 deg 2: families tested 353, distinct Z-classes tested 21016, elapsed 18s
+F3 deg 1: families tested 363, distinct Z-classes tested 61800, elapsed 67s
+F3 deg 2: families tested 150, distinct Z-classes tested 25608, elapsed 104s
+SEED 20261230 KMAX 12 CMAX 5 C3MAX 3
+confirmed unforced square Z: 0
