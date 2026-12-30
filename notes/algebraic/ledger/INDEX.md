@@ -65,7 +65,9 @@ open. The [direct offset proof](../Wall-Global-Factors.md) uses full $P$.
    [proof-review] shows that the local tests make the point test an honest
    $J$-point of $C$ near $(0,1)$. Families of such points are the
    centered case of (MOG$_3$) in [Moving Gonality](../Wall-Moving-Gonality.md).
-   Open: (MOG$_3^s$), or sporadic points.
+   Open: (MOG$_3^s$), or sporadic points. [Humbert Arrays](../Wall-Humbert-Arrays.md):
+   the centered case is $4\times N$ arrays $a_j+b_i=\square$; $4\times4$ exist (prior work,
+   $F(8)\le1$); rank-dependent bounds only. Next: $4\times5$ over $\overline{\mathbb Q}(\mu)$ or route (BP).
 2. **Audit before reuse.** Check [Squarefree Trinomials §§2–6](../Wall-Squarefree-Trinomials.md)
    [proof-review] on the split pencil and the curve through the marks.
    Independently check [Global Factors §§4–6](../Wall-Global-Factors.md)

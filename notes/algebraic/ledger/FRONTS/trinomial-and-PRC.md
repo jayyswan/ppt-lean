@@ -119,6 +119,9 @@ Global Factors §§8.2–8.3 are audited
 ([audit §5](../../Audit-Cyclic-Torsion-Frobenius.md)). So the implication
 from the point test to the wall for $P_{\rm Alg}$ is audited at every step.
 
+
+**Centered MOG$_3$ via the split Jacobian (2026-12-30)** — [Humbert Arrays](../../Wall-Humbert-Arrays.md) [proof-review]. The family question is the $4\times N$ array problem $a_j+b_i=\square$ over a function field (Guy D14). $4\times4$ arrays exist parametrically (prior work), so at gonality one there are 8 honest slots with non-Möbius-constant forms (Lemma A makes non-isotriviality automatic). Through the five elliptic quotients, uniform Mordell–Lang bounds slots only by $c^{1+\text{rank}}$. **Break:** a rank-free count, i.e. (MOG$_3^s$) itself (not smaller). The adjunction heuristic fails at $3\times N$. Next: a $4\times5$ array over $\overline{\mathbb Q}(\mu)$, or route (BP).
+
 ### 2026-12-30 UTC · Torsion in the cyclic offset test, and prescribed Frobenius
 
 [Cyclic Torsion](../../Wall-Cyclic-Torsion.md) [proof-audited in its scopes,
