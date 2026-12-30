@@ -102,6 +102,19 @@ All of these are **necessary conditions on restricted towers or map families** �
 
 ## 4. Results and dated proposals
 
+### 2026-12-30 UTC · Families of doubled points for the offset test
+
+[Offset Families](../../Wall-Offset-Families.md) [proof-review]. With the
+local tests of §8.3 the helper needs no list $T$, and the point test is
+exactly an honest point of $C$ over $J$ near $(0,1)$ at $S\cup T_0$.
+Such points are automatically doubled (§1). Algebraic families of
+solutions of (10) of genus at most one are single scaling orbits when
+$t$, or $u$, moves only by a scalar ($n\ge5$, at least four distinct
+conjugates of $u$) (§3). **Break point (F-mix):** families on which both
+projective classes move. A dimension count predicts none, but this is a
+heuristic and not a closure. If none exist, the route needs sporadic
+$J$-points of $C$.
+
 ### 2026-12-30 UTC · Torsion in the cyclic offset test, and prescribed Frobenius
 
 [Cyclic Torsion](../../Wall-Cyclic-Torsion.md) [proof-audited in its scopes,
@@ -117,7 +130,7 @@ $[P-O]\in2\operatorname{Jac}(C)(H)$, which needs a class of infinite order
 [Prescribed Frobenius](../../Wall-Prescribed-Frobenius.md) lets the sufficient
 target for $P_{\rm Alg}$ carry any unramified local types at finitely many
 primes chosen after the degree, for example 3 inert. Its §§2.1 and 4 are
-audited, and §§2.2–3 remain [proof-review].
+audited in full after a second pass.
 
 ### 2026-12-30 UTC · Squarefree discriminants with real trinomial steps
 

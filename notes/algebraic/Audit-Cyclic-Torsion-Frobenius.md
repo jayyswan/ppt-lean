@@ -121,21 +121,59 @@ No such tool yet produces the required point.
   $M\,n=-h_j$, and disjoint simple nonzero branch values for $j\le40$,
   are confirmed. Control **PF2** [exact]. The readout matches
   [Defs](../../Pptc/Defs.lean#L438) as the note states.
-* **§§2.2–2.3, 3** [proof-review]. First-pass read, no error found. Two
-  steps were not independently re-derived: the small-prime block length
-  $p^{2v_p(\Delta)+2}$ in §2.2, and the codimension-two count in §3
-  step 2, which needs at most one double point in every geometric member
-  of the pencil. The latter is the same kind of step that
-  [IDEAS](ledger/IDEAS.md) already flags in Squarefree Trinomials §3.
-  The 3-inert hypothesis used by Cyclic Torsion §5 depends only on
-  §§2.1 and 3.
+* **§§2.2–2.3, 3** [proof-audited, second pass below]. First-pass read,
+  no error found. The two steps left open in the first pass are re-derived
+  in §3.1.
+
+### 3.1. The two remaining steps (second pass, same day)
+
+**§2.2, uniform list length.** *Large $p>r+2$.* The power sums
+$\sum_kx_k^a$, $a\le r$, in $R+1$ variables have degree sum $R$, so
+Chevalley–Warning gives a nonzero solution mod $p$. Scaling by $r+2$
+distinct units ($p-1\ge r+2$) and concatenating gives length
+$(r+2)(R+1)$, with power sums $\equiv0$ and $r+2$ distinct nonzero
+residues at a marked entry. The Jacobian at $r$ of these entries is
+$\operatorname{diag}(1,\dots,r)$ times a Vandermonde matrix. This is a unit
+because $r<p$ and the residues are distinct. Hensel then fixes the sums
+exactly and keeps the residues. Deleting two slots leaves $r$ distinct
+marked residues, so the deletion rank holds. *Small $p\le r+2$.* Take
+$N=p^{2v_p(\Delta)+2}$ copies of $(1,\dots,r)$, where $\Delta=r!\prod_{i<j}(j-i)$.
+The sums are $N s_a$ with $v_p(Ns_a)>2v_p(\Delta)$. Multivariate Hensel
+applied to the first block moves it by valuation at least $v_p(\Delta)+2$.
+Since $N\ge p^2\ge4$, at least three unchanged blocks remain. Deleting
+two slots removes at most two blocks, so one full block keeps rank $r$.
+On the smooth solution manifold each coincidence $x_k=x_l$ is then a
+proper analytic subset, and a small perturbation separates all
+$Nr\ge r+2$ entries. Both lengths depend only on $r$ and on the finitely
+many $p\le r+2$, so $b(r)$ is uniform. In §2.3 the pigeonhole
+$d-2\le(b(r)-1)\sum_{l<L}l$ is right. Placing scalar entries in
+$b(r)$ unramified factors of a common degree $l$ multiplies every
+trace by $l$, so (1) holds even when $p\mid l$. Correct.
+
+**§3 step 2, codimension of the bad locus.** Let $N=d-g=\dim|dO|$ and
+$d\ge2g+3$. Divisors with a point of multiplicity at least three form a
+locus of dimension at most $1+\dim|dO-3P|=1+(d-3-g)=N-2$, since
+$d-3\ge2g-1$ makes $dO-3P$ nonspecial. Divisors with two double points
+give $2+(d-4-g)=N-2$, using $d-4\ge2g-1$. Their closure contains the
+quadruple-point divisors. So the bad locus has codimension at least two.
+For simple $s_0$, the cone over it from $s_0$ has dimension at most
+$N-1$. A general line through $s_0$ therefore misses it. The admissible
+$s_1$ form a nonempty Zariski open subset, and weak approximation on
+$\mathbb P^N(\mathbb Q)$ meets it together with the local open conditions.
+Spreading out the empty incidence gives the same bound at almost all
+primes, as step 3 uses. Correct, with exactly the hypothesis
+$d\ge2g+3$ that the note states.
+
+**Verdict.** Prescribed Frobenius §§1–4 are [proof-audited] (Claude,
+two passes). The equivalence in §1 depends on
+[Global Factors §3](Wall-Global-Factors.md#L206) only through the
+readout re-verified in §4.
 
 ## 4. What this changes
 
 Cyclic Torsion becomes [proof-audited] in its scopes. The torsion and
 lower-layer-division strategies for (9) are **closed** in those scopes,
 but this is not a proof that the strategies are impossible in general.
-Prescribed Frobenius §§2.1 and 4 are audited, and §§2.2–3 remain
-[proof-review]. The offset point problem is unchanged: one needs a
+Prescribed Frobenius is audited in full (§3.1). The offset point problem is unchanged: one needs a
 non-torsion class as in $(\ast)$. Fronts, CLAIMS and INDEX are updated
 accordingly.

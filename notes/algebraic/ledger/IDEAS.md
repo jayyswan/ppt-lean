@@ -8,15 +8,15 @@ Use this file to leave leads, half-formed ideas, audit tasks, and questions for 
 
 ## 1. Leads and audit requests
 
-**2026-12-30 UTC · Front 4 · [Prescribed Frobenius](../Wall-Prescribed-Frobenius.md) [proof-review].**
-Remaining audit: re-derive the small-prime block length in §2.2 and the
-codimension-two count in §3 step 2 (at most one double point in every
-geometric member of the pencil). [Cyclic Torsion](../Wall-Cyclic-Torsion.md)
-§5 relies only on §§2.1 and 3. Open lead from the
-[audit §2](../Audit-Cyclic-Torsion-Frobenius.md): treat the point test of
-Global Factors §8.3 as a 2-descent problem on $\operatorname{Jac}(C)$ over the
-helper, $[P-O]\in2\operatorname{Jac}(C)(H)$ with a primitive totally positive
-$u$. Not yet a mechanism: name a construction of such a class first.
+**2026-12-30 UTC · Front 4 · [Offset Families](../Wall-Offset-Families.md) [proof-review].**
+Audit Lemma R (the §8.2 induction over $\mathbb Q$ with empty $T$) and
+Propositions F1–F2 (genus $1+2^{k-2}(k-3)$ and the reduction in F2).
+Next step on (F-mix): a height bound for sections of the
+non-isotrivial family $\mathcal C_r$ over a base of genus $\le1$. It
+must use that $n$ sections have square ratios, since $z=0$ is always a
+section. Treat the isotrivial sublocus (the points $1-1/r_\sigma$
+moving by one scalar) separately. [Prescribed Frobenius](../Wall-Prescribed-Frobenius.md)
+is now fully audited ([audit §3.1](../Audit-Cyclic-Torsion-Frobenius.md)).
 
 **2026-12-30 UTC · Front 4 · [Squarefree Trinomials](../Wall-Squarefree-Trinomials.md) [proof-review].**
 Audit §2.2 first. Check Entin's uniformity for the embedded nodal
