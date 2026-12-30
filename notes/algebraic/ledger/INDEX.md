@@ -11,6 +11,7 @@
 
 **Separate tracks** (opened by the user; not wall research, so `AGENTS.md` §5 does not apply):
 - [Beyond octics](../../beyond-octics/README.md) (opened 2026-12-22). [Degree ten](../../../Pptc/Algebraic/Decic/AllDecics.lean) holds in every signature [Lean]. [Degree eleven](../../beyond-octics/Sextic-reach.md) holds with at least two nonreal conjugate pairs [proof-review, interval, exact]. [Four odd traces](../../beyond-octics/Odd-traces-11-12.md) and [sextic interactions](../../beyond-octics/Sextic-interactions.md) give coefficient families including totally real inputs [proof-review, exact]. [Offset inverse](../../beyond-octics/Sextic-offset-inverse.md) recovers the slope and individual squares for general members of a tower family and gives a finite auxiliary system for every degree and signature above ten with a real root. Constructibility of its auxiliary field and unrestricted degrees eleven and twelve remain open.
+  [Degree twelve with two real roots](../../beyond-octics/D12-two-real.md) (2026-12-30): the $P$-line route in $V(p_1,p_3,p_5)$ breaks at a $P$-point on a curve of degree $\le720$; no real obstruction [proof-review, numerical]. Open.
   [Elliptic 11-division](../../beyond-octics/Level11-sextic.md) [proof-review, exact] gives all $11^r$-division over $P(i)$ on curves over $P$ by one sextic crossing and radicals. §§6–7 give an infinite family of Jacobi values of degree $60\cdot121^{r-1}$.
 
 ---

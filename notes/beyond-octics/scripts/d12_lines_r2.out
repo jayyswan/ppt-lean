@@ -1,0 +1,5 @@
+signature (r,s)=(2,5); trials 400, converged 400
+  lines inside V(all odd) (Z_tau type): 40
+  other lines: 360
+  Z_tau: Jacobian ranks [10, 12]; odd-trace residual range 4.12e-16..6.19e-12; min coordinate separation range 1.34e-11..3.27e-01
+  other: Jacobian ranks [9, 12]; odd-trace residual range 2.96e-07..1.49e-01; min coordinate separation range 1.24e-05..4.11e-01

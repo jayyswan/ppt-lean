@@ -1,0 +1,6 @@
+zero=0 negpairs=0 eqpairs=0 allodd=False rank=12 : 173
+zero=0 negpairs=1 eqpairs=0 allodd=False rank=12 : 2
+zero=0 negpairs=4 eqpairs=1 allodd=True rank=10 : 1
+zero=0 negpairs=6 eqpairs=0 allodd=True rank=12 : 14
+zero=0 negpairs=8 eqpairs=1 allodd=True rank=10 : 1
+zero=0 negpairs=8 eqpairs=2 allodd=True rank=10 : 9

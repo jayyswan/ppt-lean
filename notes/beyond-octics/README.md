@@ -51,6 +51,13 @@ $P_{\mathrm{all}}$ for $P$.
   $M_6(\Gamma_0(13))$ lands on $X^{14}=$ sextic (Macaulay ranks). Per curve,
   level 13 is degree 14 in signature (2, 6), three traces beyond the known four.
 
+- **Degree twelve, two real roots: the line route breaks [proof-review, numerical].**
+  [D12 two real](D12-two-real.md): a $P$-line in $V(p_1,p_3,p_5)$ would settle signature (2,5) through a
+  binary septic and the Bézier crossing with a sextic graph. Real lines form a smooth generic family of
+  dimension 8, so the real geometry gives no obstruction. The Witt route reaches only a doubly isotropic
+  $\mathbb P^1$, where four forms of degrees 3, 3, 4, 5 remain. Break point: a $P$-point on the curve of
+  lines through a $P$-point (degree $\le720$). Open.
+
 The original research summary below predates the change to `poly_graph`.
 Its open nonic and decic cases and statements that the graph rule is pending
 are superseded.
