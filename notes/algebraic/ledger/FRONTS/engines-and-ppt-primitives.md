@@ -31,6 +31,330 @@
 
 ---
 
+### 1.3. Measuring and prescribing power-curve lengths (2026-12-27 UTC)
+
+* [Power inversion §§1–2](../../../generalization/POWER-INVERSION.md)
+  [proof-review, exact]. For the normalized affine power of exponent
+  $1+1/n$, $n$ a positive integer, the logarithm vanishes exactly
+  at the Legendre critical points $P_n'(c)=0$. This corrects the
+  arbitrary-shear parity claim in [R1 §5.6](../../../offset-inversion/R1-whewell-base.md).
+  Nonintegral inverse exponent parameters give transcendental lengths
+  between distinct algebraic points. See §1 for normalization.
+* For a nonzero critical point $c\in P$, use (7) of that note and
+  `arc_of_length` followed by `box_xmax` for **all** real solutions
+  of $(1+2ct+t^2)^3B_n(t)^2=h$ with $h\in P$. The equation has degree
+  $2n+2$. Preparation through $n=22$ uses [AllDecics](../../../../Pptc/Algebraic/Decic/AllDecics.lean)
+  [Lean]. [§3 and (8)](../../../generalization/POWER-INVERSION.md)
+  [proof-review, exact mod p] give a degree-920 width with an
+  $S_{46}$ section. [Replay](../../../generalization/scripts/power_inversion.py).
+* [Legendre inverse trees §§1–3](../../../generalization/LEGENDRE-TREES.md)
+  [proof-review, exact, exact mod p]. At zero shear and $n=2m$ use
+  $w=\sqrt{1+T^2}$. Invert the odd polynomial $g(0)=0$,
+  $g'(w)=w^2(w^2-1)^{m-1}$ on $w\ge1$ or $w\le-1$. For every odd
+  $d=2m+1\ge5$ a fixed rational choice gives successive widths of
+  degree $d^k$ over $\mathbb Q$. At $n=22$ the nonzero shear gives
+  $20\cdot46^k$. [§4](../../../generalization/LEGENDRE-TREES.md)
+  gives sharp parallel degree and nonreal pair bounds for algebraic
+  replacements. §5 excludes the next shears from the specified
+  pooled towers only. [Zero replay](../../../generalization/scripts/legendre_zero.py)
+  and [nonzero replay](../../../generalization/scripts/legendre_trees.py).
+* [Power periods](../../../generalization/POWER-PERIODS.md)
+  [proof-review, exact]. In the forward direction, $y=x^{p+1}$
+  gives lengths of least genus $(p-1)/2$ for any odd prime $p$
+  in the linear comparison of §0. Sheared powers give the Legendre
+  function and derivative for rational degree on $(-1,1)$ and
+  period matrices on a family in every genus.
+  [Replay](../../../generalization/scripts/power_periods.py).
+  These are claims about the full toolkit. No general polynomial
+  degree bound changes.
+
+### 1.4. Preparing nonzero shears (2026-12-27 UTC)
+
+* [Lines §§1–7](../../../generalization/SHEAR-LINES.md)
+  (2026-12-28) [proof-review, exact, exact mod p]. On eleven
+  distinct real inputs, existence of a real quadratic
+  parametrization of a line in the first three odd traces
+  suffices, including a spare. The same holds for unpadded
+  cubics. The circle construction solves the three frequencies
+  $11,7,3$ with arbitrary amplitudes and phases. On twelve
+  slots a central cubic gives a trinomial septic then the
+  sextic graph and cubic Bézier. Hidden families in degrees
+  eleven and twelve include totally real symmetric examples.
+  [Replay](../../../generalization/scripts/shear_lines.py).
+* [Lines §§8–10](../../../generalization/SHEAR-LINES.md)
+  [proof-review, exact mod p, interval]. The rational circle
+  coordinate $z$ with vanishing moments at $\pm1,\pm3,\pm5$
+  needs degree at least three on both critical square inputs.
+  Cubics work over real algebraic auxiliary data. Preparing
+  the six real coefficients is open. A separate nine-dimensional
+  family permits rational recovery at degree two. [Polynomial
+  test](../../../generalization/scripts/shear_quadratic.py),
+  [rational test](../../../generalization/scripts/shear_rational.py),
+  [interval boxes](../../../generalization/scripts/shear_cubic_map.py).
+* [Rational shears](../../../generalization/SHEAR-BYPASS.md)
+  [proof-review, exact, exact mod p]. A slope-one shear and
+  a vertical offset crossing on $x^{1+1/n}$ give all real
+  solutions of $t^{2n}(1+(1+t)^2)=d^2(1+t)^2$. For 23 and
+  24 take $d=2^{n+1}$ for $S_{48},S_{50}$. Uniform rational
+  iterations (§3) give degree $(2n+2)^j$ and $4^j$ real
+  conjugates, or $6^j$ with the horizontal cut on the preceding
+  exponent. §5 gives a length-only alternative in degree 48.
+  These are different equations from the critical-shear length.
+  [Replay](../../../generalization/scripts/shear_bypass.py).
+* [Elliptic multiples](../../Wall-Elliptic-Multiples.md)
+  [proof-review, external input in §4]. At 23 and 24 the
+  initial two elliptic shifts permit only finitely many successes
+  of joint degree through 31 on a fixed sequence of multiples
+  of the rank-gain point, even varying the new shift and field.
+  This includes the proposed degree-six character test.
+* [Legendre shears §§5–6](../../../generalization/LEGENDRE-SHEARS.md)
+  [proof-review, exact, exact mod p]. For every separable degree-eleven
+  or degree-twelve input with real roots, construct a plane with
+  $p_1=p_3=0$ using real steps bounded by $3,6,4,4,3$. On it
+  $p_5=p_7=0$ has 35 simple solutions with exactly one real.
+  **If** that one root is available, a cubic Bézier against a sextic
+  gives all the roots in the real slots. Applies to the critical
+  squares at 23–26. The auxiliary group can be $S_{35}$ even over
+  the prepared number field. The degree-35 zero-shear inverse is
+  not a fractional linear match on the indicated open sets.
+  [Planes](../../../generalization/scripts/shear_planes.py) and
+  [groups](../../../generalization/scripts/shear_plane_groups.py).
+* [Shear offsets](../../../generalization/SHEAR-OFFSETS.md)
+  [proof-review, exact, exact mod p]. For totally real input of
+  degree $d\ge5$, $d-2$ parallel equations of degree at most
+  $2^{d-2}-1$ with one real root each suffice via offset crossings.
+  At 23 and 24 the eighteen specified equations have group $S_{511}$
+  with independent alternating actions. Acquiring them is open.
+* [Mutual graphs §§1–5](../../../generalization/MUTUAL-GRAPHS.md)
+  [proof-review, exact, exact mod p]. A branch of two sextic graphs
+  through the eleven squares exists over algebraic auxiliary data.
+  Freezing the rational seed instead gives actual drawings at 23
+  and 24 with arbitrary precision, never exact at the specified
+  settings. [Replay](../../../generalization/scripts/legendre_crossings.py).
+  [Legendre shears §§1–4](../../../generalization/LEGENDRE-SHEARS.md)
+  excludes short natural-coordinate equations and preparation of
+  six specific trace sections in the restricted towers there.
+  Exact preparation in $P$ remains open.
+
+### 1.5. Wave diagonals and affine offset lengths (2026-12-28 UTC)
+
+* [Wave §§1–2](../../../generalization/WAVE-ACQUISITION.md)
+  [proof-review, exact]. Measure the fixed guide first. The
+  lower-right triangle gives slope $q-\ell\sqrt{1+q^2}$, with
+  the opposite sheet by changing preset and reflecting. After
+  any finite list of affine offsets a vertical cut in the
+  original frame loses the integral. A circle recovers the
+  last normal even at a cusp, then all displacements are known.
+* [Wave §§3–4](../../../generalization/WAVE-ACQUISITION.md)
+  [proof-review, exact, exact mod p]. A sextic in the unknown
+  center recovers every noncentered single-offset norm of degree
+  twelve up to square roots. Generically, gcds give the center
+  in both degrees and the omitted slot in degree eleven by
+  rational operations. Require the handle test
+  and root interval. [Replay](../../../generalization/scripts/wave_acquisition.py)
+  includes totally real symmetric examples, the depth-two
+  identity and the failure at 23 and 24 with this coordinate.
+* [Cancellation](../../../generalization/OFFSET-LENGTH-CANCELLATION.md)
+  [proof-review, exact]. In all the base classes listed there
+  the signed length of an affine offset sequence can have an
+  algebraic primitive only after all net displacements cancel
+  (include a starting ellipse as a displacement). This leaves
+  special inverse values open. Two normalized polynomial slopes
+  correct the universal genus claim of R1 §4. Their squared
+  length inverses cost only a quartic or sextic and a square
+  root. [Replay](../../../generalization/scripts/offset_length_cancellation.py).
+
+### 1.6. Rotated ellipses and two length guides (2026-12-28 UTC)
+
+* [Paired lengths §§9–10](../../../generalization/PAIRED-LENGTHS.md)
+  [proof-review, exact]. For one eccentricity and any finite
+  list of orientations, add the support points with signed weights
+  by affine offsets of a guarded circle. Jacobi addition to first
+  order in the elliptic parameter supplies a period mark. Box the
+  marked arc and its unit offset to recover the normal. This needs
+  no snapping or crossing readout. Theorem 7 solves for all weights
+  and levels of (8) over an available number field for a fixed
+  target and orientations. [Replay](../../../generalization/scripts/paired_lengths.py)
+  checks the addition and linear recovery, not the general height search.
+* [§§3–6](../../../generalization/PAIRED-LENGTHS.md) [proof-review, exact].
+  The Wave with centered slope $(2t^2-1)/\sqrt3$ and the Warp Down
+  ellipse with squared eccentricity $1/9$ have matching lengths up
+  to scale and an explicit algebraic correction. The preset settings
+  fit. No affine offset sequence automatically aligns their abscissae
+  along the elliptic correspondence.
+
+### 1.7. Choosing the settings from a polynomial (2026-12-28 UTC)
+
+* [Orientation search §§1–5, 8](../../../generalization/ORIENTATION-SEARCH.md)
+  [proof-review]. For $A_n,S_n$ targets of degree at least eleven,
+  allow arbitrary axis ratio in a fixed available number field
+  $F$, doubled rotations in $F(i)$, projective changes over $F$,
+  any number of offsets, and solvable weights and references.
+  Existence of (1) is decidable on paper using external effective
+  Vojta. A separate fixed-phase test for finite cyclotomic recipes
+  works without it. Read the normal as in §1.6 and invert the
+  chosen projectivity by field operations.
+* [Rational coefficient filter](../../../generalization/scripts/orientation_filter.py)
+  [exact]. Given $f,r$ and a list of rational doubled unit directions,
+  call `orientation_graph`. An unmarked vertex with no edge within
+  that list cannot be used with nonzero net weight in this scope.
+  A surviving edge only certifies a square in the quotient up to
+  scalar. [Sign checks](../../../generalization/scripts/orientation_search.py)
+  and [projective checks](../../../generalization/scripts/projective_orientation.py)
+  [exact]. No implementation of the full height searches.
+* [Worked run §9](../../../generalization/ORIENTATION-SEARCH.md)
+  [exact, exact mod p, proof-review]. For the Legendre critical
+  squares at 23 and 24 with $r=1/2$ and multiples of $45^\circ$,
+  the filter excludes all ten possibilities at each input. The
+  [run](../../../generalization/scripts/orientation_run.py) checks
+  the same failures independently modulo 101 and 191 respectively.
+  See §9.1 for congruence lifts. Other settings remain open.
+* [Positive runs](../../../generalization/ELLIPSE-ROUNDTRIP.md)
+  [proof-review, exact, numerical]. The [replay](../../../generalization/scripts/ellipse_roundtrip.py)
+  selects weights, reference arcs and corrections for a quadratic
+  and a quartic. The simulation receives no target, marks the
+  computed length, and reads the slope by two boxes. Both controls
+  fail without the correction. Only a finite search using
+  rational squared sine product is implemented here. This extra
+  test limits the examples to degree at most four.
+
+### 1.8. Exact limit on two moving directions (2026-12-28 UTC)
+
+* [Two ellipses §§1–3](../../../generalization/TWO-ELLIPSE-BOUND.md)
+  [proof-review]. Fixing the elliptic sum leaves a rational error
+  on an elliptic curve of degree at most $a^2+b^2$ for unequal
+  primitive weight magnitudes. At $1:3$ this costs at most ten
+  followed by a quadratic after elliptic division. The
+  [replay](../../../generalization/scripts/two_ellipse_bound.py)
+  [exact] verifies a degree-ten error map. Its fibre alone is
+  not a drawing.
+* [§§4–7](../../../generalization/TWO-ELLIPSE-BOUND.md)
+  [proof-review]. For any weights, algebraic phases and the
+  permitted levels in that note, at most ten real conjugates
+  of an $A_n,S_n$ target of degree $n\ge11$ can survive a
+  two-direction mark. This applies to a common eccentricity
+  with prior data as specified, including arbitrary projective
+  preprocessing. See §1.9 for the complex bound.
+
+### 1.9. Degree of an algebraic length endpoint (2026-12-28 UTC)
+
+* [Algebraic length bound §§1–4.1](../../../generalization/ALGEBRAIC-LENGTH-BOUND.md)
+  [proof-review]. Equation (2) counts all conjugates for a
+  differential with at least one pole of order two or higher.
+  It allows logarithms, periods and reference arcs with the
+  known data in (1). At most 1,672 for a single unoffset
+  polynomial graph through degree six and 16,600 for three
+  noncircular ellipse metrics. §4.1 includes polynomial
+  parametrizations followed by affine offsets.
+* §§5–7 [proof-review, exact]. At the identity reference with
+  nonsquare normalization, even weight sum obstructs the
+  proposed rotation and odd sum requires zero correction.
+  Each square class of active terms separately gives a degree
+  bound. [Replay](../../../generalization/scripts/algebraic_length_bound.py)
+  checks both parities, the cocycle, pole orders, critical
+  correspondence algebra and sign projection. No algebraic
+  acquisition claim for transcendental phases or degree eleven.
+
+### 1.10. A homogeneous line cut with a shared radical (2026-12-29 UTC)
+
+* [Projective offsets §§2–4,6](../../Wall-Projective-Offsets.md)
+  [proof-review, exact mod p]. The half product in (1) permits
+  simultaneous sign reversal. For $k\ge6$ recover a degree-$k$
+  centre equation and two interpolants from a general member
+  of the specified factor loci. Check positivity and centre
+  availability. Draw from a cropped lower circle, using the
+  signed offsets $-a_i$ in the inverse frames and $+G$ last.
+  The vertical axis and a circle on the predecessor read the
+  slope. No length or new primitive. [Replay](../../scripts/WALL_projective_real.py)
+  [exact] certifies both singleton intersections in 192 rows.
+* [Level 13 crossings](../../../beyond-octics/Level13-crossings.md)
+  [exact, proof-review]. A cubic Bézier against a quintic with
+  one spare fails in the direct and generic Weber coordinates.
+  A moving quartic spare against a sextic remains untested.
+
+### 1.11. Recovering a change before the drawing (2026-12-29 UTC)
+
+[Offset hypersurface §§3–5](../../Wall-Offset-Hypersurface.md)
+[proof-review]. A fixed rational line of weights on
+$1+\lceil\log_2 n\rceil$ metrics suffices for the scalar
+reduction with $y=A(x)/(x-u)$ in the input algebra.
+The polynomial $A$ is computed in that algebra. It need
+never be drawn. Use §1.10 on the factor of the offset product
+and evaluate the inverse polynomial by field operations.
+The scalar from (7) is still required. [Real replay](../../scripts/WALL_offset_single_pole.py)
+[exact] uses the separate §7 shortcut on a squared input.
+
+### 1.12. Recovering the forward rational function (2026-12-29 UTC)
+
+[Inverse hypersurface §§1–5](../../Wall-Offset-Inverse-Hypersurface.md)
+[proof-review, exact mod p]. With $x=A(y)/B(y)$, recover
+the weights and both polynomials by (3a) on the generic
+open. Use §1.10 to read $y$, then evaluate the quotient by
+field operations. The degree of the map can grow almost as
+$n/2$. The [replay](../../scripts/WALL_offset_inverse_hypersurface.py)
+uses nine possible weight points and rational reconstruction
+over a finite field. It does not run the general elimination.
+
+### 1.13. Preliminary transformations for prescribed inputs (2026-12-29 UTC)
+
+[Iterated preliminary §§1–5](../../Wall-Iterated-Preliminary.md)
+[proof-review]. Iterate $(t^2-1)^2/(4t(t^2+1))$ in the input
+algebra after a shift and rescaling. A single shift, or a
+final quadratic coefficient after a rational start, can force
+the good part of the fixed offset hypersurface. The elliptic
+torus argument only proves existence. No elliptic division is
+used. [Quadratic preliminary §§1–6](../../Wall-Quadratic-Preliminary.md)
+[proof-review] instead takes $X+\lambda X^2$ directly with
+$4n+4$ fixed metrics and an input-dependent rational weight
+line or plane. Both need one available scalar before §1.10.
+The [mixed](../../scripts/WALL_iterated_preliminary.py) and
+[totally real](../../scripts/WALL_quadratic_preliminary.py)
+replays [exact, interval] certify local systems only.
+
+### 1.14. Acquiring a linear factor after rational duplication (2026-12-29 UTC)
+
+[Available factors §§3–7](../../Wall-Available-Factors.md)
+[proof-review]. The ratio $S=w_1/w_2$ belongs to the
+slope algebra by weight differentiation. Squaring after
+duplication acts by the homogeneous pair in (2).
+With a translation the quadratic coefficient cancelling
+the signed term is rational. Equation (8) extracts the
+settings on the regular isolated locus. Use §1.10 and
+two power basis inversions. The [decoder](../../scripts/WALL_available_factors.py)
+[exact, exact mod p] implements (9) on a grid. No general
+implicit solver is assumed as a drawable primitive.
+
+### 1.15. One norm supplies all ratios (2026-12-29 UTC)
+
+[Global factors §§7–8](../../Wall-Global-Factors.md)
+[proof-review]. A rational square in (11) supplies
+$v_j^2=(1+jut^2)/(1+ut^2)$ inside the actual rational
+input algebra. From the linear dependence of $t/v_j$
+use metrics $Y^2+1/(ju)$ and weights $c_j/\sqrt{ju}$
+with the signed vertical cut of §1.10. Isolated zeros
+suffice. The affine inverse recovers the original roots.
+Equation (13) gives a second option via cyclic conjugates.
+The [exact replay](../../scripts/WALL_global_factors.py)
+checks the signed endpoint on a separate four-metric
+control. The required global point is not a primitive.
+
+### 1.16. Modular forms at a constructible real invariant (2026-12-29 UTC)
+
+[Modular values §§2–6](../../../generalization/MODULAR-VALUES.md)
+[proof-review]. At $j(\tau)\in P$, two torsion coordinates separate
+the signed level structures up to overall sign. Weighted traces give
+values and derivatives in $P(i)$ for holomorphic integral-weight
+forms with constructible Fourier expansions at all cusps and levels
+supported on $2,3,5,7,11$. At CM all levels work. Includes theta
+values and all derivatives at the corresponding torsion arguments.
+[Checks](../../../generalization/scripts/modular_values.mjs) [exact,
+numerical]. At 13 the Lambert series (2) for $a=1$ remains open.
+[Review §2](../../../generalization/CONSTANTTERM.md) [proof-review]
+gives a coefficient test at almost all primes for algebraicity of
+the primitive of a polynomial square root.
+
+---
+
 ## 2. Explicitly NOT Allowed / Unavailable (Hard Toolkit Limits)
 
 Do **not** build a route assuming any of the following — each was explicitly ruled out by Jason or `Pptc/Defs.lean`:

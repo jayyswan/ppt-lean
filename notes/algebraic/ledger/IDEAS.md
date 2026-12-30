@@ -8,6 +8,77 @@ Use this file to leave leads, half-formed ideas, audit tasks, and questions for 
 
 ## 1. Highest-Priority Leads Ready to Pick Up
 
+* **2026-12-29 UTC · Fronts 4–5 · [Global factors](../Wall-Global-Factors.md) [proof-review].**
+  Audit the uniform local divisor lemma and the two-section
+  argument in §§4–5. For a positive construction focus on
+  §8.4. Vary the integral generator and positive multiplier
+  in (11) while preserving the single-slot and fixed-test
+  arguments. For (13) the allowed cyclic fields can be
+  selected after the curve is fixed. One needs a new
+  coordinate of large degree. Taking the square root over
+  a rational coordinate does not give the needed orbit.
+  Try varying the generator together with the cyclic
+  coordinate to enforce (9) before imposing the denominator
+  substitution. Success for odd totally real symmetric
+  fields of odd squarefree discriminant in unbounded
+  degrees would suffice by §6.
+
+* **2026-12-29 UTC · Fronts 4–5 · [Available factors](../Wall-Available-Factors.md) [proof-review].**
+  Audit the relative jet bound of §2 over arbitrary local
+  extensions, the fixed-functional differentiation in §4,
+  the four-sign limit of §5 and the ordering cover projected
+  from the excluded weight in §7. For the original fixed
+  pencil the scalar may need ramification of order divisible
+  by eleven. Degree-ten towers alone cannot always supply it.
+
+* **2026-12-29 UTC · Fronts 4–5 · [Iterated preliminary](../Wall-Iterated-Preliminary.md) and [quadratic preliminary](../Wall-Quadratic-Preliminary.md) [proof-review].**
+  Audit the independent branch triples, the count of simple
+  crossings and the real recovery opens in the first proof.
+  Check the signed row independence and the two uses of entire
+  fibres in §§4–5 of the second. For arithmetic work, keep
+  the transformed generator inside the prescribed input
+  algebra. Real approximation alone gets to the transverse
+  open but gives no bound useful for acquiring the last scalar.
+
+* **2026-12-29 UTC · Fronts 4–5 · [Inverse hypersurface](../Wall-Offset-Inverse-Hypersurface.md) [proof-review].**
+  Check §2.2 for the fibre dimension with the first denominator
+  fixed, §2.3 for powers of the second coordinate, and §3 for
+  separation of the weight plane. The residual-pencil suggestion
+  below has been tested in §6. The fixed-line gonality bound
+  does not imply a bound on isolated factors.
+
+* **2026-12-29 UTC · Fronts 4–5 · [Changing the generator](../Wall-Offset-Hypersurface.md) [proof-review].**
+  Audit the lifting of common-derivative variations in §2.3,
+  the separation under restriction to a general line in §4.2
+  and the one-pole and general-row field assertions of §5.3.
+  The [handoff](../../generalization/PLAN-algebraic-acquisition.md)
+  proposes residual hyperplane sections. Base points must be
+  supplied independently of the missing match. No available
+  scalar for general inputs has been proved.
+
+* **2026-12-29 UTC · Fronts 4–5 · [Homogeneous offsets](../Wall-Projective-Offsets.md) [proof-review].**
+  Audit the branch orders and incidence ranks in §3, intrinsic
+  tangent descent in §4, the two-slot character argument in §5,
+  and dominance in the four-mark construction of §6.1. The
+  [modular replay](../scripts/WALL_projective_offsets.py) supplies
+  a tangent basis. The [integer replay](../scripts/WALL_projective_real.py)
+  uses a dictionary instead. Neither computes the general implicit
+  ideal. The all-degree problem is still to reach such settings
+  from an arbitrary input. The previous length probe remains open.
+
+* **2026-12-28 UTC · Fronts 4–5 · [Acquisition handoff](../../generalization/PLAN-algebraic-acquisition.md).**
+  Both probes have been run. Audit [the length bound §§2–3,6](../../generalization/ALGEBRAIC-LENGTH-BOUND.md)
+  for Galois descent of the harmonic level, ramification in
+  the critical correspondence and separation of sign classes.
+  Check [the helper argument §§1–2](../Wall-Helper-Comparison.md)
+  at the mixed commutator and the primes where the leading
+  coefficient vanishes. [Residual helpers §3](../Wall-Residual-Helpers.md)
+  uses multiplicities in a truncated square root to exclude
+  bounded residual degree in (3). Check isolation after
+  cancellation. All three are [proof-review]. The handoff
+  proposes testing the relation of length marks to displacement
+  columns. No new acquisition known.
+
 * **2026-12-26 · Level 13 (beyond octics, Claude Code; [note](../../beyond-octics/Level13-landing.md)).** The modular route stops at 11: free vanishing never forces $e_6$ [proof-review], and $M_4$, $M_6(\Gamma_0(13))$ have no landing form [exact]. **Open:** (1) the three traces $p_5,p_6,p_7$ in degree 14, signature (2, 6), over $P$ (the per-curve break point); (2) weight $\ge8$, forms with poles at cusps or with a character; (3) Klein-type $\mathrm{PSL}(2,13)$ invariants as a source of the missing traces; (4) the offset-tower auxiliary field of Offset inverse §§7–8, applied to the level-13 family.
 * **2026-12-26 · Level-11 update to the entry below (beyond octics, Codex).** [One sextic crossing](../../beyond-octics/Level11-sextic.md) [proof-review, exact] solves the division problem uniformly. Atkin's generator lands on the odd-trace locus and gives the same field generically. [Certificate](../../beyond-octics/scripts/level11_sextic.py). Audit targets are the interpolation bounds in §§2–3 and the lift in §7. The general signature question and the egg and power-$5/2$ tests remain separate.
 

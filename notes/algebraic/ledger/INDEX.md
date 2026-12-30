@@ -17,6 +17,232 @@
 
 ## 1. Where Things Stand (Executive Summary)
 
+**[Taylor sections](../Wall-Taylor-Sections.md) · 2026-12-29 UTC
+[proof-review].** For (MS-C), bounded finite descent including
+nonabelian tests is automatic if the number field inside $L,M,M_8$
+or $P_{\rm Alg}$ can grow with the bound. Even one fixed adelic
+tuple can force unbounded degree. Some birational sections over
+the totally real solvable field have no point interpretation.
+This leaves other sections and direct point constructions open.
+
+**[Constantterm review](../../generalization/CONSTANTTERM.md) ·
+2026-12-29 UTC [proof-review].** [Modular values](../../generalization/MODULAR-VALUES.md)
+extends elliptic division to holomorphic forms with constructible
+Fourier data and their derivatives for levels supported on
+$2,3,5,7,11$ at real $j\in P$. All levels work at CM. This includes
+Jacobi theta at torsion arguments. [Section descent](../Wall-Section-Descent.md)
+shows why testing finitely many covers cannot supply the missing
+affine point below without additional restrictions. No wall closure.
+
+**[Global factors](../Wall-Global-Factors.md) ·
+2026-12-29 UTC [proof-review, exact controls].**
+The original local branches can belong to one irreducible
+polynomial even over prescribed finite extensions. Its degree
+can be forced to be at least $n!$. A different offset
+construction reduces the full $P$ wall to one embedding of
+every totally real field of **odd squarefree field discriminant**
+in any unbounded set of degrees, with arbitrary finite splitting
+lists per degree (§6). For direct acquisition, §8.4 replaces
+all square ratios by one rational square test (11) for every
+input. Another option is one large-degree point on (13) in
+a real cyclic field. The latter fields exist at every large
+2-power degree with fixed tests independent of class number.
+The required global points remain open. No closure for
+$P_{\rm Alg}$, $M_8$ or $M$.
+
+**[Available factors](../Wall-Available-Factors.md) ·
+2026-12-29 UTC [proof-review, exact, exact mod p].**
+A hidden square ratio forces a linear factor with rational
+settings for families of unbounded degree after any fixed
+duplication depth. A plane through order-eleven contact
+produces totally real symmetric examples outside any finite
+list of general rational lines and planes, even with arbitrary
+towers of those sections and steps through degree ten from
+the rationals. The small-factor proposal on the original
+fixed pencil therefore fails for some inputs. Adaptive
+families and higher-degree constructible factors remain open.
+
+**[Forcing the coefficient condition](../Wall-Iterated-Preliminary.md)
+· 2026-12-29 UTC [proof-review, exact, interval].** For every
+separable degree-$n$ input with a real root, $n\ge11$,
+repeated rational duplication puts the original fixed-pencil
+hypersurface within reach of one common shift or a final
+quadratic change. [Direct quadratic](../Wall-Quadratic-Preliminary.md)
+uses $4n+4$ metrics and no iteration, choosing a rational
+weight line or plane after the input. Both give simple real
+parameters. Constructing one in $P$ remains open.
+
+**[Inverse offset hypersurface](../Wall-Offset-Inverse-Hypersurface.md)
+· 2026-12-29 UTC [proof-review, exact mod p].** Recover both
+an unknown rational function and the unknown weight point
+from a general member of a hypersurface for odd $n\ge37$
+or even $n\ge72$. When $n=k2^{k-1}$, this hypersurface
+has a birational parametrization and dense rational totally
+real symmetric examples. Removing fixed intersections from
+a pencil on the earlier matched curve leaves moving degree
+at least $n!$ (§6). The arbitrary-input weight is still open.
+
+**[Changing the generator into an offset equation](../Wall-Offset-Hypersurface.md)
+· 2026-12-29 UTC [proof-review, exact, exact mod p].** The last
+nondominant polynomial change expands the earlier factor loci
+to a hypersurface with a recoverable change. For an arbitrary
+separable input of degree $n\ge11$ with a real root, one rational
+pole and a fixed rational pencil reduce all the settings to one
+simple real auxiliary root. Acquiring that root is open. A known
+forward rational function of all slopes permits a separate
+generic recovery of a missing weight. No change to the unrestricted
+bound of ten. [Current handoff](../../generalization/PLAN-algebraic-acquisition.md).
+
+**[Homogeneous offset crossings](../Wall-Projective-Offsets.md) · 2026-12-29 UTC
+[proof-review, exact, exact mod p].** A general member of the
+degree-$n$ factor loci in §6 recovers the metrics and squared
+weights up to a degree-$k$ centre equation. For $N=k2^{k-1}$
+there are totally real rational $S_{N-j}$ inputs for $0\le j\le4$
+with one nontrivial square class and no individual square even
+in the splitting field. [Replay](../scripts/WALL_projective_real.py)
+checks a dense polynomial of degree 192 through both crossings.
+The inverse applies on restricted coefficient loci. The general
+bound remains ten. See the [acquisition handoff](../../generalization/PLAN-algebraic-acquisition.md).
+
+**Exact PowerPoint root acquisition · 2026-12-28 UTC.**
+Read the [current handoff](../../generalization/PLAN-algebraic-acquisition.md)
+first. The third-rotation and independent helper tests below
+leave the general degree bound at ten.
+
+**[Algebraic length bound](../../generalization/ALGEBRAIC-LENGTH-BOUND.md)
+[proof-review, exact].** For any curve with a higher pole in
+the length differential, (2) bounds the degree of an algebraic
+endpoint over the data of (1). This includes nonreal conjugates.
+No bounded number of ellipse metrics suffices in such towers
+for all degrees, regardless of weights or depth. Even one
+bounded-size active square class per mark suffices for this
+obstruction. The three-direction degree bound of 16,600 leaves
+the Legendre tests open.
+
+**[Independent helper comparison](../Wall-Helper-Comparison.md)
+[proof-review, exact].** At a fixed symmetric input and generator,
+only finitely many pairs in Elliptic Shifts §6 can succeed.
+Odd helper degree requires individual projective successes.
+Even degree allows only a computable finite list of twists
+from the target field. Existence with a moving generator is open.
+
+**[Residual helpers](../Wall-Residual-Helpers.md) [proof-review, exact].**
+In (3), producing all orbits by dividing one square identity
+requires residual degree growing at least logarithmically in
+the primitive input degree. Includes moving generators and
+arbitrary factorizations over the data field. Outside the
+coefficient range (2) the method leaves the problem open.
+
+**2026-12-28 UTC · [Two ellipse directions](../../generalization/TWO-ELLIPSE-BOUND.md)
+[proof-review, exact].** The exact length correction has degree
+at most $a^2+b^2$ for unequal primitive magnitudes. This rules
+out $1:3$ towers as a source of new $A_n$ sections for $n\ge11$.
+For any weights the two-direction mark in §1 admits at most ten
+real conjugates of such a target. Thus neither Legendre input
+is reachable directly in this class. For totally real targets
+the alternating action survives towers with $a^2+b^2<2n$.
+The larger unrestricted towers and three directions remain open.
+
+**2026-12-28 UTC · [Testing positive marks](../../generalization/ELLIPSE-ROUNDTRIP.md)
+[proof-review, exact, numerical].** A shared finite search and
+two-box simulation recover a quadratic and a reciprocal quartic.
+Both are solvable controls. For $k$ distinct rotations with
+primitive integer weights $a_i$, the elliptic sum map has degree
+$2^{k-1}\sum_i a_i^2$. Thus two directions with equal magnitudes
+or ratio $1:2$ cannot supply a new $A_n$ section for $n\ge11$
+in the towers of §2. See the two-direction refinement above.
+
+**2026-12-28 UTC · [Choosing the ellipse](../../generalization/ORIENTATION-SEARCH.md)
+[proof-review, exact].** For a specified real $A_n,S_n$ root
+of degree $n\ge11$, Theorems A and B decide the length mark
+(1) on paper. The axis ratio, doubled rotations and a projective
+change are all free over a fixed available number field as in §8.
+This uses external effective Vojta. A separate fixed-coordinate
+result for cyclotomic recipes avoids it. The rational filter is
+implemented. §6 also bounds all projective quadratic witnesses
+at a fixed generator. [Four fixed shifts](../Wall-Four-Fixed-Shifts.md)
+[proof-review, exact] gives fixed-field finiteness with all twists
+and at least seven distinct squared conjugates, using external
+non-density. No general supply of settings or new root obtained.
+
+**2026-12-28 UTC · [Rotated ellipse marks](../../generalization/PAIRED-LENGTHS.md)
+[proof-review, exact, numerical].** Given a target polynomial,
+one eccentricity and a finite list of rotations, §10 determines
+all distances and levels of (8) over a supplied number field.
+Two boxes recover the normal of the marked arc. See the entry
+above for choosing the settings in two scopes. §§1–7 give a tower
+obstruction for mismatched elliptic lengths and an exact mixed
+Wave–ellipse identity. No new general degree or wall closure.
+
+**2026-12-28 UTC · [Wave diagonal inverse](../../generalization/WAVE-ACQUISITION.md)
+[proof-review, exact, exact mod p].** Vertical cuts recover the
+original parameter at arbitrary offset depth. A single cut has
+eight-dimensional families in degrees eleven and twelve with
+recoverable settings and totally real symmetric examples. At
+23 and 24 neither given critical-square input fits this single
+offset. [Length cancellation](../../generalization/OFFSET-LENGTH-CANCELLATION.md)
+[proof-review, exact] rules out creating an algebraic length
+primitive by noncanceling offsets on the listed bases and
+corrects R1 §4. The general degree bound stays at ten. The wall
+and construction of the two critical shears remain open.
+
+**2026-12-28 UTC · [Lines on three odd traces](../../generalization/SHEAR-LINES.md)
+[proof-review, exact, exact mod p, interval].** The circle
+prescription at 23 and 24 has sharp rational map degree three.
+Both cubic solutions have seven usable directions. Constructing
+the coefficient data in $P$ remains open. Positive results
+include the three frequencies $11,7,3$, hidden conic and cubic
+families and a nine-dimensional family of degree-eleven inputs
+with recoverable quadratic maps. The general degree bound is ten.
+
+**2026-12-27 UTC · [Rational shears](../../generalization/SHEAR-BYPASS.md)
+[proof-review, exact, exact mod p].** For every $n\ge3$, a
+slope-one shear on exponent $1+1/n$ and a vertical offset
+crossing give degree $(2n+2)^j$ with $4^j$ real conjugates.
+The preceding exponent gives $6^j$ with a horizontal cut.
+At 23 and 24 the single vertical readings have groups $S_{48}$
+and $S_{50}$ even with integer distances. These alternate
+inverses leave the Legendre critical points open.
+
+**2026-12-27 UTC · [Elliptic multiples](../Wall-Elliptic-Multiples.md)
+[proof-review].** With the initial elliptic curve and $S_n$
+field fixed, only finitely many multiples of a rank-gain point
+admit a further projective shift of joint degree $<2^{n-6}$.
+This includes $n-5$ throughout the proposed range. The arithmetic
+result invokes external Bombieri–Lang. Exceptional points and
+varying initial shifts remain open.
+
+**2026-12-27 UTC · [Nonzero Legendre shears §§5–6](../../generalization/LEGENDRE-SHEARS.md)
+[proof-review, exact, exact mod p].** All signatures with real
+roots in degrees eleven and twelve reduce to one degree-35
+equation having just one real root after small steps, then a
+cubic Bézier against a sextic. The auxiliary root is open.
+[Shear offsets](../../generalization/SHEAR-OFFSETS.md) gives
+a different reduction for every totally real degree.
+[Two sextics §4](../../generalization/MUTUAL-GRAPHS.md) yields
+certified approximations at 23 and 24. Exact shears there,
+unrestricted degrees eleven and twelve, and the wall stay open.
+
+**2026-12-27 UTC · [Legendre inverse trees](../../generalization/LEGENDRE-TREES.md)
+[proof-review, exact, exact mod p].** One fixed rational power graph
+for every odd $d\ge5$ yields widths of degree $d^k$ for all $k$.
+Their sharp polynomial degree cost in $r$ parallel rounds is
+$d^{\lceil k/r\rceil}$ with solvable steps free. A separate tower
+hierarchy by allowed nonreal pairs is strict at every step with
+witnesses in $P_{\rm Alg}$. The degree-920 width below extends to
+$20\cdot46^k$. The next two nonzero shears remain open over $P$.
+No general degree or wall change.
+
+**2026-12-27 UTC · [Power inversion](../../generalization/POWER-INVERSION.md)
+[proof-review, exact, exact mod p].** The Legendre derivative test
+classifies algebraic arc lengths of affine rational power curves.
+The inverse gives a box width of degree 920 over $\mathbb Q$ with
+an $S_{46}$ section. [Power periods](../../generalization/POWER-PERIODS.md)
+[proof-review, exact] gives a linear separation from all lower genera
+for lengths of $y=x^{p+1}$ at each odd prime $p$, and full period
+matrices of a family in every genus. These full-$P$ results leave
+the all-signature degree bound at ten and the wall open.
+
 **2026-12-25 UTC · [Sextic reach](../../beyond-octics/Sextic-reach.md) [proof-review, interval, exact].** A split quadric cone gives the missing two-pair trace construction in every degree $n\ge10$. In degree eleven the tail has degree six. A real line with two nonreal pairs then gives (MS-C) for all smooth plane curves of degree eleven over $P_{\rm Alg}$ and $P$. The all-degree wall remains open. [Sextic Abel](../../generalization/SEXTIC-ABEL.md) [proof-review, exact] gives a holomorphic genus-two integral and transcendental values linearly independent modulo elliptic integrals of all three kinds and logarithms with algebraic data.
 
 **2026-12-23 · [Moving Gonality](../Wall-Moving-Gonality.md) [proof-review]: the moving-configuration lemma is false for two forms.** Offset Gonality Thm 1 has no relative version over moving configurations for $b\le4$: rational families with any number of moving slots carry two honest forms, one moving (Theorem N, [exact]); the Helper Gonality §6 bound fails at helper degree two. Labelled repair: Helper Gonality Thm A needs $k_t\ge4$ or a non-square $A+tB$ (no downstream change). The family node of Arena B now reads (MOG$_3$; $F$), three forms, threshold sharp; break point (MOG$_3^s$), a section count uniform in degenerate fibres. Wall status unchanged.

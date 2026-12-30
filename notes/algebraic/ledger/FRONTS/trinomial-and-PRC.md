@@ -94,6 +94,322 @@ All of these are **necessary conditions on restricted towers or map families** �
 
 ## 4. Immediate Next Actions (Top Priority)
 
+### 2026-12-29 UTC · Taylor's field and bounded descent on all real curves
+
+[Taylor sections §§2–4](../../Wall-Taylor-Sections.md) [proof-review].
+For every smooth geometrically integral curve over a number field
+inside $F=L,M,M_8,P_{\rm Alg}$ with a point at the chosen real place,
+all finite étale descent tests up to any chosen order bound pass
+simultaneously over some finite stage in $F$. Includes nonabelian
+tests, arbitrary prescribed local points at finitely many finite
+places where available and no rational divisor hypothesis. The field
+may have to grow even for one fixed adelic tuple. Over
+$\mathbb Q^{\rm tr}\cap\mathbb Q^{\rm solv}$ one can also produce
+birational sections with no point interpretation and no descent to
+a number field. This tests a route to (MS-C) independent of offsets.
+Finding better sections over a single finite field extension stays open.
+
+### 2026-12-29 UTC · Testing sections on the offset curves
+
+[Section descent §§2–3](../../Wall-Section-Descent.md) [proof-review].
+For (11) and (13) below, every finite list of finite étale descent
+tests admits simultaneous affine local witnesses near infinity.
+For fixed data and any fixed finite list of totally real fields,
+only $O(\sqrt X)$ permitted multipliers up to $X$ can give an affine
+point in those fields. The generator and field may still vary.
+The [constantterm review](../../../generalization/CONSTANTTERM.md)
+distinguishes the proper and open section claims. [Conditional on
+the classical section conjecture] Fixed compact local bounds away
+from infinity allow a finite obstruction when no point meets them.
+Nothing here supplies an affine point or settles (MS-C).
+
+### 2026-12-29 UTC · Joining local branches
+
+[Global factors §§2–6](../../Wall-Global-Factors.md)
+[proof-review]. The old scalar can be kept irreducible
+through the local boxes. A change of metrics gives a
+stronger sparse-degree target for full $P$. Prescribe
+any unbounded set of degrees and finite split lists per
+degree. It suffices to put one embedding of every totally
+real field of those degrees with odd squarefree discriminant
+and those splittings into $P_{\rm Alg}$. The closed point
+argument uses two sections and a uniform local divisor lemma.
+
+[§§7–9](../../Wall-Global-Factors.md) [proof-review, exact
+controls]. Use variable labels for a disjoint symmetric helper,
+or use the same finite test primes throughout quadratic
+towers with one ramified finite prime per layer. This
+removes the odd class number hypothesis of the latter
+approach at the cost of requiring complete splitting
+at the tests. Try to produce an affine rational point in
+(11) or a point of coordinate degree $\ge 2(n+1)$ on (13)
+in an eligible real cyclic field. Points at infinity and
+mere local solutions are insufficient.
+
+### 2026-12-29 UTC · Forcing a factor carrying the settings
+
+[Available factors §§1–2](../../Wall-Available-Factors.md)
+[proof-review] decides the proposed small-factor strategy
+on a fixed finite list of general rational weight lines and
+planes. At good primes inertia orbits on normalized sections
+have size at most three. Towers from the rationals of
+these sections and degree-at-most-ten steps miss infinitely
+many totally real rational $S_n$ inputs for every $n\ge11$.
+This includes all rational preparations and iteration counts.
+Allowing arbitrary radicals or other $P$ steps is outside it.
+
+§§3–7 [proof-review] force a rational factor by cancelling
+a square ratio in the slope algebra. For each fixed depth
+and large $k$, a single plane through order-eleven contact
+gives totally real symmetric inputs in degree $k2^{k-1}$
+escaping any such old list. The rank proof uses the four
+inactive signs and a lemma on linear projections of powers.
+[Replay](../../scripts/WALL_available_factors.py) [exact,
+exact mod p] checks contact and a finite-grid scalar decoder.
+This does not prepare general prescribed fields.
+§9 [proof-review] gives a separate solvable preparation
+for all rational inputs. One radical removes ramification
+above $p>n$. A cyclotomic step permits one polynomial
+change giving simultaneous simple local factors at a
+specified finite set of large primes and at infinity.
+No local-to-global implication is claimed.
+
+### 2026-12-29 UTC · Preliminary changes forcing the last equation
+
+[Iterated preliminary §§1–5](../../Wall-Iterated-Preliminary.md)
+[proof-review]. For every separable degree-$n$ input with
+a real root, $n\ge11$, a common shift followed by $j$
+rational duplications meets the smooth recoverable part
+of the fixed pencil hypersurface in at least $C2^j$ simple
+real shifts for all large $j$. Alternatively fix the shift
+rationally and solve only for a final quadratic coefficient,
+in degree bounded independently of $j$. Mixed signatures
+use one real circle per real root and one complex torus per
+pair. [Replay](../../scripts/WALL_iterated_preliminary.py)
+[exact, interval] checks both rows on the same matching.
+
+[Quadratic preliminary §§1–6](../../Wall-Quadratic-Preliminary.md)
+[proof-review] uses just $X+\lambda X^2$ on the original
+input with $4n+4$ metrics. A rational plane chosen for the
+input separates the presentations by $\lambda$. The scalar
+field can be disjoint from a prescribed Galois field over
+number fields. [Replay](../../scripts/WALL_quadratic_preliminary.py)
+[exact, interval] tests a rounded rational line. Neither
+argument proves an available scalar or real closedness.
+
+### 2026-12-29 UTC · Inverse change and the residual intersection test
+
+[Inverse hypersurface §§1–5](../../Wall-Offset-Inverse-Hypersurface.md)
+[proof-review, exact mod p]. For $x=R(y)$ the unknown rational
+function and the point on the weight line or plane are recoverable
+on a hypersurface. At $n=k2^{k-1}$ it has dense rational totally
+real $S_n$ examples. [Replay](../../scripts/WALL_offset_inverse_hypersurface.py)
+tests the degree-94 map at degree 192 over a finite field.
+§6 [proof-review] decides the residual-pencil suggestion for
+the general fixed line in the previous handoff. The moving
+degree is at least $n!$ on the matched curve. The proof leaves
+individual special choices open. No arbitrary-input scalar acquired.
+
+### 2026-12-29 UTC · A change of generator for prescribed inputs
+
+[Offset hypersurface §§2–5](../../Wall-Offset-Hypersurface.md)
+[proof-review]. A polynomial change of degree $n-r$ into an
+affine-invariant $r$-dimensional family is generically recoverable
+on a hypersurface for $n\ge4r-3$. With a fixed pencil of rational
+metrics, degree $n-3$ gives the hypersurface and degree $n-2$
+with one rational pole gives a simple real scalar equation
+for **every** separable input with a real root, $n\ge11$.
+Equation (9) extracts the matched generator. The auxiliary
+setting need not be available in $P$. [§6](../../scripts/WALL_offset_hypersurface.py)
+[exact mod p] tests two different changes on a dense input.
+[§7](../../scripts/WALL_offset_single_pole.py) [exact] recovers
+the missing weight after squaring all 192 slopes. That shortcut
+requires the special forward presentation. See the
+[handoff](../../../generalization/PLAN-algebraic-acquisition.md).
+
+### 2026-12-29 UTC · Full $P$ acquisition from square ratios
+
+[Projective offsets §§2–6](../../Wall-Projective-Offsets.md)
+[proof-review, exact mod p]. A homogeneous cut recovers a
+dependence in one common square class using $k$ terms for
+$N=k2^{k-1}$. On the factor locus the inverse needs only
+the prescribed degree-$n$ factor for $7\binom{k}{2}+2k+1\le n\le N$.
+The remaining degree-$k$ centre equation must be available,
+and positivity is required. There are totally real rational
+$S_{N-j}$ examples for $0\le j\le4$ with no individual square
+even over the splitting field. §6.2 gives towers with irreducible
+centre equations. [§7 certificate](../../scripts/WALL_projective_real.json)
+[exact] checks 192 signed crops from a finite list of forms.
+The coefficient spaces have dimension $3k-1$. A way to reach
+them from an arbitrary target remains open, as does any
+implication from a period relation to a displacement dependence.
+
+### Next session on full $P$ acquisition · 2026-12-28 UTC
+
+Use the [current handoff](../../../generalization/PLAN-algebraic-acquisition.md).
+The proposed subtraction and comparison tests have been run.
+The remaining all-degree problem requires a source of settings
+from the given input. Neither a larger weight nor an unbounded
+number of unrelated signs suffices in the class below.
+
+### 2026-12-28 · Degree of length marks and two independent helpers
+
+[Algebraic length bound §§1–4](../../../generalization/ALGEBRAIC-LENGTH-BOUND.md)
+[proof-review, exact]. The analytic subgroup theorem places all
+conjugates on one harmonic level. For a differential with higher
+poles, two uses of Rolle on a compact curve and its critical
+correspondence give the degree bound (2) over the data of (1).
+This excludes large alternating sections in bounded-complexity
+towers, including any fixed number of ellipse metrics at
+arbitrary weights, and bounded-degree polynomial parametrizations
+with boundedly many surviving offset metrics. §6 isolates
+each nontrivial sign class as a mark with complete periods,
+so even a single bounded-size class per step suffices. Arbitrarily
+growing classes, transcendental endpoints and nonlinear use of
+periods remain open. No change for $M$ or $M_8$.
+
+[Helper comparison §§1–4](../../Wall-Helper-Comparison.md)
+[proof-review, exact]. For independent symmetric helper actions
+in [Elliptic Shifts §6](../../Wall-Elliptic-Shifts.md), (10)
+requires individual projective hits in odd helper degree and
+a common twist from $K$ in even degree. At a fixed alternating
+or symmetric input and generator, a partition of the roots of
+$DH$ bounds the support of the twists. Frey–Faltings gives
+finiteness of pairs. A prescribed prime list can eliminate
+nontrivial matches, without forcing a trivial one. Varying
+the generator and entangled actions are outside that finiteness
+argument.
+
+### 2026-12-28 · Producing multiple helper orbits by division
+
+[Residual helpers §§1–4](../../Wall-Residual-Helpers.md)
+[proof-review, exact]. Try dividing $W^2-cQ(T,s)$ to leave a
+bounded-degree factor over the input field and all helper
+orbits over the data. Missing coefficients at infinity force
+high multiplicities in a family of polynomial equations on
+the remaining roots. The input degree satisfies (4) and,
+when $d\ge2(h+\ell+1)$, is at most $(8\mathrm e)^\ell$.
+Moving $s$ or entangling the helper orbits does not evade
+this bound. Unrestricted Chinese remainder witnesses may
+fall outside the coefficient range. [Jet checks](../../scripts/WALL_residual_helpers.py).
+
+### 2026-12-28 · Two moving directions and the exact length error
+
+[Two ellipses](../../../generalization/TWO-ELLIPSE-BOUND.md)
+[proof-review, exact]. For $1:3$ the second coordinate reduces
+the cost after elliptic division to at most ten and a square
+root. Thus even towers of these steps introduce no $A_n$
+section for $n\ge11$. The normalized length, together with
+the sign character of the full Jacobi curve, gives a separate
+bound of ten real conjugates for any weight ratio at an
+$A_n,S_n$ target. This rules out a direct two-direction mark
+for a new generator in a totally real splitting field even
+after the auxiliary enlargements of §7. Towers with
+$a^2+b^2<2n$ preserve the alternating action on such a field.
+In larger towers a first loss of that action would require
+even blocks of conjugates over the splitting field. These
+results concern algebraic phases and (2) only. No consequence
+for unrestricted $P$, $M$ or $M_8$.
+
+### 2026-12-28 · Degree of rotated ellipse marks
+
+[Ellipse roundtrip §2](../../../generalization/ELLIPSE-ROUNDTRIP.md)
+[proof-review]. On the independent sign cover, individual
+elliptic maps have degree $2^{k-1}$ and orthogonal pullbacks
+of the invariant differential. This bounds acquisition by
+$2^{k-1}\sum_i a_i^2$ after elliptic division for primitive
+integer weights $a_i$. Arbitrary towers of such algebraic-phase
+marks of cost at most ten as in §2 cannot supply an $A_n$ section
+for $n\ge11$. With two terms this includes independent weights
+and ratios of magnitudes $1:1$ or $1:2$. The positive controls
+of §3 [exact, numerical] therefore validate the geometry only.
+Ratio $1:3$ passes this first degree threshold. The new
+correction argument above excludes it.
+
+### 2026-12-28 · Choosing the ellipse and bounding the square witnesses
+
+[Orientation search](../../../generalization/ORIENTATION-SEARCH.md)
+[proof-review, exact] advances the preparation problem of the
+entry below. For $A_n,S_n$, $n\ge11$, one sign component forces
+each active orientation to supply a projective square on four
+branch points. Theorem B decides (1) with all projective changes
+and settings as in §8 over fixed $F$ using external effective
+Vojta. In the two-direction case the free center is bounded by
+specialization of two independent elliptic points. Theorem A
+also handles fixed-phase cyclotomic recipes independently of
+Vojta. The [implemented test](../../../generalization/scripts/orientation_filter.py)
+is necessary only.
+
+For [Nearby Poles](../../Wall-Nearby-Poles.md), §6 lists
+projective quadratic witnesses in principle at a fixed generator
+of degree at least eleven, including nonsplit quadratics.
+[Four fixed shifts](../../Wall-Four-Fixed-Shifts.md)
+[proof-review, exact] settles the question following
+[Infinite Bases Prop. 4.1(e)](../../Wall-Infinite-Bases.md)
+for at least four shifts and seven distinct squared conjugates.
+All twists together yield finitely many generators over each
+fixed number field extension. This uses external non-density.
+Neither result controls the union over available fields. The
+general three-shift question and a supply of simultaneous squares
+remain open. No wall, $M$ or $M_8$ conclusion.
+
+### 2026-12-28 · Rotated ellipse marks and paired lengths
+
+[Paired lengths §§9–10](../../../generalization/PAIRED-LENGTHS.md)
+[proof-review, exact, numerical]. For a given algebraic phase,
+modulus and finite set of rotations the offset distances in a
+given number field can be solved for by ordinary elliptic group
+relations, their first derivatives and linear algebra. The
+preparation problem of choosing the modulus and rotations
+is addressed above in two scopes. The proof handles every number of
+rotations. The [replay](../../../generalization/scripts/paired_lengths.py)
+uses known endpoints to test cancellation.
+
+[§§1–8](../../../generalization/PAIRED-LENGTHS.md) [proof-review].
+The analytic subgroup theorem and a strictly monotone ratio of
+periods exclude new $A_n$ sections for $n\ge11$ from towers of
+the listed mismatched crossings at algebraic phases. This allows
+arbitrary affine offset depth and the indicated known periods.
+For length marks, one separated elliptic class suffices (§7).
+The result leaves nonlinear uses of transcendental data open.
+No change to the wall, $M$ or $M_8$.
+
+### 2026-12-28 · Wave factors at arbitrary depth
+
+[Wave §2](../../../generalization/WAVE-ACQUISITION.md)
+[proof-review, exact]. The extra radical from a text diagonal
+carries a restriction at all finite depths. Given a real
+irreducible factor of degree above two occurring once in the
+signed norm, ratios of parameter derivatives give the signed
+displacements in the factor field. They recover even the
+preliminary square root $y^2=\ell^2(1+q^2)$ there. With
+multiplicity, averaging works over the field enlarged by $y$.
+These are statements for vertical cuts in the original frame.
+[Replay](../../../generalization/scripts/wave_acquisition.py).
+[Cancellation §1](../../../generalization/OFFSET-LENGTH-CANCELLATION.md)
+[proof-review] gives a different test over the function field
+for a length primitive. Neither approach supplies the forms and
+relation of Wave §2.1 for arbitrary input. No change for $M,M_8$.
+
+### 2026-12-27 · Fixed elliptic shifts and moving helpers
+
+[Elliptic multiples](../../Wall-Elliptic-Multiples.md) [proof-review].
+For $K/F$ of degree $n\ge9$ with group containing $A_n$ and
+$E:Z^2=Y(Y+a)(Y+b)$ fixed, consider $U\in E(K)$ with primitive
+$Y$ admitting a further projective witness $W^2=c(Y+t)$ of
+joint degree $k<2^{n-6}$ over $F$. Theorem A gives only finitely
+many classes in $E(K)/E(F)$, so only finitely many successful
+multiples of a point of infinite order modulo $E(F)$. Theorem C
+gives finiteness of the points themselves when $8k\le n$.
+These arithmetic statements invoke the December 11 OpenAI
+Bombieri–Lang manuscript by citation. Theorem B is geometric
+and independent of that input. For fixed $a,b$ the relative
+projective symmetric power over $E^n$ is of general type for
+$k<2^{n-5}$. This treats arbitrarily varying helper fields at
+the proposed $k=n-5$. It leaves isolated solutions, translations
+within surviving classes at larger $k$, varying the initial
+elliptic curve, and the two-orbit comparison open.
+
 ### 2026-12-25 · A square certificate with a quintic change of slope
 
 [Offset inverse §§7–8](../../../beyond-octics/Sextic-offset-inverse.md) [proof-review, exact].
