@@ -2,7 +2,7 @@
 
 2026-12-30 · Claude Code (Opus 5.5) · Front 4 (offset line), density route, [Helper Gonality](Wall-Helper-Gonality.md)
 §0 statement $U$ and [Moving Gonality](Wall-Moving-Gonality.md) §4.2 case (R1). Status: §1 [proof-review]; §2 [proof-review]
-with one bookkeeping point flagged for audit; §3 is the attempt and its break point. No computation. No missing root is
+(its bookkeeping point checked in a second pass); §3 is the attempt and its break point. No computation. No missing root is
 acquired, and the wall stays open.
 
 **Short answer.**
@@ -112,10 +112,14 @@ nd\le\sum(2e_i-1)\le R_\Sigma+2\delta=b(2g-2)+R_C+2\delta-2d(2h-2)=b(2g-2)+4bd ,
 $$
 which is (2). The genus $h$ of $\Sigma$ cancels. For $\Sigma=\mathbb P^1$ this recovers OG (1) with $c=b$, $h'=0$. $\square$
 
-**Flagged for audit.** The local inequality "$2e_i-1\le$ (ramification over $y_i$) + (branches $-1$)" and "$\le\delta$" at
-singular points of $Z$. OG handles the same issue with a Sylvester-matrix count. An audit should either check the branch
-count or rewrite the step in OG's form. The discriminant-degree formula $2b+2h-2$ for a base-point-free system (the number
-of singular members in a general pencil, by Riemann–Hurwitz for the pencil map) is standard.
+**Flagged point, checked (second pass, same day).** At a point $p=(c,y_i)$ let $Z$ have $r$ branches $\beta$ with ramification
+indices $\rho_\beta$ over $\Sigma$. Each branch meets $C\times\{y_i\}=\mathrm{pr}_\Sigma^{-1}(y_i)$ with multiplicity $\rho_\beta$, so $2e_i=\sum_\beta\rho_\beta$ and
+$2e_i-1=\sum_\beta(\rho_\beta-1)+(r-1)$. Since $\delta_p\ge r(r-1)/2\ge(r-1)/2$, this is $\le\sum_\beta(\rho_\beta-1)+2\delta_p$. Distinct slots give
+distinct points of $Z$, so summing is legitimate. $Z$ is reduced: a vertical component would need all coefficients to vanish at
+one point of $C$, and a multiple horizontal one contradicts $C\cap U\neq\emptyset$. The branch divisor of $Z\to C$ is the pullback of
+the universal one, which on $\mathbb P(V)$ is the reduced discriminant hypersurface (a general pencil has simple branch points), of
+degree $2b+2h-2$ by Riemann–Hurwitz for that pencil. Its degree on $C$ is $R_C+2\delta$ (discriminant of $\mathcal O_Z$ against its
+normalisation). So (2) holds as stated. It still awaits independent audit, like the rest of OG.
 
 **Consequence.** Helper Gonality Theorem A holds verbatim with constant slots on any fixed curve $\Sigma$ and the interpolant
 $\psi=\mathcal A/\mathcal B$ a ratio of sections of a **fixed** bundle. Step 3 (the Galois step) uses only coprimality of $\mathcal A,\mathcal B$ and $t\notin$ base.
@@ -237,5 +241,8 @@ $u:C\to E_0$ of degree 2 and $w:C\to\mathbb P^1$, with $t=w^2-g(u)$, has $\delta
 $B_i$ are tangent to $E_0\times\{\infty\}$ over the poles of $g$, so $\mathcal W$ is singular there, and every helper curve passes
 through those points. The corrected inequality must still hold at $n=1$, and the binding character $S=\{i\}$ does not involve $n$.
 So this method cannot give an $n$-dependent bound without new input. Recorded so that it is not retried.
+
+**Relation to RU Families (BP).** [RU Families](Wall-RU-Families.md) (BP) asks for the covering gonality of the $r_0=3$ varieties, i.e. for
+covering families of horizontal curves. (T-E$_0$) asks about a single curve, so (BP) does not imply it, and Theorem H there does not apply.
 
 **Status.** (T-E$_0$) stays the break point. The line is paused.

@@ -490,7 +490,7 @@ No change to the wall status or the assertions for $M$ and $M_8$.
 ### 2026-12-30 · Helper families in the Elliptic Shifts shape: the fixed elliptic curve (Claude Code)
 [Helper E0](../../Wall-Helper-E0.md) [proof-review]. No missing root; wall status unchanged.
 * **Lemma E.** With the two ES squares honest (constant $A\ne B$, witnesses over the base) every slot is a morphism $\Gamma\to E_0$. Rational bases cannot carry a moving generator in this shape, at any interpolation weight. Genus-one bases must be isogenous to $E_0$, slots $y_i+\alpha_i$.
-* **OG-Σ.** OG Theorem 1 holds for slots on any smooth curve with a fixed line bundle of degree $b$, same bound (the genus of the slot curve cancels from OG (1)). One branch-count point flagged for audit.
+* **OG-Σ.** OG Theorem 1 holds for slots on any smooth curve with a fixed line bundle of degree $b$, same bound (the genus of the slot curve cancels from OG (1)). Branch-count point checked in a second pass.
 * **Break point (OG-τ), then (T-E$_0$) §4.** Translation families $Y_i=g(y_i+u)$: the class moves by $8u$ in ${\rm Pic}^0E_0$. Genus bound transfers (stronger), the stabiliser-field step of OG §3 does not. Mixed multipliers collide (Joint Families E3).
 * Also: Moving Gonality §4.3 cites Caporaso as $N(g,q'',s)$. The theorem is $N(q,g,d)$ in the modular degree, independent of $s$ (IDEAS 2026-12-30).
 
