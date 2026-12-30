@@ -1,0 +1,24 @@
+k=0: sig Q1|S'=(2, 6) sig Q3|S'=(3, 5) dim W1=2 sig Q3|W1=(1, 1) doubly isotropic dim=1; real points of C_u: 27/60 starts, line residual 1.1e-12
+k=0: sig Q1|S'=(3, 5) sig Q3|S'=(3, 5) dim W1=3 sig Q3|W1=(1, 2) doubly isotropic dim=1; real points of C_u: 44/60 starts, line residual 1.1e-13
+k=0: sig Q1|S'=(3, 5) sig Q3|S'=(3, 5) dim W1=3 sig Q3|W1=(2, 1) doubly isotropic dim=1; real points of C_u: 59/60 starts, line residual 7.1e-14
+k=1: sig Q1|S'=(5, 3) sig Q3|S'=(4, 4) dim W1=3 sig Q3|W1=(2, 1) doubly isotropic dim=1; real points of C_u: 55/60 starts, line residual 8.4e-14
+k=1: sig Q1|S'=(4, 4) sig Q3|S'=(4, 4) dim W1=4 sig Q3|W1=(2, 2) doubly isotropic dim=2; real points of C_u: 54/60 starts, line residual 1.7e-13
+k=1: sig Q1|S'=(4, 4) sig Q3|S'=(4, 4) dim W1=4 sig Q3|W1=(2, 2) doubly isotropic dim=2; real points of C_u: 44/60 starts, line residual 1.3e-12
+k=2: sig Q1|S'=(5, 3) sig Q3|S'=(5, 3) dim W1=3 sig Q3|W1=(1, 2) doubly isotropic dim=1; real points of C_u: 57/60 starts, line residual 5.9e-13
+k=2: sig Q1|S'=(4, 4) sig Q3|S'=(5, 3) dim W1=4 sig Q3|W1=(2, 2) doubly isotropic dim=2; real points of C_u: 38/60 starts, line residual 2.6e-13
+k=2: sig Q1|S'=(4, 4) sig Q3|S'=(5, 3) dim W1=4 sig Q3|W1=(2, 2) doubly isotropic dim=2; real points of C_u: 49/60 starts, line residual 4.4e-13
+  pencil k=0: min gap between the 8 roots of det(G1 - lam G3) = 3.17e+00
+  pencil k=0: min gap between the 8 roots of det(G1 - lam G3) = 1.25e+01
+  pencil k=0: min gap between the 8 roots of det(G1 - lam G3) = 1.18e+01
+  pencil k=0: min gap between the 8 roots of det(G1 - lam G3) = 2.81e+00
+  pencil k=0: min gap between the 8 roots of det(G1 - lam G3) = 2.91e+00
+  pencil k=1: min gap between the 8 roots of det(G1 - lam G3) = 1.17e+00
+  pencil k=1: min gap between the 8 roots of det(G1 - lam G3) = 2.45e+00
+  pencil k=1: min gap between the 8 roots of det(G1 - lam G3) = 4.25e+00
+  pencil k=1: min gap between the 8 roots of det(G1 - lam G3) = 4.37e+00
+  pencil k=1: min gap between the 8 roots of det(G1 - lam G3) = 1.78e+00
+  pencil k=2: min gap between the 8 roots of det(G1 - lam G3) = 4.79e+00
+  pencil k=2: min gap between the 8 roots of det(G1 - lam G3) = 8.32e+00
+  pencil k=2: min gap between the 8 roots of det(G1 - lam G3) = 6.87e+00
+  pencil k=2: min gap between the 8 roots of det(G1 - lam G3) = 2.90e+00
+  pencil k=2: min gap between the 8 roots of det(G1 - lam G3) = 3.19e+00
