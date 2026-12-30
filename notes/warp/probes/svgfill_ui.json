@@ -1,0 +1,439 @@
+[
+ {
+  "step": "menu",
+  "args": [],
+  "text_fill_controls": [
+   [
+    "SplitButton",
+    "TextFillColorPicker"
+   ]
+  ],
+  "items": [
+   "Type to search and use the up and down arrow keys to navigate",
+   "Jason Jewell",
+   "Share",
+   "Edit Shape",
+   "Merge Shapes",
+   "More Options",
+   "Shape Effects",
+   "More Fill Colors...",
+   "Eyedropper",
+   "Picture...",
+   "Gradient",
+   "Texture",
+   "Text Effects",
+   "Align",
+   "Group",
+   "Rotate",
+   "Ribbon Display Options",
+   "Add shapes",
+   "Style",
+   "Change Shape",
+   "Shapes",
+   "Customize Quick Access Toolbar",
+   "System",
+   "Layout",
+   "Section",
+   "Character Spacing",
+   "Change Case",
+   "Line Spacing",
+   "Columns",
+   "Text Direction",
+   "Align Text",
+   "Convert to SmartArt",
+   "Arrange",
+   "Quick Styles",
+   "Select"
+  ]
+ },
+ {
+  "step": "run",
+  "args": [
+   "C:\\Users\\jason\\AppData\\Local\\Temp\\svgfill\\grid.svg",
+   "Inflate"
+  ],
+  "rPr": "<a:rPr lang=\"en-US\" sz=\"20000\"><a:blipFill dpi=\"0\" rotWithShape=\"1\"><a:blip><a:extLst><a:ext uri=\"{96DAC541-7B7A-43D3-8B79-37D633B846F1}\"><asvg:svgBlip xmlns:asvg=\"http://schemas.microsoft.com/office/drawing/2016/SVG/main\" r:embed=\"rId2\"/></a:ext></a:extLst></a:blip><a:srcRect/><a:stretch><a:fillRect/></a:stretch></a:blipFill><a:latin typeface=\"Segoe UI Symbol\" panose=\"020B0502040204020203\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Segoe UI Symbol\" panose=\"020B0502040204020203\" pitchFamily=\"34\" charset=\"0\"/></a:rPr>",
+  "warp": 20,
+  "paste_options": [
+   "Microsoft Office Graphic Object",
+   "Picture (SVG)",
+   "Picture (PNG)",
+   "Picture (Enhanced Metafile)",
+   "Picture (JPEG)",
+   "Picture (GIF)",
+   "Device Independent Bitmap",
+   "Bitmap"
+  ],
+  "emf": {
+   "emf": {
+    "HEADER": 1,
+    "COMMENT": 7,
+    "SAVEDC": 13,
+    "28": 3,
+    "EXTSELECTCLIPRGN": 1,
+    "MODIFYWORLDTRANSFORM": 14,
+    "RESTOREDC": 12,
+    "SETICMMODE": 3,
+    "BEGINPATH": 7,
+    "19": 15,
+    "POLYGON16": 7,
+    "ENDPATH": 7,
+    "SELECTCLIPPATH": 7,
+    "SETLAYOUT": 2,
+    "SELECTOBJECT": 29,
+    "25": 1,
+    "24": 1,
+    "18": 1,
+    "20": 1,
+    "SETMITERLIMIT": 1,
+    "22": 1,
+    "13": 2,
+    "58": 13,
+    "MOVETOEX": 1,
+    "SETWORLDTRANSFORM": 1,
+    "82": 1,
+    "EXTCREATEPEN": 6,
+    "POLYLINE16": 6,
+    "DELETEOBJECT": 7,
+    "BITBLT": 1,
+    "EOF": 1
+   },
+   "emfp": {
+    "Header": 1,
+    "SetPageTransform": 1,
+    "SetPixelOffsetMode": 1,
+    "SetWorldTransform": 11,
+    "SetClipRect": 1,
+    "Save": 1,
+    "SetTextRenderingHint": 1,
+    "SetAntiAliasMode": 5,
+    "SetInterpolationMode": 5,
+    "GetDC": 1,
+    "ResetWorldTransform": 2,
+    "Object": 5,
+    "SetClipPath": 1,
+    "SetCompositingQuality": 2,
+    "DrawImagePoints": 1,
+    "MultiplyWorldTransform": 1,
+    "SetClipRegion": 2,
+    "Restore": 1,
+    "EndOfFile": 1
+   },
+   "objects": {
+    "Path": 1,
+    "Image/Metafile": 1,
+    "ImageAttributes": 1,
+    "Region": 2
+   },
+   "path_sizes": [
+    13
+   ],
+   "bitmaps": [],
+   "nested_metafiles": 1
+  },
+  "after_ungroup": [
+   [
+    "TXT",
+    17
+   ],
+   [
+    "Group 4",
+    6
+   ]
+  ]
+ },
+ {
+  "step": "run",
+  "args": [
+   "C:\\Users\\jason\\AppData\\Local\\Temp\\svgfill\\grid.svg",
+   "Arch"
+  ],
+  "rPr": "<a:rPr lang=\"en-US\" sz=\"12000\"><a:blipFill dpi=\"0\" rotWithShape=\"1\"><a:blip><a:extLst><a:ext uri=\"{96DAC541-7B7A-43D3-8B79-37D633B846F1}\"><asvg:svgBlip xmlns:asvg=\"http://schemas.microsoft.com/office/drawing/2016/SVG/main\" r:embed=\"rId2\"/></a:ext></a:extLst></a:blip><a:srcRect/><a:stretch><a:fillRect/></a:stretch></a:blipFill><a:latin typeface=\"Segoe UI Symbol\" panose=\"020B0502040204020203\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Segoe UI Symbol\" panose=\"020B0502040204020203\" pitchFamily=\"34\" charset=\"0\"/></a:rPr>",
+  "warp": 0,
+  "paste_options": [
+   "Microsoft Office Graphic Object",
+   "Picture (SVG)",
+   "Picture (PNG)",
+   "Picture (Enhanced Metafile)",
+   "Picture (JPEG)",
+   "Picture (GIF)",
+   "Device Independent Bitmap",
+   "Bitmap"
+  ],
+  "emf": {
+   "emf": {
+    "HEADER": 1,
+    "COMMENT": 15,
+    "SAVEDC": 25,
+    "28": 9,
+    "EXTSELECTCLIPRGN": 3,
+    "MODIFYWORLDTRANSFORM": 18,
+    "RESTOREDC": 22,
+    "SETICMMODE": 7,
+    "BEGINPATH": 3,
+    "19": 9,
+    "POLYGON16": 3,
+    "ENDPATH": 3,
+    "SELECTCLIPPATH": 3,
+    "SETLAYOUT": 6,
+    "SELECTOBJECT": 39,
+    "25": 3,
+    "24": 3,
+    "18": 3,
+    "20": 3,
+    "SETMITERLIMIT": 3,
+    "22": 3,
+    "13": 6,
+    "58": 15,
+    "MOVETOEX": 3,
+    "SETWORLDTRANSFORM": 3,
+    "82": 3,
+    "30": 6,
+    "EXTCREATEPEN": 6,
+    "POLYLINE16": 6,
+    "DELETEOBJECT": 9,
+    "BITBLT": 1,
+    "EOF": 1
+   },
+   "emfp": {
+    "Header": 1,
+    "SetPageTransform": 1,
+    "SetPixelOffsetMode": 1,
+    "SetWorldTransform": 29,
+    "SetClipRect": 1,
+    "Save": 3,
+    "SetTextRenderingHint": 3,
+    "SetAntiAliasMode": 15,
+    "SetInterpolationMode": 15,
+    "GetDC": 3,
+    "ResetWorldTransform": 6,
+    "Object": 13,
+    "SetClipPath": 3,
+    "SetCompositingQuality": 6,
+    "DrawImagePoints": 3,
+    "MultiplyWorldTransform": 3,
+    "SetClipRegion": 4,
+    "Restore": 3,
+    "EndOfFile": 1
+   },
+   "objects": {
+    "Path": 3,
+    "Image/Metafile": 3,
+    "ImageAttributes": 3,
+    "Region": 4
+   },
+   "path_sizes": [
+    4,
+    4,
+    4
+   ],
+   "bitmaps": [],
+   "nested_metafiles": 3
+  },
+  "after_ungroup": [
+   [
+    "TXT",
+    17
+   ],
+   [
+    "Group 4",
+    6
+   ]
+  ]
+ },
+ {
+  "step": "run",
+  "args": [
+   "C:\\Users\\jason\\AppData\\Local\\Temp\\svgfill\\grid.svg",
+   "Circle"
+  ],
+  "rPr": "<a:rPr lang=\"en-US\" sz=\"12000\"><a:blipFill dpi=\"0\" rotWithShape=\"1\"><a:blip><a:extLst><a:ext uri=\"{96DAC541-7B7A-43D3-8B79-37D633B846F1}\"><asvg:svgBlip xmlns:asvg=\"http://schemas.microsoft.com/office/drawing/2016/SVG/main\" r:embed=\"rId2\"/></a:ext></a:extLst></a:blip><a:srcRect/><a:stretch><a:fillRect/></a:stretch></a:blipFill><a:latin typeface=\"Segoe UI Symbol\" panose=\"020B0502040204020203\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Segoe UI Symbol\" panose=\"020B0502040204020203\" pitchFamily=\"34\" charset=\"0\"/></a:rPr>",
+  "warp": 0,
+  "paste_options": [
+   "Microsoft Office Graphic Object",
+   "Picture (SVG)",
+   "Picture (PNG)",
+   "Picture (Enhanced Metafile)",
+   "Picture (JPEG)",
+   "Picture (GIF)",
+   "Device Independent Bitmap",
+   "Bitmap"
+  ],
+  "emf": {
+   "emf": {
+    "HEADER": 1,
+    "COMMENT": 15,
+    "SAVEDC": 25,
+    "28": 9,
+    "EXTSELECTCLIPRGN": 3,
+    "MODIFYWORLDTRANSFORM": 18,
+    "RESTOREDC": 22,
+    "SETICMMODE": 7,
+    "BEGINPATH": 3,
+    "19": 9,
+    "POLYGON16": 3,
+    "ENDPATH": 3,
+    "SELECTCLIPPATH": 3,
+    "SETLAYOUT": 6,
+    "SELECTOBJECT": 39,
+    "25": 3,
+    "24": 3,
+    "18": 3,
+    "20": 3,
+    "SETMITERLIMIT": 3,
+    "22": 3,
+    "13": 6,
+    "58": 15,
+    "MOVETOEX": 3,
+    "SETWORLDTRANSFORM": 3,
+    "82": 3,
+    "30": 6,
+    "EXTCREATEPEN": 6,
+    "POLYLINE16": 6,
+    "DELETEOBJECT": 9,
+    "BITBLT": 1,
+    "EOF": 1
+   },
+   "emfp": {
+    "Header": 1,
+    "SetPageTransform": 1,
+    "SetPixelOffsetMode": 1,
+    "SetWorldTransform": 29,
+    "SetClipRect": 1,
+    "Save": 3,
+    "SetTextRenderingHint": 3,
+    "SetAntiAliasMode": 15,
+    "SetInterpolationMode": 15,
+    "GetDC": 3,
+    "ResetWorldTransform": 6,
+    "Object": 13,
+    "SetClipPath": 3,
+    "SetCompositingQuality": 6,
+    "DrawImagePoints": 3,
+    "MultiplyWorldTransform": 3,
+    "SetClipRegion": 4,
+    "Restore": 3,
+    "EndOfFile": 1
+   },
+   "objects": {
+    "Path": 3,
+    "Image/Metafile": 3,
+    "ImageAttributes": 3,
+    "Region": 4
+   },
+   "path_sizes": [
+    4,
+    4,
+    4
+   ],
+   "bitmaps": [],
+   "nested_metafiles": 3
+  },
+  "after_ungroup": [
+   [
+    "TXT",
+    17
+   ],
+   [
+    "Group 4",
+    6
+   ]
+  ]
+ },
+ {
+  "step": "run",
+  "args": [
+   "C:\\Users\\jason\\AppData\\Local\\Temp\\svgfill\\grid.svg",
+   "Wave: Down"
+  ],
+  "rPr": "<a:rPr lang=\"en-US\" sz=\"12000\"><a:blipFill dpi=\"0\" rotWithShape=\"1\"><a:blip><a:extLst><a:ext uri=\"{96DAC541-7B7A-43D3-8B79-37D633B846F1}\"><asvg:svgBlip xmlns:asvg=\"http://schemas.microsoft.com/office/drawing/2016/SVG/main\" r:embed=\"rId2\"/></a:ext></a:extLst></a:blip><a:srcRect/><a:stretch><a:fillRect/></a:stretch></a:blipFill><a:latin typeface=\"Segoe UI Symbol\" panose=\"020B0502040204020203\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Segoe UI Symbol\" panose=\"020B0502040204020203\" pitchFamily=\"34\" charset=\"0\"/></a:rPr>",
+  "warp": 16,
+  "paste_options": [
+   "Microsoft Office Graphic Object",
+   "Picture (SVG)",
+   "Picture (PNG)",
+   "Picture (Enhanced Metafile)",
+   "Picture (JPEG)",
+   "Picture (GIF)",
+   "Device Independent Bitmap",
+   "Bitmap"
+  ],
+  "emf": {
+   "emf": {
+    "HEADER": 1,
+    "COMMENT": 7,
+    "SAVEDC": 22,
+    "28": 3,
+    "EXTSELECTCLIPRGN": 1,
+    "MODIFYWORLDTRANSFORM": 32,
+    "RESTOREDC": 21,
+    "SETICMMODE": 3,
+    "BEGINPATH": 16,
+    "19": 33,
+    "POLYGON16": 16,
+    "ENDPATH": 16,
+    "SELECTCLIPPATH": 16,
+    "SETLAYOUT": 2,
+    "SELECTOBJECT": 65,
+    "25": 1,
+    "24": 1,
+    "18": 1,
+    "20": 1,
+    "SETMITERLIMIT": 1,
+    "22": 1,
+    "13": 2,
+    "58": 31,
+    "MOVETOEX": 1,
+    "SETWORLDTRANSFORM": 1,
+    "82": 1,
+    "EXTCREATEPEN": 15,
+    "POLYLINE16": 15,
+    "DELETEOBJECT": 16,
+    "BITBLT": 1,
+    "EOF": 1
+   },
+   "emfp": {
+    "Header": 1,
+    "SetPageTransform": 1,
+    "SetPixelOffsetMode": 1,
+    "SetWorldTransform": 11,
+    "SetClipRect": 1,
+    "Save": 1,
+    "SetTextRenderingHint": 1,
+    "SetAntiAliasMode": 5,
+    "SetInterpolationMode": 5,
+    "GetDC": 1,
+    "ResetWorldTransform": 2,
+    "Object": 5,
+    "SetClipPath": 1,
+    "SetCompositingQuality": 2,
+    "DrawImagePoints": 1,
+    "MultiplyWorldTransform": 1,
+    "SetClipRegion": 2,
+    "Restore": 1,
+    "EndOfFile": 1
+   },
+   "objects": {
+    "Path": 1,
+    "Image/Metafile": 1,
+    "ImageAttributes": 1,
+    "Region": 2
+   },
+   "path_sizes": [
+    37
+   ],
+   "bitmaps": [],
+   "nested_metafiles": 1
+  },
+  "after_ungroup": [
+   [
+    "TXT",
+    17
+   ],
+   [
+    "Group 4",
+    6
+   ]
+  ]
+ }
+]

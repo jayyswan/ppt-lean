@@ -1,0 +1,3066 @@
+[
+ {
+  "kind": "picture",
+  "ctx": "tab:Home",
+  "type": "Edit",
+  "name": "Font Size",
+  "aid": "",
+  "value": "18"
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Home",
+  "type": "Slider",
+  "name": "Zoom",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Home",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Speedrun",
+  "type": "Slider",
+  "name": "Zoom",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Speedrun",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Insert",
+  "type": "Slider",
+  "name": "Zoom",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Insert",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Draw",
+  "type": "Slider",
+  "name": "Zoom",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Draw",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Design",
+  "type": "Slider",
+  "name": "Zoom",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Design",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Transitions",
+  "type": "Spinner",
+  "name": "Duration",
+  "aid": "TransitionDuration",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Transitions",
+  "type": "Spinner",
+  "name": "After",
+  "aid": "TransitionTimeAutomaticallyAfter",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Transitions",
+  "type": "Slider",
+  "name": "Zoom",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Transitions",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Animations",
+  "type": "Spinner",
+  "name": "Animation Duration",
+  "aid": "AnimationDuration",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Animations",
+  "type": "Spinner",
+  "name": "Animation Delay",
+  "aid": "AnimationDelay",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Animations",
+  "type": "Slider",
+  "name": "Zoom",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Animations",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Slide Show",
+  "type": "Slider",
+  "name": "Zoom",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Slide Show",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Record",
+  "type": "Slider",
+  "name": "Zoom",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Record",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Review",
+  "type": "Slider",
+  "name": "Zoom",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Review",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:View",
+  "type": "Slider",
+  "name": "Zoom",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:View",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Developer",
+  "type": "Slider",
+  "name": "Zoom",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Developer",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Help",
+  "type": "Slider",
+  "name": "Zoom",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Help",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Picture Format",
+  "type": "Spinner",
+  "name": "Shape Height",
+  "aid": "ShapeHeight",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Picture Format",
+  "type": "Spinner",
+  "name": "Shape Width",
+  "aid": "ShapeWidth",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Picture Format",
+  "type": "Slider",
+  "name": "Zoom",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "picture",
+  "ctx": "tab:Picture Format",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "tab:Sheet1",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "tab:Sheet1",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "tab:Sheet1",
+  "type": "Slider",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "tab:Sheet1",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "tab:Sheet1",
+  "type": "Spinner",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "tab:Sheet1",
+  "type": "Edit",
+  "name": "Transparency",
+  "aid": "",
+  "value": "0%"
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Fill & Line/(initial)",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Fill & Line/(initial)",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Fill & Line/Fill",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Fill & Line/Fill",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Fill & Line/Fill",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Fill & Line/Fill",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Fill & Line/Border",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Fill & Line/Border",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Fill & Line/Border",
+  "type": "Slider",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Fill & Line/Border",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Fill & Line/Border",
+  "type": "Spinner",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Fill & Line/Border",
+  "type": "Edit",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Fill & Line/Border",
+  "type": "Spinner",
+  "name": "Width",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Fill & Line/Border",
+  "type": "Edit",
+  "name": "Width",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/(initial)",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/(initial)",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Shadow",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Shadow",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Shadow",
+  "type": "Slider",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Shadow",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Shadow",
+  "type": "Spinner",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Shadow",
+  "type": "Edit",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Shadow",
+  "type": "Slider",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Shadow",
+  "type": "Spinner",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Shadow",
+  "type": "Edit",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Shadow",
+  "type": "Slider",
+  "name": "Blur",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Shadow",
+  "type": "Spinner",
+  "name": "Blur",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Shadow",
+  "type": "Edit",
+  "name": "Blur",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Shadow",
+  "type": "Slider",
+  "name": "Angle",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Shadow",
+  "type": "Spinner",
+  "name": "Angle",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Shadow",
+  "type": "Edit",
+  "name": "Angle",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Shadow",
+  "type": "Slider",
+  "name": "Distance",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Shadow",
+  "type": "Spinner",
+  "name": "Distance",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Shadow",
+  "type": "Edit",
+  "name": "Distance",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Glow",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Glow",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Glow",
+  "type": "Slider",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Glow",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Glow",
+  "type": "Spinner",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Glow",
+  "type": "Edit",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Glow",
+  "type": "Slider",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Glow",
+  "type": "Spinner",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Glow",
+  "type": "Edit",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Soft Edges",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Soft Edges",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Soft Edges",
+  "type": "Slider",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Soft Edges",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Soft Edges",
+  "type": "Spinner",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/Soft Edges",
+  "type": "Edit",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/3-D Format",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/3-D Format",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/3-D Format",
+  "type": "Spinner",
+  "name": "Width",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/3-D Format",
+  "type": "Edit",
+  "name": "Width",
+  "aid": "",
+  "value": "0 pt"
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/3-D Format",
+  "type": "Spinner",
+  "name": "Height",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/3-D Format",
+  "type": "Edit",
+  "name": "Height",
+  "aid": "",
+  "value": "0 pt"
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/3-D Format",
+  "type": "Spinner",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/3-D Format",
+  "type": "Edit",
+  "name": "Size",
+  "aid": "",
+  "value": "0 pt"
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/3-D Format",
+  "type": "Spinner",
+  "name": "Angle",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/3-D Format",
+  "type": "Edit",
+  "name": "Angle",
+  "aid": "",
+  "value": "0\u00b0"
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Effects/3-D Format",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Size & Properties/(initial)",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Size & Properties/(initial)",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Size & Properties/Size",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Size & Properties/Size",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Size & Properties/Size",
+  "type": "Spinner",
+  "name": "Height",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Size & Properties/Size",
+  "type": "Edit",
+  "name": "Height",
+  "aid": "",
+  "value": "3.89\""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Size & Properties/Size",
+  "type": "Spinner",
+  "name": "Width",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Size & Properties/Size",
+  "type": "Edit",
+  "name": "Width",
+  "aid": "",
+  "value": "5.56\""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Size & Properties/Size",
+  "type": "Spinner",
+  "name": "Rotation",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Size & Properties/Size",
+  "type": "Edit",
+  "name": "Rotation",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Size & Properties/Size",
+  "type": "Spinner",
+  "name": "Scale Height",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Size & Properties/Size",
+  "type": "Edit",
+  "name": "Scale Height",
+  "aid": "",
+  "value": "100%"
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Size & Properties/Size",
+  "type": "Spinner",
+  "name": "Scale Width",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Size & Properties/Size",
+  "type": "Edit",
+  "name": "Scale Width",
+  "aid": "",
+  "value": "100%"
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Size & Properties/Position",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Size & Properties/Position",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Size & Properties/Position",
+  "type": "Spinner",
+  "name": "Horizontal position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Chart Options/Size & Properties/Position",
+  "type": "Spinner",
+  "name": "Vertical position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Fill & Outline/(initial)",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Fill & Outline/(initial)",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Fill & Outline/Text Fill",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Fill & Outline/Text Fill",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Fill & Outline/Text Fill",
+  "type": "Slider",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Fill & Outline/Text Fill",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Fill & Outline/Text Fill",
+  "type": "Spinner",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Fill & Outline/Text Fill",
+  "type": "Edit",
+  "name": "Transparency",
+  "aid": "",
+  "value": "0%"
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Fill & Outline/Text Outline",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Fill & Outline/Text Outline",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/(initial)",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/(initial)",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Slider",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Spinner",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Edit",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Slider",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Spinner",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Edit",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Slider",
+  "name": "Blur",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Spinner",
+  "name": "Blur",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Edit",
+  "name": "Blur",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Slider",
+  "name": "Angle",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Spinner",
+  "name": "Angle",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Edit",
+  "name": "Angle",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Slider",
+  "name": "Distance",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Spinner",
+  "name": "Distance",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Edit",
+  "name": "Distance",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Slider",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Spinner",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Edit",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Slider",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Spinner",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Edit",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Slider",
+  "name": "Blur",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Spinner",
+  "name": "Blur",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Edit",
+  "name": "Blur",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Slider",
+  "name": "Distance",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Spinner",
+  "name": "Distance",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Edit",
+  "name": "Distance",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Glow",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Glow",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Glow",
+  "type": "Slider",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Glow",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Glow",
+  "type": "Spinner",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Glow",
+  "type": "Edit",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Glow",
+  "type": "Slider",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Glow",
+  "type": "Spinner",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Glow",
+  "type": "Edit",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Soft Edges",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Soft Edges",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Soft Edges",
+  "type": "Slider",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Soft Edges",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Soft Edges",
+  "type": "Spinner",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/Soft Edges",
+  "type": "Edit",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/3-D Format",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/3-D Format",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/3-D Format",
+  "type": "Spinner",
+  "name": "Width",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/3-D Format",
+  "type": "Edit",
+  "name": "Width",
+  "aid": "",
+  "value": "0 pt"
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/3-D Format",
+  "type": "Spinner",
+  "name": "Height",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/3-D Format",
+  "type": "Edit",
+  "name": "Height",
+  "aid": "",
+  "value": "0 pt"
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/3-D Format",
+  "type": "Spinner",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/3-D Format",
+  "type": "Edit",
+  "name": "Size",
+  "aid": "",
+  "value": "0 pt"
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/3-D Format",
+  "type": "Spinner",
+  "name": "Angle",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/3-D Format",
+  "type": "Edit",
+  "name": "Angle",
+  "aid": "",
+  "value": "0\u00b0"
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/3-D Format",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/3-D Rotation",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/3-D Rotation",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/3-D Rotation",
+  "type": "Spinner",
+  "name": "X Rotation",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/3-D Rotation",
+  "type": "Edit",
+  "name": "X Rotation",
+  "aid": "",
+  "value": "0\u00b0"
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/3-D Rotation",
+  "type": "Spinner",
+  "name": "Y Rotation",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/3-D Rotation",
+  "type": "Edit",
+  "name": "Y Rotation",
+  "aid": "",
+  "value": "0\u00b0"
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/3-D Rotation",
+  "type": "Spinner",
+  "name": "Z Rotation",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/3-D Rotation",
+  "type": "Edit",
+  "name": "Z Rotation",
+  "aid": "",
+  "value": "0\u00b0"
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/3-D Rotation",
+  "type": "Spinner",
+  "name": "Perspective",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/3-D Rotation",
+  "type": "Spinner",
+  "name": "Distance from ground",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Text Effects/3-D Rotation",
+  "type": "Edit",
+  "name": "Distance from ground",
+  "aid": "",
+  "value": "0 pt"
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Textbox/(initial)",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Textbox/(initial)",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Textbox/(initial)",
+  "type": "Spinner",
+  "name": "Custom angle",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Textbox/(initial)",
+  "type": "Spinner",
+  "name": "Left margin",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Textbox/(initial)",
+  "type": "Spinner",
+  "name": "Right margin",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Textbox/(initial)",
+  "type": "Spinner",
+  "name": "Top margin",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Textbox/(initial)",
+  "type": "Spinner",
+  "name": "Bottom margin",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Textbox/Text Box",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "chart",
+  "ctx": "pane:Text Options/Textbox/Text Box",
+  "type": "Thumb",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "tab:Shape Options",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "tab:Text Options",
+  "type": "Slider",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "tab:Text Options",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "tab:Text Options",
+  "type": "Spinner",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "tab:Text Options",
+  "type": "Edit",
+  "name": "Transparency",
+  "aid": "",
+  "value": "0%"
+ },
+ {
+  "kind": "smartart",
+  "ctx": "tab:Text Options",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Fill & Line/(initial)",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Fill & Line/Fill",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Fill & Line/Fill",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Fill & Line/Line",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/(initial)",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Shadow",
+  "type": "Slider",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Shadow",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Shadow",
+  "type": "Spinner",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Shadow",
+  "type": "Edit",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Shadow",
+  "type": "Slider",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Shadow",
+  "type": "Spinner",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Shadow",
+  "type": "Edit",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Shadow",
+  "type": "Slider",
+  "name": "Blur",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Shadow",
+  "type": "Spinner",
+  "name": "Blur",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Shadow",
+  "type": "Edit",
+  "name": "Blur",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Shadow",
+  "type": "Slider",
+  "name": "Angle",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Shadow",
+  "type": "Spinner",
+  "name": "Angle",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Shadow",
+  "type": "Edit",
+  "name": "Angle",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Shadow",
+  "type": "Slider",
+  "name": "Distance",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Shadow",
+  "type": "Spinner",
+  "name": "Distance",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Shadow",
+  "type": "Edit",
+  "name": "Distance",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Shadow",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Reflection",
+  "type": "Slider",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Reflection",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Reflection",
+  "type": "Spinner",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Reflection",
+  "type": "Edit",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Reflection",
+  "type": "Slider",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Reflection",
+  "type": "Spinner",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Reflection",
+  "type": "Edit",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Reflection",
+  "type": "Slider",
+  "name": "Blur",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Reflection",
+  "type": "Spinner",
+  "name": "Blur",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Reflection",
+  "type": "Edit",
+  "name": "Blur",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Reflection",
+  "type": "Slider",
+  "name": "Distance",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Reflection",
+  "type": "Spinner",
+  "name": "Distance",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Reflection",
+  "type": "Edit",
+  "name": "Distance",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Reflection",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Glow",
+  "type": "Slider",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Glow",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Glow",
+  "type": "Spinner",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Glow",
+  "type": "Edit",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Glow",
+  "type": "Slider",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Glow",
+  "type": "Spinner",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Glow",
+  "type": "Edit",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Glow",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Soft Edges",
+  "type": "Slider",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Soft Edges",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Soft Edges",
+  "type": "Spinner",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Soft Edges",
+  "type": "Edit",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/Soft Edges",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/3-D Format",
+  "type": "Spinner",
+  "name": "Width",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/3-D Format",
+  "type": "Edit",
+  "name": "Width",
+  "aid": "",
+  "value": "0 pt"
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/3-D Format",
+  "type": "Spinner",
+  "name": "Height",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/3-D Format",
+  "type": "Edit",
+  "name": "Height",
+  "aid": "",
+  "value": "0 pt"
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/3-D Format",
+  "type": "Spinner",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/3-D Format",
+  "type": "Edit",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/3-D Format",
+  "type": "Spinner",
+  "name": "Angle",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/3-D Format",
+  "type": "Edit",
+  "name": "Angle",
+  "aid": "",
+  "value": "0\u00b0"
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/3-D Format",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/3-D Format",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/3-D Rotation",
+  "type": "Spinner",
+  "name": "X Rotation",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/3-D Rotation",
+  "type": "Edit",
+  "name": "X Rotation",
+  "aid": "",
+  "value": "0\u00b0"
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/3-D Rotation",
+  "type": "Spinner",
+  "name": "Y Rotation",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/3-D Rotation",
+  "type": "Edit",
+  "name": "Y Rotation",
+  "aid": "",
+  "value": "0\u00b0"
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/3-D Rotation",
+  "type": "Spinner",
+  "name": "Z Rotation",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/3-D Rotation",
+  "type": "Edit",
+  "name": "Z Rotation",
+  "aid": "",
+  "value": "0\u00b0"
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/3-D Rotation",
+  "type": "Spinner",
+  "name": "Perspective",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/3-D Rotation",
+  "type": "Spinner",
+  "name": "Distance from ground",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/3-D Rotation",
+  "type": "Edit",
+  "name": "Distance from ground",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Effects/3-D Rotation",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Size & Properties/(initial)",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Size & Properties/Size",
+  "type": "Spinner",
+  "name": "Height",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Size & Properties/Size",
+  "type": "Edit",
+  "name": "Height",
+  "aid": "",
+  "value": "4.17\""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Size & Properties/Size",
+  "type": "Spinner",
+  "name": "Width",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Size & Properties/Size",
+  "type": "Edit",
+  "name": "Width",
+  "aid": "",
+  "value": "5.56\""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Size & Properties/Size",
+  "type": "Spinner",
+  "name": "Rotation",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Size & Properties/Size",
+  "type": "Edit",
+  "name": "Rotation",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Size & Properties/Size",
+  "type": "Spinner",
+  "name": "Scale Height",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Size & Properties/Size",
+  "type": "Edit",
+  "name": "Scale Height",
+  "aid": "",
+  "value": "107%"
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Size & Properties/Size",
+  "type": "Spinner",
+  "name": "Scale Width",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Size & Properties/Size",
+  "type": "Edit",
+  "name": "Scale Width",
+  "aid": "",
+  "value": "100%"
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Size & Properties/Size",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Size & Properties/Position",
+  "type": "Spinner",
+  "name": "Horizontal position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Size & Properties/Position",
+  "type": "Spinner",
+  "name": "Vertical position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Size & Properties/Position",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Size & Properties/Text Box",
+  "type": "Spinner",
+  "name": "Left margin",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Size & Properties/Text Box",
+  "type": "Spinner",
+  "name": "Right margin",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Size & Properties/Text Box",
+  "type": "Spinner",
+  "name": "Top margin",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Size & Properties/Text Box",
+  "type": "Spinner",
+  "name": "Bottom margin",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Shape Options/Size & Properties/Text Box",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Fill & Outline/(initial)",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Fill & Outline/Text Fill",
+  "type": "Slider",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Fill & Outline/Text Fill",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Fill & Outline/Text Fill",
+  "type": "Spinner",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Fill & Outline/Text Fill",
+  "type": "Edit",
+  "name": "Transparency",
+  "aid": "",
+  "value": "0%"
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Fill & Outline/Text Fill",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Fill & Outline/Text Outline",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/(initial)",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Slider",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Spinner",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Edit",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Slider",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Spinner",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Edit",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Slider",
+  "name": "Blur",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Spinner",
+  "name": "Blur",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Edit",
+  "name": "Blur",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Slider",
+  "name": "Angle",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Spinner",
+  "name": "Angle",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Edit",
+  "name": "Angle",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Slider",
+  "name": "Distance",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Spinner",
+  "name": "Distance",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "Edit",
+  "name": "Distance",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Shadow",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Slider",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Spinner",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Edit",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Slider",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Spinner",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Edit",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Slider",
+  "name": "Blur",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Spinner",
+  "name": "Blur",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Edit",
+  "name": "Blur",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Slider",
+  "name": "Distance",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Spinner",
+  "name": "Distance",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "Edit",
+  "name": "Distance",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Reflection",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Glow",
+  "type": "Slider",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Glow",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Glow",
+  "type": "Spinner",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Glow",
+  "type": "Edit",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Glow",
+  "type": "Slider",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Glow",
+  "type": "Spinner",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Glow",
+  "type": "Edit",
+  "name": "Transparency",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Glow",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Soft Edges",
+  "type": "Slider",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Soft Edges",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Soft Edges",
+  "type": "Spinner",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Soft Edges",
+  "type": "Edit",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/Soft Edges",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/3-D Format",
+  "type": "Spinner",
+  "name": "Width",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/3-D Format",
+  "type": "Edit",
+  "name": "Width",
+  "aid": "",
+  "value": "0 pt"
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/3-D Format",
+  "type": "Spinner",
+  "name": "Height",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/3-D Format",
+  "type": "Edit",
+  "name": "Height",
+  "aid": "",
+  "value": "0 pt"
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/3-D Format",
+  "type": "Spinner",
+  "name": "Size",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/3-D Format",
+  "type": "Edit",
+  "name": "Size",
+  "aid": "",
+  "value": "0 pt"
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/3-D Format",
+  "type": "Spinner",
+  "name": "Angle",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/3-D Format",
+  "type": "Edit",
+  "name": "Angle",
+  "aid": "",
+  "value": "0\u00b0"
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/3-D Format",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/3-D Format",
+  "type": "Thumb",
+  "name": "Position",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/3-D Rotation",
+  "type": "Spinner",
+  "name": "X Rotation",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/3-D Rotation",
+  "type": "Edit",
+  "name": "X Rotation",
+  "aid": "",
+  "value": "0\u00b0"
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/3-D Rotation",
+  "type": "Spinner",
+  "name": "Y Rotation",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/3-D Rotation",
+  "type": "Edit",
+  "name": "Y Rotation",
+  "aid": "",
+  "value": "0\u00b0"
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/3-D Rotation",
+  "type": "Spinner",
+  "name": "Z Rotation",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/3-D Rotation",
+  "type": "Edit",
+  "name": "Z Rotation",
+  "aid": "",
+  "value": "0\u00b0"
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/3-D Rotation",
+  "type": "Spinner",
+  "name": "Perspective",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/3-D Rotation",
+  "type": "Spinner",
+  "name": "Distance from ground",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/3-D Rotation",
+  "type": "Edit",
+  "name": "Distance from ground",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Text Effects/3-D Rotation",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Textbox/(initial)",
+  "type": "Spinner",
+  "name": "Left margin",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Textbox/(initial)",
+  "type": "Spinner",
+  "name": "Right margin",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Textbox/(initial)",
+  "type": "Spinner",
+  "name": "Top margin",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Textbox/(initial)",
+  "type": "Spinner",
+  "name": "Bottom margin",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Textbox/(initial)",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ },
+ {
+  "kind": "smartart",
+  "ctx": "pane:Text Options/Textbox/Text Box",
+  "type": "ScrollBar",
+  "name": "",
+  "aid": "",
+  "value": ""
+ }
+]

@@ -1,0 +1,139 @@
+[
+ {
+  "case": "svg_show",
+  "fill": "svg",
+  "three_d": false,
+  "xml": {
+   "sp3d": false,
+   "scene3d": false,
+   "bodyPr_3d": false,
+   "fill": [
+    "blipFill"
+   ]
+  }
+ },
+ {
+  "case": "svg_xps",
+  "fill": "svg",
+  "three_d": false,
+  "xml": {
+   "sp3d": false,
+   "scene3d": false,
+   "bodyPr_3d": false,
+   "fill": [
+    "blipFill"
+   ]
+  },
+  "xps": {
+   "paths": 5,
+   "imagebrush": 2,
+   "visualbrush": 0,
+   "lineargrad": 0,
+   "radialgrad": 0,
+   "transforms": [],
+   "images": [
+    "Documents/1/Metadata/Page1_Thumbnail.JPG",
+    "Documents/1/Resources/Images/1.PNG",
+    "Documents/1/Resources/Images/2.PNG"
+   ]
+  },
+  "mspdf": {
+   "drawings": 1,
+   "items": {
+    "re": 1
+   },
+   "images": 2
+  }
+ },
+ {
+  "case": "svg_3d",
+  "fill": "svg",
+  "three_d": true,
+  "xml": {
+   "sp3d": true,
+   "scene3d": true,
+   "bodyPr_3d": true,
+   "fill": [
+    "blipFill"
+   ]
+  }
+ },
+ {
+  "case": "png_3d",
+  "fill": "png",
+  "three_d": true,
+  "xml": {
+   "sp3d": true,
+   "scene3d": true,
+   "bodyPr_3d": true,
+   "fill": [
+    "blipFill"
+   ]
+  }
+ },
+ {
+  "case": "tile_3d",
+  "fill": "tile",
+  "three_d": true,
+  "xml": {
+   "sp3d": true,
+   "scene3d": true,
+   "bodyPr_3d": true,
+   "fill": [
+    "blipFill"
+   ]
+  }
+ },
+ {
+  "case": "pattern",
+  "fill": "pattern",
+  "three_d": false,
+  "xml": {
+   "sp3d": false,
+   "scene3d": false,
+   "bodyPr_3d": false,
+   "fill": [
+    "pattFill"
+   ]
+  }
+ },
+ {
+  "case": "linear",
+  "fill": "linear",
+  "three_d": false,
+  "xml": {
+   "sp3d": false,
+   "scene3d": false,
+   "bodyPr_3d": false,
+   "fill": [
+    "gradFill"
+   ]
+  }
+ },
+ {
+  "case": "pathgrad",
+  "fill": "pathgrad",
+  "three_d": false,
+  "xml": {
+   "sp3d": false,
+   "scene3d": false,
+   "bodyPr_3d": false,
+   "fill": [
+    "gradFill"
+   ]
+  }
+ },
+ {
+  "case": "pathgrad_3d",
+  "fill": "pathgrad",
+  "three_d": true,
+  "xml": {
+   "sp3d": true,
+   "scene3d": true,
+   "bodyPr_3d": true,
+   "fill": [
+    "gradFill"
+   ]
+  }
+ }
+]

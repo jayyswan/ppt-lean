@@ -1,0 +1,85 @@
+== picture
+picture tabs: ['Home', 'Speedrun', 'Insert', 'Draw', 'Design', 'Transitions', 'Animations', 'Slide Show', 'Record', 'Review', 'View', 'Developer', 'Help', 'Picture Format']
+  [picture/tab:Home] total controls so far 3
+  [picture/tab:Speedrun] total controls so far 5
+  [picture/tab:Insert] total controls so far 7
+  [picture/tab:Draw] total controls so far 9
+  [picture/tab:Design] total controls so far 11
+  [picture/tab:Transitions] total controls so far 15
+  [picture/tab:Animations] total controls so far 19
+  [picture/tab:Slide Show] total controls so far 21
+  [picture/tab:Record] total controls so far 23
+  [picture/tab:Review] total controls so far 25
+  [picture/tab:View] total controls so far 27
+  [picture/tab:Developer] total controls so far 29
+  [picture/tab:Help] total controls so far 31
+  [picture/tab:Picture Format] total controls so far 35
+picture pane tabs []
+== chart
+chart tabs: ['Sheet1']
+  [chart/tab:Sheet1] total controls so far 41
+chart pane tabs ['Chart Options', 'Text Options']
+  subtabs Chart Options ['Fill & Line', 'Effects', 'Size & Properties']
+  [chart/pane:Chart Options/Fill & Line/(initial)] total controls so far 43
+  section fail Designer IndexError('list index out of range')
+  [chart/pane:Chart Options/Fill & Line/Fill] total controls so far 45
+  [chart/pane:Chart Options/Fill & Line/Fill] total controls so far 47
+  [chart/pane:Chart Options/Fill & Line/Border] total controls so far 55
+  [chart/pane:Chart Options/Effects/(initial)] total controls so far 57
+  [chart/pane:Chart Options/Effects/Shadow] total controls so far 75
+  [chart/pane:Chart Options/Effects/Glow] total controls so far 84
+  [chart/pane:Chart Options/Effects/Soft Edges] total controls so far 90
+  [chart/pane:Chart Options/Effects/3-D Format] total controls so far 101
+  [chart/pane:Chart Options/Size & Properties/(initial)] total controls so far 103
+  [chart/pane:Chart Options/Size & Properties/Size] total controls so far 115
+  [chart/pane:Chart Options/Size & Properties/Position] total controls so far 119
+  subtabs Text Options ['Text Fill & Outline', 'Text Effects', 'Textbox']
+  [chart/pane:Text Options/Text Fill & Outline/(initial)] total controls so far 121
+  [chart/pane:Text Options/Text Fill & Outline/Text Fill] total controls so far 127
+  [chart/pane:Text Options/Text Fill & Outline/Text Outline] total controls so far 129
+  [chart/pane:Text Options/Text Effects/(initial)] total controls so far 131
+  [chart/pane:Text Options/Text Effects/Shadow] total controls so far 149
+  [chart/pane:Text Options/Text Effects/Reflection] total controls so far 164
+  [chart/pane:Text Options/Text Effects/Glow] total controls so far 173
+  [chart/pane:Text Options/Text Effects/Soft Edges] total controls so far 179
+  [chart/pane:Text Options/Text Effects/3-D Format] total controls so far 190
+  [chart/pane:Text Options/Text Effects/3-D Rotation] total controls so far 201
+  [chart/pane:Text Options/Textbox/(initial)] total controls so far 208
+  [chart/pane:Text Options/Textbox/Text Box] total controls so far 210
+  section fail Autofit IndexError('list index out of range')
+== smartart
+smartart tabs: ['Shape Options', 'Text Options']
+  [smartart/tab:Shape Options] total controls so far 211
+  [smartart/tab:Text Options] total controls so far 216
+smartart pane tabs ['Shape Options', 'Text Options']
+  subtabs Shape Options ['Fill & Line', 'Effects', 'Size & Properties']
+  [smartart/pane:Shape Options/Fill & Line/(initial)] total controls so far 217
+  [smartart/pane:Shape Options/Fill & Line/Fill] total controls so far 218
+  [smartart/pane:Shape Options/Fill & Line/Fill] total controls so far 219
+  [smartart/pane:Shape Options/Fill & Line/Line] total controls so far 220
+  [smartart/pane:Shape Options/Effects/(initial)] total controls so far 221
+  [smartart/pane:Shape Options/Effects/Shadow] total controls so far 238
+  [smartart/pane:Shape Options/Effects/Reflection] total controls so far 252
+  [smartart/pane:Shape Options/Effects/Glow] total controls so far 260
+  [smartart/pane:Shape Options/Effects/Soft Edges] total controls so far 265
+  [smartart/pane:Shape Options/Effects/3-D Format] total controls so far 275
+  [smartart/pane:Shape Options/Effects/3-D Rotation] total controls so far 285
+  [smartart/pane:Shape Options/Size & Properties/(initial)] total controls so far 286
+  [smartart/pane:Shape Options/Size & Properties/Size] total controls so far 297
+  [smartart/pane:Shape Options/Size & Properties/Position] total controls so far 300
+  [smartart/pane:Shape Options/Size & Properties/Text Box] total controls so far 305
+  subtabs Text Options ['Text Fill & Outline', 'Text Effects', 'Textbox']
+  [smartart/pane:Text Options/Text Fill & Outline/(initial)] total controls so far 306
+  [smartart/pane:Text Options/Text Fill & Outline/Text Fill] total controls so far 311
+  [smartart/pane:Text Options/Text Fill & Outline/Text Outline] total controls so far 312
+  [smartart/pane:Text Options/Text Effects/(initial)] total controls so far 313
+  [smartart/pane:Text Options/Text Effects/Shadow] total controls so far 330
+  [smartart/pane:Text Options/Text Effects/Reflection] total controls so far 344
+  [smartart/pane:Text Options/Text Effects/Glow] total controls so far 352
+  [smartart/pane:Text Options/Text Effects/Soft Edges] total controls so far 357
+  [smartart/pane:Text Options/Text Effects/3-D Format] total controls so far 367
+  [smartart/pane:Text Options/Text Effects/3-D Rotation] total controls so far 377
+  [smartart/pane:Text Options/Textbox/(initial)] total controls so far 382
+  [smartart/pane:Text Options/Textbox/Text Box] total controls so far 383
+  section fail Autofit IndexError('list index out of range')
+rows: 383

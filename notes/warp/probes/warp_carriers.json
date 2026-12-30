@@ -1,0 +1,156 @@
+{
+ "underline": {
+  "single": {
+   "flat": [
+    {
+     "n": 12,
+     "w": 338.7,
+     "h": 113.7,
+     "y": 145.9
+    }
+   ],
+   "warped": [
+    {
+     "n": 14,
+     "w": 559.9,
+     "h": 313.1,
+     "y": 197.2
+    }
+   ]
+  },
+  "wavy": {
+   "flat": [
+    {
+     "n": 18,
+     "w": 357.6,
+     "h": 113.7,
+     "y": 160.8
+    }
+   ],
+   "warped": [
+    {
+     "n": 20,
+     "w": 559.9,
+     "h": 315.7,
+     "y": 229.2
+    }
+   ]
+  },
+  "wavydouble": {
+   "flat": [
+    {
+     "n": 24,
+     "w": 348.6,
+     "h": 113.7,
+     "y": 166.6
+    }
+   ],
+   "warped": [
+    {
+     "n": 26,
+     "w": 559.9,
+     "h": 314.6,
+     "y": 242.4
+    }
+   ]
+  },
+  "strike": {
+   "flat": [
+    {
+     "n": 12,
+     "w": 338.7,
+     "h": 113.7,
+     "y": 145.9
+    }
+   ],
+   "warped": [
+    {
+     "n": 14,
+     "w": 559.9,
+     "h": 313.1,
+     "y": 197.2
+    }
+   ]
+  }
+ },
+ "bullet": {
+  "picture": {
+   "warped": [
+    {
+     "n": 15,
+     "w": 559.9,
+     "h": 317.2,
+     "y": 241.8
+    }
+   ]
+  },
+  "char": {
+   "warped": [
+    {
+     "n": 10,
+     "w": 360.7,
+     "h": 261.7,
+     "y": 217.2
+    },
+    {
+     "n": 5,
+     "w": 172.7,
+     "h": 245.2,
+     "y": 170.8
+    }
+   ]
+  }
+ },
+ "equation": {
+  "has_math": true,
+  "warp_kept": true,
+  "warp_value": 20
+ },
+ "export": {
+  "svg": {
+   "bytes": 3130,
+   "paths": 19,
+   "images": 0,
+   "clip": 2,
+   "patterns": 0
+  },
+  "pdf": {
+   "drawings": 19,
+   "items": {
+    "re": 1,
+    "l": 18
+   },
+   "images": 0,
+   "xobjects": 1
+  }
+ },
+ "misc": {
+  "highlight": {
+   "warped_subpaths": 3
+  },
+  "orient_up": {
+   "orientation": 2,
+   "warp": 20
+  },
+  "orient_down": {
+   "orientation": 3,
+   "warp": 20
+  },
+  "orient_stacked": {
+   "orientation": 5,
+   "warp": 20
+  },
+  "eq_frac": {
+   "warp": 8
+  },
+  "eq_sqrt": {
+   "warp": 8
+  },
+  "eq_brace": {
+   "warp": 8
+  },
+  "eq_box": {
+   "warp": 8
+  }
+ }
+}

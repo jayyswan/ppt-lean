@@ -1,0 +1,68 @@
+[
+ {
+  "route": "font",
+  "preset": "textArchUpPour",
+  "n_subpaths_flat": 1,
+  "n_subpaths_warped": 1,
+  "mode": "arclen",
+  "corner_max": 0.1088559042457538,
+  "corner_rms": 0.06083349277909606,
+  "edge_max": 6.233613334366718,
+  "edge_rms": 0.41898137454159473,
+  "ncorner": 13
+ },
+ {
+  "route": "dots",
+  "preset": "textArchUpPour",
+  "n_subpaths_flat": 25,
+  "n_subpaths_warped": 25,
+  "mode": "arclen",
+  "edge_rms": 0.31762289579182185,
+  "centroid_err_max": 0.5418826978020551,
+  "centroid_err_rms": 0.31762289579182185
+ },
+ {
+  "route": "font",
+  "preset": "textInflate",
+  "n_subpaths_flat": 1,
+  "n_subpaths_warped": 1,
+  "mode": "arclen",
+  "corner_max": 0.15097139326619902,
+  "corner_rms": 0.08748485111557949,
+  "edge_max": 9.82222808883881,
+  "edge_rms": 0.9785268709311791,
+  "ncorner": 13
+ },
+ {
+  "route": "dots",
+  "preset": "textInflate",
+  "n_subpaths_flat": 25,
+  "n_subpaths_warped": 25,
+  "mode": "arclen",
+  "edge_rms": 0.07751053812865875,
+  "centroid_err_max": 0.14840341593016973,
+  "centroid_err_rms": 0.07751053812865875
+ },
+ {
+  "route": "font",
+  "preset": "textWave1",
+  "n_subpaths_flat": 1,
+  "n_subpaths_warped": 1,
+  "mode": "arclen",
+  "corner_max": 1.1147719100483087,
+  "corner_rms": 0.6565810503190468,
+  "edge_max": 12.82058255690133,
+  "edge_rms": 1.8403619077315518,
+  "ncorner": 13
+ },
+ {
+  "route": "dots",
+  "preset": "textWave1",
+  "n_subpaths_flat": 25,
+  "n_subpaths_warped": 25,
+  "mode": "arclen",
+  "edge_rms": 0.6342498731288403,
+  "centroid_err_max": 0.9785912573383859,
+  "centroid_err_rms": 0.6342498731288403
+ }
+]
