@@ -114,6 +114,11 @@ conjugates of $u$) (§3). **Break point (F-mix):** families on which both
 projective classes move. A dimension count predicts none, but this is a
 heuristic and not a closure. If none exist, the route needs sporadic
 $J$-points of $C$.
+The isotrivial part of (F-mix) is the Möbius family $u=\mathsf M(\kappa)$,
+$t^2=\mathsf M'(\kappa')$, which cannot hold identically and is the first
+case to settle. Global Factors §§8.2–8.3 are audited
+([audit §5](../../Audit-Cyclic-Torsion-Frobenius.md)). So the implication
+from the point test to the wall for $P_{\rm Alg}$ is audited at every step.
 
 ### 2026-12-30 UTC · Torsion in the cyclic offset test, and prescribed Frobenius
 

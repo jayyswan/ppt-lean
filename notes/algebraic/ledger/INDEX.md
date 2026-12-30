@@ -9,7 +9,10 @@ Vary the integral generator $t$ of the input field $K$ together with a
 primitive, totally positive $u$ in an eligible real cyclic field $J$.
 Try to construct $w\in KJ$ with $w^2=1+ut^2$, or meet the norm test
 with its local conditions. The conjugates of $u$ would supply the
-offset settings [proof-review]. The missing step is producing such data.
+offset settings. The chain from this point test to the wall for
+$P_{\rm Alg}$ is now audited at every step
+([audit §5](../Audit-Cyclic-Torsion-Frobenius.md)). The missing step is
+producing such data.
 Extending the reduction to trinomial towers leaves that step open.
 
 **Current as of 2026-12-30 UTC** · [Research review and route comparison](../Wall-Review-2026-12-30.md) · [Prior index through 252f9b0](INDEX-history-2026-12-30.md)

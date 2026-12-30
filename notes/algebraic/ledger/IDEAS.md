@@ -14,8 +14,9 @@ Propositions F1–F2 (genus $1+2^{k-2}(k-3)$ and the reduction in F2).
 Next step on (F-mix): a height bound for sections of the
 non-isotrivial family $\mathcal C_r$ over a base of genus $\le1$. It
 must use that $n$ sections have square ratios, since $z=0$ is always a
-section. Treat the isotrivial sublocus (the points $1-1/r_\sigma$
-moving by one scalar) separately. [Prescribed Frobenius](../Wall-Prescribed-Frobenius.md)
+section. Treat the isotrivial sublocus separately. It is the Möbius family
+$u=\mathsf M(\kappa)$, $t^2=\mathsf M'(\kappa')$ of
+[Offset Families §4](../Wall-Offset-Families.md), the natural first case. [Prescribed Frobenius](../Wall-Prescribed-Frobenius.md)
 is now fully audited ([audit §3.1](../Audit-Cyclic-Torsion-Frobenius.md)).
 
 **2026-12-30 UTC · Front 4 · [Squarefree Trinomials](../Wall-Squarefree-Trinomials.md) [proof-review].**

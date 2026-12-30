@@ -202,6 +202,26 @@ non-isotrivial families over a base of genus at most one is the next
 tool to try. It would have to beat the fact that the trivial section
 $z=0$ always exists.
 
+*The isotrivial sublocus is the Möbius family.* In the original
+orientation, isotriviality means $-1/r_\sigma=\alpha+\beta\kappa_\sigma$
+with constants $\kappa_\sigma$, that is $u_\sigma=\mathsf M(\kappa_\sigma)$
+for one Möbius map $\mathsf M$ with coefficients in
+$\overline{\mathbb Q}(\Gamma)$. The same holds on the $t$ side with
+the roles of $i$ and $\sigma$ exchanged: for fixed $u$, the slots are
+points of $w_i^2=1+a_iB$ with $a_i=t_i^2$, a curve of genus $g_n$ over
+$\overline{\mathbb Q}(\Gamma)$. For a $\mathbb Q$-curve, $\kappa$
+can be taken in $J$ (resp. $K$), so these are the families
+$u=\mathsf M(\kappa)$, $t^2=\mathsf M'(\kappa')$ obtained by moving
+fixed elements by Möbius maps over $\mathbb Q(\Gamma)$. Scaling is the
+diagonal case. They cannot work identically in $(\kappa,\kappa')$.
+Indeed $1+\mathsf M(\kappa)\mathsf M'(\kappa')$ has numerator $N$
+bilinear and denominator $RR'$ with $R,R'$ linear. A square
+$NRR'$ in $\overline{\mathbb Q}(\Gamma)[\kappa,\kappa']$ forces
+$N=cRR'$, so $1+\mathsf M\mathsf M'$ is constant and one map is constant.
+Any Möbius family therefore uses the specific constants $\kappa_\sigma$
+and $\kappa'_i$. This sublocus is the first concrete case of (F-mix)
+to settle.
+
 *Dimension count* [heuristic, untested]. For rational curves with
 $\deg t_i=d$ and $\deg u_\sigma=e$, the parameters minus conditions
 are about

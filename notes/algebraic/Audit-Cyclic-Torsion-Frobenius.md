@@ -177,3 +177,42 @@ but this is not a proof that the strategies are impossible in general.
 Prescribed Frobenius is audited in full (§3.1). The offset point problem is unchanged: one needs a
 non-torsion class as in $(\ast)$. Fronts, CLAIMS and INDEX are updated
 accordingly.
+
+## 5. Global Factors §§8.2–8.3: verdict **sound** [proof-audited]
+
+Audited the same day because these two steps are the rest of the
+chain from the point test to the wall.
+
+* **§8.2.** At the bottom there are finitely many quadratic extensions
+  of $K$ unramified at all finite primes, and one inert prime kills
+  each. In the induction step the square classes form a nonzero
+  $\mathbb F_2[\operatorname{Gal}(E/F)]$-module with a fixed vector, so
+  $M/F$ is Galois of order four. Inertia at the ramified prime has order
+  two and differs from $\operatorname{Gal}(M/E)$, which excludes the
+  cyclic group. All inertia groups over that prime coincide. Then
+  $M^I/F$ is quadratic, unramified at every finite prime and split above
+  $T$, because those primes split in $E$ and then in $M$. Correct. Over
+  $\mathbb Q$ the list may be empty
+  ([Offset Families, Lemma R](Wall-Offset-Families.md)).
+* **§8.3.** $K$ has odd degree with an $n$-cycle, so $K\cap J=\mathbb Q$
+  and $[KJ:K]=m$. With $q$ inert in $K$ and $J$ totally ramified at $q$,
+  each step of the tower $KJ_i$ over $K$ is quadratic and ramified only
+  at the unique prime over $q$. It is split above $T$ because $T_0$
+  splits completely in $J$. Away from $S$, at integral $u$, at most one
+  slot factor of $1+ut^2$ has positive valuation, because the reduced
+  roots $-1/t_i^2$ are distinct and $S$ contains the discriminant. That
+  factor carries $v(D(u))$. At a pole every slot factor has valuation
+  $v(u)$, which is even because $n$ is odd. Near $0$ at $S\cup T_0$ the
+  element is a local square. Hence §8.2 gives (10). The $m$ conjugates
+  give $m\ge n+1$ distinct positive definite metrics. The weights
+  $c_\sigma/\sqrt{u^\sigma}$ and the readout follow §7.2, with the
+  frame identities of the same type as those re-verified in
+  [Prescribed Frobenius §4](Wall-Prescribed-Frobenius.md). Correct.
+
+**Chain status.** For $P_{\rm Alg}$ the following implication is now
+audited at every step: Prescribed Frobenius §§1–4, Global Factors
+§§8.2–8.3 and Cyclic Torsion. *If, in an unbounded set of odd degrees,
+every eligible totally real $S_n$ input $K$ of odd squarefree
+discriminant admits one admissible pair $(t,u)$ passing the point test
+of §8.3, then $P_{\rm Alg}=\mathbb R_{\rm alg}$.* The point test is
+the only missing step.
