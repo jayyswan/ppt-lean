@@ -1,4 +1,9 @@
-# Front 3: Decics ($\mathbb{Q}$ and $P$)
+# Front 3 · Decics (historical, paused)
+
+> **Current status.** [AllDecics](../../../../Pptc/Algebraic/Decic/AllDecics.lean#L39)
+> [Lean] covers every signature through degree ten over $P$. This front
+> records earlier methods. Its open cases and next steps predate that theorem.
+> See [INDEX](../INDEX.md) for the distinct $M$ and $M_8$ questions.
 
 > **Notation (2026-12-22, `AGENTS.md` §2.1):** text dated before 2026-12-22 writes $P$ for $P_{\mathrm{Alg}}$ (the algebraic PowerPoint-constructible numbers) and $P_{\mathrm{all}}$ for $P$ (all `PConstructible` reals). New entries use the new names.
 

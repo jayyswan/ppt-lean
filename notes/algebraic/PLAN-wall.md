@@ -1,5 +1,10 @@
 # PLAN-wall — next session(s): attack the main wall directly
 
+> **Navigation · 2026-12-30.** Read §0 for the research discipline and
+> [the ledger index](ledger/INDEX.md) for current priorities. The dated
+> assignments in §4 include completed work. See [the review](Wall-Review-2026-12-30.md)
+> before picking up one of them.
+
 > **Notation (2026-12-22, `AGENTS.md` §2.1):** text dated before 2026-12-22 writes $P$ for $P_{\mathrm{Alg}}$ (the algebraic PowerPoint-constructible numbers) and $P_{\mathrm{all}}$ for $P$ (all `PConstructible` reals). New entries use the new names.
 
 Written 2026-12-17 by Claude Code (Opus 5.5) at the user's request, after the decic B5 search
@@ -733,6 +738,12 @@ candidate for an L2 invariant.
 ---
 
 ## 4. The next session, step by step
+
+> **2026-12-30 update.** The [three-form search](Wall-MOG3-Search.md)
+> listed below has run. [Translation Gonality](Wall-Translation-Gonality.md)
+> gives the four-column example [exact] and a separate obstruction for
+> two fixed shifts [proof-review]. For the next arithmetic test use
+> [the review §4](Wall-Review-2026-12-30.md). Earlier assignments follow.
 
 > **NEXT SESSIONS (set 2026-12-22, [Wall-Review-2026-12-22](Wall-Review-2026-12-22.md) §6; Jason left the choice of direction to
 > that review). All wall effort goes to square certificates.** Supersedes the 2026-12-21 target below and the first-version

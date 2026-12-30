@@ -2,12 +2,16 @@
 
 > **Notation (2026-12-22, `AGENTS.md` §2.1):** text dated before 2026-12-22 writes $P$ for $P_{\mathrm{Alg}}$ (the algebraic PowerPoint-constructible numbers) and $P_{\mathrm{all}}$ for $P$ (all `PConstructible` reals). New entries use the new names.
 
-**Status:** **Highest-priority strategic front** (Jason's Dec 12 direction in Codex turn [171]: prioritize all-degree methods / unrestricted trinomials rather than spending all budget on degree-9-specific tricks that break above degree 10).
+**Main all-degree front.** See [INDEX](../INDEX.md) for current priorities
+and the [30 December review](../../Wall-Review-2026-12-30.md) for route
+comparisons. In historical summaries below, read the algebraic wall for
+$P$ as the wall for $P_{\rm Alg}$. Results using the full toolkit do
+not transfer automatically to $M$ or $M_8$.
 
 **Three nested questions:**
 - **(Q1) $M = \mathbb{R}_{\mathrm{alg}}$?** (MO 518307: closure of $L = \mathbb{R} \cap \mathbb{Q}^{\mathrm{solv}}$ under real roots of $x^n + ax + b$).
-- **(Q2) $M_8 = \mathbb{R}_{\mathrm{alg}}$?** ($M$ + real roots of all degree-$\le 8$ polynomials).
-- **(Q3) $P = \mathbb{R}_{\mathrm{alg}}$?** (Full PowerPoint toolkit of `Pptc/Defs.lean`).
+- **(Q2) $M_8=\mathbb R_{\rm alg}$?** Start at $L$ and iterate real trinomial roots and real roots through degree eight.
+- **(Q3) $P_{\rm Alg}=\mathbb R_{\rm alg}$?** Here $P_{\rm Alg}=P\cap\overline{\mathbb Q}$, with $P$ given by [Defs](../../../../Pptc/Defs.lean).
 
 ---
 
@@ -24,17 +28,19 @@ general (MS-C) and the totally real symmetric criterion open. Over
 $M_8$ only the four-trace reduction transfers. There is no new root
 conclusion for $M_8$ or $M$.
 
-Every one of these is **equivalent** to real closedness of $P$ (and the starred ones hold for $M$ and $M_8$ too, using only `F1` + `F2` trinomials!):
+The following list mixes equivalences with stronger sufficient hypotheses.
+Read the scope of each entry separately. Taylor's hypothesis is sufficient.
+The common PRC equivalence for $M,M_8,P_{\rm Alg}$ is S98.3. Asterisks mark uses of the trinomial operations alone.
 
-1. **`(MS-tr)`:** $\mathbb{Q}^{\mathrm{tr}} \subseteq P$ (`S81.1`, audited confirmed `S92.1`; `S92.2` proves $(B) \Rightarrow (A)$ using only `F1, F2` `*`).
-2. **`(MS-2)`:** Every polynomial over $P$ of degree $n \ge 10$ with $r = 1$ ($n$ odd) or $r = 2$ ($n$ even) real roots has its real roots in $P$ (`S91.1`, audited confirmed `S107.1`). *Price:* degree doubling — degree $2m$ at $r = 2$ contains all of degree $m$ (`S91.3`), so degree 18 contains every open nonic case.
+1. **`(MS-tr)`:** $\mathbb{Q}^{\mathrm{tr}} \subseteq P_{\rm Alg}$ (`S81.1`, audited confirmed `S92.1`; `S92.2` proves $(B) \Rightarrow (A)$ using only `F1, F2` `*`).
+2. **`(MS-2)`:** Every polynomial over $P_{\rm Alg}$ of degree $n \ge 10$ with $r = 1$ ($n$ odd) or $r = 2$ ($n$ even) real roots has its real roots in $P_{\rm Alg}$ (`S91.1`, audited confirmed `S107.1`). *Price:* degree doubling — degree $2m$ at $r = 2$ contains all of degree $m$ (`S91.3`), so restricting the signature alone gives no degree descent.
 3. **`(MS-C)` $\iff$ PRC:** Every geometrically integral curve over $F$ with a smooth real point has an $F$-point (`S91.2`, audited confirmed `S107.1`; uses only `F1, F2` `*`). **For any $F \subset \mathbb{R}_{\mathrm{alg}}$ closed under real trinomial roots: $F$ is real closed $\iff$ $F$ is PRC** (`S98.3`, audited `S121.5`).
 4. **`(MS-Sym)`:** $F$ absorbs real roots of every degree-$d \ge d_0$ polynomial with group $S_d$ over a number field inside $F$ (`S98.3`, `*`; also Codex S02 equivalence: $S_N$ with $r = 2$ or $r = N$, $N = k!$ suffices).
-5. **`(RG_S)`:** $P$ has no real Galois $S$-extension for any nonabelian simple $S$ with $m(S) \ge 9$ (`S82.1`, audited confirmed `S97.1`).
-6. **`(MS-43′)`:** Every twisted Chebyshev moment surface $M_{n,K}$ has a $P$-point with a real conjugate in $[-1,1]$ (`S43.1` → corrected `S43.1′` in `S102.1`; automatic for $r \ge 5$, `S102.2`).
+5. **`(RG_S)`:** $P_{\rm Alg}$ has no real Galois $S$-extension for any nonabelian simple $S$ with $m(S) \ge 9$ (`S82.1`, audited confirmed `S97.1`).
+6. **`(MS-43′)`:** Every twisted Chebyshev moment surface $M_{n,K}$ has a $P_{\rm Alg}$-point with a real conjugate in $[-1,1]$ (`S43.1` → corrected `S43.1′` in `S102.1`; automatic for $r \ge 5$, `S102.2`).
 7. **Affine quadratic systems `P_k` (`real-points.md` Thm B `[proof-review]`):** $M = \mathbb{R}_{\mathrm{alg}} \iff P_k$ for all $k$ (density of $M$-points on geometrically integral curves cut by $k$ quadrics in $k+1$ vars with a singular homogenized member). **$P_1, P_2, P_3$ are proved unconditionally over $M$**; an explicit quintic target becomes **34 quadrics in 35 variables** (`trace_quadrics.py`, `quadrics.json`).
-8a. **`(MS-Sym/Q)` (2026-12-18, `notes/algebraic/Wall-Sym.md`, `[proof-review]` on cited GJR17/JR18):** $F$ is real closed $\iff$ every totally real irreducible $f\in\mathbb Q[x]$ with $\mathrm{Gal}(f/\mathbb Q)\cong S_{\deg f}$ has **one** root in $F$ $\iff$ $\mathbb Q^{\rm tr}_{\rm symm}\subseteq F$ (the compositum of totally real $S_d$-Galois extensions of $\mathbb Q$ is PRC, by Geyer–Jarden–Razon's PSC theorem). The list is over $\mathbb Q$, independent of $F$, symmetric groups only. Cor. S3: for any $m$, degrees $d\ge m$ suffice, so the wall has no first open degree (source-reading of GJR17's "large $k$" quantifiers). Disproof shape: a $\mathbb Q$-family $h(T,Y)$ with $S_d$ monodromy whose totally real rational members on an interval are cofinitely missed by $F$. `*`
-8. **Taylor's question ($S = \{\infty\}$):** $\mathbb{Q}^{\mathrm{tr}} \cap \mathbb{Q}^{\mathrm{solv}}$ is PRC $\implies$ `(SR)` $\implies$ $M = M_8 = P = \mathbb{R}_{\mathrm{alg}}$ (strictly stronger than our goal; Lean conditional implication proved in `Pptc/Algebraic/Trinomial/TaylorHypothesis.lean` `[Lean]`).
+8. **`(MS-Sym/Q)` (2026-12-18, `notes/algebraic/Wall-Sym.md`, `[proof-review]` on cited GJR17/JR18):** $F$ is real closed $\iff$ every totally real irreducible $f\in\mathbb Q[x]$ with $\mathrm{Gal}(f/\mathbb Q)\cong S_{\deg f}$ has **one** root in $F$ $\iff$ $\mathbb Q^{\rm tr}_{\rm symm}\subseteq F$ (the compositum of totally real $S_d$-Galois extensions of $\mathbb Q$ is PRC, by Geyer–Jarden–Razon's PSC theorem). The list is over $\mathbb Q$, independent of $F$, symmetric groups only. Cor. S3: for any $m$, degrees $d\ge m$ suffice, so the wall has no first open degree (source-reading of GJR17's "large $k$" quantifiers). Disproof shape: a $\mathbb Q$-family $h(T,Y)$ with $S_d$ monodromy whose totally real rational members on an interval are cofinitely missed by $F$. `*`
+9. **Taylor's question** ($S=\{\infty\}$). PRC for $\mathbb{Q}^{\rm tr}\cap\mathbb{Q}^{\rm solv}$ would suffice via trinomial lifts [conditional]. [TaylorHypothesis](../../../../Pptc/Algebraic/Trinomial/TaylorHypothesis.lean#L243) [Lean] proves the implication from the stated lift hypothesis to PowerPoint constructibility. It does not prove Taylor's hypothesis.
 
 **Why a disproof is hard (`S98` Route 5 + Landscape §3):**
 - For full $P$ (which contains $\exp, \log, \text{trig}$), an unconditional disproof requires Schanuel-strength transcendence (not known even for $S_5$ quintics, Chow 1999).
@@ -92,7 +98,25 @@ All of these are **necessary conditions on restricted towers or map families** �
 
 ---
 
-## 4. Immediate Next Actions (Top Priority)
+## 4. Results and dated proposals
+
+### 2026-12-30 UTC · Translations and moving shifts
+
+[Translation Gonality §§1–5](../../Wall-Translation-Gonality.md) [proof-review],
+[replay](../../scripts/WALL_translation_gonality.py) [exact controls].
+Put the translation in the ambient quadrics. For $n\ge16$ distinct translates
+and nonconstant helper $t$, the projective square test forces
+$2\operatorname{gon} C\ge m(m+1)+2$, $m=\lfloor n/16\rfloor$.
+For $n\ge1024$ this excludes one helper of degree $\le n-5$ over a
+genus-one base in the fixed-shift translation setting, including the
+conjugate $S_n$ maps of §5. It leaves isolated arithmetic choices,
+moving $A,B$, (T3) and general (OG-τ) open.
+
+[§6](../../Wall-Translation-Gonality.md) [exact, proof-review] gives
+a $4\times4$ square array over $\overline{\mathbb Q}(z)$ with three
+moving shifts. Thus $F(8)\le1$. The general (MOG$_3$) remains open.
+See [INDEX](../INDEX.md) for recommendations. Older “next” lines below
+describe the state at their dates.
 
 ### 2026-12-30 UTC · Inside the constantterm section proof
 
@@ -499,15 +523,15 @@ No change to the wall status or the assertions for $M$ and $M_8$.
 [MOG3 Search](../../Wall-MOG3-Search.md). Evidence only. (MOG$_3$), (MOG$_3^s$) and the wall are unchanged.
 * **Search (filter, then [exact] confirmation).** (M1) Mordell–Weil combinations on $E'$ with square $Z$: 5,954 random rational families with 1, 2 or 3 built-in slots, about 209,000 classes, plus 105 third forms on the Theorem N2 family. No unforced square $Z$.
 * **Lemma G** [proof-review]. Galois-orbit slots (base change) transpose the problem: $m$ conjugate slots are an $L$-point of the genus-5 curve of four shifts. The cyclic polynomial ansatz ($m=3..6$) gives at most two moving forms.
-* **Decided** [exact]. Six honest slots over $\mathbb P^1$ with non-Möbius-constant forms (a $4\times3$ array), so any $F$ has $F(6)\le1$. The first open instance is a $4\times4$ array over $\overline{\mathbb Q}(\mu)$.
-* **Next.** Do not extend the search (drift stop). Option (b) of Moving Gonality §5, the proof attempt of (MOG$_3^s$) via the split Jacobian, should explain why arrays stop at $N=3$.
+* **Decided** [exact]. Six honest slots over $\mathbb P^1$ with non-Möbius-constant forms (a $4\times3$ array), so any $F$ has $F(6)\le1$. [Translation Gonality §6](../../Wall-Translation-Gonality.md) gives eight [exact].
+* **Update.** The suggested $N\le3$ cutoff is false. The remaining question is uniformity in the family, and the search is complete.
 
 ### 2026-12-23 · Offset Gonality for moving configurations: false for two forms (Claude Code)
 [Moving Gonality](../../Wall-Moving-Gonality.md) [proof-review], checks [exact]. No missing root; wall status unchanged.
 * **Theorem N.** The scheduled lemma, Offset Gonality Thm 1 for curves in the relative $\mathcal X_b$ over a moving configuration, is false for $b\le4$. Over $\mathbb P^1$ and for every $n$: (N1) one constant honest form with adapted slots; (N2) two honest positive definite forms, one moving ($X^2+1$, $X^2+\lambda(\mu)$), slots from Mordell–Weil multiples on an elliptic curve over $\mathbb Q(\mu)$; (N3) square slots over $\mathbb Q(\lambda)$ with (T1) honest for a degree-2 helper, so the Helper Gonality §6 bound fails at $k_t=2$. The pre-registered failure occurred, but globally (Mordell–Weil), not at collisions. Geometric only: the slots are not Galois conjugate.
 * **Repair (labelled).** Helper Gonality Thm A, Step 3, fails when $A+tB$ is a constant times a square (counterexample $b=4$, $k_t=2$, $n\ge24$). Holds for $k_t\ge4$ and off that case; the ES application and Cor. A3 are unaffected.
 * **Prop. D and the remaining statement.** For honest forms the dividing line is the genus of the curve of forms: $J\le2$ forms allow any $n$; $J\ge3$ non-Möbius-constant forms allow finitely many slots per family (Manin–Grauert); constant forms force $\operatorname{gon}\ge2^{J-3}$. The family node of Arena B now reads **(MOG$_3$; $F$)**: three honest forms on a curve of gonality $<F(n)$ are constant up to Möbius. $F\to\infty$ settles coupled slots (Lemma C) and (GC$^{\rm hw}$); $F(n)>(n-5)\operatorname{gon}\Gamma$ settles every ES helper family with both constant forms, whatever its weight. Break point (MOG$_3^s$): a bound on sections of non-isotrivial genus-5 families $c_jw_j^2=Q_j$ uniform in the number of singular fibres. This is (MOG$_3$) restated; recorded as the target.
-* **Next (wall).** Either a time-boxed counterexample search for (MOG$_3$) in the ES shape (points of the genus-one quotient $E'$ with square $Z$-coordinate; outcomes stated first), or a proof attempt of (MOG$_3^s$) using the split Jacobian. Alternative: (BP) of RU Families.
+* **Update 2026-12-30.** The time-boxed search above is complete. For three moving forms the split-Jacobian idea remains untested.
 
 ### 2026-12-23 · Arena B mechanisms decided in scope; two audits; toolkit escape (Claude Code, eight subagents)
 No missing root acquired; the wall status is unchanged. New proofs [proof-review] unless stated.

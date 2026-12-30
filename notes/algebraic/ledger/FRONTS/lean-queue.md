@@ -2,6 +2,11 @@
 
 > **Notation (2026-12-22, `AGENTS.md` §2.1):** text dated before 2026-12-22 writes $P$ for $P_{\mathrm{Alg}}$ (the algebraic PowerPoint-constructible numbers) and $P_{\mathrm{all}}$ for $P$ (all `PConstructible` reals). New entries use the new names.
 
+**Parked.** For current paths use [Pptc/INDEX.md](../../../../Pptc/INDEX.md).
+[AllDecics](../../../../Pptc/Algebraic/Decic/AllDecics.lean#L39) [Lean] covers
+the nonic and decic membership goals below, including priorities 1, 2, 4 and 7.
+The list records the older proposals. The earlier repository check follows.
+
 **Verified repository state (2026-12-14):** **Zero live `sorry`s outside `Scratch/`** across the entire algebraic library (all earlier grep matches were doc-comments).
 
 ---
@@ -10,7 +15,8 @@
 
 | Capability | Lean Module(s) | Headline Theorem(s) | Scope / Notes |
 | --- | --- | --- | --- |
-| **Core PowerPoint primitives** | `Pptc/Defs.lean`, `Curves.lean`, `Shapes/OffsetCurves.lean`, `TextBox.lean`, `Box*.lean` | `PConstructible`, `PConstructibleCurve` | Field operations, `poly_graph` ($\mathbb{Q}$, deg $\le 6$), `cubic_bezier`, `power_law`, `sine`, `exp_two`, `offset`, `text`, `restrict`, `inter_x/y`, box readouts |
+| **Core PowerPoint primitives** | `Pptc/Defs.lean`, `Curves.lean`, `Shapes/OffsetCurves.lean`, `TextBox.lean`, `Box*.lean` | `PConstructible`, `PConstructibleCurve` | Field operations, `poly_graph` ($P$, deg $\le 6$), `cubic_bezier`, `power_law`, `sine`, `exp_two`, `offset`, `text`, `restrict`, `inter_x/y`, box readouts |
+| **Degree through ten** | [AllDecics](../../../../Pptc/Algebraic/Decic/AllDecics.lean#L39) | `root_Pconstructible_deg10_coeffs` | All signatures over $P$ [Lean] |
 | **Degree $\le 7$ (all)** | `Pptc/Algebraic/DegreeSeven/` + `Pptc/Algebraic/AllSeptics.lean` | `root_Pconstructible_of_nonreal_root`, `root_Pconstructible_deg7_coeffs`, `root_Pconstructible_totallyReal_seven` | Full $P$-coefficient closure through degree 7 |
 | **Degree $8$ (all)** | `Pptc/Algebraic/AllOctics.lean` + `Algebraic/TotallyReal/Octics.lean` + `TotallyReal/Chain/` | `root_Pconstructible_deg8_coeffs`, `root_Pconstructible_totallyReal_eight` | Full $P$-coefficient closure through degree 8 (all signatures) |
 | **$P$-quartic graph (`T1`)** | `Pptc/Algebraic/Octic/QuarticPowerLaw.lean`, `Pptc/Algebraic/TotallyReal/RootExtraction.lean` | `quarticGraph_general_PConstructibleCurve`, `powerLaw_quartic_root_PConstructible` | Enables $x^n = \text{quartic}$ over $P$ |

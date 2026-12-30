@@ -4,18 +4,10 @@ This repository is the **single shared workspace** for all agents (OpenCode, Cod
 
 ## 1. Where to Start (Algebraic World)
 
-Read these two files first (~15 KB total), **not** the raw archives:
-
-0. **`notes/algebraic/PLAN-wall.md` §0 and §5 below (Wall Discipline)** — the current plan, which works on the main wall directly. Degree-specific fronts are paused (2026-12-17).
-
-1. `notes/algebraic/ledger/INDEX.md` — current frontier, status table across $M / M_8 / P$, active fronts, and cross-agent notes.
-2. One relevant front file in `notes/algebraic/ledger/FRONTS/`:
-   - `totally-real-nonics.md` — $A_9, S_9, \mathrm{PSL}(2,8), \mathrm{P\Gamma L}(2,8)$ totally real nonics (B5, Voight, $A_9$, P8, offsets, levels, two-squares)
-   - `nonics-over-P.md` — $A_9\ r=5$ ($\mathrm{PSp}_4(3)$, conics/$\Sigma$), $S_9\ r=7$ ($y^3=x^4$, M2), certified $r \le 3$
-   - `decics-over-Q.md` — decics over $\mathbb{Q}$ ($V_3$, $W_K$) and over $P_{\mathrm{Alg}}$ ($A_{10}$, $S_{10}$, $V_4$ Laurent lines)
-   - `trinomial-and-PRC.md` — all-degree frontier: $M$ (MO 518307), $M_8$, $P_{\mathrm{Alg}}$, `(MS-2)/(MS-C)/(MS-Sym)/(RG_S)`, decisive curves, G1, independent auxiliaries, sparse degrees, inverse trees, trace ladder
-   - `engines-and-ppt-primitives.md` — verified `Pptc/Defs.lean` toolkit rules, allowed/disallowed primitives, degree ladder
-   - `lean-queue.md` — exact Lean ground truth (`Pptc/*.lean`) vs formalization backlog (parked: no new formalization until there are real research results)
+1. Read [the research index](notes/algebraic/ledger/INDEX.md) first. It is the single source for current priorities, open questions by field and separate tracks. Follow the user's latest direction when choosing work.
+2. For wall research, read [PLAN-wall §0](notes/algebraic/PLAN-wall.md) and §5 below. Use the plan for methodology and the wall map. Treat dated “next session” blocks in older documents as historical proposals.
+3. Read the relevant section of [Front 4](notes/algebraic/ledger/FRONTS/trinomial-and-PRC.md) for all-degree work or [Front 5](notes/algebraic/ledger/FRONTS/engines-and-ppt-primitives.md) for primitives, then follow the source links. For the separate degree track start at [Beyond octics](notes/beyond-octics/README.md).
+4. Fronts 1–3 are paused historical references (§5.6). The formalization queue in Front 6 is parked. Use [the Lean module index](Pptc/INDEX.md) to locate actual declarations.
 
 Consult on demand:
 - `notes/algebraic/ledger/CLAIMS.md` — authoritative theorem, alias, and **retraction** registry (check before citing any older archive!).
@@ -54,8 +46,16 @@ Consult on demand:
 Before ending a research or formalization session:
 1. **Save new scripts** inside the repo (e.g. `notes/algebraic/scripts/`) — never leave durable code only in `/tmp` or external folders.
 2. **Append 5–15 lines** to `notes/algebraic/ledger/LOG/YYYY-MM.md` (date, agent/model, front, mechanism tested, outcome with epistemic tag, script/file paths).
-3. **Update only the touched `FRONTS/<front>.md`** (and `CLAIMS.md` if a new theorem, audit verdict, or retraction landed; `INDEX.md` if the frontier or priority order changed; `IDEAS.md` if leaving a handoff note, lead, or question for another agent or Jason).
+3. **Update only affected entries.** Keep the mathematical status and precise break point in the relevant `FRONTS/<front>.md`. Record new theorems, audit verdicts and retractions in `CLAIMS.md` first. Use `IDEAS.md` for unresolved leads, audit requests and questions. Update `INDEX.md` when the frontier, blocker or priority changes.
 4. **Never rewrite raw provenance** (`notes/imports/**` and frozen notes). Put corrections and supersessions in the ledger (`CLAIMS.md` and `FRONTS/*.md`).
+
+### 3.1. Ledger maintenance
+
+- **Keep the index short.** Aim for under 10 KB in UTF-8. Replace obsolete entries in place. Keep the current result, its scope and tag, the next unresolved step and a link to the evidence. Put proofs in research notes and chronological session summaries only in `LOG/YYYY-MM.md`. Link to the index from other documents instead of maintaining parallel priority lists.
+- **Mark changes of status.** Label a direction **completed**, **paused**, **abandoned** or **superseded** where it was proposed in the live ledger. Give the reason and link to the result or replacement. Remove stale tasks from the active list. Reserve `[RETRACTED]` for withdrawn claims. Distinguish abandoning a strategy from proving it impossible.
+- **Check consistency before finishing.** Compare affected index, front and claim entries against each other and the cited sources. For Lean claims inspect the declaration and its hypotheses in `Pptc/`, including coefficient field, degree and signature. Check primitives against `Pptc/Defs.lean`. Resolve discrepancies or flag the exact uncertainty and withhold the stronger claim. Check changed links and the index size.
+- **Limit unaudited dependencies.** Identify the `[proof-review]` steps a proposed result relies on. Prioritize independent audit of the earliest step whose failure would invalidate the chain before extending it further. Record the specific lemma and risk in `IDEAS.md` while pending. Keep downstream claims visibly qualified until those dependencies are checked.
+- **Review direction periodically.** When choosing a new priority or returning to the same blocker, compare recent log entries with the last substantive result. State what was decided, what became strictly easier and what still blocks the goal. If several sessions only restate the same gap, pause that approach and choose a different mechanism or audit. Record the decision in the log and update the current priority in the index.
 
 ## 4. Lean 4 Workflow Notes
 

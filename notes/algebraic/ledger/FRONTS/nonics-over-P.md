@@ -1,4 +1,9 @@
-# Front 2: Nonics over $P$ ($r \le 3$ Closed; $A_9\ r = 5$ and $S_9\ r = 7$ Open)
+# Front 2 · Nonics over the constructible field (historical, paused)
+
+> **Current status.** [AllDecics](../../../../Pptc/Algebraic/Decic/AllDecics.lean#L39)
+> [Lean] covers every signature through degree ten over $P$. This front
+> records earlier methods. Its open cases and next steps predate that theorem.
+> See [INDEX](../INDEX.md) for the distinct $M$ and $M_8$ questions.
 
 > **Notation (2026-12-22, `AGENTS.md` §2.1):** text dated before 2026-12-22 writes $P$ for $P_{\mathrm{Alg}}$ (the algebraic PowerPoint-constructible numbers) and $P_{\mathrm{all}}$ for $P$ (all `PConstructible` reals). New entries use the new names.
 
