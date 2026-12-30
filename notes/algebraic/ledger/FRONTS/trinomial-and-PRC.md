@@ -487,6 +487,13 @@ be known in $P$. Disjointness is not claimed for its normal closure.
 Nearby Poles still gives the $n-3$ rule for arbitrary supplied forms.
 No change to the wall status or the assertions for $M$ and $M_8$.
 
+### 2026-12-30 · Helper families in the Elliptic Shifts shape: the fixed elliptic curve (Claude Code)
+[Helper E0](../../Wall-Helper-E0.md) [proof-review]. No missing root; wall status unchanged.
+* **Lemma E.** With the two ES squares honest (constant $A\ne B$, witnesses over the base) every slot is a morphism $\Gamma\to E_0$. Rational bases cannot carry a moving generator in this shape, at any interpolation weight. Genus-one bases must be isogenous to $E_0$, slots $y_i+\alpha_i$.
+* **OG-Σ.** OG Theorem 1 holds for slots on any smooth curve with a fixed line bundle of degree $b$, same bound (the genus of the slot curve cancels from OG (1)). One branch-count point flagged for audit.
+* **Break point (OG-τ).** Translation families $Y_i=g(y_i+u)$: the class moves by $8u$ in ${\rm Pic}^0E_0$. Genus bound transfers (stronger), the stabiliser-field step of OG §3 does not. Mixed multipliers collide (Joint Families E3).
+* Also: Moving Gonality §4.3 cites Caporaso as $N(g,q'',s)$. The theorem is $N(q,g,d)$ in the modular degree, independent of $s$ (IDEAS 2026-12-30).
+
 ### 2026-12-23 · Offset Gonality for moving configurations: false for two forms (Claude Code)
 [Moving Gonality](../../Wall-Moving-Gonality.md) [proof-review], checks [exact]. No missing root; wall status unchanged.
 * **Theorem N.** The scheduled lemma, Offset Gonality Thm 1 for curves in the relative $\mathcal X_b$ over a moving configuration, is false for $b\le4$. Over $\mathbb P^1$ and for every $n$: (N1) one constant honest form with adapted slots; (N2) two honest positive definite forms, one moving ($X^2+1$, $X^2+\lambda(\mu)$), slots from Mordell–Weil multiples on an elliptic curve over $\mathbb Q(\mu)$; (N3) square slots over $\mathbb Q(\lambda)$ with (T1) honest for a degree-2 helper, so the Helper Gonality §6 bound fails at $k_t=2$. The pre-registered failure occurred, but globally (Mordell–Weil), not at collisions. Geometric only: the slots are not Galois conjugate.
