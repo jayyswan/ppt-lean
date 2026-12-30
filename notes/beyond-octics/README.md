@@ -51,6 +51,13 @@ $P_{\mathrm{all}}$ for $P$.
   $M_6(\Gamma_0(13))$ lands on $X^{14}=$ sextic (Macaulay ranks). Per curve,
   level 13 is degree 14 in signature (2, 6), three traces beyond the known four.
 
+- **Degree twelve, two real roots: the line route breaks [proof-review, numerical].**
+  [D12 two real](D12-two-real.md): a $P$-line in $V(p_1,p_3,p_5)$ would settle signature (2,5) through a
+  binary septic and the Bézier crossing with a sextic graph. Real lines form a smooth generic family of
+  dimension 8, so the real geometry gives no obstruction. The Witt route reaches only a doubly isotropic
+  $\mathbb P^1$, where four forms of degrees 3, 3, 4, 5 remain. Break point: a $P$-point on the curve of
+  lines through a $P$-point (degree $\le720$). Open.
+
 The original research summary below predates the change to `poly_graph`.
 Its open nonic and decic cases and statements that the graph rule is pending
 are superseded.
@@ -160,6 +167,11 @@ More generally **(Dn)** for degree $n$. (D9) would extend the current degree-8 t
   line in $\mathbb P(K_0)$ contains a point with $\le3$ distinct conjugate coordinates. So no $P$-line on $H_4(K)$ meets
   $\operatorname{Sing}H_4$, in any signature. With (C7): no $P$-line on $H_4(K)$ at $r=7$.
 - **(T-D_K) is open only at $r=5$** (smooth, Zariski-dense real lines). At $r=9$ it is false; at $r=7$ it is false given (C7).
+
+- **Composite crossing (2026-12-30, Claude):** a sextic graph against a rotated sextic graph reaches totally real
+  degree 12 in codimension 0 over $\mathbb R$ `[numerical]`. Fibres over a fixed generator have $1,19,330$ points for
+  $d=2,3,4$ `[exact mod p]`, so the route needs a $P$-point on a 10-dimensional variety (`Composite-crossing.md`). The count $n-12$ and the
+  degree-9 fibre were already in `algebraic/H1.md` and `algebraic/H-deg9.md`; see also `generalization/MUTUAL-GRAPHS.md`.
 
 ## Next steps
 

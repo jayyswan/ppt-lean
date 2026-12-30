@@ -487,6 +487,21 @@ be known in $P$. Disjointness is not claimed for its normal closure.
 Nearby Poles still gives the $n-3$ rule for arbitrary supplied forms.
 No change to the wall status or the assertions for $M$ and $M_8$.
 
+### 2026-12-30 · Helper families in the Elliptic Shifts shape: the fixed elliptic curve (Claude Code)
+[Helper E0](../../Wall-Helper-E0.md) [proof-review]. No missing root; wall status unchanged.
+* **Lemma E.** With the two ES squares honest (constant $A\ne B$, witnesses over the base) every slot is a morphism $\Gamma\to E_0$. Rational bases cannot carry a moving generator in this shape, at any interpolation weight. Genus-one bases must be isogenous to $E_0$, slots $y_i+\alpha_i$.
+* **OG-Σ.** OG Theorem 1 holds for slots on any smooth curve with a fixed line bundle of degree $b$, same bound (the genus of the slot curve cancels from OG (1)). Branch-count point checked in a second pass.
+* **Break point (OG-τ), then (T-E$_0$) §4.** Translation families $Y_i=g(y_i+u)$: the class moves by $8u$ in ${\rm Pic}^0E_0$. Genus bound transfers (stronger), the stabiliser-field step of OG §3 does not. Mixed multipliers collide (Joint Families E3).
+* **Audit (2026-12-30, [Helper E0 Audit](../../Wall-Helper-E0-Audit.md)).** Lemma E and the OG-Σ genus bound (incl. branch count) verified [proof-audited]; Lemma E's content was already in GF §1 / Joint Families E2 / Moving Gonality D3. The §2 'Consequence' (Thm A on Σ verbatim) is false as stated and fixed there (§2.3). Prop T [proof-review]: in the arithmetic non-CM case every family is a translation family, so (OG-τ)/(T-E$_0$) is the whole remaining case.
+* Also: Moving Gonality §4.3 cites Caporaso as $N(g,q'',s)$. The theorem is $N(q,g,d)$ in the modular degree, independent of $s$ (IDEAS 2026-12-30).
+
+### 2026-12-30 · (MOG$_3$) counterexample search, ES shape, gonality 1 (Claude Code)
+[MOG3 Search](../../Wall-MOG3-Search.md). Evidence only. (MOG$_3$), (MOG$_3^s$) and the wall are unchanged.
+* **Search (filter, then [exact] confirmation).** (M1) Mordell–Weil combinations on $E'$ with square $Z$: 5,954 random rational families with 1, 2 or 3 built-in slots, about 209,000 classes, plus 105 third forms on the Theorem N2 family. No unforced square $Z$.
+* **Lemma G** [proof-review]. Galois-orbit slots (base change) transpose the problem: $m$ conjugate slots are an $L$-point of the genus-5 curve of four shifts. The cyclic polynomial ansatz ($m=3..6$) gives at most two moving forms.
+* **Decided** [exact]. Six honest slots over $\mathbb P^1$ with non-Möbius-constant forms (a $4\times3$ array), so any $F$ has $F(6)\le1$. The first open instance is a $4\times4$ array over $\overline{\mathbb Q}(\mu)$.
+* **Next.** Do not extend the search (drift stop). Option (b) of Moving Gonality §5, the proof attempt of (MOG$_3^s$) via the split Jacobian, should explain why arrays stop at $N=3$.
+
 ### 2026-12-23 · Offset Gonality for moving configurations: false for two forms (Claude Code)
 [Moving Gonality](../../Wall-Moving-Gonality.md) [proof-review], checks [exact]. No missing root; wall status unchanged.
 * **Theorem N.** The scheduled lemma, Offset Gonality Thm 1 for curves in the relative $\mathcal X_b$ over a moving configuration, is false for $b\le4$. Over $\mathbb P^1$ and for every $n$: (N1) one constant honest form with adapted slots; (N2) two honest positive definite forms, one moving ($X^2+1$, $X^2+\lambda(\mu)$), slots from Mordell–Weil multiples on an elliptic curve over $\mathbb Q(\mu)$; (N3) square slots over $\mathbb Q(\lambda)$ with (T1) honest for a degree-2 helper, so the Helper Gonality §6 bound fails at $k_t=2$. The pre-registered failure occurred, but globally (Mordell–Weil), not at collisions. Geometric only: the slots are not Galois conjugate.
