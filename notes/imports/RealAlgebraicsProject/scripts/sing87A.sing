@@ -1,0 +1,13 @@
+// sing87A.sing: (a, c) with T_9 + a x + c = 256 q^2 r, q = x^3+q2x^2+q1x+q0, r = x^3+r2x^2+r1x+r0.
+ring R = 0, (q2,q1,q0,r2,r1,r0,a,c,x), dp;
+poly T9 = 256*x^9 - 576*x^7 + 432*x^5 - 120*x^3 + 9*x;
+poly q = x^3+q2*x^2+q1*x+q0; poly r = x^3+r2*x^2+r1*x+r0;
+poly F = T9 + a*x + c - 256*q^2*r;
+ideal I = coeffs(F, x);
+ring S = 0, (q2,q1,q0,r2,r1,r0,a,c), dp;
+ideal I = imap(R, I);
+ideal G = std(I);
+print(dim(G)); print(vdim(G));
+ideal E = eliminate(G, q2*q1*q0*r2*r1*r0);
+print(E);
+quit;

@@ -1,0 +1,107 @@
+# runs112.log (session 112, Dec 7, 2026; Main line G1 Phase A). Setup: apt-get install -y pari-gp pari-galdata; pip install --break-system-packages passagemath-gap cypari.
+
+## gp -q spec112.gp < /dev/null   (0.6 s)
+Phi_11: deg_x = 12, deg_y = 12, log10 max|coeff| = 127
+j(E) = 6912/31  disc(E) = [-1, 1; 2, 4; 31, 1]
+F = Phi_11(X, 6912/31): degree 12, irreducible 1, real roots 2
+log10 height of F: 144
+sign disc(F) = -1
+polredbest: x^12 + 22*x^10 - 220*x^9 - 165*x^8 + 528*x^7 - 2860*x^6 - 264*x^5 - 6105*x^4 + 20240*x^3 + 4246*x^2 - 2940*x - 237699
+real roots of polredbest model: [-2.9055195116364163185681047500236486386 + 0.E-38*I, 5.1871017775175539671750341885831171849 + 0.E-38*I]~
+division polynomial psi_11: degree 60, real roots 10
+cycle types mod p < 3000:
+  [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]  1
+  [10, 1, 1]  101
+  [11, 1]  36
+  [12]  66
+  [2, 2, 2, 2, 2, 1, 1]  22
+  [2, 2, 2, 2, 2, 2]  12
+  [3, 3, 3, 3]  33
+  [4, 4, 4]  29
+  [5, 5, 1, 1]  90
+  [6, 6]  35
+
+real	0m0.634s
+user	0m0.303s
+sys	0m0.364s
+
+## gp -q fib112.gp < /dev/null   (0.5 s)
+j = 0: repeated roots, gcd degree 8, distinct real roots 2
+j = 1728: repeated roots, gcd degree 6, distinct real roots 2
+j = 0: repeated roots, gcd degree 8, distinct real roots 2
+number of real roots (with multiplicity, Sturm) : count of j values = Mat(["2", 418])
+X_0(11) = 11a1: disc [-1, 1; 11, 5] (negative: one real component)
+
+## GAP: gap -q grp112.g < /dev/null   (1.1 s)
+|G| = 1320, |PSL| = 660
+involution class: in PSL false, fixed points 2, class size 66
+involution class: in PSL true, fixed points 0, class size 55
+complex conjugation c: cycle type [ 1, 2, 2, 1, 2, 2, 2 ]
+subgroups H containing c (one line per conjugacy class): [index = degree of re\
+al field, |H|, real places, structure, H-orbits on 12 points]
+[ 1, 1320, 1, "PSL(2,11) : C2", [ 12 ] ]
+[ 12, 110, 2, "C11 : C10", [ 11, 1 ] ]
+[ 55, 24, 5, "D24", [ 12 ] ]
+[ 55, 24, 5, "S4", [ 12 ] ]
+[ 60, 22, 2, "D22", [ 11, 1 ] ]
+[ 66, 20, 6, "D20", [ 10, 2 ] ]
+[ 110, 12, 5, "D12", [ 6, 6 ] ]
+[ 132, 10, 1, "C10", [ 10, 1, 1 ] ]
+[ 132, 10, 5, "D10", [ 5, 5, 2 ] ]
+[ 165, 8, 5, "D8", [ 4, 8 ] ]
+[ 220, 6, 5, "S3", [ 3, 6, 3 ] ]
+[ 330, 4, 5, "C2 x C2", [ 2, 4, 2, 4 ] ]
+[ 660, 2, 1, "C2", [ 1, 1, 2, 2, 2, 2, 2 ] ]
+
+## Audit of S48.1 + S48.2 (fresh background agent): python3 -u cert48.py r seed, (r, seed) = (1,1), (1,2), (3,1), (3,2) from /mnt/project/scripts_cert48.py, 0.2 s each
+=== r seed: 1 1
+r = 1, seed 1: float sample found at attempt 0; l* ~ -0.136247
+  Krawczyk [C1: Q* on V_3]: n = 3, radius 1.0e-40: K(X) in int(X) = True
+  Q* fixed coords (dyadic, 2^-60): [0, 2, 5, 6, 7, 8]; enclosure width 7.8e-61
+  kernel pivot determinant excludes 0: True
+  C2: l* in [-0.136247222364, -0.136247222364]; det sign change True; det' excludes 0 True; inertia left (2, 3), right (3, 2)  ->  member of inertia (2,2,1): True
+  Krawczyk [C3: v* on C_Q]: n = 3, radius 1.0e-30: K(X) in int(X) = True
+  C3: M*(T,T) in [0.0275928, 0.0275928] excludes 0: True; v* not the vertex: True
+  C4: k* in [-1.108327702000, -1.108327702000]; p4 sign change True; p4' excludes 0 True
+  y = Q* + k* v*: normalised p1..p5 = [np.float64(0.0), np.float64(0.0), np.float64(-0.0), np.float64(0.0), np.float64(-0.046044856878)]; real roots of charpoly 1
+CERTIFIED r = 1: True
+elapsed 0 s
+=== r seed: 1 2
+r = 1, seed 2: float sample found at attempt 0; l* ~ -0.159071
+  Krawczyk [C1: Q* on V_3]: n = 3, radius 1.0e-40: K(X) in int(X) = True
+  Q* fixed coords (dyadic, 2^-60): [0, 1, 2, 6, 7, 8]; enclosure width 7.8e-61
+  kernel pivot determinant excludes 0: True
+  C2: l* in [-0.159071361018, -0.159071361018]; det sign change True; det' excludes 0 True; inertia left (2, 3), right (3, 2)  ->  member of inertia (2,2,1): True
+  Krawczyk [C3: v* on C_Q]: n = 3, radius 1.0e-30: K(X) in int(X) = True
+  C3: M*(T,T) in [-0.0692737, -0.0692737] excludes 0: True; v* not the vertex: True
+  C4: k* in [-0.585508095441, -0.585508095441]; p4 sign change True; p4' excludes 0 True
+  y = Q* + k* v*: normalised p1..p5 = [np.float64(-0.0), np.float64(0.0), np.float64(-0.0), np.float64(-0.0), np.float64(0.0092182841)]; real roots of charpoly 1
+CERTIFIED r = 1: True
+elapsed 0 s
+=== r seed: 3 1
+r = 3, seed 1: float sample found at attempt 0; l* ~ -0.326864
+  Krawczyk [C1: Q* on V_3]: n = 3, radius 1.0e-40: K(X) in int(X) = True
+  Q* fixed coords (dyadic, 2^-60): [0, 1, 2, 4, 6, 7]; enclosure width 5.1e-61
+  kernel pivot determinant excludes 0: True
+  C2: l* in [-0.326864069998, -0.326864069998]; det sign change True; det' excludes 0 True; inertia left (2, 3), right (3, 2)  ->  member of inertia (2,2,1): True
+  Krawczyk [C3: v* on C_Q]: n = 3, radius 1.0e-30: K(X) in int(X) = True
+  C3: M*(T,T) in [0.546466, 0.546466] excludes 0: True; v* not the vertex: True
+  C4: k* in [0.143676740568, 0.143676740568]; p4 sign change True; p4' excludes 0 True
+  y = Q* + k* v*: normalised p1..p5 = [np.float64(0.0), np.float64(-0.0), np.float64(0.0), np.float64(-0.0), np.float64(0.02899475074)]; real roots of charpoly 3
+CERTIFIED r = 3: True
+elapsed 0 s
+=== r seed: 3 2
+r = 3, seed 2: float sample found at attempt 0; l* ~ 0.083983
+  Krawczyk [C1: Q* on V_3]: n = 3, radius 1.0e-40: K(X) in int(X) = True
+  Q* fixed coords (dyadic, 2^-60): [0, 1, 2, 6, 7, 8]; enclosure width 7.0e-61
+  kernel pivot determinant excludes 0: True
+  C2: l* in [0.083982576023, 0.083982576023]; det sign change True; det' excludes 0 True; inertia left (2, 3), right (3, 2)  ->  member of inertia (2,2,1): True
+  Krawczyk [C3: v* on C_Q]: n = 3, radius 1.0e-30: K(X) in int(X) = True
+  C3: M*(T,T) in [0.129564, 0.129564] excludes 0: True; v* not the vertex: True
+  C4: k* in [-0.421261266426, -0.421261266426]; p4 sign change True; p4' excludes 0 True
+  y = Q* + k* v*: normalised p1..p5 = [np.float64(0.0), np.float64(-0.0), np.float64(0.0), np.float64(-0.0), np.float64(0.210559842628)]; real roots of charpoly 3
+CERTIFIED r = 3: True
+elapsed 0 s
+
+## negative control: same script with the lambda and kappa intervals shifted off the root:
+##   sed -e 's/la, lb = lm - dl, lm + dl/la, lb = lm + 1000*dl, lm + 2000*dl/' -e 's/ka, kb = km - dk, km + dk/ka, kb = km + 1000*dk, km + 2000*dk/' cert48.py > ctl_shift.py   -> sign change False, CERTIFIED False

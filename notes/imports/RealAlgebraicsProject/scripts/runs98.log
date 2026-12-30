@@ -1,0 +1,65 @@
+# Session 98 runs (Dec 5, 2026)
+$ apt-get update && apt-get install -y pari-gp pari-galdata   # about a minute
+$ gp -q tri98.gp   # 3 s (integer box |a|, b <= 1500, n = 9, 11)
+sanity x^7-7x+3: L(7) = L(3,2)  real roots 3
+n = 9: irreducible square-disc trinomials in box a in [-1500,1500], b in [1,1500]: 20
+  first A9 r=1: x^9 + (-783)x + (1392)
+  tally: Mat(["A9 r=1", 20])
+n = 11: irreducible square-disc trinomials in box a in [-1500,1500], b in [1,1500]: 3
+  first A11 r=3: x^11 + (-1100)x + (1000)
+  tally: Mat(["A11 r=3", 3])
+
+real	0m2.786s
+user	0m2.748s
+sys	0m0.004s
+$ gp -q tri98b.gp   # 30 s (n = 9, w = m/k, |m| <= 400, k <= 40)
+  first A9 r=1: w = -400, s = -387260489/16777216
+n = 9, |m| <= 400, k <= 40: irreducible 19530, reducible 1
+  tally: Mat(["A9 r=1", 19530])
+
+real	0m29.593s
+user	0m25.370s
+sys	0m5.345s
+$ sed -e "s/^scan(9, 400, 40);/scan(11, 150, 12);/" tri98b.gp > tri98c.gp; gp -q tri98c.gp   # 2 s (n = 11)
+  first A11 r=3: w = -150, s = -285311693111/10000000000
+n = 11, |m| <= 150, k <= 12: irreducible 2242, reducible 1
+  tally: Mat(["A11 r=3", 2242])
+
+real	0m1.845s
+user	0m1.310s
+sys	0m0.746s
+$ pip install --break-system-packages passagemath-gap   # about a minute
+$ /usr/local/lib/python3.13/dist-packages/sage_wheels/bin/gap -q gen98.g   # 48 s
+n = 9: s0*s1*sinf = (), type(sinf) = [ ,,,,,, 1 ]
+  s-line monodromy is S_n: true
+  w-line monodromy = A_n: true; types [ [ ,,,,,,, 1 ], [ ,,,,,,, 1 ], 
+  [ ,, 2 ] ]
+  index 126, transitive false, (C2 x C2) : (C3 : S5): genus 33
+  index 84, transitive false, C3 : S6: genus 22
+  index 36, transitive false, S7: genus 10
+  index 9, transitive false, A8: genus 3
+  index 280, transitive true, (C3 x C3 x C3) : S4: genus 70
+  index 840, transitive true, (C3 x C3) : SL(2,3): genus 216
+  index 120, transitive true, PSL(2,8) : C3: genus 30
+  index 120, transitive true, PSL(2,8) : C3: genus 30
+n = 11: s0*s1*sinf = (), type(sinf) = [ ,,,,,,,, 1 ]
+  s-line monodromy is S_n: true
+  w-line monodromy = A_n: true; types [ [ ,,,,,,,,, 1 ], [ ,,,,,,,,, 1 ], 
+  [ ,,, 2 ] ]
+  index 462, transitive false, A5 : S6: genus 143
+  index 330, transitive false, (C2 x C2) : (C3 : S7): genus 103
+  index 165, transitive false, C3 : S8: genus 52
+  index 55, transitive false, S9: genus 18
+  index 11, transitive false, A10: genus 4
+  index 2520, transitive true, M11: genus 777
+  index 2520, transitive true, M11: genus 777
+$ gp -q dec98.gp   # under a second
+x^10 - x - 1: group S10, real roots 2, disc 10387420489 = [173, 1; 60042893, 1]
+x^10 - x^3 - 1: group S10, real roots 2, disc 10022235661 = Mat([10022235661, 1])
+x^5 - x - 1: S5, real roots 1
+x^6 - x - 1: S6, real roots 2
+x^7 - x - 1: S7, real roots 1
+x^8 - x - 1: S8, real roots 2
+x^9 - x - 1: S9, real roots 1
+x^10 - x - 1: S10, real roots 2
+x^11 - x - 1: S11, real roots 1

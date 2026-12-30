@@ -1,0 +1,38 @@
+# runs101.log (session 101, Dec 5). Workspace: 2 cores; pari-gp 2.15.4 + pari-galdata.
+
+## gp -q gen101.gp   (under a second)
+fact 5 U^3 + (3/11)U^2 + V^2, deg 9: S9 order 362880; real roots 1
+row E sigma E(t^2) + r, deg 9: S9 order 362880; real roots 5
+Bezier x Bezier, deg 9: S9 order 362880; real roots 1
+row G Y - Q(X), deg 12: S_12 (Dedekind; primes [19, 37, 43]); real roots 2
+egg x Q-quintic y = x^5 - x^3, deg 10: S10 order 3628800; real roots 2
+egg x general Q-quintic, deg 10: S10 order 3628800; real roots 0
+egg x Q-sextic, deg 12: S_12 (Dedekind; primes [19, 101, 163]); real roots 2
+row M2 Bezier x egg, deg 12: S_12 (Dedekind; primes [13, 89, 137]); real roots 4
+power y^3 = c x^4 x Bezier, deg 12: S_12 (Dedekind; primes [43, 101, 179]); real roots 4
+   through origin, deg 9: S9 order 362880; real roots 3
+power y^2 = c x^5 x Bezier, deg 15: S_15 (Dedekind; primes [43, 53, 179]); real roots 1
+   through origin, deg 13: S_13 (Dedekind; primes [7, 13, 17]); real roots 3
+power y^3 = c x^5 x Bezier, deg 15: S_15 (Dedekind; primes [73, 109, 157]); real roots 3
+   through origin, deg 12: S_12 (Dedekind; primes [31, 37, 73]); real roots 2
+power y^2 = c x^7 x Bezier, deg 21: S_21 (Dedekind; primes [47, 73, 109]); real roots 1
+   through origin, deg 19: S_19 (Dedekind; primes [127, 179, 257]); real roots 3
+power y^3 = c x^7 x Bezier, deg 21: S_21 (Dedekind; primes [7, 29, 83]); real roots 3
+   through origin, deg 18: S_18 (Dedekind; primes [31, 163, 241]); real roots 2
+power y^2 = c x^3 x Bezier, deg 9: S9 order 362880; real roots 1
+   through origin, deg 7: S7 order 5040; real roots 3
+power y^4 = c x^5 x Bezier, deg 15: S_15 (Dedekind; primes [7, 47, 67]); real roots 3
+   through origin, deg 11: S11 order 39916800; real roots 3
+row I Q-sextic x rotated P-quartic, deg 24: S_24 (Dedekind; primes [17, 53, 83]); real roots 2
+T2 odd engine t R(t^2) - e, deg 9: S9 order 362880; real roots 3
+
+## gp -q pow101.gp   (5.1 s)
+rows tested: 342; not shown S_n: 0
+
+## gp -q off101.gp   (under a second)
+offset Bezier x line, deg 10: S10 order 3628800; real roots 2
+offset Bezier x Q-quadratic graph, deg 20: S_20 (Dedekind); real roots 6
+
+## gp -q ctl101.gp   (under a second; control: the Dedekind test must reject a PSL(2,8) nonic)
+PSL(2,8) control: L(9)=PSL(2,8) -> not shown S_n [17, 0, 0]
+S_9 control x^9+3x+5: S_n

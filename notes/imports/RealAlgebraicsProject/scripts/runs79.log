@@ -1,0 +1,173 @@
+### margin79.py 5 1 2 3 4 11
+seed 1 #0: res 7e-14 sigs ((1, 3), (2, 2)) tri 8.1e-03 quad 3.9e-14 |Stab| 2 
+seed 1 #7: res 4e-14 sigs ((3, 1), (3, 1)) tri 2.8e-02 quad 4.8e-14 |Stab| 2 
+seed 1 #9: res 6e-16 sigs ((3, 1), (3, 1)) tri 1.1e-15 quad 4.7e-16 |Stab| 1 
+seed 2 #0: res 4e-16 sigs ((4, 0), (4, 0)) tri 5.6e-03 quad 1.7e-05 |Stab| 1 
+seed 2 #4: res 7e-16 sigs ((1, 3), (1, 3)) tri 8.6e-16 quad 4.7e-16 |Stab| 1 
+seed 2 #5: res 7e-14 sigs ((2, 2), (2, 2)) tri 1.0e-12 quad 3.1e-13 |Stab| 1 
+seed 2 #13: res 1e-15 sigs ((3, 1), (3, 1)) tri 1.7e-16 quad 1.7e-17 |Stab| 8 
+seed 2 #25: res 3e-16 sigs ((4, 0), (4, 0)) tri 1.5e-02 quad 5.3e-03 |Stab| 1 CLEAN
+seed 3 #0: res 7e-12 sigs ((2, 2), (2, 2)) tri 1.5e-07 quad 3.5e-11 |Stab| 1 
+seed 3 #8: res 7e-16 sigs ((1, 3), (1, 3)) tri 5.2e-16 quad 8.5e-17 |Stab| 1 
+seed 3 #18: res 9e-16 sigs ((1, 3), (1, 3)) tri 2.5e-16 quad 8.5e-17 |Stab| 1 
+seed 3 #19: res 1e-14 sigs ((1, 3), (1, 3)) tri 2.2e-13 quad 1.3e-13 |Stab| 1 
+seed 3 #22: res 7e-12 sigs ((2, 2), (2, 2)) tri 4.7e-06 quad 9.9e-09 |Stab| 1 
+seed 3 #25: res 9e-15 sigs ((1, 3), (1, 3)) tri 5.7e-02 quad 2.0e-15 |Stab| 2 
+seed 3 #26: res 9e-15 sigs ((3, 1), (3, 1)) tri 1.1e-14 quad 6.0e-15 |Stab| 2 
+seed 3 #28: res 5e-16 sigs ((3, 1), (3, 1)) tri 2.8e-17 quad 1.3e-18 |Stab| 1 
+seed 4 #10: res 3e-14 sigs ((1, 3), (1, 3)) tri 2.2e-13 quad 5.3e-14 |Stab| 1 
+seed 4 #11: res 1e-15 sigs ((1, 3), (1, 3)) tri 1.0e-01 quad 6.1e-09 |Stab| 2 
+seed 4 #13: res 3e-14 sigs ((2, 2), (2, 2)) tri 2.9e-02 quad 1.6e-09 |Stab| 2 
+seed 4 #18: res 1e-11 sigs ((2, 2), (2, 2)) tri 1.4e-06 quad 1.6e-10 |Stab| 1 
+seed 4 #19: res 5e-15 sigs ((1, 2), (1, 2)) tri 5.8e-15 quad 1.1e-15 |Stab| 2 
+seed 4 #24: res 1e-14 sigs ((2, 2), (3, 1)) tri 3.9e-13 quad 6.0e-14 |Stab| 1 
+seed 4 #34: res 8e-14 sigs ((2, 2), (2, 2)) tri 4.9e-07 quad 1.1e-14 |Stab| 1 
+seed 11 #4: res 5e-12 sigs ((2, 2), (2, 2)) tri 1.3e-05 quad 8.1e-12 |Stab| 2 
+seed 11 #9: res 8e-15 sigs ((1, 3), (1, 3)) tri 9.0e-02 quad 7.8e-09 |Stab| 1 
+seed 11 #13: res 6e-16 sigs ((3, 1), (3, 1)) tri 8.2e-02 quad 2.9e-16 |Stab| 2 
+seed 11 #33: res 2e-13 sigs ((2, 2), (2, 2)) tri 7.7e-13 quad 2.7e-13 |Stab| 1 
+seed 11 #46: res 6e-14 sigs ((3, 1), (3, 1)) tri 1.0e-01 quad 2.8e-09 |Stab| 1 
+seed 11 #56: res 7e-16 sigs ((1, 3), (1, 3)) tri 7.3e-16 quad 1.6e-16 |Stab| 1 
+seed 11 #60: res 1e-15 sigs ((2, 2), (3, 1)) tri 5.2e-15 quad 1.3e-15 |Stab| 2 
+seed 11 #65: res 7e-16 sigs ((3, 1), (3, 1)) tri 4.8e-16 quad 1.8e-16 |Stab| 1 
+seed 11 #68: res 7e-16 sigs ((3, 1), (3, 1)) tri 1.7e-15 quad 3.0e-17 |Stab| 1 
+seed 11 #75: res 1e-14 sigs ((2, 2), (3, 1)) tri 1.3e-02 quad 2.3e-14 |Stab| 2 
+seed 11 #80: res 8e-16 sigs ((3, 1), (3, 1)) tri 7.1e-16 quad 1.2e-16 |Stab| 1 
+seed 11 #91: res 4e-14 sigs ((2, 1), (2, 1)) tri 3.6e-14 quad 6.7e-15 |Stab| 1 
+seed 11 #93: res 3e-14 sigs ((3, 1), (3, 1)) tri 2.5e-12 quad 1.2e-12 |Stab| 1 
+seed 11 #103: res 8e-16 sigs ((2, 2), (2, 2)) tri 7.1e-09 quad 9.0e-17 |Stab| 2 
+seed 11 #110: res 4e-16 sigs ((0, 4), (0, 4)) tri 6.5e-17 quad 1.7e-17 |Stab| 8 
+seed 11 #114: res 5e-16 sigs ((1, 3), (1, 3)) tri 8.4e-16 quad 1.9e-17 |Stab| 1 
+seed 11 #117: res 3e-14 sigs ((2, 2), (2, 2)) tri 1.0e-03 quad 1.6e-14 |Stab| 2 
+seed 11 #123: res 3e-14 sigs ((2, 2), (2, 2)) tri 6.3e-15 quad 1.3e-15 |Stab| 2 
+seed 11 #124: res 9e-14 sigs ((3, 1), (3, 1)) tri 2.2e-13 quad 9.2e-14 |Stab| 1 
+seed 11 #130: res 9e-16 sigs ((2, 2), (3, 1)) tri 6.2e-02 quad 2.7e-16 |Stab| 2 
+seed 11 #138: res 2e-14 sigs ((3, 1), (3, 1)) tri 9.0e-03 quad 3.1e-14 |Stab| 2 
+seed 11 #142: res 3e-14 sigs ((2, 2), (2, 2)) tri 7.9e-13 quad 3.0e-13 |Stab| 1 
+seed 11 #157: res 3e-10 sigs ((1, 3), (1, 3)) tri 5.4e-03 quad 1.4e-09 |Stab| 1 
+seed 11 #159: res 6e-16 sigs ((1, 3), (2, 2)) tri 9.7e-02 quad 1.9e-17 |Stab| 2 
+r = 5 tally (signatures, clean): {(((1, 3), (2, 2)), np.False_): 2, (((3, 1), (3, 1)), np.False_): 13, (((4, 0), (4, 0)), np.False_): 1, (((1, 3), (1, 3)), np.False_): 11, (((2, 2), (2, 2)), np.False_): 12, (((4, 0), (4, 0)), True): 1, (((1, 2), (1, 2)), np.False_): 1, (((2, 2), (3, 1)), np.False_): 4, (((2, 1), (2, 1)), np.False_): 1, (((0, 4), (0, 4)), np.False_): 1}
+### margin79.py 7 1 2 3 11
+seed 1 #5: res 1e-12 sigs ((3, 1), (3, 1)) tri 1.9e-05 quad 2.6e-10 |Stab| 1 
+seed 2 #0: res 3e-16 sigs ((3, 1), (3, 1)) tri 3.4e-16 quad 1.1e-16 |Stab| 1 
+seed 2 #2: res 1e-13 sigs ((3, 1), (3, 1)) tri 9.1e-07 quad 9.8e-08 |Stab| 1 
+seed 2 #7: res 4e-12 sigs ((2, 2), (2, 2)) tri 1.8e-11 quad 6.6e-12 |Stab| 2 
+seed 2 #10: res 7e-16 sigs ((1, 3), (1, 3)) tri 1.5e-15 quad 4.1e-16 |Stab| 1 
+seed 2 #12: res 7e-13 sigs ((2, 2), (2, 2)) tri 2.4e-12 quad 1.0e-12 |Stab| 2 
+seed 2 #26: res 3e-13 sigs ((2, 2), (2, 2)) tri 1.7e-11 quad 1.6e-12 |Stab| 1 
+seed 2 #33: res 2e-14 sigs ((3, 1), (3, 1)) tri 1.3e-13 quad 2.1e-15 |Stab| 1 
+seed 2 #34: res 9e-16 sigs ((3, 1), (3, 1)) tri 1.2e-15 quad 1.2e-17 |Stab| 1 
+seed 3 #2: res 1e-15 sigs ((1, 3), (1, 3)) tri 3.8e-15 quad 2.0e-17 |Stab| 1 
+seed 3 #4: res 4e-14 sigs ((2, 2), (2, 2)) tri 3.0e-13 quad 6.3e-14 |Stab| 3 
+seed 3 #5: res 5e-14 sigs ((3, 1), (3, 1)) tri 7.2e-08 quad 5.9e-14 |Stab| 2 
+seed 3 #6: res 5e-16 sigs ((3, 1), (3, 1)) tri 4.2e-16 quad 1.1e-16 |Stab| 1 
+seed 3 #7: res 9e-16 sigs ((1, 3), (1, 3)) tri 1.3e-15 quad 4.4e-16 |Stab| 1 
+seed 3 #10: res 6e-16 sigs ((3, 1), (3, 1)) tri 3.0e-16 quad 6.6e-17 |Stab| 1 
+seed 3 #14: res 4e-14 sigs ((3, 1), (3, 1)) tri 7.9e-07 quad 2.8e-09 |Stab| 2 
+seed 3 #17: res 4e-14 sigs ((3, 1), (3, 1)) tri 3.0e-13 quad 1.2e-14 |Stab| 2 
+seed 3 #19: res 6e-16 sigs ((1, 3), (1, 3)) tri 2.9e-16 quad 8.9e-17 |Stab| 1 
+seed 3 #20: res 1e-15 sigs ((3, 1), (3, 1)) tri 1.6e-16 quad 1.8e-17 |Stab| 1 
+seed 3 #21: res 4e-13 sigs ((2, 2), (2, 2)) tri 3.1e-13 quad 1.6e-13 |Stab| 2 
+seed 3 #25: res 6e-16 sigs ((1, 3), (1, 3)) tri 3.7e-16 quad 5.1e-17 |Stab| 1 
+seed 3 #26: res 5e-16 sigs ((3, 1), (3, 1)) tri 3.5e-17 quad 3.1e-18 |Stab| 1 
+seed 3 #30: res 6e-16 sigs ((1, 3), (1, 3)) tri 9.6e-16 quad 4.2e-17 |Stab| 1 
+seed 3 #32: res 6e-16 sigs ((3, 1), (3, 1)) tri 3.7e-02 quad 5.8e-17 |Stab| 2 
+seed 3 #36: res 5e-16 sigs ((3, 1), (3, 1)) tri 7.7e-17 quad 0.0e+00 |Stab| 1 
+seed 11 #12: res 2e-13 sigs ((2, 2), (2, 2)) tri 1.1e-13 quad 2.1e-15 |Stab| 24 
+seed 11 #16: res 9e-16 sigs ((3, 1), (3, 1)) tri 6.1e-02 quad 2.0e-03 |Stab| 1 CLEAN
+seed 11 #20: res 8e-16 sigs ((1, 3), (1, 3)) tri 6.1e-03 quad 5.6e-04 |Stab| 1 
+seed 11 #22: res 4e-14 sigs ((2, 2), (2, 2)) tri 2.5e-13 quad 5.1e-14 |Stab| 3 
+seed 11 #26: res 4e-13 sigs ((2, 2), (2, 2)) tri 9.5e-13 quad 1.1e-13 |Stab| 2 
+seed 11 #27: res 3e-13 sigs ((2, 2), (2, 2)) tri 1.4e-12 quad 7.5e-14 |Stab| 16 
+seed 11 #29: res 6e-13 sigs ((2, 2), (2, 2)) tri 7.3e-13 quad 2.0e-13 |Stab| 8 
+seed 11 #34: res 2e-14 sigs ((1, 3), (1, 3)) tri 1.9e-08 quad 4.2e-14 |Stab| 2 
+seed 11 #38: res 5e-16 sigs ((3, 1), (3, 1)) tri 8.8e-17 quad 2.0e-17 |Stab| 1 
+seed 11 #57: res 3e-16 sigs ((3, 1), (3, 1)) tri 8.2e-16 quad 4.8e-17 |Stab| 1 
+seed 11 #60: res 6e-14 sigs ((2, 2), (2, 2)) tri 8.3e-14 quad 3.0e-14 |Stab| 1 
+seed 11 #61: res 3e-14 sigs ((1, 3), (1, 3)) tri 2.8e-07 quad 4.6e-08 |Stab| 1 
+seed 11 #70: res 3e-16 sigs ((3, 1), (3, 1)) tri 3.0e-16 quad 4.8e-17 |Stab| 1 
+seed 11 #71: res 8e-16 sigs ((1, 3), (1, 3)) tri 6.5e-16 quad 2.3e-17 |Stab| 1 
+seed 11 #77: res 1e-12 sigs ((2, 2), (2, 2)) tri 1.1e-11 quad 4.6e-12 |Stab| 1 
+seed 11 #84: res 6e-16 sigs ((3, 1), (3, 1)) tri 1.9e-15 quad 1.3e-17 |Stab| 1 
+seed 11 #93: res 2e-13 sigs ((3, 1), (3, 1)) tri 3.1e-06 quad 7.0e-13 |Stab| 2 
+seed 11 #98: res 8e-16 sigs ((1, 3), (1, 3)) tri 2.2e-02 quad 3.2e-03 |Stab| 1 CLEAN
+seed 11 #103: res 2e-13 sigs ((4, 0), (4, 0)) tri 3.0e-07 quad 1.5e-08 |Stab| 1 
+seed 11 #104: res 7e-16 sigs ((1, 3), (1, 3)) tri 1.1e-02 quad 8.3e-04 |Stab| 1 
+seed 11 #106: res 4e-13 sigs ((2, 2), (2, 2)) tri 1.0e-11 quad 1.0e-14 |Stab| 1 
+seed 11 #108: res 6e-14 sigs ((1, 3), (1, 3)) tri 2.2e-12 quad 8.9e-13 |Stab| 1 
+seed 11 #112: res 4e-13 sigs ((2, 2), (2, 2)) tri 2.1e-11 quad 4.0e-13 |Stab| 2 
+seed 11 #120: res 3e-13 sigs ((2, 2), (2, 2)) tri 6.3e-13 quad 1.5e-14 |Stab| 12 
+seed 11 #121: res 3e-15 sigs ((2, 2), (2, 2)) tri 3.9e-16 quad 7.0e-17 |Stab| 46 
+seed 11 #128: res 1e-13 sigs ((2, 2), (2, 2)) tri 3.2e-12 quad 1.4e-13 |Stab| 1 
+seed 11 #133: res 4e-11 sigs ((1, 3), (1, 3)) tri 2.1e-04 quad 5.1e-11 |Stab| 1 
+seed 11 #135: res 7e-14 sigs ((0, 3), (0, 4)) tri 1.9e-13 quad 1.1e-14 |Stab| 1 
+seed 11 #140: res 2e-13 sigs ((2, 2), (2, 2)) tri 6.4e-12 quad 4.6e-13 |Stab| 2 
+seed 11 #142: res 3e-11 sigs ((3, 1), (3, 1)) tri 1.0e-03 quad 1.2e-05 |Stab| 1 
+seed 11 #145: res 2e-13 sigs ((2, 2), (2, 2)) tri 1.1e-12 quad 5.9e-15 |Stab| 1 
+seed 11 #156: res 1e-15 sigs ((3, 1), (3, 1)) tri 9.9e-16 quad 5.7e-17 |Stab| 1 
+seed 11 #157: res 4e-16 sigs ((1, 3), (1, 3)) tri 1.8e-15 quad 1.0e-17 |Stab| 1 
+seed 11 #159: res 2e-13 sigs ((2, 2), (2, 2)) tri 5.8e-12 quad 2.7e-13 |Stab| 2 
+r = 7 tally (signatures, clean): {(((3, 1), (3, 1)), np.False_): 21, (((2, 2), (2, 2)), np.False_): 20, (((1, 3), (1, 3)), np.False_): 14, (((3, 1), (3, 1)), True): 1, (((1, 3), (1, 3)), True): 1, (((4, 0), (4, 0)), np.False_): 1, (((0, 3), (0, 4)), np.False_): 1}
+### margin79.py 1 1
+seed 1 #0: res 1e-15 sigs ((2, 2), (3, 1)) tri 8.9e-17 quad 3.5e-18 |Stab| 10 
+seed 1 #1: res 6e-16 sigs ((2, 2), (2, 2)) tri 4.9e-02 quad 6.6e-17 |Stab| 1 
+seed 1 #4: res 6e-16 sigs ((2, 2), (2, 2)) tri 3.0e-16 quad 3.7e-17 |Stab| 1 
+seed 1 #5: res 8e-16 sigs ((2, 2), (3, 1)) tri 1.3e-16 quad 7.2e-18 |Stab| 1 
+seed 1 #6: res 7e-16 sigs ((1, 3), (1, 3)) tri 4.5e-02 quad 2.3e-16 |Stab| 2 
+seed 1 #7: res 3e-12 sigs ((1, 2), (1, 3)) tri 1.0e-04 quad 7.1e-06 |Stab| 1 
+seed 1 #9: res 9e-16 sigs ((1, 3), (2, 2)) tri 7.3e-02 quad 8.7e-17 |Stab| 2 
+seed 1 #13: res 6e-16 sigs ((1, 3), (3, 1)) tri 2.9e-02 quad 1.2e-16 |Stab| 4 
+r = 1 tally (signatures, clean): {(((2, 2), (3, 1)), np.False_): 2, (((2, 2), (2, 2)), np.False_): 2, (((1, 3), (1, 3)), np.False_): 1, (((1, 2), (1, 3)), np.False_): 1, (((1, 3), (2, 2)), np.False_): 1, (((1, 3), (3, 1)), np.False_): 1}
+### margin79.py 3 1
+seed 1 #1: res 3e-10 sigs ((1, 3), (1, 3)) tri 1.4e-02 quad 2.7e-04 |Stab| 1 
+seed 1 #3: res 4e-16 sigs ((2, 2), (2, 2)) tri 4.0e-02 quad 1.2e-18 |Stab| 2 
+seed 1 #5: res 8e-15 sigs ((2, 1), (3, 0)) tri 8.7e-15 quad 1.8e-15 |Stab| 1 
+seed 1 #7: res 1e-14 sigs ((2, 2), (2, 2)) tri 1.3e-13 quad 2.3e-15 |Stab| 1 
+seed 1 #13: res 7e-16 sigs ((2, 0), (2, 2)) tri 6.9e-02 quad 2.2e-02 |Stab| 1 CLEAN
+seed 1 #15: res 7e-16 sigs ((1, 3), (1, 3)) tri 6.1e-16 quad 8.5e-17 |Stab| 2 
+seed 1 #16: res 8e-16 sigs ((3, 1), (3, 1)) tri 2.8e-02 quad 7.6e-17 |Stab| 2 
+seed 1 #19: res 6e-16 sigs ((3, 1), (3, 1)) tri 2.0e-16 quad 4.1e-17 |Stab| 1 
+r = 3 tally (signatures, clean): {(((1, 3), (1, 3)), np.False_): 2, (((2, 2), (2, 2)), np.False_): 2, (((2, 1), (3, 0)), np.False_): 1, (((2, 0), (2, 2)), True): 1, (((3, 1), (3, 1)), np.False_): 2}
+### margin79.py 9 1
+seed 1 #1: res 2e-14 sigs ((2, 2), (2, 2)) tri 2.2e-13 quad 1.0e-13 |Stab| 1 
+seed 1 #5: res 4e-14 sigs ((2, 2), (2, 2)) tri 1.6e-13 quad 6.2e-15 |Stab| 4 
+seed 1 #10: res 4e-14 sigs ((2, 2), (2, 2)) tri 3.1e-13 quad 3.1e-14 |Stab| 1 
+seed 1 #15: res 2e-14 sigs ((3, 1), (3, 1)) tri 1.9e-12 quad 3.8e-15 |Stab| 1 
+seed 1 #16: res 1e-15 sigs ((2, 0), (2, 0)) tri 2.6e-16 quad 3.5e-17 |Stab| 3 
+seed 1 #19: res 8e-16 sigs ((2, 0), (2, 0)) tri 8.5e-17 quad 1.6e-17 |Stab| 3 
+r = 9 tally (signatures, clean): {(((2, 2), (2, 2)), np.False_): 3, (((3, 1), (3, 1)), np.False_): 1, (((2, 0), (2, 0)), np.False_): 2}
+### quad79.py c 1 20
+
+### complex seed 2 log
+start 0: res 2.5e-14 new True Jrank 30/36 (family dim 6) rank q 4 rank q' 4 p_k==0 [1] zero-rows [] prop []
+start 1: res 3.8e-16 new True Jrank 28/36 (family dim 8) rank q 4 rank q' 4 p_k==0 [1] zero-rows [] prop []
+start 5: res 4.6e-14 new True Jrank 30/36 (family dim 6) rank q 4 rank q' 4 p_k==0 [1] zero-rows [] prop []
+start 6: res 2.0e-14 new True Jrank 28/36 (family dim 8) rank q 4 rank q' 4 p_k==0 [1] zero-rows [] prop []
+start 10: res 1.1e-14 new True Jrank 28/36 (family dim 8) rank q 4 rank q' 4 p_k==0 [1] zero-rows [] prop []
+start 11: res 3.5e-13 new True Jrank 28/36 (family dim 8) rank q 4 rank q' 4 p_k==0 [1] zero-rows [] prop []
+start 12: res 1.3e-14 new True Jrank 28/36 (family dim 8) rank q 4 rank q' 4 p_k==0 [1] zero-rows [] prop []
+start 13: res 7.4e-15 new True Jrank 35/36 (family dim 1) rank q 4 rank q' 4 p_k==0 [1] zero-rows [] prop []
+start 14: res 1.4e-14 new True Jrank 34/36 (family dim 2) rank q 4 rank q' 4 p_k==0 [1] zero-rows [] prop []
+start 15: res 1.8e-13 new True Jrank 33/36 (family dim 3) rank q 4 rank q' 4 p_k==0 [1] zero-rows [] prop []
+start 17: res 2.6e-15 new True Jrank 35/36 (family dim 1) rank q 4 rank q' 4 p_k==0 [1] zero-rows [] prop []
+start 20: res 9.1e-14 new True Jrank 28/36 (family dim 8) rank q 4 rank q' 4 p_k==0 [1] zero-rows [] prop []
+start 23: res 8.7e-15 new True Jrank 30/36 (family dim 6) rank q 4 rank q' 4 p_k==0 [1] zero-rows [] prop []
+start 24: res 1.1e-13 new True Jrank 28/36 (family dim 8) rank q 4 rank q' 4 p_k==0 [1] zero-rows [] prop []
+start 26: res 4.8e-15 new True Jrank 28/36 (family dim 8) rank q 4 rank q' 4 p_k==0 [1] zero-rows [] prop []
+start 29: res 2.6e-13 new True Jrank 30/36 (family dim 6) rank q 4 rank q' 4 p_k==0 [1] zero-rows [] prop []
+start 31: res 8.3e-15 new True Jrank 32/36 (family dim 4) rank q 4 rank q' 4 p_k==0 [1] zero-rows [] prop []
+start 32: res 3.6e-14 new True Jrank 33/36 (family dim 3) rank q 4 rank q' 4 p_k==0 [1] zero-rows [] prop []
+start 33: res 1.1e-13 new True Jrank 34/36 (family dim 2) rank q 4 rank q' 4 p_k==0 [1] zero-rows [] prop []
+start 37: res 1.8e-14 new True Jrank 28/36 (family dim 8) rank q 4 rank q' 4 p_k==0 [1] zero-rows [] prop []
+start 38: res 1.7e-14 new True Jrank 28/36 (family dim 8) rank q 4 rank q' 4 p_k==0 [1] zero-rows [] prop []
+start 39: res 3.7e-13 new True Jrank 28/36 (family dim 8) rank q 4 rank q' 4 p_k==0 [1] zero-rows [] prop []
+converged 22 of 40
+### chain79.py 5 1 0 3
+complex chart residual 2.3e-09; smallest singular values 8.9e+01 3.2e+01 4.2e+00 1.6e+00 1.2e+00 4.9e-01 7.2e-02 3.5e-03 4.0e-06 1.5e-13 6.5e-14 3.0e-14
+family dimension estimate: 4
+ruling +1 th 0.30: |p1| 2.3e-15 |Q4 coeffs| 9.8e-11 equal [] paired [] Q5 real roots 1 min sep at roots ['0.030']
+ruling +1 th 1.60: |p1| 1.7e-15 |Q4 coeffs| 5.8e-11 equal [] paired [] Q5 real roots 3 min sep at roots ['0.042', '0.019', '0.003']
+ruling +1 th 2.90: |p1| 1.3e-15 |Q4 coeffs| 1.3e-10 equal [] paired [] Q5 real roots 3 min sep at roots ['0.180', '0.092', '0.054']
+ruling -1 th 0.30: |p1| 2.3e-15 |Q4 coeffs| 1.6e-10 equal [] paired [] Q5 real roots 3 min sep at roots ['0.067', '0.038', '0.007']
+ruling -1 th 1.60: |p1| 1.3e-15 |Q4 coeffs| 6.6e-11 equal [] paired [] Q5 real roots 3 min sep at roots ['0.058', '0.005', '0.042']
+ruling -1 th 2.90: |p1| 1.3e-15 |Q4 coeffs| 9.0e-11 equal [] paired [] Q5 real roots 1 min sep at roots ['0.106']

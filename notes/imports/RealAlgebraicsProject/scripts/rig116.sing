@@ -1,0 +1,20 @@
+// Rigid degree-9 cover R = N/D with fibres 0: (2^4 1), 1: (3^3), oo: (7 1 1).
+// N = x*A^2, A = x^4+a3x^3+a2x^2+a1x+1 (A(0)=1 fixes scaling), N - B^3 = D of degree <= 2.
+ring r = 0, (a3,a2,a1,b2,b1,b0,x), dp;
+poly A = x^4+a3*x^3+a2*x^2+a1*x+1;
+poly B = x^3+b2*x^2+b1*x+b0;
+poly E = x*A^2 - B^3;
+matrix C = coeffs(E, x);
+ideal I;
+int k;
+for (k = 4; k <= 9; k++) { I = I + C[k,1]; }   // coefficients of x^3..x^8
+ring s = 0, (a3,a2,a1,b2,b1,b0), lp;
+ideal I = imap(r, I);
+ideal G = std(I);
+print(G);
+dim(G); vdim(G);
+LIB "primdec.lib";
+list L = minAssGTZ(I);
+size(L);
+for (k=1; k<=size(L); k++) { print("component " + string(k)); print(L[k]); }
+quit;

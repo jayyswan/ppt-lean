@@ -1,0 +1,50 @@
+{'Q': [4402, 18651, 27768, 26288, 25027, 2067, 8358, 12406, 3045]} x = [10717, 6794, 28311, 16670, 18893, 9326]
+dim, vdim before saturation:
+0
+198
+dim, vdim after saturation:
+0
+198
+degree of Q4 along a conic:
+8
+
+{'Q': [11831, 27377, 5540, 24116, 26508, 21945, 27978, 27435, 19288]} x = [17452, 10676, 8190, 3859, 22734, 21748]
+dim, vdim before saturation:
+0
+198
+dim, vdim after saturation:
+0
+198
+eliminant degree (w(6)):
+198
+factor degrees:
+1,1,1,5,17,20,21,132
+multiplicities:
+1,1,1,1,1,1,1,1,1
+degree of Q4 along a conic:
+8
+
+{'Q': [27442, 15375, 8498, 18048, 7678, 6283, 23499, 11039, 10102]} x = [3328, 6425, 10955, 16540, 10546, 8222]
+dim, vdim before saturation:
+0
+198
+dim, vdim after saturation:
+0
+198
+eliminant degree (w(6)):
+198
+factor degrees:
+4,8,57,129
+multiplicities:
+1,1,1,1,1
+degree of Q4 along a conic:
+8
+
+{} x = [11381, 17163, 16677, 8832, 13058, 25912]
+dim, vdim before saturation:
+0
+198
+dim, vdim after saturation:
+0
+198
+

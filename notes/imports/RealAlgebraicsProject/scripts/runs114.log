@@ -1,0 +1,58 @@
+# runs114.log (session 114, Dec 9, 2026). Directory s114; apt pari-gp pari-galdata + pip passagemath-gap cypari2 in parallel (about a minute).
+
+## gp -q jns114.gp (about 20 s): Schoof-Tzanakis/Halberstadt j-map of X_ns^+(11), degree and ramification
+deg fibre poly in X at j=3/7: 55
+factor degrees: [55] mult [1]
+squarefree: 1
+j=0: factor degrees [1, 2, 2, 4, 4, 4] mult [1, 6, 3, 3, 3, 3]
+j=1728: factor degrees [1, 3, 6, 6, 6, 6] mult [1, 4, 2, 2, 2, 1]
+
+## GAP cyc114.g (2 s, run with < /dev/null): cycle types of PGL(2,11) on 12 points and on cosets of D24 and S4
+D24 id [ 24, 6 ]  S4 id [ 24, 12 ]
+1 | 12: [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ] | D24: [ [ 1, 55 ] ] | S4: 
+[ [ 1, 55 ] ]
+2 | 12: [ 2, 2, 2, 2, 2, 2 ] | D24: [ [ 1, 7 ], [ 2, 24 ] ] | S4: 
+[ [ 1, 3 ], [ 2, 26 ] ]
+3 | 12: [ 3, 3, 3, 3 ] | D24: [ [ 1, 1 ], [ 3, 18 ] ] | S4: 
+[ [ 1, 4 ], [ 3, 17 ] ]
+4 | 12: [ 4, 4, 4 ] | D24: [ [ 1, 1 ], [ 2, 3 ], [ 4, 12 ] ] | S4: 
+[ [ 1, 3 ], [ 4, 13 ] ]
+6 | 12: [ 6, 6 ] | D24: [ [ 1, 1 ], [ 3, 2 ], [ 6, 8 ] ] | S4: 
+[ [ 2, 2 ], [ 3, 1 ], [ 6, 8 ] ]
+12 | 12: [ 12 ] | D24: [ [ 1, 1 ], [ 6, 1 ], [ 12, 4 ] ] | S4: 
+[ [ 3, 1 ], [ 4, 1 ], [ 12, 4 ] ]
+12 | 12: [ 12 ] | D24: [ [ 1, 1 ], [ 6, 1 ], [ 12, 4 ] ] | S4: 
+[ [ 3, 1 ], [ 4, 1 ], [ 12, 4 ] ]
+11 | 12: [ 11, 1 ] | D24: [ [ 11, 5 ] ] | S4: [ [ 11, 5 ] ]
+5 | 12: [ 5, 5, 1, 1 ] | D24: [ [ 5, 11 ] ] | S4: [ [ 5, 11 ] ]
+5 | 12: [ 5, 5, 1, 1 ] | D24: [ [ 5, 11 ] ] | S4: [ [ 5, 11 ] ]
+2 | 12: [ 2, 2, 2, 2, 2, 1, 1 ] | D24: [ [ 1, 5 ], [ 2, 25 ] ] | S4: 
+[ [ 1, 5 ], [ 2, 25 ] ]
+10 | 12: [ 10, 1, 1 ] | D24: [ [ 5, 1 ], [ 10, 5 ] ] | S4: 
+[ [ 5, 1 ], [ 10, 5 ] ]
+10 | 12: [ 10, 1, 1 ] | D24: [ [ 5, 1 ], [ 10, 5 ] ] | S4: 
+[ [ 5, 1 ], [ 10, 5 ] ]
+
+## gp -q chk114.gp (about 60 s): fibre over 6912/31 vs Phi_11 field, Frobenius compatibility for good primes 13..3000
+deg F = 55  irreducible: 1
+real roots of F: 5
+ok 420 bad 0 skipped 5
+
+## gp -q top114.gp (about 90 s, background): CM, a_p, real topology, cusps, generator, j of k*g0
+E j-invariant: -32768   disc: [-1, 1; 11, 3]  conductor: 121
+CM by -11 (j = -2^15): 1
+[p, a_p, (-11/p)]: [[2, 0, -1], [3, -1, 1], [5, -3, 1], [7, 0, -1], [11, 0, 0], [13, 0, -1], [17, 0, -1], [19, 0, -1], [23, -9, 1], [29, 0, -1], [31, -5, 1], [37, 7, 1], [41, 0, -1], [43, 0, -1], [47, -12, 1], [53, 6, 1]]
+[j0, #real points, sum of local degrees]: [[-1000000, 5, -1], [-5000, 5, -1], [-1, 5, -1], [1/3, 5, -1], [1000, 5, -1], [1729, 5, -1], [2000, 5, -1], [100000, 5, -1], [10000000, 5, -1]]
+cusp X: [-5.8861226894379273983919447492041301707, -3.0673089075704052931156611147531663702, -2.1942617653402269961677165092406013617, -1.6753651972081456292206993680326710458, 1.8230585595567053168960217412305689484]~ max imag 0.E-38
+generator on this model: [-11/4, -33/8]  order (0 = infinite): 0
+k = 1: j = 0
+     Phi_11(X,j): rational roots 0; primes with 5/10/11-cycles (0 expected for image in N_ns): 0 of 0
+k = 2: j = -3237176286944211271713924509684397752454000/16524741862231347037219711540840397304331
+     Phi_11(X,j): rational roots 0; primes with 5/10/11-cycles (0 expected for image in N_ns): 0 of 47
+k = 3: j = 675725004146971977234343790522231953913821930049145738165087167066787059301760474144499889312000/155761874107366477696269152046122818980061381720066040808417858978681697504600059929222687
+     Phi_11(X,j): rational roots 0; primes with 5/10/11-cycles (0 expected for image in N_ns): 0 of 49
+k = 4: j = 1773194074442143558645535814488932430807334267435849235842419387585576317414068043013387416602044497038364458220182188626092304621430852087359851120/10050327035901767910159135019423737703884353204410662117372459406818893576921599318619265249441161944695308400482989355660768458816004135857
+     Phi_11(X,j): rational roots 0; primes with 5/10/11-cycles (0 expected for image in N_ns): 0 of 47
+DONE
+
+## python3 -I rk114.py d (S87.2 audit agent, python-flint): rank of degree-d monomials (standard monomials of the CI) at the 45360 singular points mod 10^9+7; full rank for d = 4, 6, 7 (no form of degree <= 7 vanishes on Sing without vanishing on the surface). Run by the agent; output reported in its audit, not rerun here.

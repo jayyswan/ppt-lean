@@ -1,0 +1,58 @@
+# runs95.log (session 95, Dec 5). gp 2.15.4 with pari-galdata; one directory s95.
+
+$ gp -q desc95.gp   (about 0.2 s)
+(1) charpoly(theta*e) == charpoly(beta e^3)(x^3): 1
+(2) p_l(y(s)) in Q[s^3] for l <= 7: 1
+    degrees in s of p_1..p_7: [0, 3, 6, 6, 9, 12, 12]
+(3) p_3(theta*e) = 1599  (= 3 Tr(beta e^3) = 1599)
+(4) T_2m = T_m(2x^2-1) for m <= 30: 1; x^(n-2) coeff of T_n = -n 2^(n-3) != 0 for 3 <= n <= 60: 1
+(5) Engine S: kernel dim 3 = {B = D = 0} for N = 2 and 0 for 3 <= N <= 2p (p <= 12, all q < p); exceptions: [[2, 1, 3, 2], [2, 1, 4, 2], [3, 1, 3, 2], [3, 1, 4, 1], [3, 1, 6, 1], [3, 2, 3, 1], [3, 2, 4, 1], [3, 2, 6, 1], [4, 1, 4, 1], [4, 2, 4, 2], [4, 2, 8, 1], [4, 3, 4, 1], [6, 2, 3, 1], [6, 2, 4, 1], [6, 2, 6, 1], [6, 4, 3, 1], [6, 4, 4, 1], [6, 4, 6, 1], [8, 2, 4, 1], [8, 4, 4, 1], [8, 6, 4, 1], [12, 4, 4, 1], [12, 8, 4, 1]]
+(5b) even Engine S (p,q) = (5,2) member == (1+w)^p (A T_p + C T_q + E)((1-w)/(1+w)), w = t^2: 1
+
+$ gp -q exc95.gp   (about 5 s)
+[2, 1, 3] ker dim 2 basis [[0, -1, 0, 2, 0], [1, 0, 4, 0, 3]] member 8*t^3
+[2, 1, 4] ker dim 2 basis [[0, 0, 1, 0, 0], [1, 0, 0, 0, 3]] member -t^4 + 1
+[3, 1, 3] ker dim 2 basis [[1, 0, 15, 0, 0], [0, -1, 0, 3, 0]] member -16*t^6 + 16
+[3, 1, 4] ker dim 1 basis [[1, 0, 3, 0, 4]] member 24*t^4 + 8
+[3, 1, 6] ker dim 1 basis [[1, 0, 15, 0, 0]] member -16*t^6 + 16
+[3, 2, 3] ker dim 1 basis [[0, 0, 3, 0, 5]] member 8*t^6 + 8
+[3, 2, 4] ker dim 1 basis [[2, 0, -3, 0, 5]] member 60*t^4 + 4
+[3, 2, 6] ker dim 1 basis [[0, 0, 3, 0, 5]] member 8*t^6 + 8
+[4, 1, 4] ker dim 1 basis [[1, 0, 0, 0, 7]] member 8*t^8 + 112*t^4 + 8
+[4, 2, 4] ker dim 2 basis [[-1, 0, 7, 0, 0], [1, 0, 0, 0, 7]] member 6*t^8 - 140*t^4 + 6
+[4, 2, 8] ker dim 1 basis [[1, 0, 28, 0, 35]] member 64*t^8 + 64
+[4, 3, 4] ker dim 1 basis [[1, 0, 0, 0, 7]] member 8*t^8 + 112*t^4 + 8
+[6, 2, 3] ker dim 1 basis [[3, 0, 165, 0, 88]] member 256*t^12 - 5632*t^6 + 256
+[6, 2, 4] ker dim 1 basis [[-1, 0, 33, 0, 0]] member 32*t^12 - 1056*t^8 - 1056*t^4 + 32
+[6, 2, 6] ker dim 1 basis [[3, 0, 165, 0, 88]] member 256*t^12 - 5632*t^6 + 256
+[6, 4, 3] ker dim 1 basis [[-4, 0, 33, 0, 99]] member 128*t^12 + 8448*t^6 + 128
+[6, 4, 4] ker dim 1 basis [[8, 0, 33, 0, 231]] member 272*t^12 + 7920*t^8 + 7920*t^4 + 272
+[6, 4, 6] ker dim 1 basis [[-4, 0, 33, 0, 99]] member 128*t^12 + 8448*t^6 + 128
+[8, 2, 4] ker dim 1 basis [[1, 0, -112, 0, 15]] member -96*t^16 + 4480*t^12 + 24000*t^8 + 4480*t^4 - 96
+[8, 4, 4] ker dim 1 basis [[1, 0, 28, 0, 99]] member 128*t^16 + 3584*t^12 + 25344*t^8 + 3584*t^4 + 128
+[8, 6, 4] ker dim 1 basis [[1, 0, 16, 0, 143]] member 160*t^16 + 11648*t^12 + 9152*t^8 + 11648*t^4 + 160
+total (p,q,N) with nonzero kernel, p <= 30: 23
+with kernel dim >= 2 or descended degree > 8 [p,q,N,dim,deg]: [[2, 1, 3, 2, 1], [2, 1, 4, 2, 1], [3, 1, 3, 2, 2], [4, 2, 4, 2, 2]]
+
+$ gp -q desc95b.gp   (about 10 s; line (b) truncated here to its first 600 characters)
+(a) fact 7, 3 <= n <= 40: (n,q,N) with a member T_n + aT_q + c in P[x^N]: [[3, 1, 3, 2], [4, 2, 4, 2]]
+(b) power x conic rows, p <= 40: 9090 nontrivial descents; not contained in a row support: [[5, 1, 2, [0, 1, 3, 5]], [7, 1, 2, [0, 1, 4, 7]], [7, 3, 2, [0, 3, 5, 7]], [7, 5, 2, [0, 5, 6, 7]], [9, 1, 2, [0, 1, 5, 9]], [9, 5, 2, [0, 5, 7, 9]], [9, 7, 2, [0, 7, 8, 9]], [10, 2, 4, [0, 1, 3, 5]], [11, 1, 2, [0, 1, 6, 11]], [11, 3, 2, [0, 3, 7, 11]], [11, 5, 2, [0, 5, 8, 11]], [11, 7, 2, [0, 7, 9, 11]], [11, 9, 2, [0, 9, 10, 11]], [13, 1, 2, [0, 1, 7, 13]], [13, 3, 2, [0, 3, 8, 13]], [13, 5, 2, [0, 5, 9, 13]], [13, 7, 2, [0, 7, 10, 13]], [13, 9, 2, [0, 9, 11, 13]], [13, 11, 2, [0, 11, 12, 13]], [14,
+(c) exceptions: 251; not of tetranomial form {0,a,(a+b)/2,b}, a,b odd: []; degrees occurring: [5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39]
+
+$ python3 chain95.py
+n= 6  k0=2  reach V_3  T1 needs V_1  fact4 needs V_2  T1 ok=True  fact4 ok=True  CY level=[3]
+n= 7  k0=3  reach V_4  T1 needs V_2  fact4 needs V_3  T1 ok=True  fact4 ok=True  CY level=[]
+n= 8  k0=3  reach V_4  T1 needs V_3  fact4 needs V_4  T1 ok=True  fact4 ok=True  CY level=[]
+n= 9  k0=3  reach V_4  T1 needs V_4  fact4 needs V_5  T1 ok=True  fact4 ok=False  CY level=[]
+n=10  k0=3  reach V_4  T1 needs V_5  fact4 needs V_6  T1 ok=False  fact4 ok=False  CY level=[4]
+n=11  k0=4  reach V_5  T1 needs V_6  fact4 needs V_7  T1 ok=False  fact4 ok=False  CY level=[]
+n=12  k0=4  reach V_5  T1 needs V_7  fact4 needs V_8  T1 ok=False  fact4 ok=False  CY level=[]
+n=13  k0=4  reach V_5  T1 needs V_8  fact4 needs V_9  T1 ok=False  fact4 ok=False  CY level=[]
+n=14  k0=4  reach V_5  T1 needs V_9  fact4 needs V_10  T1 ok=False  fact4 ok=False  CY level=[]
+n=15  k0=4  reach V_5  T1 needs V_10  fact4 needs V_11  T1 ok=False  fact4 ok=False  CY level=[5]
+n=16  k0=5  reach V_6  T1 needs V_11  fact4 needs V_12  T1 ok=False  fact4 ok=False  CY level=[]
+n=17  k0=5  reach V_6  T1 needs V_12  fact4 needs V_13  T1 ok=False  fact4 ok=False  CY level=[]
+n=18  k0=5  reach V_6  T1 needs V_13  fact4 needs V_14  T1 ok=False  fact4 ok=False  CY level=[]
+n=19  k0=5  reach V_6  T1 needs V_14  fact4 needs V_15  T1 ok=False  fact4 ok=False  CY level=[]
+n=20  k0=5  reach V_6  T1 needs V_15  fact4 needs V_16  T1 ok=False  fact4 ok=False  CY level=[]
+n=21  k0=5  reach V_6  T1 needs V_16  fact4 needs V_17  T1 ok=False  fact4 ok=False  CY level=[6]

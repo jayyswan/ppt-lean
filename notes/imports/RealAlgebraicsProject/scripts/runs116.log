@@ -1,0 +1,74 @@
+# Session 116 (Dec 9, 2026), directory s116
+# installs: apt-get install -y pari-gp pari-galdata singular; pip install --break-system-packages passagemath-gap cypari
+# GAP at /usr/local/lib/python3.13/dist-packages/sage_wheels/bin/gap
+## grp116.log
+|A| = 1512  |G| = 504  degree 9
+maximal subgroups of G: [ 56, 18, 14 ] solvable: [ true, true, true ] indices 
+[ 9, 28, 36 ]
+maximal subgroups of A: [ 504, 168, 54, 42 ] contain G: 
+[ true, false, false, false ] solvable: [ false, true, true, true ]
+nonsolvable subgroups of A not containing G: 0
+classes of G: orders [ 1, 2, 3, 9, 9, 9, 7, 7, 7 ] sizes 
+[ 1, 63, 56, 56, 56, 56, 72, 72, 72 ]
+outer class: order 3 size 84 |C_G(x)| = 6 -> 504/|C_G| = 84
+outer class: order 3 size 84 |C_G(x)| = 6 -> 504/|C_G| = 84
+outer class: order 6 size 252 |C_G(x)| = 2 -> 504/|C_G| = 252
+outer class: order 6 size 252 |C_G(x)| = 2 -> 504/|C_G| = 252
+outer class: order 9 size 168 |C_G(x)| = 3 -> 504/|C_G| = 168
+outer class: order 9 size 168 |C_G(x)| = 3 -> 504/|C_G| = 168
+# generating (x,y) with x of order 2 (fixed rep), |y|=3, |xy|=7: 24
+# (2,3,9): 24  (2,7,7): 48
+Macbeath triple orders: [ 2, 3, 7 ] product true
+Syntax warning: Unbound global variable in grp116.g:48
+  s := Sum([x,y,z], g -> n - Length(Orbits(Group(Image(act,g)), [1..n])));
+                         ^
+Syntax warning: Unbound global variable in grp116.g:48
+  s := Sum([x,y,z], g -> n - Length(Orbits(Group(Image(act,g)), [1..n])));
+                                                       ^^^
+Syntax warning: Unbound global variable in grp116.g:48
+  s := Sum([x,y,z], g -> n - Length(Orbits(Group(Image(act,g)), [1..n])));
+                                                                    ^
+H order 1 1 index 504: genus(Mac/H) = 7
+H order 2 C2 index 252: genus(Mac/H) = 3
+H order 3 C3 index 168: genus(Mac/H) = 1
+H order 4 C2 x C2 index 126: genus(Mac/H) = 1
+H order 6 S3 index 84: genus(Mac/H) = 0
+H order 7 C7 index 72: genus(Mac/H) = 1
+H order 8 C2 x C2 x C2 index 63: genus(Mac/H) = 0
+H order 9 C9 index 56: genus(Mac/H) = 1
+H order 14 D14 index 36: genus(Mac/H) = 0
+H order 18 D18 index 28: genus(Mac/H) = 0
+H order 56 (C2 x C2 x C2) : C7 index 9: genus(Mac/H) = 0
+signatures with genus <= 30:
+  [ 2, 3, 7 ] genus 7
+  [ 2, 3, 9 ] genus 15
+## rig116.log
+deg D = 2
+e=-3 rational: 0
+e=-2 rational: 0
+e=-1 rational: 1
+N = x^9 + 16/7*x^8 + 416/147*x^7 + 2944/1323*x^6 + 11264/9261*x^5 + 90112/194481*x^4 + 212992/1750329*x^3 + 81920/4084101*x^2 + 16384/9529569*x
+D = -16384/66706983*x^2 - 212992/1400846643*x - 2097152/29417779503
+t=0: [1, 2]  t=oo: deg D 2
+N - D factor: Mat([3087*x^3 + 2352*x^2 + 1120*x + 128, 3])
+irreducible at 3/7: 1
+[0;31m[0;31m  ***   at top-level: ...[0;35m1,#v,tt=v[i];print1([tt,#[0;35mpolrootsreal(f(tt))],
+[0;31m[0;31m  ***                                             ^---------------------
+  *** polrootsreal: incorrect type in rescale_to_int (t_POL).[0m
+... skipping file 'rig116.gp'
+## rig116c.gp (gp -q < rig116c.gp)
+Nu = 4*x^9 + 48*x^8 + 312*x^7 + 1288*x^6 + 3696*x^5 + 7392*x^4 + 10192*x^3 + 8820*x^2 + 3969*x
+Du = -27/4*x^2 - 351/16*x - 54
+normalised: Nu - t*Du2, Du2 = -108*x^2 - 351*x - 864
+Nu factor: [x, 1; 2*x^4 + 12*x^3 + 42*x^2 + 70*x + 63, 2]
+Nu - Du2: Mat([x^3 + 4*x^2 + 10*x + 6, 3])
+[-1000, 1] [-100, 1] [-10, 1] [-3, 1] [-1, 1] [-0.50000000000000000000000000000000000000, 1] [-0.10000000000000000000000000000000000000, 1] [-0.010000000000000000000000000000000000000, 1] [0.010000000000000000000000000000000000000, 1] [0.10000000000000000000000000000000000000, 1] [0.30000000000000000000000000000000000000, 1] [0.50000000000000000000000000000000000000, 1] [0.70000000000000000000000000000000000000, 1] [0.90000000000000000000000000000000000000, 1] [0.99000000000000000000000000000000000000, 1] [1.0100000000000000000000000000000000000, 1] [1.1000000000000000000000000000000000000, 1] [2, 1] [5, 1] [10, 1] [100, 1] [1000, 1] 
+## rig116e.gp
+t=-1 exact real roots: 1
+t=1/2 exact real roots: 1
+t=2 exact real roots: 1
+Du disc -250047
+[y - 1, 6; y, 4]
+## gal116.gp
+[1512, 1, 32, "L(9):3=P|L(2,8)"]
+[1512, 1, 32, "L(9):3=P|L(2,8)"]

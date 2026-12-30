@@ -1,0 +1,41 @@
+# runs107.log (session 107, Dec 6 2026; audit of S91.1-S91.3, S92.2). gp from apt pari-gp + pari-galdata; GAP from passagemath-gap.
+$ gp -q /mnt/project/scripts_ms2_91.gp   (0.08 s; rerun of the S91.1(c) example: output identical to runs91.log)
+$ gp -q tri107.gp   (under a second)
+n=9 power sums p_1..p_n: [0, 0, 0, 0, 0, 0, 0, -8, -9*b]
+n=10 power sums p_1..p_n: [0, 0, 0, 0, 0, 0, 0, 0, -9, -10*b]
+n=11 power sums p_1..p_n: [0, 0, 0, 0, 0, 0, 0, 0, 0, -10, -11*b]
+n=12 power sums p_1..p_n: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -11, -12*b]
+n=9 real-root counts for b in [-1/2,1/2]: [1]  at b=0: x(x^(n-1)+1) -> 1
+n=10 real-root counts for b in [-1/2,1/2]: [2]  at b=0: x(x^(n-1)+1) -> 2
+n=11 real-root counts for b in [-1/2,1/2]: [1]  at b=0: x(x^(n-1)+1) -> 1
+n=12 real-root counts for b in [-1/2,1/2]: [2]  at b=0: x(x^(n-1)+1) -> 2
+n=9 b=1/7 group S9
+n=9 b=3 group S9
+n=9 b=-5/11 group S9
+n=10 b=1/7 group S10
+n=10 b=3 group S10
+n=10 b=-5/11 group S10
+n=11 b=1/7 group S11
+n=11 b=3 group S11
+n=11 b=-5/11 group S11
+genus of S_n closure: n=9 524161, n=10 6168961
+n=9 min gap of critical values 0.51693605016645836320710963445827188047
+n=10 min gap of critical values 0.47666479630042651130947776519313889322
+n=11 min gap of critical values 0.44205917218466452210056359000586513826
+n=12 min gap of critical values 0.41207008330415902616989828870172816198
+$ .../sage_wheels/bin/gap -q grp107.g   (6 s; "Syntax warning: Unbound global variable" lines are harmless)
+)));
+n=9 r=1 s=4 survivors: [ [ "PSL(2, 8)", 504, 1 ], "A(9)" ]
+n=10 r=2 s=4 survivors: [ "A(10)" ]
+n=11 r=1 s=5 survivors: [ [ "D(2*11)", 22, 1 ], "S(11)" ]
+n=12 r=2 s=5 survivors: [ [ "PGL(2, 11)", 1320, 1 ], "S(12)" ]
+n=13 r=1 s=6 survivors: [ [ "D(2*13)", 26, 1 ], "A(13)" ]
+n=14 r=2 s=6 survivors: [ [ "PSL(2,13)", 1092, 1 ], "A(14)" ]
+n=15 r=1 s=7 survivors: [ "S(15)" ]
+n=16 r=2 s=7 survivors: [ "S(16)" ]
+n=17 r=1 s=8 survivors: [ [ "D(2*17)", 34, 1 ], [ "L(2, 2^4)", 4080, 1 ], "A(17)" ]
+n=18 r=2 s=8 survivors: [ [ "PSL(2,17)", 2448, 1 ], "A(18)" ]
+
+real	0m6.147s
+user	0m5.989s
+sys	0m0.111s

@@ -1,0 +1,71 @@
+# runs86.log (session 86)
+## gap -q perf86.g
+5 (p mod 10 = 5): [ 1, 120 ]  |SL(2,p)| = 120
+7 (p mod 10 = 7): [ 1, 336 ]  |SL(2,p)| = 336
+11 (p mod 10 = 1): [ 1, 120, 120, 1320 ]  |SL(2,p)| = 1320
+13 (p mod 10 = 3): [ 1, 2184 ]  |SL(2,p)| = 2184
+17 (p mod 10 = 7): [ 1, 4896 ]  |SL(2,p)| = 4896
+19 (p mod 10 = 9): [ 1, 120, 120, 6840 ]  |SL(2,p)| = 6840
+23 (p mod 10 = 3): [ 1, 12144 ]  |SL(2,p)| = 12144
+29 (p mod 10 = 9): [ 1, 120, 120, 24360 ]  |SL(2,p)| = 24360
+31 (p mod 10 = 1): [ 1, 120, 120, 29760 ]  |SL(2,p)| = 29760
+37 (p mod 10 = 7): [ 1, 50616 ]  |SL(2,p)| = 50616
+41 (p mod 10 = 1): [ 1, 120, 120, 68880 ]  |SL(2,p)| = 68880
+43 (p mod 10 = 3): [ 1, 79464 ]  |SL(2,p)| = 79464
+47 (p mod 10 = 7): [ 1, 103776 ]  |SL(2,p)| = 103776
+53 (p mod 10 = 3): [ 1, 148824 ]  |SL(2,p)| = 148824
+59 (p mod 10 = 9): [ 1, 120, 120, 205320 ]  |SL(2,p)| = 205320
+61 (p mod 10 = 1): [ 1, 120, 120, 226920 ]  |SL(2,p)| = 226920
+
+## gap -q desc86.g
+#I  Alternating recognition needed!
+p = 5  |H| = 120  det(-1) involutions normalising H (classes): 
+1  least index through c: [ 5 ]
+p = 7  |H| = 336  det(-1) involutions normalising H (classes): 
+1  least index through c: [ 8 ]
+p = 11  |H| = 120  det(-1) involutions normalising H (classes): 
+0  least index through c: [  ]
+p = 11  |H| = 120  det(-1) involutions normalising H (classes): 
+0  least index through c: [  ]
+p = 11  |H| = 1320  det(-1) involutions normalising H (classes): 
+1  least index through c: [ 12 ]
+p = 13  |H| = 2184  det(-1) involutions normalising H (classes): 
+1  least index through c: [ 14 ]
+p = 19  |H| = 120  det(-1) involutions normalising H (classes): 
+0  least index through c: [  ]
+p = 19  |H| = 120  det(-1) involutions normalising H (classes): 
+0  least index through c: [  ]
+p = 19  |H| = 6840  det(-1) involutions normalising H (classes): 
+1  least index through c: [ 20 ]
+p = 29  |H| = 120  det(-1) involutions normalising H (classes): 
+1  least index through c: [ 5 ]
+p = 29  |H| = 120  det(-1) involutions normalising H (classes): 
+1  least index through c: [ 5 ]
+p = 29  |H| = 24360  det(-1) involutions normalising H (classes): 
+1  least index through c: [ 30 ]
+p = 31  |H| = 120  det(-1) involutions normalising H (classes): 
+0  least index through c: [  ]
+p = 31  |H| = 120  det(-1) involutions normalising H (classes): 
+0  least index through c: [  ]
+p = 31  |H| = 29760  det(-1) involutions normalising H (classes): 
+1  least index through c: [ 32 ]
+
+## python3 tors86.py 1 1 5,7,11,13
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+curve y^2 = x^3 + 1 x + 1, j = 6912/31  disc sign: -1  CM: 
+  p 31 skipped: Mod: impossible inverse in Fl_inv: Mod(0, 31)
+l = 5: psi_l degree 12, real roots 4 (expected l - 1 = 4), factor degrees [12]
+       Phi_l(X, j) degree 6, real roots 2 (expected 2), factor degrees [6]
+       Frobenius factor-degree types of Phi_l mod p (60 primes): {(5, 1): 16, (4, 1, 1): 13, (6,): 12, (3, 3): 7, (2, 2, 2): 6, (2, 2, 1, 1): 4, (1, 1, 1, 1, 1, 1): 1}
+  p 31 skipped: Mod: impossible inverse in Fl_inv: Mod(0, 31)
+l = 7: psi_l degree 24, real roots 6 (expected l - 1 = 6), factor degrees [24]
+       Phi_l(X, j) degree 8, real roots 2 (expected 2), factor degrees [8]
+       Frobenius factor-degree types of Phi_l mod p (60 primes): {(8,): 22, (3, 3, 1, 1): 11, (6, 1, 1): 8, (4, 4): 7, (7, 1): 5, (2, 2, 2, 2): 4, (2, 2, 2, 1, 1): 2}
+  p 31 skipped: Mod: impossible inverse in Fl_inv: Mod(0, 31)
+l = 11: psi_l degree 60, real roots 10 (expected l - 1 = 10), factor degrees [60]
+       Phi_l(X, j) degree 12, real roots 2 (expected 2), factor degrees [12]
+       Frobenius factor-degree types of Phi_l mod p (60 primes): {(10, 1, 1): 14, (12,): 10, (5, 5, 1, 1): 9, (6, 6): 7, (3, 3, 3, 3): 6, (4, 4, 4): 4, (2, 2, 2, 2, 2, 1, 1): 4, (11, 1): 3, (2, 2, 2, 2, 2, 2): 2}
+  p 31 skipped: Mod: impossible inverse in Fl_inv: Mod(0, 31)
+l = 13: psi_l degree 84, real roots 12 (expected l - 1 = 12), factor degrees [84]
+       Phi_l(X, j) degree 14, real roots 2 (expected 2), factor degrees [14]
+       Frobenius factor-degree types of Phi_l mod p (60 primes): {(14,): 14, (7, 7): 13, (12, 1, 1): 7, (6, 6, 1, 1): 6, (4, 4, 4, 1, 1): 5, (3, 3, 3, 3, 1, 1): 5, (13, 1): 5, (2, 2, 2, 2, 2, 2, 2): 3, (2, 2, 2, 2, 2, 2, 1, 1): 1}

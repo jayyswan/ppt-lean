@@ -1,0 +1,84 @@
+# runs110.log (session 110, Dec 6, 2026)
+
+$ python3 blk110.py   (under a second)
+check Gamma_5: degree 120 genus 4 formula 4
+check Gamma_6: degree 720 genus 49 formula 49
+check Gamma_7: degree 5040 genus 481 formula 481
+check Gamma_8: degree 40320 genus 4681 formula 4681
+check p=1: (1, [1, 1, 1], 0)
+p=2 m=2 n=4  Y_lab: deg 6 cycles [2, 2, 4] genus 0   |   Y_cyc: deg None cycles None genus None
+p=3 m=2 n=6  Y_lab: deg 90 cycles [16, 18, 54] genus 2   |   Y_cyc: deg 30 cycles [8, 6, 18] genus 0
+p=2 m=4 n=8  Y_lab: deg 70 cycles [10, 10, 50] genus 1   |   Y_cyc: deg None cycles None genus None
+p=5 m=2 n=10  Y_lab: deg 113400 cycles [11352, 12600, 63000] genus 13225   |   Y_cyc: deg 22680 cycles [2280, 2520, 12600] genus 2641
+p=3 m=4 n=12  Y_lab: deg 34650 cycles [2896, 3150, 22050] genus 3278   |   Y_cyc: deg 11550 cycles [976, 1050, 7350] genus 1088
+p=7 m=2 n=14  Y_lab: deg 681080400 cycles [48648960, 52390800, 366735600] genus 106652521   |   Y_cyc: deg 97297200 cycles [6949872, 7484400, 52390800] genus 15236065
+p=11 m=2 n=22  Y_lab: deg 548828480360160000 cycles [24946749109094400, 26134689540960000, 287481584950560000] genus 105132728379772801   |   Y_cyc: deg 49893498214560000 cycles [2267886282645000, 2375880867360000, 26134689540960000] genus 9557520761797501
+p=13 m=2 n=26  Y_lab: deg 49229914688306352000000 cycles [1893458257242791500800, 1969196587532254080000, 25599555637919303040000] genus 9883852102806001689601   |   Y_cyc: deg 3786916514485104000000 cycles [145650635172522423216, 151476660579404160000, 1969196587532254080000] genus 760296315600461668393
+p=5 m=4 n=20  Y_lab: deg 305540235000 cycles [15277017432, 16081065000, 176891715000] genus 48645218785   |   Y_cyc: deg 61108047000 cycles [3055403592, 3216213000, 35378343000] genus 9729043705
+p=11 m=4 n=44  Y_lab: deg 1746930746117010628955362040959500000000 cycles [39702971502659332476270701578180454400, 40626296421325828580357256766500000000, 934404817690494057348216905629500000000] genus 366098330251265705275258588492659772801   |   Y_cyc: deg 158811886010637329905032912814500000000 cycles [3609361045696302952388245598016408000, 3693299674665984416396114251500000000, 84945892517317641577110627784500000000] genus 33281666386478700479568962590241796001
+p=3 m=3 n=9  Y_lab: deg 1680 cycles [188, 210, 1050] genus 117   |   Y_cyc: deg 560 cycles [68, 70, 350] genus 37
+p=5 m=3 n=15  Y_lab: deg 168168000 cycles [11211216, 12012000, 96096000] genus 24424393   |   Y_cyc: deg 33633600 cycles [2242272, 2402400, 19219200] genus 4884865
+
+$ gp -q sx110.gp   (A = 300, B = 3000; 40 s)
+passed filter: 2
+[49, -49, 24, "2A_4(6) = [2^3]3 = 2 wr 3", x^3 - 7*x^2 + 49, 2]
+[133, 209, 6, "C(6) = 6 = 3[x]2", x^3 - 19*x - 19, 0]
+(columns: a, b, |Gal|, group name, cubic subfield with square discriminant, number of real roots)
+
+$ gp -q sx110big.gp   (same script with A = 1500, B = 6000; 6 min 30 s)
+passed filter: 2
+[49, -49, 24, "2A_4(6) = [2^3]3 = 2 wr 3", x^3 - 7*x^2 + 49, 2]
+[133, 209, 6, "C(6) = 6 = 3[x]2", x^3 - 19*x - 19, 0]
+
+$ gp -q ex110.gp   (seconds; stops at an nfroots variable-priority error after the lines below)
+Galois group: [24, -1, 2, "2A_4(6) = [2^3]3 = 2 wr 3"]
+real roots: 2  disc factored: [7, 10; 29, 1; 83, 2]
+polredabs of the cubic subfield: x^3 - x^2 - 2*x + 1
+factorisation of f over Q(2cos(2pi/7)):
+  x^2 + (-t^2 - 2*t + 1)*x + (-2*t^2 + t + 6)
+  x^2 + (-t^2 + t + 2)*x + (3*t^2 + 2*t - 2)
+  x^2 + (2*t^2 + t - 3)*x + (-t^2 - 3*t + 3)
+cubic subfield generator in terms of alpha: -62/581*x^5 - 13/83*x^4 + 1/83*x^3 - 32/83*x^2 + 28/83*x - 168/83
+real roots of f: [-2.3386251962634484871275790513011032682, 0.98172932837123904323317954127980268475]~
+
+$ gp -q ex110b.gp
+2cos(2pi/7) = 20/581*y^5 + 24/581*y^4 - 3/83*y^3 + 13/83*y^2 - 1/83*y + 89/83   at alpha = -2.3386251962634484871275790513011032682
+2cos(2pi/7) = 20/581*y^5 + 24/581*y^4 - 3/83*y^3 + 13/83*y^2 - 1/83*y + 89/83   at alpha = 0.98172932837123904323317954127980268475
+
+$ gp -q sg110.gp   (y^(2p) = s*q^k*(y+1) for (p, q) = (3,7), (5,11), (11,23); pattern test at primes <= 400)
+[3, 1, 1]  real roots 2  pattern test 0
+[3, 1, -1]  real roots 0  pattern test 0
+[3, 2, 1]  real roots 2  pattern test 1
+   polgalois: [24, -1, 2, "2A_4(6) = [2^3]3 = 2 wr 3"]
+[3, 2, -1]  real roots 2  pattern test 0
+[3, 3, 1]  real roots 2  pattern test 0
+[3, 3, -1]  real roots 2  pattern test 0
+[3, 4, 1]  real roots 2  pattern test 0
+[3, 4, -1]  real roots 2  pattern test 0
+[5, 1, 1]  real roots 2  pattern test 0
+[5, 1, -1]  real roots 0  pattern test 0
+[5, 2, 1]  real roots 2  pattern test 0
+[5, 2, -1]  real roots 2  pattern test 0
+[5, 3, 1]  real roots 2  pattern test 0
+[5, 3, -1]  real roots 2  pattern test 0
+[5, 4, 1]  real roots 2  pattern test 0
+[5, 4, -1]  real roots 2  pattern test 0
+[11, 1, 1]  real roots 2  pattern test 0
+[11, 1, -1]  real roots 0  pattern test 0
+[11, 2, 1]  real roots 2  pattern test 0
+[11, 2, -1]  real roots 2  pattern test 0
+[11, 3, 1]  real roots 2  pattern test 0
+[11, 3, -1]  real roots 2  pattern test 0
+[11, 4, 1]  real roots 2  pattern test 0
+[11, 4, -1]  real roots 2  pattern test 0
+
+$ dec110.gp with A0=1;A1=200;B=2000 (first version, seconds): passed: 0
+$ dec110.gp with A0=1;A1=500;B=8000 and A0=501;A1=1000;B=8000 (two parallel runs, 63 s each):
+passed: 0  (a = 1..500, |b| <= 8000)
+passed: 0  (a = 501..1000, |b| <= 8000)
+(A first version that recomputed poldisc(f) at every filter prime ran for 18 minutes on the full box without output and was stopped;
+the closed-form discriminant 10^10 b^9 - 9^9 a^10 computed once fixed it.)
+
+$ gp -q ctl110.gp   (positive control of the block filter)
+control x^6+49x-49 passes the S2 wr C3 filter: 1
+x^6+50x-49 passes: 0

@@ -1,0 +1,41 @@
+r=5 seed=21 restart=0: best real count 12, counts seen [0, 2, 4, 6, 8, 10, 12]
+r=5 seed=21 restart=1: best real count 14, counts seen [0, 2, 4, 6, 8, 10, 12, 14]
+r=5 seed=21 restart=2: best real count 18, counts seen [0, 2, 4, 6, 8, 10, 12, 14, 16, 18]
+r=5 seed=21 restart=3: best real count 14, counts seen [0, 2, 4, 6, 8, 10, 12, 14]
+r=5 seed=21: overall best 18
+r=5 seed=22 restart=0: best real count 14, counts seen [0, 2, 4, 6, 8, 10, 12, 14]
+r=5 seed=22 restart=1: best real count 16, counts seen [0, 2, 4, 6, 8, 10, 12, 14, 16]
+r=5 seed=22 restart=2: best real count 14, counts seen [0, 2, 4, 6, 8, 10, 12, 14]
+r=5 seed=22 restart=3: best real count 16, counts seen [0, 2, 4, 6, 8, 10, 12, 14, 16]
+r=5 seed=22: overall best 16
+r=5 seed=23 restart=0: best real count 12, counts seen [0, 2, 4, 6, 8, 10, 12]
+r=5 seed=23 restart=1: best real count 14, counts seen [0, 2, 4, 6, 8, 10, 12, 14]
+r=5 seed=23 restart=2: best real count 14, counts seen [0, 2, 4, 6, 8, 10, 12, 14]
+r=5 seed=23 restart=3: best real count 10, counts seen [0, 2, 4, 6, 8, 10]
+r=5 seed=23: overall best 14
+r=5 seed=31 restart=0: best real count 20, counts seen [6, 8, 10, 12, 14, 16, 18, 20]
+r=5 seed=31 restart=1: best real count 20, counts seen [6, 8, 10, 12, 14, 16, 18, 20]
+r=5 seed=31: overall best 20
+--- ver81.py tr81_5_31.npz
+file tr81_5_31.npz stored m 20 recomputed m 20
+min separation between real points 6.314e-02
+min coordinate separation over real points 2.575e-03
+min Jacobian singular-value ratio 3.207e-02, residual check 0.0e+00
+real counts after 1e-5 perturbations: [20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20]
+--- chk82.py tr81_5_31.npz
+chart seed 101 ok True real 20 max resid Q4 7.9e-15 Q5 1.5e-14 p1 1.2e-15
+chart seed 202 ok True real 20 max resid Q4 1.5e-14 Q5 2.3e-14 p1 1.1e-15
+max over points of distance to nearest point of the other chart: 1.3e-14
+--- simple82.g (tail)
+  "A(1,11) = L(2,11) ~ B(1,11) = O(3,11) ~ C(1,11) = S(2,11) ~ 2A(1,11) = U(2,\
+11)", "M(11)", "A(11)", "M(12)", "A(12)", "A(2,3) = L(3,3) ", "A(13)", 
+  "A(1,13) = L(2,13) ~ B(1,13) = O(3,13) ~ C(1,13) = S(2,13) ~ 2A(1,13) = U(2,\
+13)", "A(14)", "A(15)", "A(16)", 
+  "A(1,16) = L(2,16) ~ B(1,16) = O(3,16) ~ C(1,16) = S(2,16) ~ 2A(1,16) = U(2,\
+16)", "A(17)", 
+  "A(1,17) = L(2,17) ~ B(1,17) = O(3,17) ~ C(1,17) = S(2,17) ~ 2A(1,17) = U(2,\
+17)", "A(18)", "A(19)", 
+  "A(1,19) = L(2,19) ~ B(1,19) = O(3,19) ~ C(1,19) = S(2,19) ~ 2A(1,19) = U(2,\
+19)", "A(20)" ]
+section check: 
+77 nonabelian factors of primitive groups of degree <= 20, violations 0

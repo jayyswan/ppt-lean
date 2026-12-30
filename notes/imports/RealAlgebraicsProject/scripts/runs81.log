@@ -1,0 +1,41 @@
+r=9 seed=1 restart=0: best real count 18, counts seen [0, 2, 4, 6, 8, 10, 12, 14, 16, 18]
+r=9 seed=1 restart=1: best real count 18, counts seen [0, 2, 4, 6, 8, 10, 12, 14, 16, 18]
+r=9 seed=1 restart=2: best real count 18, counts seen [0, 2, 4, 6, 8, 10, 12, 14, 16, 18]
+r=9 seed=1 restart=3: best real count 20, counts seen [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20]
+r=9 seed=1: overall best 20
+r=9 seed=2 restart=0: best real count 18, counts seen [0, 2, 4, 6, 8, 10, 12, 14, 16, 18]
+r=9 seed=2 restart=1: best real count 20, counts seen [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20]
+r=9 seed=2 restart=2: best real count 16, counts seen [0, 2, 4, 6, 8, 10, 12, 14, 16]
+r=9 seed=2 restart=3: best real count 18, counts seen [0, 2, 4, 6, 8, 10, 12, 14, 16, 18]
+r=9 seed=2: overall best 20
+r=7 seed=1 restart=0: best real count 14, counts seen [0, 2, 4, 6, 8, 10, 12, 14]
+r=7 seed=1 restart=1: best real count 16, counts seen [0, 2, 4, 6, 8, 10, 12, 14, 16]
+r=7 seed=1 restart=2: best real count 12, counts seen [0, 2, 4, 6, 8, 10, 12]
+r=7 seed=1 restart=3: best real count 14, counts seen [0, 2, 4, 6, 8, 10, 12, 14]
+r=7 seed=1: overall best 16
+r=7 seed=2 restart=0: best real count 12, counts seen [0, 2, 4, 6, 8, 10, 12]
+r=7 seed=2 restart=1: best real count 18, counts seen [0, 2, 4, 6, 8, 10, 12, 14, 16, 18]
+r=7 seed=2 restart=2: best real count 16, counts seen [2, 4, 6, 8, 10, 12, 14, 16]
+r=7 seed=2 restart=3: best real count 18, counts seen [0, 2, 4, 6, 8, 10, 12, 14, 16, 18]
+r=7 seed=2: overall best 18
+r=7 seed=3 restart=0: best real count 20, counts seen [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20]
+r=7 seed=3: overall best 20
+r=5 seed=1 restart=0: best real count 14, counts seen [2, 4, 6, 8, 10, 12, 14]
+r=5 seed=1 restart=1: best real count 18, counts seen [0, 2, 4, 6, 8, 10, 12, 14, 16, 18]
+r=5 seed=1 restart=2: best real count 14, counts seen [0, 2, 4, 6, 8, 10, 12, 14]
+r=5 seed=1 restart=3: best real count 16, counts seen [0, 2, 4, 6, 8, 10, 12, 14, 16]
+r=5 seed=1: overall best 18
+r=5 seed=2 restart=0: best real count 14, counts seen [2, 4, 6, 8, 10, 12, 14]
+r=5 seed=2 restart=1: best real count 16, counts seen [0, 2, 4, 6, 8, 10, 12, 14, 16]
+r=5 seed=2 restart=2: best real count 16, counts seen [0, 2, 4, 6, 8, 10, 12, 14, 16]
+r=5 seed=2 restart=3: best real count 16, counts seen [2, 4, 6, 8, 10, 12, 14, 16]
+r=5 seed=2: overall best 16
+r=5 seed=11 restart=0: best real count 18, counts seen [4, 6, 8, 10, 12, 14, 16, 18]
+r=5 seed=11 restart=1: best real count 18, counts seen [6, 8, 10, 12, 14, 16, 18]
+r=5 seed=11: overall best 18
+r=5 seed=3 restart=0: best real count 16, counts seen [0, 2, 4, 6, 8, 10, 12, 14, 16]
+r=5 seed=3 restart=1: best real count 14, counts seen [0, 2, 4, 6, 8, 10, 12, 14]
+r=5 seed=3 restart=2: best real count 14, counts seen [0, 2, 4, 6, 8, 10, 12, 14]
+r=5 seed=3: overall best 16
+start real count 18 smallest non-real imag 6.928e-01
+end: real count 18 smallest non-real imag 6.676e-01 objective 0.6676372915147563

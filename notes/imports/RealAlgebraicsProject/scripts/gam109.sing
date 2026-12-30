@@ -1,0 +1,43 @@
+option(noredefine);
+int tt = timer; system("--ticks-per-sec", 1);
+// gam109.sing (session 109): the trinomial cone Tri_n and its projectivisation Gamma_n in P^{n-2}.
+// Gamma_n = { [v] : v in C^n, sum v = 0, e_2(v) = ... = e_{n-2}(v) = 0 } (centered root vectors of x^n + a x + b).
+// Checks for n = 5, 6, 7, 8 (mod p = 32003, integer equations): dimension 1, degree (n-2)!, smooth (Jacobian),
+// arithmetic genus from the Hilbert polynomial; compares with the complete-intersection formula
+// 2g - 2 = (n-2)! (n^2 - 5n + 2)/2 and with Riemann-Hurwitz for Gamma_n -> P^1 (signature (2, n-1, n), degree n!).
+// Run: Singular -q gam109.sing
+proc elsym(int k, list L)
+{
+  int m = size(L); poly s = 0; int i;
+  if (k == 0) { return(1); }
+  if (k > m) { return(0); }
+  // recursive e_k(L) = e_k(L minus last) + last * e_{k-1}(L minus last)
+  list L2 = L; L2 = delete(L2, m);
+  return(elsym(k, L2) + L[m] * elsym(k - 1, L2));
+}
+int n; int k; int i;
+for (n = 5; n <= 8; n++)   // n = 8 takes about 5 minutes (smoothness), n = 9 did not finish in 10 minutes
+{
+  ring r = 32003, (v(1..n-1)), dp;
+  list L; poly last = 0;
+  for (i = 1; i <= n - 1; i++) { L = insert(L, var(i), size(L)); last = last - var(i); }
+  L = insert(L, last, size(L));
+  ideal I;
+  for (k = 2; k <= n - 2; k++) { I = I + elsym(k, L); }
+  ideal G = std(I);
+  int d = dim(G);            // affine Krull dimension of the cone (2 = projective curve)
+  int dg = mult(G);
+  intvec Q = hilb(G, 2);     // second Hilbert series numerator: HS = Q(t)/(1-t)^2 (last entry is a flag)
+  int Q1 = 0; int Qp = 0; for (i = 1; i < size(Q); i++) { Q1 = Q1 + Q[i]; Qp = Qp + (i-1)*Q[i]; }
+  // Hilbert polynomial = Q1*t + (Q1 - Qp), so p_a = 1 - Q1 + Qp
+  // singular locus: I + (n-3)x(n-3) minors of the Jacobian
+  matrix J = jacob(I);
+  ideal S = I + minor(J, n - 3);
+  int ds = dim(std(S));      // 0 means only the irrelevant ideal: Gamma_n smooth
+  int fac = 1; for (i = 2; i <= n - 2; i++) { fac = fac * i; }
+  int cig = (fac * (n*n - 5*n + 2)) div 4 + 1;
+  "n =", n, " cone dim =", d, " degree =", dg, " Q(1) =", Q1, " (n-2)! =", fac, " sing-locus affine dim =", ds;
+  "  arithmetic genus from Hilbert series =", 1 - Q1 + Qp, "  CI formula genus =", cig;
+  "  cumulative seconds:", timer; kill r;
+}
+quit;

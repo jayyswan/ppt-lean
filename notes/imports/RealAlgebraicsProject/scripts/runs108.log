@@ -1,0 +1,34 @@
+# runs108.log (session 108, Dec 6 2026; Direction 3: Noether-Fano test at the singular strata of Vbar = {p1 = p3 = p5 = 0} in P^9). pip: python-flint 0.9.0, sympy. Exact linear algebra mod p = 1000003.
+$ python3 ord108.py node 2   (16 s)
+$ python3 -u ord108.py node 4 > node4.log   (about 160 s, background)
+mode node Q = [1, 1, 1, 1, 1, -1, -1, -1, -1, -1] local vars 8
+orders of the local equations: [2, 2]
+Hilbert-Samuel dim O/(I+m^K), K=1..7: [0]
+  first differences (Hilbert function of the tangent cone): [0]
+n = 1: dim{f in S_n : ord_Q f >= K} for K = [1, 2, 3, 4, 5]: [8, 0, 0, 0, 0] ; dim S_n = 9 ; dim (I_V)_n = 0 ; threshold n*a(E) to beat
+n = 2: dim{f in S_n : ord_Q f >= K} for K = [1, 2, 3, 4, 5, 6, 7, 8]: [44, 36, 1, 1, 0, 0, 0, 0] ; dim S_n = 45 ; dim (I_V)_n = 0 ; threshold n*a(E) to beat
+n = 3: dim{f in S_n : ord_Q f >= K} for K = [5, 6, 7]: [9, 1, 1] ; dim S_n = 165 ; dim (I_V)_n = 1 ; threshold n*a(E) to beat
+n = 4: dim{f in S_n : ord_Q f >= K} for K = [7, 8, 9]: [10, 10, 9] ; dim S_n = 495 ; dim (I_V)_n = 9 ; threshold n*a(E) to beat
+
+$ python3 -u ord108.py line 2 1 2   (about 60 s)
+mode line Q = [1, 1, -1, -1, 2, 2, 2, -2, -2, -2] local vars 7
+orders of the local equations: [1, 1]
+Hilbert-Samuel dim O/(I+m^K), K=1..7: [1, 7, 27, 77, 182, 378]
+  first differences (Hilbert function of the tangent cone): [1, 6, 20, 50, 105, 196]
+n = 1: dim{f in S_n : ord_Q f >= K} for K = [1, 2, 3, 4, 5]: [7, 1, 0, 0, 0] ; dim S_n = 8 ; dim (I_V)_n = None ; threshold n*a(E) to beat
+n = 2: dim{f in S_n : ord_Q f >= K} for K = [1, 2, 3, 4, 5, 6, 7, 8]: [35, 29, 9, 2, 0, 0, 0, 0] ; dim S_n = 36 ; dim (I_V)_n = None ; threshold n*a(E) to beat
+
+$ python3 -u ord108.py smooth 1 1   (about 30 s; control at a smooth involution-type point)
+mode smooth Q = [10, -10, 38, -38, 6, -6, 18, -18, 9, -9] local vars 8
+orders of the local equations: [1, 1]
+Hilbert-Samuel dim O/(I+m^K), K=1..7: [1, 7, 28, 84, 210, 462]
+  first differences (Hilbert function of the tangent cone): [1, 6, 21, 56, 126, 252]
+n = 1: dim{f in S_n : ord_Q f >= K} for K = [1, 2, 3, 4, 5, 6, 7]: [8, 2, 0, 0, 0, 0, 0] ; dim S_n = 9 ; dim (I_V)_n = 0 ; threshold n*a(E) to beat
+
+$ python3 quad108.py   (under 2 min; identifies the order-4 quadric at the node)
+sum N_i y_i^2 : ord_N = 4
+sum y_i^2 - 10 y0^2 : ord_N = 1
+sum N_i y_i^4 (quartic) : ord_N = 4
+sum y_i^4 - 10 y0^4 (quartic) : ord_N = 1
+
+Notes: node4.log run had Hilbert-Samuel printing disabled; the node 2 run printed HS = [1, 9, 44, 155, 441, 1078, 2352], tangent-cone Hilbert function [1, 8, 35, 111, 286, 637, 1274] = that of a (2,3) complete intersection in 8 variables (multiplicity 6, a(E) = 7 - 2 - 3 = 2).

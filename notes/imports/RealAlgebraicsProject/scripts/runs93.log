@@ -1,0 +1,87 @@
+# Session 93 runs (Dec 5, 2026). PARI 2.x via apt (pari-gp, pari-galdata); numpy 2.5.3.
+
+===== gp -q lau93.gp
+Tr y^1 = 0
+Tr y^2 = 0
+Tr y^3 = 0
+Tr y^4 = 0
+Tr y^5 = [e10, -1; (e10 + kap^5)*e5 + (-252*kap^5 - 252)*e10, 1]
+Laurent power sums P_j - 10 for |j|<=4: [0, 0, 0, 0, 0, 0, 0, 0, 0]
+P_5 = 5*e5 - 1250   P_-5 = 5/e10*e5 - 1250
+G0 irreducible: 1  real roots: 0  galois: [3628800, -1, 45, "S10"]
+charpoly coeffs of T^9..T^5 (should be 0,0,0,0, multiple of quintic):
+  T^9: Mat([0, 1])
+  T^8: Mat([0, 1])
+  T^7: Mat([0, 1])
+  T^6: Mat([0, 1])
+  T^5: Mat([19*kap^5 - 6, 1])
+quintic at e5=300,e10=3: Mat([19*kap^5 - 6, 1])
+
+real	0m0.026s
+===== gp -q span93.gp
+rank of the 14 functions: 8 (space of degree-8 polys vanishing at 1 has dim 8)
+m=2: rank 4 of 4
+m=3: rank 6 of 6
+m=4: rank 8 of 8
+m=5: rank 10 of 10
+m=6: rank 12 of 12
+m=7: rank 14 of 14
+m=8: rank 16 of 16
+
+real	0m0.007s
+===== gp -q unit93.gp
+self-inversive: 1
+g real: 1
+g = t^10 - 2240/1327*t^9 + 5*t^8 - 11520/1327*t^7 + 10*t^6 - 24192/1327*t^5 + 10*t^4 - 26880/1327*t^3 + 5*t^2 - 20160/1327*t - 4817/1327
+irreducible: 1  real roots: 2  galois: [3628800, -1, 45, "S10"]
+charpoly coefficients X^9..X^5: [0, 0, 0, 0, 10097038/5]
+charpoly has real coefficients: 1
+|kappa^5| = 1
+
+real	0m0.007s
+===== gp -q rank93.gp
+real-root counts r = 0..10: [528, 0, 2702, 0, 754, 0, 14, 0, 0, 0, 0]
+x^10 - 16*x^6 + 9*x^5 - x^2 + x - 14  galois [3628800, -1, 45, "S10"]
+x^10 - 11*x^6 - x^5 - 11*x^2 - 19*x - 11  galois [3628800, -1, 45, "S10"]
+x^10 + 4*x^6 - 20*x^5 + 8*x^2 + 17*x - 17  galois [3628800, -1, 45, "S10"]
+
+real	0m0.078s
+===== gp -q scan93.gp
+split type: real-root counts over grid: [0, 6636; 2, 7884]
+examples with real roots (e5, e10, r): [[-600, -15, 2], [-600, -59/4, 2], [-600, -29/2, 2], [-600, -57/4, 2], [-600, -14, 2], [-600, -55/4, 2]]
+[-600, -15, 2]  galois [3628800, -1, 45, "S10"]  real roots [-2.4157454590427840902399887668125936013 + 0.E-38*I, 3.2920096970293036046064804707836475218 + 0.E-38*I]~
+[-600, -59/4, 2]  galois [3628800, -1, 45, "S10"]  real roots [-2.4069514868423539812271677095625345946 + 0.E-38*I, 3.2373252584809424928515734531213085530 + 0.E-38*I]~
+[-600, -29/2, 2]  galois [3628800, -1, 45, "S10"]  real roots [-2.3980515268339880202395320743960584977 + 0.E-38*I, 3.1816975043275488310246513499214788963 + 0.E-38*I]~
+[-600, -57/4, 2]  galois [3628800, -1, 45, "S10"]  real roots [-2.3890426173258832543566976913545160289 + 0.E-38*I, 3.1251907501375887321223857420999372414 + 0.E-38*I]~
+[-600, -14, 2]  galois [3628800, -1, 45, "S10"]  real roots [-2.3799216639898689211831184099752799689 + 0.E-38*I, 3.0678724312151295640122076962226251580 + 0.E-38*I]~
+[-600, -55/4, 2]  galois [3628800, -1, 45, "S10"]  real roots [-2.3706854315848054469588268783923028899 + 0.E-38*I, 3.0098116656758299248094554449663262020 + 0.E-38*I]~
+max real roots on fine grid (e10>0): 2
+max real roots on fine grid (e10<0): 2
+
+real	0m4.786s
+
+===== python3 fano93c.py 1 12  (singular values of [a,b,a^2,ab,b^2] on complex lines in V_4)
+start 0: sv(Pi+Pi^2) = [1.42e+00 1.17e+00 1.04e+00 7.39e-01 3.75e-08]  sv(Pi^2) = [1.28 1.02 0.57]
+start 1: sv(Pi+Pi^2) = [1.41e+00 1.21e+00 9.88e-01 7.45e-01 1.68e-08]  sv(Pi^2) = [1.25 1.05 0.58]
+start 2: sv(Pi+Pi^2) = [1.42e+00 1.15e+00 9.77e-01 8.45e-01 1.08e-07]  sv(Pi^2) = [1.24 0.95 0.76]
+start 3: sv(Pi+Pi^2) = [1.46e+00 1.17e+00 9.98e-01 7.07e-01 4.17e-08]  sv(Pi^2) = [1.33 0.96 0.56]
+start 4: sv(Pi+Pi^2) = [1.75e+00 1.26e+00 5.26e-01 2.80e-01 4.52e-09]  sv(Pi^2) = [1.67 0.44 0.14]
+start 5: sv(Pi+Pi^2) = [1.48e+00 1.17e+00 9.66e-01 7.14e-01 3.42e-08]  sv(Pi^2) = [1.33 0.97 0.54]
+start 6: sv(Pi+Pi^2) = [1.69e+00 1.31e+00 5.82e-01 2.98e-01 8.93e-09]  sv(Pi^2) = [1.62 0.61 0.09]
+start 7: sv(Pi+Pi^2) = [1.50e+00 1.18e+00 9.83e-01 6.32e-01 5.90e-08]  sv(Pi^2) = [1.36 0.97 0.44]
+start 8: sv(Pi+Pi^2) = [1.53e+00 1.18e+00 9.44e-01 6.08e-01 3.23e-08]  sv(Pi^2) = [1.39 0.95 0.41]
+start 9: sv(Pi+Pi^2) = [1.54e+00 1.26e+00 8.80e-01 4.99e-01 2.91e-08]  sv(Pi^2) = [1.47 0.86 0.3 ]
+start 10: sv(Pi+Pi^2) = [1.63e+00 1.23e+00 8.39e-01 3.57e-01 4.15e-08]  sv(Pi^2) = [1.53 0.76 0.25]
+
+===== python3 fano93e.py 3 10  (analytic Jacobian; Moebius normal form; Laurent moments)
+start 0: |F|=3e-13 sv[11..13]=9.8e-01,3.9e-01,4.6e-07  max_|j|<=4 |P_j-10| = 7.7e-05  P_5=-1932.832-2214.584j P_-5=-1006.829+23.385j
+start 1: |F|=8e-16 sv[11..13]=2.0e+00,1.6e+00,4.1e-08  max_|j|<=4 |P_j-10| = 1.5e-03  P_5=39382.905+1349031.252j P_-5=-1446.480-88.456j
+start 2: |F|=9e-16 sv[11..13]=2.1e+00,1.7e+00,1.2e-08  max_|j|<=4 |P_j-10| = 4.7e-06  P_5=-913.179+540.075j P_-5=-237.337-147.586j
+start 3: |F|=6e-14 sv[11..13]=2.5e+00,2.0e+00,1.1e-08  max_|j|<=4 |P_j-10| = 8.6e-05  P_5=-4287.628-9448.876j P_-5=-591.800-888.156j
+start 5: |F|=6e-15 sv[11..13]=1.4e+00,1.1e+00,3.9e-08  max_|j|<=4 |P_j-10| = 5.5e-06  P_5=-649.803-269.186j P_-5=-1615.419+453.358j
+start 6: |F|=2e-15 sv[11..13]=2.1e+00,1.6e+00,2.7e-08  max_|j|<=4 |P_j-10| = 3.2e-06  P_5=-152.389-30.776j P_-5=127.002+89.589j
+start 7: |F|=4e-15 sv[11..13]=1.7e+00,1.2e+00,6.9e-08  max_|j|<=4 |P_j-10| = 2.2e-05  P_5=-224.770-514.493j P_-5=-1047.455+372.512j
+start 8: |F|=3e-14 sv[11..13]=1.9e+00,1.2e+00,2.6e-08  max_|j|<=4 |P_j-10| = 5.4e-05  P_5=-1604.674+1869.142j P_-5=-4370.545-1136.767j
+start 9: |F|=2e-15 sv[11..13]=2.0e+00,1.9e+00,1.4e-08  max_|j|<=4 |P_j-10| = 5.1e-06  P_5=-201.505-132.137j P_-5=-1728.324-2770.135j
+
+===== earlier runs this session (outputs summarised): fano93.py 1 25: 24 of 25 converged, finite-difference Jacobian rank 13 on all; fano93b.py 1 25: no zero or proportional coordinates on any line; fano93d.py 2 8: Laurent fit sv_min/sv_max 7e-9..4e-8 on all 8, null-step tests converge in all 3 null directions (finite-difference artefact, see fano93e).

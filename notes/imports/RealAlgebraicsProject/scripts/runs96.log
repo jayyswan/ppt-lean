@@ -1,0 +1,64 @@
+# runs96.log (session 96)
+
+$ gp -q mb96.gp   (under a second)
+(1) genus 2, f = x^5 - x + 1
+  d = 5: deg_T disc = 16 (2d - 2 = 8 in the coefficients of g, which are quadratic)
+    factor: degree 1, exponent 4 = 17*T - 14
+    factor: degree 12, exponent 1
+    predicted deg Delta = 2d + 2g - 2 = 12
+    e on the line: -17*T + 14, w on the line: -6*T + 14, leading coefficient of g on the line: -289*T^2 + 476*T - 196
+    specialisation -x^5 + 4*x^4 - 4*x^3 + 13*x^2 - 5*x + 8: irreducible 1, Galois group S5
+  d = 6: deg_T disc = 20 (2d - 2 = 10 in the coefficients of g, which are quadratic)
+    factor: degree 1, exponent 6 = T - 19
+    factor: degree 14, exponent 1
+    predicted deg Delta = 2d + 2g - 2 = 14
+    e on the line: T - 19, w on the line: -17*T - 11, leading coefficient of g on the line: 289*T^2 + 374*T + 121
+    specialisation x^6 + 3*x^5 + 2*x^4 + 2*x^3 + 13*x^2 - 5*x + 8: irreducible 1, Galois group S6
+(2) T1 root curves, d = 10
+  m = 1: deg_t disc = 13 (13m = 13), squarefree: 1, genus RH = 0, genus Pick = 0, x-degree = 1
+  m = 2: deg_t disc = 26 (13m = 26), squarefree: 1, genus RH = 6, genus Pick = 6, x-degree = 2
+  m = 3: deg_t disc = 39 (13m = 39), squarefree: 1, genus RH = 12, genus Pick = 12, x-degree = 3
+  m = 4: deg_t disc = 52 (13m = 52), squarefree: 1, genus RH = 19, genus Pick = 19, x-degree = 4
+  m = 5: deg_t disc = 65 (13m = 65), squarefree: 1, genus RH = 26, genus Pick = 26, x-degree = 5
+  m = 6: deg_t disc = 78 (13m = 78), squarefree: 1, genus RH = 30, genus Pick = 30, x-degree = 6
+  m = 7: deg_t disc = 91 (13m = 91), squarefree: 1, genus RH = 39, genus Pick = 39, x-degree = 7
+
+$ python3 count96.py   (seconds)
+check T1 d = 10 against mb96.gp (m = 1..7): [0, 6, 12, 19, 26, 30, 39]
+
+== degree d = 10 ==
+  T1             m=9: g'=51, dim=46; m=10: g'=58, dim=51; m=20: g'=123, dim=101; m=40: g'=253, dim=201
+                 largest expected dimension over m in [9, 60], g in {2, 6}, all k: (-8, 9, 2, 2)
+  T1 projective  m=9: g'=72, dim=56; m=10: g'=81, dim=62; m=20: g'=171, dim=122; m=40: g'=351, dim=242
+                 largest expected dimension over m in [9, 60], g in {2, 6}, all k: (-19, 9, 2, 2)
+  fact 2         m=9: g'=36, dim=16; m=10: g'=45, dim=18; m=20: g'=95, dim=38; m=40: g'=195, dim=78
+                 largest expected dimension over m in [9, 60], g in {2, 6}, all k: (-23, 9, 2, 2)
+  Engine S       m=9: g'=72, dim=46; m=10: g'=81, dim=51; m=20: g'=171, dim=101; m=40: g'=351, dim=201
+                 largest expected dimension over m in [9, 60], g in {2, 6}, all k: (-29, 9, 2, 2)
+
+== degree d = 12 ==
+  T1             m=9: g'=60, dim=46; m=10: g'=67, dim=51; m=20: g'=141, dim=101; m=40: g'=289, dim=201
+                 largest expected dimension over m in [9, 60], g in {2, 6}, all k: (-17, 9, 2, 2)
+  T1 projective  m=9: g'=88, dim=56; m=10: g'=99, dim=62; m=20: g'=209, dim=122; m=40: g'=429, dim=242
+                 largest expected dimension over m in [9, 60], g in {2, 6}, all k: (-35, 9, 2, 2)
+  fact 2         m=9: g'=48, dim=16; m=10: g'=54, dim=18; m=20: g'=114, dim=38; m=40: g'=234, dim=78
+                 largest expected dimension over m in [9, 60], g in {2, 6}, all k: (-35, 9, 2, 2)
+  Engine S       m=9: g'=88, dim=46; m=10: g'=99, dim=51; m=20: g'=209, dim=101; m=40: g'=429, dim=201
+                 largest expected dimension over m in [9, 60], g in {2, 6}, all k: (-45, 9, 2, 2)
+
+== degree d = 18 ==
+  T1             m=9: g'=84, dim=46; m=10: g'=94, dim=51; m=20: g'=199, dim=101; m=40: g'=409, dim=201
+                 largest expected dimension over m in [9, 60], g in {2, 6}, all k: (-41, 9, 2, 2)
+  T1 projective  m=9: g'=136, dim=56; m=10: g'=153, dim=62; m=20: g'=323, dim=122; m=40: g'=663, dim=242
+                 largest expected dimension over m in [9, 60], g in {2, 6}, all k: (-83, 9, 2, 2)
+  fact 2         m=9: g'=72, dim=16; m=10: g'=81, dim=18; m=20: g'=171, dim=38; m=40: g'=351, dim=78
+                 largest expected dimension over m in [9, 60], g in {2, 6}, all k: (-59, 9, 2, 2)
+  Engine S       m=9: g'=136, dim=46; m=10: g'=153, dim=51; m=20: g'=323, dim=101; m=40: g'=663, dim=201
+                 largest expected dimension over m in [9, 60], g in {2, 6}, all k: (-93, 9, 2, 2)
+
+$ python3 edit96.py
+summary 441185 -> 436332 ; archive 22603
+start 13022 -> 13405
+ledger 18529 -> 19965
+workspace 70809 -> 71377
+plan 27010 -> 27911

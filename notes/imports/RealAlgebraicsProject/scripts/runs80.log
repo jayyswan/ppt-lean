@@ -1,0 +1,62 @@
+### quad79.py c 1 20 / c 2 40 (regenerated)
+converged 12 of 20
+converged 22 of 40
+### cls80.py quad79_c_1.npz quad79_c_2.npz
+quad79_c_1.npz #5: dim 1 triples 0 quads 0 |Stab| 1 CLEAN
+quad79_c_1.npz #8: dim 2 triples 0 quads 0 |Stab| 1 CLEAN
+quad79_c_2.npz #17: dim 3 triples 0 quads 0 |Stab| 1 CLEAN
+quad79_c_2.npz #18: dim 2 triples 0 quads 0 |Stab| 1 CLEAN
+clean: ['quad79_c_1.npz#5', 'quad79_c_1.npz#8', 'quad79_c_2.npz#17', 'quad79_c_2.npz#18']
+### insp80.py
+quad79_c_1.npz#5: dim 1
+  tangency to q : [0.246  0.3484 0.2809 0.1344 0.3029 0.3378 0.3548 0.3424 0.5996]
+  tangency to q': [0.2841 0.5684 0.244  0.3029 0.228  0.3251 0.1866 0.3857 0.4831]
+  quadric-through-9 sv: [1.   0.83 0.76 0.62 0.47 0.38 0.33 0.27 0.13]  angle to adj q 0.9886  adj q' 0.9755  dist to span 9.45e-01
+  p2 vs span(q,q') dist 9.74e-01  rank p2: [0.6511 0.4766 0.462  0.3681]
+  pencil roots det(q - lam q'): [-0.2947+0.1312j -0.0797+0.094j  -0.0036-0.1232j  0.1552+0.053j ]
+quad79_c_1.npz#8: dim 2
+  tangency to q : [0.2331 0.3421 0.42   0.1921 0.5698 0.4125 0.1477 0.3308 0.2178]
+  tangency to q': [0.1872 0.3451 0.4857 0.463  0.3818 0.2535 0.2729 0.2488 0.1574]
+  quadric-through-9 sv: [1.   0.88 0.75 0.65 0.56 0.46 0.4  0.33 0.13]  angle to adj q 0.9339  adj q' 0.961  dist to span 9.01e-01
+  p2 vs span(q,q') dist 9.31e-01  rank p2: [0.7122 0.485  0.4034 0.3079]
+  pencil roots det(q - lam q'): [-6.107 -3.2314j -4.1279+0.3454j  3.6858+3.5995j 16.815 +7.4335j]
+quad79_c_2.npz#17: dim 3
+  tangency to q : [0.1637 0.4331 0.0146 0.1178 0.239  0.2739 0.4408 0.3441 0.2564]
+  tangency to q': [0.0874 0.2312 0.0078 0.0629 0.1276 0.1462 0.2353 0.1837 0.1369]
+  quadric-through-9 sv: [1.   0.94 0.78 0.61 0.51 0.46 0.23 0.15 0.07]  angle to adj q 0.9711  adj q' 0.5338  dist to span 3.14e-01
+  p2 vs span(q,q') dist 9.03e-01  rank p2: [0.8434 0.4318 0.2897 0.1356]
+  pencil roots det(q - lam q'): [-0.6341+4.851e-01j -0.1379-1.265e-01j -0.0029+3.000e-04j
+  0.0371-2.977e-01j]
+quad79_c_2.npz#18: dim 2
+  tangency to q : [0.4273 0.1611 0.0939 0.1444 0.1413 0.1739 0.1528 0.3301 0.4605]
+  tangency to q': [0.1724 0.137  0.0727 0.1142 0.1009 0.1547 0.0607 0.0747 0.1622]
+  quadric-through-9 sv: [1.   0.56 0.48 0.45 0.28 0.21 0.2  0.09 0.04]  angle to adj q 0.9959  adj q' 0.6879  dist to span 6.75e-01
+  p2 vs span(q,q') dist 7.09e-01  rank p2: [0.9812 0.1281 0.115  0.0869]
+  pencil roots det(q - lam q'): [-6.3127-2.0728j -0.4631-0.0927j  0.0777-0.1371j  0.4523+0.4401j]
+### mono80.py 0 300 (unfiltered; contaminated)
+loop 41: |W| = 177 (+8, fails 4)  1074s
+loop 42: |W| = 187 (+10, fails 7)  1136s
+loop 43: |W| = 204 (+17, fails 10)  1225s
+loop 44: |W| = 238 (+34, fails 5) trace-test 3.6e-04  1340s
+loop 45: |W| = 305 (+67, fails 10)  1450s
+loop 46: |W| = 437 (+132, fails 10)  1600s
+### wchk80.py 0 on the unfiltered set
+|W| 437 local dims {2: 178, 1: 148, 3: 100, 4: 4, 7: 4, 6: 1, 9: 1, 5: 1}; small-support relations {0: 314, 1: 114, 10: 7, 2: 1, 6: 1}
+### mono80.py 1 300 (dimension 2, unfiltered)
+loop 12: |W| = 104 (+21, fails 8)  252s
+loop 13: |W| = 116 (+12, fails 5)  324s
+loop 14: |W| = 121 (+5, fails 4) trace-test 4.7e-06  489s
+### RESUME=mono80_0_contam.npz mono80.py 0 300 (filtered)
+component quad79_c_1.npz#5 dim 1; residual at v0 1.2e-08
+resumed with 71 filtered witness points
+loop 0: |W| = 71 (+0, fails 8)  19s
+loop 1: |W| = 71 (+0, fails 6)  41s
+loop 2: |W| = 71 (+0, fails 4)  58s
+loop 3: |W| = 71 (+0, fails 9)  82s
+loop 4: |W| = 71 (+0, fails 7) trace-test 5.0e-04  112s
+loop 5: |W| = 71 (+0, fails 10)  137s
+### frac80.py 0 30 4 (filtered W): |W| = 71, paths ok 67; hits 22 of 30: estimated deg C ~ 97
+### memb80.py 0 17 5: paths ok 71/71; hits: [] (index 34 = v0 control)
+### memb80.py 0 17 6: paths ok 41/71; hits: [34] (control only)
+### memb80.py 0 17 7 S9: paths ok 68/71; hits: [34] (control only)
+### void: memb80 runs before the cn.s = C0 normalisation fix (0 hits, invalid)

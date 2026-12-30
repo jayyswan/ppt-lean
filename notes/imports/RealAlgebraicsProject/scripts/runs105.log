@@ -1,0 +1,26 @@
+# runs105.log — session 105 (Dec 6, 2026). Directory s105. PARI/GP 2.15.4 with pari-galdata.
+
+## srch105.gp: printf 'DMAX=60;\n\\r srch105.gp\n' | gp -q -s 400M   (about 6 minutes)
+tested 12476952 hits 0
+
+## srchQ105.gp: printf 'DD=2; DM=3;\n\\r srchQ105.gp\n' | gp -q -s 400M  (a few minutes); same with DD=5
+## full logs: 2736 survivor lines each, all with a1 = a2 = 0 (a = 0, Chebyshev T_9 + c, group D_9 = control); first and last lines:
+[2, 1, 0, 0, -3, -3, 1]
+[2, 1, 0, 0, -3, -3, 2]
+d=2 tested 936000 hits 2736
+[5, 1, 0, 0, -3, -3, 1]
+[5, 1, 0, 0, -3, -3, 2]
+d=5 tested 936000 hits 2736
+## check (python): all survivors have a = 0 -> 'a=0 hits 2736 other [] 0' for both fields
+
+## srchS105.gp: printf 'HMAX=15;\n\\r srchS105.gp\n' | gp -q -s 400M  (under 4 minutes)
+## 276 survivor lines [A,B,C,D,q,polgalois,polsturm], all with A = C, B = D, q = 4, group [54, 1, 10, "[3^2]S(3)_6"], 9 real roots; first lines and summary:
+[-15, 1, -15, 1, 4, [54, 1, 10, "[3^2]S(3)_6"], 9]
+[-15, 2, -15, 2, 4, [54, 1, 10, "[3^2]S(3)_6"], 9]
+[-15, 4, -15, 4, 4, [54, 1, 10, "[3^2]S(3)_6"], 9]
+tested 1748960 hits 276
+
+## filter controls (same ok() as srch105.gp): primary PSL(2,8) test nonic -> 1 (passes); T_9 + x/3 + 1/5 -> 0
+
+## triv105.gp: gp -q triv105.gp
+[362880, -1, 34, "S9"]  real roots: 9  in (-1,1): 9

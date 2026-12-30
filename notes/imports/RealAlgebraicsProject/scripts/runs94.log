@@ -1,0 +1,65 @@
+# runs94.log (session 94). PARI/GP 2.15.4 with pari-galdata.
+
+$ gp -q engS94.gp   (under a second)
+support of G in x: [0, 4, 5, 6, 10]
+x^10 coeff: 512*A - 512*I*B   x^0 coeff: 512*A + 512*I*B
+rank of the 6 real conditions on (a0..a10): 6
+Engine S basis inside kernel: 1   dim kernel = 5   rank basis = 5
+
+$ gp -q de94.gp   (about 2 s)
+g1: g = x^10 - 10*x^8 + 35*x^6 - 50*x^4 + 25*x^2 + 1/7*x - 5/3
+   real roots of g: 10   Galois group: S10
+   deg_X R = 10, deg_W R = 5, deg_X J = 9, deg_W J = 4
+   resultant in W: degree 36, squarefree: 1, factor degrees: [[36, 1]]
+   real roots W > 0: 1   W < 0: 35   (W = 0 root: 0)
+g2: g = x^10 + x^3 - 3*x - 1
+   real roots of g: 2   Galois group: S10
+   deg_X R = 10, deg_W R = 5, deg_X J = 9, deg_W J = 4
+   resultant in W: degree 36, squarefree: 1, factor degrees: [[36, 1]]
+   real roots W > 0: 3   W < 0: 1   (W = 0 root: 0)
+g3: g = x^10 - 5*x^9 + 2*x^7 + 11*x^4 - 3*x^2 + 7*x - 2
+   real roots of g: 4   Galois group: S10
+   deg_X R = 10, deg_W R = 5, deg_X J = 9, deg_W J = 4
+   resultant in W: degree 36, squarefree: 1, factor degrees: [[36, 1]]
+   real roots W > 0: 2   W < 0: 2   (W = 0 root: 0)
+
+$ gp -q de94k.gp   (about 20 s)
+k = 1: resultant degree 36, factors [deg, mult]: [[36, 1]]
+k = 2: resultant degree 154, factors [deg, mult]: [[1, 10], [144, 1]]
+k = 3: resultant degree 354, factors [deg, mult]: [[1, 30], [324, 1]]
+
+$ gp -q plane94.gp   (about 10 s)
+total degrees: 10 9
+resultant in b: degree 90, factors [deg, mult]: [[90, 1]]
+real roots: 6
+
+$ python3 census94.py
+n | target | m | bound m+2 | >= n ?
+9 | V_{n-4} (fact 4) | 6 | 8 | NO
+9 | V_{n-5} (T1) | 1 | 3 | NO
+9 | M_{n,K} (fact 7) | 18 | 20 | yes
+10 | V_{n-4} (fact 4) | 11 | 13 | yes
+10 | V_{n-5} (T1) | 5 | 7 | NO
+10 | M_{n,K} (fact 7) | 25 | 27 | yes
+10 | Y Engine S (p,1) | 5 | 7 | NO
+11 | V_{n-4} (fact 4) | 17 | 19 | yes
+11 | V_{n-5} (T1) | 10 | 12 | yes
+11 | M_{n,K} (fact 7) | 33 | 35 | yes
+12 | V_{n-4} (fact 4) | 24 | 26 | yes
+12 | V_{n-5} (T1) | 16 | 18 | yes
+12 | M_{n,K} (fact 7) | 42 | 44 | yes
+12 | Y Engine S (p,1) | 9 | 11 | NO
+13 | V_{n-4} (fact 4) | 32 | 34 | yes
+13 | V_{n-5} (T1) | 23 | 25 | yes
+13 | M_{n,K} (fact 7) | 52 | 54 | yes
+14 | V_{n-4} (fact 4) | 41 | 43 | yes
+14 | V_{n-5} (T1) | 31 | 33 | yes
+14 | M_{n,K} (fact 7) | 63 | 65 | yes
+14 | Y Engine S (p,1) | 14 | 16 | yes
+15 | V_{n-4} (fact 4) | 51 | 53 | yes
+15 | V_{n-5} (T1) | 40 | 42 | yes
+15 | M_{n,K} (fact 7) | 75 | 77 | yes
+16 | V_{n-4} (fact 4) | 62 | 64 | yes
+16 | V_{n-5} (T1) | 50 | 52 | yes
+16 | M_{n,K} (fact 7) | 88 | 90 | yes
+16 | Y Engine S (p,1) | 20 | 22 | yes

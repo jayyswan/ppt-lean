@@ -1,0 +1,13 @@
+s* = [-2, 9, 8, -5, 2, 6, -7, -9, -1, -3]
+--- along real scaling s = lam s* (n = 10)
+(N) Im N(s+i): lam^1 * Q(lam^2), deg Q = 4, positive real roots of Q: 0, factor degrees mod 10007: [2, 1, 1]
+(1) Im Tr zeta: lam^1 * Q(lam^2), deg Q = 9, positive real roots of Q: 0, factor degrees mod 10007: [5, 1, 1, 1, 1]
+(2) Im Tr zeta^2: lam^1 * Q(lam^2), deg Q = 19, positive real roots of Q: 1, factor degrees mod 10007: [8, 3, 1, 1, 1, 1, 1, 1] ...
+{(1),(2)} by rotation: Im(conj(A1)^2 A2): lam^3 * Q(lam^2), deg Q = 17, positive real roots of Q: 2, factor degrees mod 10007: [11, 3, 1, 1, 1]
+{(N),(2)} : Im(N conj(A2)^5): lam^3 * Q(lam^2), deg Q = 97, real roots: not counted, factor degrees mod 10007: [35, 18, 11, 2, 2, 1, 1, 1] ...
+--- along translation s = s* + lam (n = 10)
+(N) Im N(s+i): lam^0 * Q(lam), deg Q = 9, real roots: 9, factor degrees mod 10007: [6, 3]
+(1) Im Tr zeta: lam^0 * Q(lam), deg Q = 19, real roots: 3, factor degrees mod 10007: [6, 5, 4, 2, 2]
+(2) Im Tr zeta^2: lam^0 * Q(lam), deg Q = 39, real roots: 3, factor degrees mod 10007: [31, 3, 2, 2, 1]
+{(1),(2)} by rotation: Im(conj(A1)^2 A2): lam^0 * Q(lam), deg Q = 34, real roots: 14, factor degrees mod 10007: [19, 14, 1]
+{(N),(2)} : Im(N conj(A2)^5): lam^0 * Q(lam), deg Q = 194, real roots: not counted, factor degrees mod 10007: [95, 44, 24, 6, 5, 2, 2, 2] ...

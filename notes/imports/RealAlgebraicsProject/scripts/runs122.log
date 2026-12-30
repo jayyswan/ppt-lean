@@ -1,0 +1,25 @@
+== Session 122 logs (directory /home/claude/w; scripts copied from the mirror; pipeline seeds121.py -> orb119.py -> real121.py reproduced S121 in ~90 s) ==
+-- python3 z122.py 600 (z121.py with ONE change: c = 2cos(acos(mu0)/2) at full precision; S121 used the Python float th there, so the x-scaling to leading constant 1 was off by ~1e-16 relative; 1.5 s) --
+recognition in F = Q(sqrt(3*53*1069)): pslq [x, x*sqrt(D), 1, sqrt(D)] coefficient digits: A1 [1,10,12,10] A2 [21,1,21,18] A3 [1,29,31,28] A4 [43,1,40,38] B1 [1,8,10,8] B2 [19,1,19,16] B3 [1,28,29,27] B4 [39,1,37,34]  (S121: no relation below 10^580)
+-- python3 exact122.py 600 and 1200 (r + s*sqrt(D) from trace with the inversion model; identical at both precisions; residual 0 at working precision) --
+Exact model Z_{2/3}:  l' = X*Bt(X)^2/At(X)^2,  At = X^4 + A1 X^3 + A2 X^2 + A3 X + A4,  Bt = X^4 + B1 X^3 + ...,  coefficient = r + s*t, t^2 = 169971:
+  A1: r = 1085669774/1016415783 ; s = -734657980/1086548472027
+  A2: r = 35105936647015242197/81806297478724207566 ; s = -63760155075788570/122709446218086311349
+  A3: r = 6222832292914378078676702257/83149211906168391274250414178 ; s = -5419451407014710223740169847/44443253763847005136086846378141
+  A4: r = 9482451686192845897207536263835847891201/2168295579525516039244835208837067132771344 ; s = -737670093668752753118170333205751325/90345649146896501635201467034877797198806
+  B1: r = 17287886/12548343 ; s = -9094988/13414178667
+  B2: r = 691074317085501797/1009954289860792686 ; s = -1104732130132330/1514931434791189029
+  B3: r = 154138449694561363911742513/1026533480323066558941363138 ; s = -127224785215370954752547795/548682145232679075754158597261
+  B4: r = 3949375962595937483218465749202768801/330482484305062648871335956231834649104 ; s = -307234524643378905921770234571325/13770103512710943702972331509659777046
+-- gp -q < cert122.gp (about 40 s) --
+(1) disc_X(X*Bt^2 - l*At^2) = c*l^4*(l^2-l+p)^4, p = 1/(2(1+mu0)), checked at 17 rational l (degree <= 16 in l, so an identity): 1
+(3) embedding 1: At roots -0.36166858784413, -0.16416316849578, -0.15186352469247, -0.11168467096347; Bt roots -0.59358942325849, -0.19934363447349, -0.15876479919882, -0.14647674951050
+(3) embedding 2 (t -> -t): At roots -0.46377961017941, -0.42788407840491, -0.34078304013947, -0.11444430632779; Bt roots -0.60825652439403, -0.44732881003450, -0.41381346626529, -0.18783198782419 (interlaced, negative)
+(4) S119.5 Q-points: tau = l' + p/l' = 1 + (4p-1)/H = -5852849339617173/3770384317927531; (tau^2-4p)/169971 is a square: 1 (so l' in F; 3770384317927531 is the large prime of nfdisc of the S119.5 field)
+-- gp -q < cert122_2.gp (about 60 s): over F(L), L^2 - L + p = 0 (absolute quartic via rnfequation, monic integral relative polynomial z^2 - de*z + nn*de) --
+   check L^2-L+p = 0: 1 ; disc(f) at outer value == 0: 1
+(2) factor degrees and multiplicities over F(L): [[2, 3], [3, 1]]  (type 3^2 1^3); deg gcd(f,f') = 4
+-- python3 lines122.py <seed> (8 s; seeds 1, 2; 60 least-squares starts per hypersurface, orthonormal gauge) --
+seed 1: Q4: 60/60 converged; max spread of |z_i| 1.58e-08, max |e_k| (k = 1,2,4,5,7,8) 1.41e-09.  Q5: 60/60; family dimension 6 at every solution; real roots of Q4|line: 0:4, 2:22, 4:34
+seed 2: Q4: 60/60; max spread 2.04e-08, max |e_k| 2.51e-09.  Q5: 60/60; dimension 6; Q4 real roots 0:5, 2:29, 4:26; |z_i| spread min 0.016; imprimitivity defect min 2.7e-3, median 0.091 (no Q5 line imprimitive)
+-- audit of S100.3 (fresh background agent, ~7 min; GAP via libgap/passagemath, PARI via cypari2 + passagemath-pari-galdata): gen100.gp 0.1 s, gen101.gp 0.2 s, off101.gp 0.1 s, pow101.gp 6.4 s (342 rows, 0 not S_n); S_8 has 296 subgroup classes, nonabelian composition factors A5, L(2,7), A6, A7, A8 only --

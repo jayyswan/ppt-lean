@@ -1,0 +1,24 @@
+LIB "primdec.lib";
+ring r=0,(u,v,w),dp; short=0;
+poly F=homog(u^8 + 4*u^7*v + 13728*u^7 + 12*u^6*v^2 - 22064*u^6*v - 53056*u^6 + 28*u^5*v^3 + 105888*u^5*v^2 - 18624*u^5*v - 655872*u^5 + 46*u^4*v^4 - 135408*u^4*v^3 - 738240*u^4*v^2 + 874752*u^4*v + 2422272*u^4 + 60*u^3*v^5 + 261728*u^3*v^4 + 4017536*u^3*v^3 - 820224*u^3*v^2 + 2509824*u^3*v + 11034624*u^3 + 60*u^2*v^6 - 232464*u^2*v^5 - 4324800*u^2*v^4 + 17592832*u^2*v^3 + 12899328*u^2*v^2 - 17534976*u^2*v - 36782080*u^2 + 36*u*v^7 + 202848*u*v^6 + 13229376*u*v^5 - 15397376*u*v^4 - 49394688*u*v^3 - 10444800*u*v^2 - 44843008*u*v - 83755008*u + 9*v^8 - 74448*v^7 - 11668800*v^6 - 8110848*v^5 - 128197120*v^4 - 306393088*v^3 - 31604736*v^2 + 184745984*v + 261160960,w);
+ideal S=F,diff(F,u),diff(F,v),diff(F,w);
+list L=minAssGTZ(S);
+ideal P0=u-4w,v;
+ideal A=P0^3;
+int i;
+for(i=1;i<=size(L);i++){ if(mult(std(L[i]))>1 || 1){ if (reduce(L[i][1],std(P0))!=0 || size(L[i])>2) {A=intersect(A,L[i]);} } }
+A=std(A);
+ideal A6=jet(intersect(A,maxideal(6)),6);
+A6=simplify(A6,2);
+ideal B=kbase(std(F),6);
+// degree-6 part of A: use vdim-style: intersect with forms of degree 6
+matrix M=coef(A6[1],uvw);
+ideal D6=std(A); 
+ideal Z=maxideal(6);
+ideal K;
+// compute degree-6 forms in A via linear algebra: reduce each monomial
+ideal W=homog(std(A),w);
+"adjoint ideal generators degrees:"; 
+for(i=1;i<=size(D6);i++){ deg(D6[i]); }
+write(":w adjA.txt",string(D6));
+quit;

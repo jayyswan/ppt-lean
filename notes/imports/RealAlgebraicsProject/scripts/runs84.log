@@ -1,0 +1,82 @@
+===== sec10_1.log
+restart 0 done: section 36/42 seen [8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36]; line 0/12 seen [0]
+restart 1 done: section 32/42 seen [4, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32]; line 0/12 seen [0]
+best 36 0 saved hc84_sec_10_1.npz resid 7.538436914915512e-14 min coord sep 0.0015711052233864375
+best 36 0 saved hc84_sec_10_1.npz resid 7.538436914915512e-14 min coord sep 0.0015711052233864375
+===== sec6_1.log
+restart 0 done: section 14/42 seen [2, 4, 6, 8, 10, 12, 14]; line 0/12 seen [0]
+restart 1 done: section 18/42 seen [2, 4, 6, 8, 10, 12, 14, 16, 18]; line 0/12 seen [0]
+best 18 0 saved hc84_sec_6_1.npz resid 1.4286694754153696e-13 min coord sep 0.00048014135495211274
+best 18 0 saved hc84_sec_6_1.npz resid 1.4286694754153696e-13 min coord sep 0.00048014135495211274
+===== sec10_2.log
+restart 0 done: section 38/42 seen [20, 22, 24, 26, 28, 30, 32, 34, 36, 38]; line 0/12 seen [0]
+best 38 0 saved hc84_sec_10_2.npz resid 9.953863820105824e-14 min coord sep 0.00047155040319912805
+best 38 0 saved hc84_sec_10_2.npz resid 9.953863820105824e-14 min coord sep 0.00047155040319912805
+===== sec8_1.log
+restart 0 done: section 24/42 seen [6, 8, 10, 12, 14, 16, 18, 20, 22, 24]; line 0/12 seen [0]
+restart 1 done: section 32/42 seen [6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32]; line 0/12 seen [0]
+best 32 0 saved hc84_sec_8_1.npz resid 1.0121356715297361e-13 min coord sep 0.00024722718341874117
+best 32 0 saved hc84_sec_8_1.npz resid 1.0121356715297361e-13 min coord sep 0.00024722718341874117
+===== sec10_3.log
+restart 0 done: section 38/42 seen [26, 28, 30, 32, 34, 36, 38]; line 0/12 seen [0]
+best 38 0 saved hc84_sec_10_3.npz resid 1.285166577449314e-13 min coord sep 0.0009559053076679952
+best 38 0 saved hc84_sec_10_3.npz resid 1.285166577449314e-13 min coord sep 0.0009559053076679952
+===== sec8_2.log
+restart 0 done: section 40/42 seen [10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40]; line 0/12 seen [0]
+best 40 0 saved hc84_sec_8_2.npz resid 1.4211021475439688e-13 min coord sep 0.00066491683435832
+best 40 0 saved hc84_sec_8_2.npz resid 1.4211021475439688e-13 min coord sep 0.00066491683435832
+===== sec8_3.log
+restart 0 done: section 40/42 seen [22, 24, 26, 28, 30, 32, 34, 36, 38, 40]; line 0/12 seen [0]
+best 40 0 saved hc84_sec_8_3.npz resid 9.667727614223057e-14 min coord sep 0.001165912530461831
+best 40 0 saved hc84_sec_8_3.npz resid 9.667727614223057e-14 min coord sep 0.001165912530461831
+===== sec6_2.log
+restart 0 done: section 24/42 seen [8, 10, 12, 14, 16, 18, 20, 22, 24]; line 0/12 seen [0]
+best 24 0 saved hc84_sec_6_2.npz resid 7.12492274538468e-14 min coord sep 0.0006919847233360921
+best 24 0 saved hc84_sec_6_2.npz resid 7.12492274538468e-14 min coord sep 0.0006919847233360921
+===== sec4_1.log
+restart 0 done: section 20/42 seen [4, 6, 8, 10, 12, 14, 16, 18, 20]; line 0/12 seen [0]
+restart 1 done: section 12/42 seen [2, 4, 6, 8, 10, 12]; line 0/12 seen [0]
+best 20 0 saved hc84_sec_4_1.npz resid 1.1719049150118095e-13 min coord sep 0.0006919380647943951
+best 20 0 saved hc84_sec_4_1.npz resid 1.1719049150118095e-13 min coord sep 0.0006919380647943951
+===== sec8_4.log
+restart 0 done: section 24/42 seen [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24]; line 0/12 seen [0]
+restart 1 done: section 30/42 seen [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30]; line 0/12 seen [0]
+restart 2 done: section 24/42 seen [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24]; line 0/12 seen [0]
+best 30 0 saved hc84_sec_8_4.npz resid 7.483477183997913e-14 min coord sep 0.0023067273069603544
+best 30 0 saved hc84_sec_8_4.npz resid 7.483477183997913e-14 min coord sep 0.0023067273069603544
+===== sec8_5.log
+restart 0 it 800: section 38/42, line 0/12, tie 0.0400 0.0000, eps 0.0100
+===== sec8_6.log
+restart 0 done: section 28/42 seen [6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28]; line 0/12 seen [0]
+restart 1 it 750: section 28/42, line 0/12, tie 0.2520 0.0000, eps 0.0131
+===== sec2_1.log
+restart 0 done: section 20/42 seen [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20]; line 0/12 seen [0]
+restart 1 done: section 22/42 seen [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22]; line 0/12 seen [0]
+best 22 0 saved hc84_sec_2_1.npz resid 6.989847289287919e-14 min coord sep 0.003970457110751724
+best 22 0 saved hc84_sec_2_1.npz resid 6.989847289287919e-14 min coord sep 0.003970457110751724
+===== joint8_1.log
+restart 0 done: section 40/42 seen [40]; line 2/12 seen [2]
+best 40 2 saved hc84_joint_8_1.npz resid 8.814700855177217e-14 min coord sep 0.0011659125304623505
+best 40 2 saved hc84_joint_8_1.npz resid 8.814700855177217e-14 min coord sep 0.0011659125304623505
+===== sec6_3.log
+restart 0 it 350: section 24/42, line 0/12, tie 0.0591 0.0000, eps 0.0133
+===== line8_2.log
+restart 0 done: section 40/42 seen [40]; line 6/12 seen [2, 4, 6]
+best 40 6 saved hc84_line_8_2.npz resid 8.552213403280487e-14 min coord sep 0.0011659125304620608
+best 40 6 saved hc84_line_8_2.npz resid 8.552213403280487e-14 min coord sep 0.0011659125304620608
+===== line6_1.log
+restart 0 done: section 24/42 seen [24]; line 10/12 seen [2, 4, 6, 8, 10]
+best 24 10 saved hc84_line_6_1.npz resid 9.958733268421183e-14 min coord sep 0.0006919847227987441
+best 24 10 saved hc84_line_6_1.npz resid 9.958733268421183e-14 min coord sep 0.0006919847227987441
+r 6 plane residual 4.1355024157941844e-16 genuine (min |z_i|, |z_i-z_j|, |z_i+z_j|) [0.1691 0.307  0.0034]
+section: points 42 two-chart max distance 1.2542681309629178e-12 residual 6.445403783012013e-14 real 24 smallest non-real imag 0.10581448895734577 min coord sep (real pts) 0.0006919847233339826
+min separation of real points 0.04670523244058619
+planes through the line: 12 real 10 smallest non-real imag [0.30164469]
+r 8 plane residual 1.1096940631003884e-16 genuine (min |z_i|, |z_i-z_j|, |z_i+z_j|) [0.035  0.0323 0.0017]
+section: points 42 two-chart max distance 3.7482913163787145e-13 residual 1.0040981313592248e-13 real 40 smallest non-real imag 0.9264986144610683 min coord sep (real pts) 0.0011659125304624841
+min separation of real points 0.03186580668141714
+planes through the line: 12 real 6 smallest non-real imag [0.22035931]
+r 10 plane residual 2.3920456970007886e-15 genuine (min |z_i|, |z_i-z_j|, |z_i+z_j|) [0.1101 0.3553 0.0016]
+section: points 42 two-chart max distance 1.0248912839021303e-14 residual 7.205376740720523e-14 real 38 smallest non-real imag 0.48203709590784993 min coord sep (real pts) 0.0004715504031964635
+min separation of real points 0.12401506849820465
+planes through the line: 12 real 10 smallest non-real imag [0.05818318]

@@ -1,0 +1,19 @@
+# runs88.log: session 88 (Dec 1, 2026)
+## python3 tri88.py
+## (1) trinomial descent
+D = 3..30: x^D + a x + b at x = (b/a) w equals (b/j)(w^D + j w + j): True
+## (2) coprime x^D + a x^m + b
+D <= 15, gcd(D, m) = 1: both coefficients after x = a^v b^u w and division by b are powers of j0; failures: []
+## (3) branch data of j(w) = -w^D/(w + 1)
+D = 9: critical factors [(8*w + 9, 1), (w, 8)]; total ramification 16 = 2D - 2: True; genus 0
+D = 12: critical factors [(11*w + 12, 1), (w, 11)]; total ramification 22 = 2D - 2: True; genus 0
+D = 13: critical factors [(12*w + 13, 1), (w, 12)]; total ramification 24 = 2D - 2: True; genus 0
+D = 20: critical factors [(19*w + 20, 1), (w, 19)]; total ramification 38 = 2D - 2: True; genus 0
+D = 40: critical factors [(39*w + 40, 1), (w, 39)]; total ramification 78 = 2D - 2: True; genus 0
+## (4) discriminant of T_9 + a x + c
+factor degrees and multiplicities: [(9, 1)]
+squarefree: True
+## python3 edit88.py
+summary 387839 -> 383878 ; archive 19208
+start 143445 -> 145949
+landscape 11475 -> 12404

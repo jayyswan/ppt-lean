@@ -1,0 +1,16 @@
+Session 89 runs (Dec 1, 2026). Workspace: pip install --break-system-packages sympy cypari
+$ python3 cheb89.py disc 16      (about 2 s to p = 11; p <= 16 under 2 minutes)
+  all 79 coprime pairs 1 <= q < p <= 16: disc_x(T_p + a T_q + c) irreducible, squarefree, bidegree (p+q-1, p-1)
+  e.g. p=9 q=1: [(9, 8, 1)]; p=9 q=2: [(10, 8, 1)]; p=11 q=10: [(20, 10, 1)]; p=12..16: 38 pairs, all squarefree=True
+$ python3 cheb89.py inf 9 2  -> c-loop [9]; a-loop [7, 1, 1]
+$ python3 cheb89.py inf 11 4 -> c-loop [11]; a-loop [7, 1, 1, 1, 1]
+$ python3 cheb89.py inf 10 3 -> c-loop [10]; a-loop [7, 1, 1, 1]
+  (prediction corrected: a-loop gives a (p-q)-cycle and q fixed roots near the roots of T_q)
+$ python3 cheb89.py crit 9
+  critical values of T_p + a T_q distinct at random rational a (repeated-value degree 0) for all coprime p <= 9
+  a=0: T_9 -/+ 1 = (x -/+ 1)(linear)^2(cubic)^2: (p-1)/2 = 4 double roots; T_7 -/+ 1: 3 double roots
+$ python3 cheb89.py lis 11 4
+  fibre roots: singular values of [T_q, T_p, 1] = 3.28, 1.25, 1.6e-12 ; random t: 1.9e4, 19.9, 2.02
+$ python3 trip89.py 13
+  for all coprime p <= 13: gcd(T_p', T_q') = 1, W squarefree, gcd(W, W2) = 1 (no root of multiplicity >= 4),
+  distinct roots of W give distinct (a, c) (min separation 0.741 at p=13 q=9)

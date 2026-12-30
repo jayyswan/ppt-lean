@@ -1,0 +1,16 @@
+== Session 120 logs (directory s120 = /home/claude/s120) ==
+-- background installs: apt-get install -y pari-gp pari-galdata singular msolve; pip install mpmath numpy sympy scipy python-flint cypari2 (about a minute) --
+-- python3 real120.py search 0.7 400 1 (root form x B^2/A^2 with real monic A, B, k = 1, outer values e^{+-i alpha}; random starts): 0 genuine; dbg120.py: 72 of 150 converge, all but one to t1 = t2 (positive-dimensional degenerate set) --
+-- python3 seed120.py 0.7 300 2 (interlaced real starts): 7 "solutions", all with |t1 - t2| ~ 1e-4 (spurious, chk120.py) --
+-- python3 ident120.py (identity x B^2 - e^{i alpha} A^2 = Q^3 C, disc(Q) w = 1): dbg2.py / dbg3.py (70 starts, 115 s): converged points with real fibre counts at ell = -10,-2,-.5,-.1,.1,.5,2,10:
+22 sep 3.5e-03 realA 4 realB 2 [9, 5, 5, 5, 1, 1, 1, 1]
+27 sep 8.2e-04 realA 2 realB 4 [5, 5, 5, 5, 3, 3, 1, 1]
+28 sep 6.5e-03 realA 2 realB 4 [5, 7, 7, 9, 1, 1, 1, 1]
+31 sep 2.2e-03 realA 2 realB 4 [5, 7, 7, 7, 1, 1, 1, 1]
+33 sep 2.2e-03 realA 4 realB 4 [9, 9, 9, 9, 1, 1, 1, 1]
+47 sep 1.6e-03 realA 2 realB 4 [3, 5, 5, 7, 3, 3, 3, 3]
+56 sep 1.2e-02 realA 4 realB 4 [9, 9, 9, 9, 1, 1, 1, 1]
+-- python3 show120.py: the two [9,9,9,9] points have order b a b a b a b a on R but a cluster near -0.83 (a root of A, a root of B, a triple point, a simple point within 1e-2) --
+-- python3 pol120.py (60-digit Newton on both): linear convergence, step ratio ~0.72, residual 8e-11 after 25 steps: they converge to a DEGENERATE solution (singular Jacobian), not to cover 18. Real normal form not verified numerically. --
+-- sympy: f = (s^4+g)^2/(s^9+b s^4+c) on the power curve (s^9, s^4): f - f(0) has order 4 at s = 0 (S120.4, case b = 1, a = 2) --
+-- audit agent (S96.1-S96.3): /home/claude/s120/audit: checklist.md, verdict.md, disc_check.gp (gp -q disc_check.gp < /dev/null; deg Delta = 2d + 2g - 2 for g = 2, d = 5..8 and g = 3, d = 7..9, Delta irreducible of multiplicity 1) --

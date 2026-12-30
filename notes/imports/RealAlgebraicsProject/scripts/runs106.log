@@ -1,0 +1,85 @@
+# runs106.log — session 106 (Dec 6, 2026). Directory s106. PARI/GP 2.15.4 + pari-galdata (apt, ~1 min); pip numpy scipy mpmath.
+
+## gp -q iso106.gp (seconds)
+j' = 72060192/961*a^2 + 51659856/961*a + 9580464/961
+Phi_2(j', j) = Mod(0, a^3 + a + 1)
+degree-1 primes tested: 368  same type for j, j': 368  different: 0
+control j'': same type as j at 101 of 368
+
+## gp -q disc106.gp (under a second): factorisation of disc_X Phi_11(X, Y) (CM nodes of the model, mult 2; Y = 0 mult 8, Y = 1728 mult 6)
+1  mult 2  Y - 16581375
+1  mult 2  Y - 8000
+1  mult 6  Y - 1728
+1  mult 8  Y
+1  mult 2  Y + 3375
+1  mult 2  Y + 884736
+1  mult 2  Y + 884736000
+2  mult 2  Y^2 - 274917323970000*Y + 1337635747140890625
+... (14 quartic, 1 sextic, 4 octic factors, all mult 2)
+
+## gp -q mono106.gp (29 s)
+u = 2 (cusp): [11, 1]
+u = -2 (cusp): [11, 1]
+u = sqrt3 (j = 0): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+u = -sqrt3 (j = 0): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+u = 0 (j = 1728): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+u = 3/sqrt2 (j = 1728): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+u = -3/sqrt2 (j = 1728): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+u = infinity (cusp): [11, 1]
+u with j(u) = 8000 (CM control, first root -2.82842712474619009760337744841939615713934375075389614635335947598146495692421407770077506865528314547002769246182459405 + 0.E-134*I): [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+
+## gp -q ctl106.gp (5 s); ctl106b.gp = ctl106.gp with primes to 20000 (4 s)
+u = 7: 2P = [0, 0]  j = 24918016/45 = j(7): 24918016/45
+j - 0:    Mat([u^2 - 3, 3])
+j - 1728: [u, 2; 2*u^2 - 9, 2]
+poles: [u - 2, 1; u + 2, 1] and order 4 at infinity
+min of j on (2, oo) at u^2 = 9/2: 1728.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000;  j(0) = 1728
+u0 = 7: irreducible 1, real roots 2
+all Frobenius types in PGL(2,11): 1  [[12], 40; [1, 11], 19; [6, 6], 27; [1, 1, 10], 37; [4, 4, 4], 23; [1, 1, 5, 5], 34; [3, 3, 3, 3], 24; [2, 2, 2, 2, 2, 2], 1; [1, 1, 2, 2, 2, 2, 2], 7]
+j-line control: j = 0: [3, 3, 3, 3]   j = 1728: [2, 2, 2, 2, 2, 2]
+all Frobenius types in PGL(2,11): 1  [[12], 373; [1, 11], 202; [6, 6], 211; [1, 1, 10], 435; [4, 4, 4], 207; [1, 1, 5, 5], 438; [3, 3, 3, 3], 181; [2, 2, 2, 2, 2, 2], 73; [1, 1, 2, 2, 2, 2, 2], 96; [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], 2]
+
+## gp -q def106.gp (0.3 s)
+q = 1: deg_v R = 11, deg_a R = 12, common factor of E0..E4 in a: Mat([a, 2])
+   a0 = 0.E-38 + 0.E-38*I  critical values (rounded): [-1, -1, -1, -1, -1, -1, 1, 1, 1, 1, 1]~
+   degenerate critical points only at a with: [285311670611*a^10 - 560385154331136*a^8 + 363524394691067904*a^6 - 103716645457543299072*a^4 + 13489155528981856911360*a^2 - 654295038711035754184704]
+q = 5: deg_v R = 11, deg_a R = 16, common factor of E0..E4 in a: Mat([a, 2])
+   a0 = 0.E-38 + 0.E-38*I  critical values (rounded): [-1, -1, -1, -1, -1, -1, 1, 1, 1, 1, 1]~
+   degenerate critical points only at a with: [125662689208984375*a^14 + 10560491340820312500*a^12 + 574649389646718750000*a^10 + 26022127240368000000000*a^8 + 1070823849587638272000000*a^6 - 38351466
+q = 7: deg_v R = 11, deg_a R = 18, common factor of E0..E4 in a: Mat([a, 2])
+   a0 = 0.E-38 + 0.E-38*I  critical values (rounded): [-1, -1, -1, -1, -1, -1, 1, 1, 1, 1, 1]~
+   degenerate critical points only at a with: [249350832180037503125*a^16 + 5716479469603492012500*a^14 + 84899209909085365500000*a^12 + 1042641032670714141000000*a^10 + 11544993916102660608000000*a^8
+q = 11: deg_v R = 11, deg_a R = 22, common factor of E0..E4 in a: Mat([a, 2])
+   a0 = 0.E-38 + 0.E-38*I  critical values (rounded): [-1, -1, -1, -1, -1, -1, 1, 1, 1, 1, 1]~
+   degenerate critical points only at a with: [144209936106499234037676064081*a^20 + 396077450359575657340552550292*a^18 + 816791387655578783912130946752*a^16 + 1498830646462574077541813563584*a^14 + 
+
+## gp -q rexp106.gp (writes R106_q1.txt, R106_q11.txt); top forms: q = 1: -11^11 a^12; q = 11: 292159150705664 a^12 (a^2 - v^2)^5
+
+## python3 -u conic106.py 60 11 true / 60 12 true (background, about 6 minutes each, two at a time); controls 30 starts (14 s, 28 s)
+true starts 60  residual quantiles min/10%/50%: 8.034649820075348e-08 3.5510338865396254e-07 2.046175735665705e-05
+best conic (p2, q1, q2, r1, r2): [-0.082084 -2.456952 -2.383896  3.368426  2.848294]
+true starts 60  residual quantiles min/10%/50%: 6.98274603736402e-08 4.06027896081275e-07 1.5187949813053466e-05
+best conic (p2, q1, q2, r1, r2): [1.20236  1.395028 1.56731  0.637797 0.618436]
+ctl0 starts 30  residual quantiles min/10%/50%: 8.330829207222621e-16 9.244267106152968e-16 0.004486742789560879
+ctl1 starts 30  residual quantiles min/10%/50%: 3.8255305940604586e-07 1.1179350501344978e-06 8.909222915305415e-05
+
+## python3 -u conicchk106.py 16 11 (stopped after the first entries; roots of N/t^6 at the best stall points)
+residual 3.90e-08  conic [-0.01088 -0.31541  0.72172 -2.27258  1.48679]
+   |N coeffs t^0..t^5| max 9.227338038282648e-17   leading |c24| 3.985601808562419e-06
+   roots of Q: [0.7643+0.2975j 0.7643-0.2975j]  roots of A: [91.9081  0.    ]  roots of C: [0.2185+1.1566j 0.2185-1.1566j]
+   roots of N/t^6 (deg 18): [0.3917-8.696e-01j 0.3917+8.696e-01j 0.4745-8.264e-01j 0.4745+8.264e-01j
+ 0.5871-7.495e-01j 0.5871+7.495e-01j 0.6989-6.452e-01j 0.6989+6.452e-01j
+ 0.7643-2.975e-01j 0.7643+2.975e-01j 0.7796-5.432e-01j 0.7796+5.432e-01j
+ 1.313 +0.000e+00j 1.6477-0.000e+00j 2.2254+0.000e+00j 2.8841-1.000e-04j
+ 3.4472+1.000e-04j 3.7688-1.000e-04j]
+residual 1.95e-07  conic [0.78318 1.2705  1.79853 0.13312 0.91841]
+   |N coeffs t^0..t^5| max 3.881988771274606e-16   leading |c24| 0.00032664864560649087
+   roots of Q: [-0.0725+1.041j -0.0725-1.041j]  roots of A: [-1.2768  0.    ]  roots of C: [-0.3532+0.6567j -0.3532-0.6567j]
+   roots of N/t^6 (deg 18): [-1.387 +4.000e-04j -1.3266-1.010e-02j -1.3117+2.110e-02j
+
+## python3 -u polish106.py 20 2 ctl1 2 (50-digit LM does not move the control's stall points; dbg106.py: they are not solutions)
+ctl1 float residual 3.83e-07  50-digit LM residuals: 3.8e-07 3.8e-07 3.8e-07 3.8e-07 3.8e-07 3.8e-07  final 3.8e-07
+ctl1 float residual 4.84e-07  50-digit LM residuals: 4.8e-07 4.8e-07 4.8e-07 4.8e-07 4.8e-07 4.8e-07  final 4.8e-07
+float f 4.842985067317766e-07  x [ 0.91912 -1.88336  1.47244  0.06388 -1.07461  2.51284]
+disc(C+Q) = 0.1278838046783477   disc(A-C-Q) = 12.119788820392143   (r1-q1, r2-q2) = 1.9472376239302995 -2.5470448294245336
+mp f 4.843e-7

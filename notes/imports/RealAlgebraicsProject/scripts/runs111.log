@@ -1,0 +1,100 @@
+# runs111.log (session 111, Dec 7, 2026). PARI/GP 2.15.4. Each block: command, wall time, output.
+# Note: a first version of grp111.gp guarded only vecmin(ds) == 0 and drew an offset d = 0 in its last run (a depth-2 readout in disguise, reducible); the guard now tests vecmin(abs(ds)) and prints the offsets.
+
+## gp -q chk111.gp
+depth 2: deg F = 16, irreducible 1, squarefree 1, real roots 6
+   max over roots of min over signs |E| = 3.763418184357790604 E-38
+depth 3: deg F = 40, irreducible 1, squarefree 1, real roots 12
+   max over roots of min over signs |E| = 8.824089715635659956 E-37
+[wall 0.1 s]
+
+## gp -q grp111.gp
+  (offsets [4, 12/7])
+base [t, t^2] depth 2: deg 16, real roots 4, S_16 (Dedekind: n-cycle mod 89, (n-1)-cycle mod 83, transposition-type mod 107)  [4 ms]
+  (offsets [-5/8, -2])
+base [t, t^2] depth 2: deg 16, real roots 6, S_16 (Dedekind: n-cycle mod 23, (n-1)-cycle mod 73, transposition-type mod 97)  [3 ms]
+  (offsets [16/3, -2/7, -13/4])
+base [t, t^2] depth 3: deg 40, real roots 16, S_40 (Dedekind: n-cycle mod 431, (n-1)-cycle mod 227, transposition-type mod 67)  [46 ms]
+  (offsets [10/7, -5, 7/4])
+base [t, t^2] depth 3: deg 40, real roots 16, S_40 (Dedekind: n-cycle mod 269, (n-1)-cycle mod 463, transposition-type mod 31)  [41 ms]
+  (offsets [3, 5/2])
+base [t^3 - 1/2*t + 1/3, 2*t^3 + t^2 - 3/5*t + 1/4] depth 2: deg 28, real roots 12, S_28 (Dedekind: n-cycle mod 47, (n-1)-cycle mod 347, transposition-type mod 317)  [14 ms]
+  (offsets [1/3, 0, -7/3])
+base [t^3 - 1/2*t + 1/3, 2*t^3 + t^2 - 3/5*t + 1/4] depth 3: deg 72, real roots 8, S_72 (Dedekind: n-cycle mod 509, (n-1)-cycle mod 83, transposition-type mod 151)  [218 ms]
+[wall 0.3 s]
+
+## gp -q grp111b.gp
+seed 1: deg 72, S_72 (Dedekind: n-cycle mod 401, (n-1)-cycle mod 97, transposition-type mod 103); real roots 24
+seed 2: deg 72, S_72 (Dedekind: n-cycle mod 653, (n-1)-cycle mod 641, transposition-type mod 89); real roots 22
+seed 3: deg 72, S_72 (Dedekind: n-cycle mod 1097, (n-1)-cycle mod 337, transposition-type mod 151); real roots 20
+[wall 0.6 s]
+
+## gp -q dial111.gp
+parabola depth 1: deg 6, raw parameters 8, family dim in P^D = 5, modulo Moebius in t = 3 (orbit dim 3)  [1 ms]
+parabola depth 2: deg 16, raw parameters 13, family dim in P^D = 8, modulo Moebius in t = 6 (orbit dim 3)  [14 ms]
+parabola depth 3: deg 40, raw parameters 18, family dim in P^D = 11, modulo Moebius in t = 9 (orbit dim 3)  [215 ms]
+cubic Bezier depth 1: deg 10, raw parameters 8, family dim in P^D = 5, modulo Moebius in t = 5 (orbit dim 3)  [2 ms]
+cubic Bezier depth 2: deg 28, raw parameters 13, family dim in P^D = 8, modulo Moebius in t = 8 (orbit dim 3)  [26 ms]
+[wall 0.3 s]
+
+## gp -q dial111b.gp
+parabola j=2 seed 1: deg 16; base fixed: P^D 8, mod Moebius 6; base varying: P^D 8, mod Moebius 6
+parabola j=2 seed 2: deg 16; base fixed: P^D 8, mod Moebius 6; base varying: P^D 8, mod Moebius 6
+parabola j=2 seed 3: deg 16; base fixed: P^D 8, mod Moebius 6; base varying: P^D 8, mod Moebius 6
+parabola j=3 seed 1: deg 40; base fixed: P^D 11, mod Moebius 9; base varying: P^D 11, mod Moebius 9
+parabola j=3 seed 2: deg 40; base fixed: P^D 11, mod Moebius 9; base varying: P^D 11, mod Moebius 9
+parabola j=3 seed 3: deg 40; base fixed: P^D 11, mod Moebius 9; base varying: P^D 11, mod Moebius 9
+Bezier j=1 seed 1: deg 10; base fixed: P^D 5, mod Moebius 5; base varying: P^D 7, mod Moebius 5
+Bezier j=1 seed 2: deg 10; base fixed: P^D 5, mod Moebius 5; base varying: P^D 7, mod Moebius 5
+Bezier j=1 seed 3: deg 10; base fixed: P^D 5, mod Moebius 5; base varying: P^D 7, mod Moebius 5
+Bezier j=2 seed 1: deg 28; base fixed: P^D 8, mod Moebius 8; base varying: P^D 10, mod Moebius 8
+Bezier j=2 seed 2: deg 28; base fixed: P^D 8, mod Moebius 8; base varying: P^D 10, mod Moebius 8
+Bezier j=2 seed 3: deg 28; base fixed: P^D 8, mod Moebius 8; base varying: P^D 10, mod Moebius 8
+[wall 0.8 s]
+
+## gp -q spec111.gp
+depth 2
+  (a) symmetric tower, line perpendicular to the axis: deg 16, even: F = G(t^2) (blocks of size 2), irreducible 1; G S_8 (Dedekind: n-cycle mod 29, (n-1)-cycle mod 13, transposition-type mod 17)
+  (b) symmetric tower, general line: deg 16, S_16 (Dedekind: n-cycle mod 61, (n-1)-cycle mod 17, transposition-type mod 73)
+  (c) line through the image of the focus: deg 16, S_16 (Dedekind: n-cycle mod 53, (n-1)-cycle mod 67, transposition-type mod 191)
+  (d) line parallel to the axis image: deg 12, S_12 (Dedekind: n-cycle mod 79, (n-1)-cycle mod 31, transposition-type mod 59)
+  (e) A_1 a similarity (rotation 45 deg x sqrt2): deg 16, factors [2, 12] mult [2, 1]
+  (f) d_2 = -d_1: deg 16, S_16 (Dedekind: n-cycle mod 97, (n-1)-cycle mod 37, transposition-type mod 53)
+  (a) symmetric tower, line perpendicular to the axis: deg 16, even: F = G(t^2) (blocks of size 2), irreducible 1; G S_8 (Dedekind: n-cycle mod 31, (n-1)-cycle mod 19, transposition-type mod 29)
+  (b) symmetric tower, general line: deg 16, S_16 (Dedekind: n-cycle mod 19, (n-1)-cycle mod 23, transposition-type mod 37)
+  (c) line through the image of the focus: deg 16, S_16 (Dedekind: n-cycle mod 139, (n-1)-cycle mod 151, transposition-type mod 13)
+  (d) line parallel to the axis image: deg 12, S_12 (Dedekind: n-cycle mod 47, (n-1)-cycle mod 79, transposition-type mod 41)
+  (e) A_1 a similarity (rotation 45 deg x sqrt2): deg 16, factors [2, 12] mult [2, 1]
+  (f) d_2 = -d_1: deg 16, S_16 (Dedekind: n-cycle mod 73, (n-1)-cycle mod 13, transposition-type mod 43)
+  (a) symmetric tower, line perpendicular to the axis: deg 16, even: F = G(t^2) (blocks of size 2), irreducible 1; G S_8 (Dedekind: n-cycle mod 31, (n-1)-cycle mod 71, transposition-type mod 29)
+  (b) symmetric tower, general line: deg 16, S_16 (Dedekind: n-cycle mod 181, (n-1)-cycle mod 83, transposition-type mod 29)
+  (c) line through the image of the focus: deg 16, S_16 (Dedekind: n-cycle mod 263, (n-1)-cycle mod 53, transposition-type mod 11)
+  (d) line parallel to the axis image: deg 12, S_12 (Dedekind: n-cycle mod 47, (n-1)-cycle mod 59, transposition-type mod 17)
+  (e) A_1 a similarity (rotation 45 deg x sqrt2): deg 16, factors [2, 12] mult [2, 1]
+  (f) d_2 = -d_1: deg 16, S_16 (Dedekind: n-cycle mod 37, (n-1)-cycle mod 127, transposition-type mod 29)
+depth 3
+  (a) symmetric tower, line perpendicular to the axis: deg 40, even: F = G(t^2) (blocks of size 2), irreducible 1; G S_20 (Dedekind: n-cycle mod 113, (n-1)-cycle mod 41, transposition-type mod 61)
+  (b) symmetric tower, general line: deg 40, S_40 (Dedekind: n-cycle mod 71, (n-1)-cycle mod 401, transposition-type mod 149)
+  (c) line through the image of the focus: deg 40, S_40 (Dedekind: n-cycle mod 43, (n-1)-cycle mod 11, transposition-type mod 107)
+  (d) line parallel to the axis image: deg 32, S_32 (Dedekind: n-cycle mod 373, (n-1)-cycle mod 149, transposition-type mod 163)
+  (e) A_1 a similarity (rotation 45 deg x sqrt2): deg 40, factors [2, 32] mult [4, 1]
+  (f) d_2 = -d_1: deg 40, S_40 (Dedekind: n-cycle mod 37, (n-1)-cycle mod 227, transposition-type mod 61)
+  (a) symmetric tower, line perpendicular to the axis: deg 40, even: F = G(t^2) (blocks of size 2), irreducible 1; G S_20 (Dedekind: n-cycle mod 73, (n-1)-cycle mod 181, transposition-type mod 29)
+  (b) symmetric tower, general line: deg 40, S_40 (Dedekind: n-cycle mod 61, (n-1)-cycle mod 307, transposition-type mod 103)
+  (c) line through the image of the focus: deg 40, S_40 (Dedekind: n-cycle mod 151, (n-1)-cycle mod 359, transposition-type mod 139)
+  (d) line parallel to the axis image: deg 32, S_32 (Dedekind: n-cycle mod 389, (n-1)-cycle mod 11, transposition-type mod 109)
+  (e) A_1 a similarity (rotation 45 deg x sqrt2): deg 40, factors [2, 32] mult [4, 1]
+  (f) d_2 = -d_1: deg 40, S_40 (Dedekind: n-cycle mod 137, (n-1)-cycle mod 383, transposition-type mod 71)
+  (a) symmetric tower, line perpendicular to the axis: deg 40, even: F = G(t^2) (blocks of size 2), irreducible 1; G S_20 (Dedekind: n-cycle mod 47, (n-1)-cycle mod 59, transposition-type mod 167)
+  (b) symmetric tower, general line: deg 40, S_40 (Dedekind: n-cycle mod 1063, (n-1)-cycle mod 241, transposition-type mod 37)
+  (c) line through the image of the focus: deg 40, S_40 (Dedekind: n-cycle mod 593, (n-1)-cycle mod 977, transposition-type mod 113)
+  (d) line parallel to the axis image: deg 32, S_32 (Dedekind: n-cycle mod 47, (n-1)-cycle mod 139, transposition-type mod 223)
+  (e) A_1 a similarity (rotation 45 deg x sqrt2): deg 40, factors [2, 32] mult [4, 1]
+  (f) d_2 = -d_1: deg 40, S_40 (Dedekind: n-cycle mod 281, (n-1)-cycle mod 19, transposition-type mod 107)
+[wall 0.5 s]
+
+## gp -q norm111.gp
+base deg 1 depth 2: tower = normal form: 1; reversed layer order gives the same F: 1
+base deg 1 depth 3: tower = normal form: 1; reversed layer order gives the same F: 1
+base deg 3 depth 2: tower = normal form: 1; reversed layer order gives the same F: 1
+[wall 0.0 s]

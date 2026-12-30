@@ -1,0 +1,27 @@
+# runs87.log: session 87 (Dec 1, 2026)
+## python3 sing87.py
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+T9 = 256*x^9 - 576*x^7 + 432*x^5 - 120*x^3 + 9*x
+T9'' = [x, 1; 128*x^6 - 168*x^4 + 60*x^2 - 5, 1]
+triple at x0 = -0.876923: a = 18.352042, c = 15.894636, distinct roots = 7
+triple at x0 = -0.650835: a = -11.800867, c = -7.585592, distinct roots = 7
+triple at x0 = -0.346297: a = 9.585544, c = 3.278461, distinct roots = 7
+triple at x0 = 0.000000: a = -9.000000, c = 0.000000, distinct roots = 7
+triple at x0 = 0.346297: a = 9.585544, c = -3.278461, distinct roots = 7
+triple at x0 = 0.650835: a = -11.800867, c = 7.585592, distinct roots = 7
+triple at x0 = 0.876923: a = 18.352042, c = -15.894636, distinct roots = 7
+a = 0, c = 1: deg gcd(f, f') = 4, factor(f) = [x + 1, 1; 2*x - 1, 2; 8*x^3 - 6*x - 1, 2]
+a = 0, c = -1: deg gcd(f, f') = 4, factor(f) = [x - 1, 1; 2*x + 1, 2; 8*x^3 - 6*x + 1, 2]
+boundary: disc of x^9 + al*x + be = Mat([16777216*al^9 + 387420489*be^8, 1])
+## Singular -q sing87A.sing   (dim, vdim, eliminant in (a, c))
+0
+8
+a,
+c^2-1
+## python3 loc87.py
+c = 1: singular values of J (7x9): ['15.099', '12.128', '2.8654', '1.8208', '1.0296', '0.43232', '0.25451']
+   |l_i| = ['0.80298', '0.5886', '0.77194', '0.19173']
+   pairwise 2x2 minors of (l_1..l_4): ['-0.45728', '-0.57113', '0.044962', '0.27669', '0.096092', '0.14722']
+c = -1: singular values of J (7x9): ['15.099', '12.128', '2.8654', '1.8208', '1.0296', '0.43232', '0.25451']
+   |l_i| = ['0.80298', '0.19173', '0.77194', '0.5886']
+   pairwise 2x2 minors of (l_1..l_4): ['0.044962', '-0.57113', '-0.45728', '-0.14722', '-0.096092', '-0.27669']

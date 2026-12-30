@@ -1,0 +1,51 @@
+===== runA.log
+  r=10 seed=1 rs=0 it=1100: current 76, tie 0.024, eps 0.02, fails 0
+  r=10 seed=1 rs=0 it=1150: current 76, tie 0.024, eps 0.02, fails 0
+===== runB.log
+  r=8 seed=1 rs=0 it=1150: current 58, tie 0.0272, eps 0.02, fails 0
+  r=8 seed=1 rs=0 it=1200: current 58, tie 0.0272, eps 0.02, fails 0
+===== push10.log
+r=10 seed=11: start count 80
+  round 20: count 80, smallest imag [0.0423721  0.0423721  0.07591207], stall 0
+  round 40: count 80, smallest imag [0.03897151 0.03897151 0.07033087], stall 0
+  round 60: count 80, smallest imag [0.0389766  0.0389766  0.07033266], stall 9
+  round 80: count 80, smallest imag [0.0389766  0.0389766  0.07033266], stall 29
+  round 100: count 80, smallest imag [0.0389766  0.0389766  0.07033266], stall 49
+===== push8.log
+r=8 seed=11: start count 58
+  round 4: count 60
+  round 20: count 60, smallest imag [0.06303878 0.06303878 0.06401126], stall 15
+  round 40: count 60, smallest imag [0.06303878 0.06303878 0.06401126], stall 35
+  round 60: count 60, smallest imag [0.06303878 0.06303878 0.06401126], stall 55
+===== ref10.log
+  r=10 seed=21 rs=0 it=550: current 80, tie 0.0522, eps 0.02, fails 0
+  r=10 seed=21 rs=0 it=600: current 80, tie 0.0522, eps 0.02, fails 0
+===== ref10b.log
+  r=10 seed=22 rs=0 it=250: current 80, tie 0.0451, eps 0.02, fails 0
+  r=10 seed=22 rs=0 it=300: current 80, tie 0.0451, eps 0.02, fails 0
+===== ref10c.log
+r=10 seed=23 restart=0: best real count 84, counts seen [66, 68, 70, 72, 74, 76, 78, 80, 82, 84], residual 1.15e-13
+r=10 seed=23: overall best 84
+  r=10 seed=23 rs=0 it=1450: current 84, tie 0.0146, eps 0.002, fails 0
+  r=10 seed=23 rs=0 it=1500: current 84, tie 0.0146, eps 0.002, fails 0
+===== ref10d.log
+  r=10 seed=24 rs=0 it=2450: current 86, tie 0.414, eps 0.002, fails 0
+  r=10 seed=24 rs=0 it=2500: current 86, tie 0.414, eps 0.002, fails 0
+===== r6.log
+r=6 seed=2 restart=0: best real count 32, counts seen [4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32], residual 1.10e-13
+r=6 seed=2: overall best 32
+  r=6 seed=2 rs=0 it=750: current 32, tie -0.0285, eps 0.02, fails 0
+  r=6 seed=2 rs=0 it=800: current 32, tie -0.0285, eps 0.02, fails 0
+===== r42.log
+r=4 seed=2 restart=0: best real count 32, counts seen [4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32], residual 1.26e-13
+r=4 seed=2: overall best 32
+r=2 seed=2 restart=0: best real count 44, counts seen [4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 44], residual 1.03e-13
+r=2 seed=2: overall best 44
+Terminated
+  r=8 seed=2 rs=0 it=50: current 28, tie 0.0456, eps 0.24, fails 0
+  r=8 seed=2 rs=0 it=100: current 28, tie 0.0239, eps 0.192, fails 0
+===== ref10d.log
+r=10 seed=24 restart=0: best real count 86, counts seen [70, 72, 74, 76, 78, 80, 82, 84, 86], residual 1.85e-13
+r=10 seed=24: overall best 86
+  r=10 seed=24 rs=0 it=3950: current 86, tie 0.405, eps 0.002, fails 0
+  r=10 seed=24 rs=0 it=4000: current 86, tie 0.405, eps 0.002, fails 0

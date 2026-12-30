@@ -1,0 +1,40 @@
+# runs109.log (session 109, Dec 6, 2026)
+
+$ Singular -q gam109.sing   (n = 5..7 under 2 s; n = 8 about 296 s; run in the background)
+n = 5  cone dim = 2  degree = 6  Q(1) = 6  (n-2)! = 6  sing-locus affine dim = 0
+  arithmetic genus from Hilbert series = 4   CI formula genus = 4
+  cumulative seconds: 0
+n = 6  cone dim = 2  degree = 24  Q(1) = 24  (n-2)! = 24  sing-locus affine dim = 0
+  arithmetic genus from Hilbert series = 49   CI formula genus = 49
+  cumulative seconds: 0
+n = 7  cone dim = 2  degree = 120  Q(1) = 120  (n-2)! = 120  sing-locus affine dim = 0
+  arithmetic genus from Hilbert series = 481   CI formula genus = 481
+  cumulative seconds: 1
+n = 8  cone dim = 2  degree = 720  Q(1) = 720  (n-2)! = 720  sing-locus affine dim = 0
+  arithmetic genus from Hilbert series = 4681   CI formula genus = 4681
+  cumulative seconds: 296
+
+halt 1
+
+$ Singular -q cone109b.sing   (under a second)
+seed 1 :  (R) mult = 6   (N) mult = 1   (G) mult = 1
+seed 2 :  (R) mult = 6   (N) mult = 1   (G) mult = 1
+seed 3 :  (R) mult = 6   (N) mult = 1   (G) mult = 1
+
+$ python3 genus table (inline, see Section 7):
+n=5  genus(Gamma_n)=4  RH(2,n-1,n) agrees: True
+n=6  genus(Gamma_n)=49  RH(2,n-1,n) agrees: True
+n=7  genus(Gamma_n)=481  RH(2,n-1,n) agrees: True
+n=8  genus(Gamma_n)=4681  RH(2,n-1,n) agrees: True
+n=9  genus(Gamma_n)=47881  RH(2,n-1,n) agrees: True
+n=10  genus(Gamma_n)=524161  RH(2,n-1,n) agrees: True
+n=11  genus(Gamma_n)=6168961  RH(2,n-1,n) agrees: True
+n=12  genus(Gamma_n)=78019201  RH(2,n-1,n) agrees: True
+n=13  genus(Gamma_n)=1057795201  RH(2,n-1,n) agrees: True
+n=14  genus(Gamma_n)=15328051201  RH(2,n-1,n) agrees: True
+n=15  genus(Gamma_n)=236626790401  RH(2,n-1,n) agrees: True
+n=16  genus(Gamma_n)=3879433958401  RH(2,n-1,n) agrees: True
+n=17  genus(Gamma_n)=67345229952001  RH(2,n-1,n) agrees: True
+n=18  genus(Gamma_n)=1234444603392001  RH(2,n-1,n) agrees: True
+C_E genus via (n-1)-fold cover of Gamma_n, n=9: 524161
+C_E genus via (n-1)-fold cover of Gamma_n, n=10: 6168961

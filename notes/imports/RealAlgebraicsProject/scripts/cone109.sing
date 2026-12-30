@@ -1,0 +1,44 @@
+// cone109.sing (session 109): local structure of the trinomial incidence I at degenerate points, model case
+// C = affine line, n = 5: I = {(sigma, f) : sigma monic of degree 5, deg f <= 5, the values of f on the roots
+// of sigma, centered, have e_2 = e_3 = 0} (char poly of f mod sigma is x^5 + a x + b up to translation).
+// 11 coordinates (s0..s4 of sigma, c0..c5 of f), 2 equations (traces of Fc^2, Fc^3, Fc = f(M) - Tr/5,
+// M the companion matrix of sigma). Multiplicity of I at
+//   (R) a reduced degenerate point: sigma0 = z^5 - z - 1, f0 = z^5 - z (f0 - 1 vanishes on D0); expected (n-2)! = 6,
+//       tangent cone = (smooth) x (cone over Gamma_5), Gamma_5 a (2,3) complete intersection;
+//   (N) a non-reduced degenerate point: sigma0 = z^5, f0 = z^5 + z (f0 nilpotent on D0 = 5[0]);
+//   (G) a non-degenerate point of I: sigma0 = z^5 - z - 1, f0 = z (values = roots of a trinomial); expected 1.
+// Run: Singular -q cone109.sing
+option(noredefine);
+proc eqs(poly s0, poly s1, poly s2, poly s3, poly s4, poly c0, poly c1, poly c2, poly c3, poly c4, poly c5)
+{
+  matrix M[5][5];
+  M[2,1] = 1; M[3,2] = 1; M[4,3] = 1; M[5,4] = 1;
+  M[1,5] = -s0; M[2,5] = -s1; M[3,5] = -s2; M[4,5] = -s3; M[5,5] = -s4;
+  matrix E[5][5]; int j; for (j = 1; j <= 5; j++) { E[j,j] = 1; }
+  matrix M2 = M*M; matrix M3 = M2*M; matrix M4 = M3*M; matrix M5 = M4*M;
+  matrix F = c0*E + c1*M + c2*M2 + c3*M3 + c4*M4 + c5*M5;
+  poly tr = trace(F);
+  matrix Fc = 5*F - tr*E;              // 5 x (centered F)
+  matrix Fc2 = Fc*Fc; matrix Fc3 = Fc2*Fc;
+  ideal J = trace(Fc2), trace(Fc3);
+  return(J);
+}
+ring r = 32003, (a0, a1, a2, a3, a4, b1, b2, b3, b4, b5), ds;   // b0 (constant term of f) drops out: Fc is translation invariant   // local ordering: multiplicity at the origin
+ideal IR = eqs(a0 - 1, a1 - 1, a2, a3, a4, 0, b1 - 1, b2, b3, b4, b5 + 1);
+ideal SR = std(IR);
+"(R) reduced degenerate point:  dim =", dim(SR), " multiplicity =", mult(SR);
+ideal TR; int i; for (i = 1; i <= size(SR); i++) { TR[i] = jet(SR[i], ord(SR[i])); }  // initial forms of a standard basis (degree-compatible local order) generate the tangent cone
+"    tangent cone: number of generators", size(TR), " degrees:"; for (i = 1; i <= size(TR); i++) { ord(TR[i]); }
+ring rh = 32003, (a0, a1, a2, a3, a4, b1, b2, b3, b4, b5), dp; ideal TRh = imap(r, TR); ideal STR = std(TRh);
+"    tangent cone (global): affine dim =", dim(STR), " degree =", mult(STR);
+setring r;
+ideal INR = eqs(a0, a1, a2, a3, a4, 0, b1 + 1, b2, b3, b4, b5 + 1);
+ideal SN = std(INR);
+"(N) non-reduced degenerate point:  dim =", dim(SN), " multiplicity =", mult(SN);
+ideal IG = eqs(a0 - 1, a1 - 1, a2, a3, a4, 0, b1 + 1, b2, b3, b4, b5);
+ideal SG = std(IG);
+"(G) non-degenerate point:  dim =", dim(SG), " multiplicity =", mult(SG);
+// check that the (G) point lies on I: values of z on roots of z^5 - z - 1 have char poly x^5 - x - 1
+ring r2 = 0, (z), dp;
+"(G) sanity: sigma0 = z^5 - z - 1 itself is a trinomial";
+quit;

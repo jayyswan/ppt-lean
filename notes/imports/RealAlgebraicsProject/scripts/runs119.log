@@ -1,0 +1,42 @@
+== Session 119 logs (directory s119 = /home/claude/s) ==
+-- python3 niel119.py (relabelling action, H' ; ~15 s) --
+classes 48; x==z: True; iota^2=id: True; iota commutes with x,y: True; iota fixed points: 0
+component 0 size 24 frob coset at p1: {1: 24} at p2: {2: 24}  iota preserves: False
+component 1 size 24 frob coset at p1: {2: 24} at p2: {1: 24}  iota preserves: False
+Delta^2 = id: True; Delta preserves each component
+per component: x [9,3,3,3,2,2,1,1]  Delta [2^10 1^4]  (x Delta) [9,7,7,1]  genus of H' = 0; <x,Delta> transitive
+-- python3 h119.py; gap -q h119.g (monodromy group of H' -> mu-line) --
+|G| = 24!/2, primitive, no blocks: A24
+-- bel119.py / bel119b.py / belh119.py (direct Newton, LM, critical-value homotopy for the degree-24 Belyi map): FAILED (no convergence; homotopy endpoints degenerate); not saved --
+-- python3 orb119.py; python3 perm119.py (root coordinates rt119.py; loops around m = 0, 1 at M0 = e^{1.4i}; ~70 s) --
+24 covers (one Hurwitz component, all from the 14 seeds); px cycle type 9,3^3,2^2,1^2; one y-loop failed (cover 23, near-degenerate in these coordinates)
+-- python3 real119.py --
+conjugation permutation [7,8,9,10,11,12,13,0,1,2,3,4,5,6,22,20,21,19,18,17,15,16,14,23]; real covers: 18, 23
+cover 18: 9 real fibre points at lambda = -0.5 sqrt(m), -2 sqrt(m); 1 real point at +0.5 sqrt(m), +2 sqrt(m)
+-- python3 pole119.py, pole119b.py (pole orders of r1 = t1/t2 + t2/t1, r2 = t3/t4 + t4/t3) --
+m -> 0: slopes 4/3 on the 3-cycle (6,19,16), 1 on the 2-cycles (8,21) [r1] and (14,17) [r2], ~0 elsewhere; m -> 1: no poles. deg r1 = deg r2 = 6, deg(r1 + r2) = 8 on H'
+-- python3 samp119.py <20 thetas in [0.62, 2.85]> 150 A (~4 min); python3 fit119.py s1 --
+480 covers refined to 150 digits; prod(T - (r1+r2)) has coefficients in Q[mu] of degree min(k, 8), denominators powers of 3 (F119.txt)
+-- python3 g119.py 6 6 (~1 min) --
+unique relation G(r1, r2) = 0 of bidegree (6,6), total degree 8, coefficients in Q(sqrt-3) (Gexact.pkl); in u = r1 + r2, v = (r1 - r2)/sqrt(-3):
+u^8 + 4*u^7*v + 13728*u^7 + 12*u^6*v^2 - 22064*u^6*v - 53056*u^6 + 28*u^5*v^3 + 105888*u^5*v^2 - 18624*u^5*v - 655872*u^5 + 46*u^4*v^4 - 135408*u^4*v^3 - 738240*u^4*v^2 + 874752*u^4*v + 2422272*u^4 + 60*u^3*v^5 + 261728*u^3*v^4 + 4017536*u^3*v^3 - 820224*u^3*v^2 + 2509824*u^3*v + 11034624*u^3 + 60*u^2*v^6 - 232464*u^2*v^5 - 4324800*u^2*v^4 + 17592832*u^2*v^3 + 12899328*u^2*v^2 - 17534976*u^2*v - 36782080*u^2 + 36*u*v^7 + 202848*u*v^6 + 13229376*u*v^5 - 15397376*u*v^4 - 49394688*u*v^3 - 10444800*u*v^2 - 44843008*u*v - 83755008*u + 9*v^8 - 74448*v^7 - 11668800*v^6 - 8110848*v^5 - 128197120*v^4 - 306393088*v^3 - 31604736*v^2 + 184745984*v + 261160960
+-- Singular -q sing119.sing (singular points), adj119.sing (adjoint ideal), genus(F) = 0 --
+singular points: (u,v) = (4,0) ordinary 4-fold (tangents (u-v)(u+3v)(u^2-4uv+11v^2)); [sqrt(-3):+-1:0] double; a cubic orbit; a degree-10 orbit (all double); top form (u+v)^4 (u^2+3v^2)^2; 7 adjoint sextics
+-- python3 pencil119.py (5-fold contact at the smooth point [1:-1:0]; pencil B0, B1 of adjoint sextics; s = B0/B1 has degree 1) --
+B0 = 96*u**5*w - 65*u**4*v*w - 384*u**4*w**2 + 172*u**3*v**2*w - 304*u**3*v*w**2 - 3072*u**3*w**3 + 42*u**2*v**3*w - 4944*u**2*v**2*w**2 + 2720*u**2*v*w**3 + 12288*u**2*w**4 - 148*u*v**4*w + 16368*u*v**3*w**2 + 2624*u*v**2*w**3 + 9472*u*v*w**4 + 24576*u*w**5 + 143*v**5*w + 2960*v**4*w**2 + 78240*v**3*w**3 + 57600*v**2*w**4 - 45312*v*w**5 - 98304*w**6
+B1 = 4*u**6 + 16*u**5*v + 36*u**4*v**2 - 73149*u**4*v*w - 42432*u**4*w**2 + 64*u**3*v**3 + 166844*u**3*v**2*w + 102800*u**3*v*w**2 + 393216*u**3*w**3 + 76*u**2*v**4 - 320766*u**2*v**3*w + 1529712*u**2*v**2*w**2 + 1671200*u**2*v*w**3 - 660480*u**2*w**4 + 48*u*v**5 + 331740*u*v**4*w - 55248*u*v**3*w**2 + 933184*u*v**2*w**3 + 401664*u*v*w**4 - 2752512*u*w**5 + 12*v**6 - 156077*v**5*w - 5119984*v**4*w**2 - 19135712*v**3*w**3 - 38895360*v**2*w**4 - 16215296*v*w**5 + 7258112*w**6
+-- python3 rmap119.py; rnorm119.py; rexact119.py (mu as a rational function of s; S = 128 s/(195 s + 1)) --
+R(S) = (49*S**24/16 + 147*S**23/8 + 441*S**22/8 + 833*S**21/8 + 525*S**20/4 + 819*S**19/8 + 167*S**18/8 - 549*S**17/8 - 13203*S**16/112 - 3147*S**15/28 - 7155*S**14/98 - 5913*S**13/196 - 795*S**12/392 + 12681*S**11/1372 + 167535*S**10/16807 + 460479*S**9/67228 + 246627*S**8/67228 + 54189*S**7/33614 + 19783*S**6/33614 + 11955*S**5/67228 + 738*S**4/16807 + 83*S**3/9604 + 87*S**2/67228 + 9*S/67228 + 1/134456)/(S**15 + 57*S**14/14 + 1719*S**13/196 + 34499*S**12/2744 + 18057*S**11/1372 + 179055*S**10/16807 + 464575*S**9/67228 + 246627*S**8/67228 + 54189*S**7/33614 + 19783*S**6/33614 + 11955*S**5/67228 + 738*S**4/16807 + 83*S**3/9604 + 87*S**2/67228 + 9*S/67228 + 1/134456)
+
+factored: R - 1 = S^9 (S-1)(7S^2+7S+4)^7 / (2 Qt),  Qt = (2S+1)^3 (S^2+S+1)(7S^2+S+1)^3 (7S^2+4S+1)^2
+          R + 1 = (7S^4+14S^3+12S^2+2S+1)(343S^10+686S^9+735S^8+294S^7-210S^6-336S^5-288S^4-168S^3-66S^2-16S-2)^2 / (2 Qt)   (identity checked in sympy)
+real: |R| < 1 exactly for S in (0, 1); R + 1 has double real roots S* = 0.8590658 (in (0,1)) and -0.8350906; the real cover 18 (totally real type) has S in (0, S*), cover 23 has S in (S*, 1)
+-- python3 goodS119.py: S = a/b in (0, 0.859), b < 40, with (2S+1)(7S^4+14S^3+12S^2+2S+1) a norm from Q(sqrt-3) (C_S(Q) nonempty): 48 values, first: 2/3, 1/6, 3/7, 6/7, 3/13, 4/13, 6/13, 7/13, 5/14, 9/14, ...
+-- gp -q < nrm119.gp (S = 2/3: mu = -543610095445099/37949324534733717; X^2 + 3Y^2 = 6/(1+mu): X = -70787408492163969/37405714439288618, Y = -34187094929833515/37405714439288618) --
+-- python3 qfib119.py 2/3 1500 <X> <Y> 1 (6 s): cover at S = 2/3 refined to 1500 digits; H = 1 + Y' = -7540768635855062/18702857219644309; two rational points lambda on the totally real interval; fibre polynomials via g = prod_{E_b}(x - t)/x^2, rational-fit error 2e-1521, coefficients up to 500 digits --
+-- gp -q < nonic119.gp (and the second root): --
+lambda/sqrt(m) = -0.65664784779...: polredbest x^9 - 4320103316588352*x^7 - 2144183149805813816868*x^6 + 6314868142948265828908442331186*x^5 + 7610248837554742319079749269648933944*x^4 - 3461545240378125574110674270608228376877871656*x^3 - 7287413300172611147217340447113821712468012073138932*x^2 + 476956155613732750425037555041240528973570467980314040144463*x + 765266113013156880073569501294220191971737073779992646565294240320
+  polsturm 9, polgalois [1512, 1, 32, "L(9):3=P|L(2,8)"], nfdisc = 2^20 3^22 19^4 43^4 199^4 1069^6 21019^4 3770384317927531^4
+lambda/sqrt(m) = -1.52288628275...: polredbest x^9 - 28551380030777088*x^7 - 82031926382456197299696*x^6 + 285786366282872449543358885157336*x^5 + 2454998973528252436364142258473056197888*x^4 - 1205030422356397445528284189457426232941072724672*x^3 - 18148265658718277280252353834590608546030429762359317440*x^2 + 1814055584641590622150969037011063565898598442408877390857958864*x + 38895622144082987420549102833160344660703801309333999112783201333221376
+  polsturm 9, polgalois [1512, 1, 32, "L(9):3=P|L(2,8)"]
+-- audit agent (S95.4): /home/claude/audit119: checklist.md, smooth119.py (exact Groebner: V_k smooth, n <= 6 all k; 1103 multiplicity patterns n <= 16, k <= 6), arith119.py (k0 table n = 4..25), num119.py (Jacobian ranks, line searches), runs.log --

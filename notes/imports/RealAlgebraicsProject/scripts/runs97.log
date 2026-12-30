@@ -1,0 +1,27 @@
+# Session 97 runs (Dec 5, 2026)
+$ pip install --break-system-packages passagemath-gap   # about a minute
+$ /usr/local/lib/python3.13/dist-packages/sage_wheels/bin/gap -q rem97.g   # 3 s
+9 1 3^2:4 perfect=false minIdx=2
+9 2 3^2:D(2*4) perfect=false minIdx=2
+9 3 3^2:Q(8)=M(9) perfect=false minIdx=2
+9 4 3^2:8=AGL(1,9) perfect=false minIdx=2
+9 5 AGammaL(1, 9) perfect=false minIdx=2
+9 6 3^2:(2'A(4)) perfect=false minIdx=3
+9 7 AGL(2, 3) perfect=false minIdx=2
+9 8 PSL(2, 8) perfect=true minIdx=9
+9 9 PGammaL(2, 8) perfect=false minIdx=3
+9 10 A(9) perfect=true minIdx=9
+9 11 S(9) perfect=false minIdx=2
+#I  Alternating recognition needed!
+10 1 A(5) perfect=true minIdx=5
+10 2 S(5) perfect=false minIdx=2
+#I  Alternating recognition needed!
+10 3 PSL(2, 9) perfect=true minIdx=6
+10 4 PGL(2, 9) perfect=false minIdx=2
+10 5 PSigmaL(2, 9) perfect=false minIdx=2
+10 6 M(10) perfect=false minIdx=2
+10 7 PGammaL(2, 9) perfect=false minIdx=2
+10 8 A(10) perfect=true minIdx=10
+10 9 S(10) perfect=false minIdx=2
+S9 normal subgroup orders: [ 362880, 181440, 1 ]
+PGammaL(2,8) = PGammaL(2, 8) normal subgroup orders: [ 1, 504, 1512 ]

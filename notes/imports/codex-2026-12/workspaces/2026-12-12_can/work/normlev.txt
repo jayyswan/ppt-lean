@@ -1,0 +1,26 @@
+def check_normalization():
+    q=[-144801096,-109882503,-86323776,-48902358,-15899886,49515441,81669641,133349376,141275162]
+    f=prod(t-Rational(a,10**8) for a in q)
+    H,v,w,R=lift(f)
+    L=Poly(resultant(H,discriminant(R-4*w*r,x),h),r)
+    D=Poly(discriminant(f-r,t),r)
+    assert len(L.intervals())==8 and Poly(H,h).count_roots()==4
+    lo,hi=Rational(26,1000),Rational(29,1000)
+    assert D.count_roots(0,hi)==0 and L.count_roots(lo,hi)==1
+    assert L.count_roots(-oo,lo)==5
+    a,b=Poly(H,h).intervals(eps=Rational(1,10**20))[3][0]
+    assert a>Rational(1,2) and max(w.subs(h,a),w.subs(h,b))<0
+    # Bound the cubic and its first two derivatives over a small rectangle.
+    def bounds(P,y,z):
+        p=Poly(P,x,h)
+        lower=upper=0
+        for (i,j),c in p.terms():
+            u,v=c*y**i*a**j,c*z**i*b**j
+            lower+=min(u,v)
+            upper+=max(u,v)
+        return lower,upper
+    y,z=Rational(123400,100000),Rational(123405,100000)
+    assert bounds(diff(R,x),y,y)[0]>0 and bounds(diff(R,x),z,z)[1]<0
+    assert bounds(diff(R,x,2),y,z)[1]<0
+    assert bounds(R-4*w*lo,y,z)[1]<0 and bounds(R-4*w*hi,y,z)[0]>0
+

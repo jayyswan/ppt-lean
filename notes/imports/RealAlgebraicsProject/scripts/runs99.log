@@ -1,0 +1,130 @@
+# Session 99 run log (directory s99). Commands, run times, outputs.
+
+## gap -q hur99.g  (7 s)
+#2A=63 #3A=56
+ordered Nielsen tuples (inner, unreduced): 27216
+tuples with fixed g4: 486  |C_PG(g4)|=27
+absolute Nielsen classes (ordered 2A points): 18
+cycle types: A12 [ 9, 7, 1, 1 ]
+ A23 [ 1, 1, 7, 9 ]
+ A24 [ 7, 9, 1, 1 ]
+products: false true true
+components (orbits): [ 18 ]
+ orbit size 18 genus of ordered reduced Hurwitz curve: 4
+real tuples with a totally real interval, pattern (2,3,2,2): 3024 = 6 x |G|
+outer order-3 cycle types: [ [ [ 1, 1, 1, 3, 3 ], 168 ] ]
+dessin triples (gam0, gam1, gamInf): 3024  classes mod PG: 2
+cycle types of gam0 in dessins: [ [ [ 1, 1, 1, 3, 3 ], 3024 ] ]
+pullback tuple: types [ [ 1, 2, 2, 2, 2 ], [ 1, 2, 2, 2, 2 ], 
+  [ 1, 2, 2, 2, 2 ], [ 3, 3, 3 ] ] product true group order 504
+
+## gap -q hur99b.g  (7 s; reads hur99.g)
+cycle types: P3 [ 3, 3, 3, 3, 1, 3, 1, 1 ] P2 [ 2, 2, 2, 2, 2, 2, 2, 2, 2 
+ ] P1 [ 9, 7, 2 ]
+false true true false false false 
+genus of unordered reduced Hurwitz curve: 
+0  fixed pts of P3 (C3-symmetric covers): 3  of P2: 0
+
+## gap -q tree99.g  (2 s)
+tuples with fixed 9-cycle: 18
+dessins (S_9 classes): 2
+ group order 1512 PSL(2,8) : C3
+ group order 1512 PSL(2,8) : C3
+
+## python3 tree99n.py 1 3000  (under 110 s; writes tree99.npy: the two dessins, normalised A^3B - xC^2 = 1)
+found 2 solutions, a1^9 = -674.898 +- 165.100 i (complex conjugate)
+
+## python3 tree99id.py; python3 treeex99.py  (seconds; writes tree99_exact.gp)
+a0 = 11/98 + 5/98 *sqrt(-3)
+b2 = 15/7 + 0 *sqrt(-3)
+b1 = 123/98 + 3/14 *sqrt(-3)
+b0 = 32/343 + 96/343 *sqrt(-3)
+c3 = 18/7 + 0 *sqrt(-3)
+c2 = 108/49 + 9/49 *sqrt(-3)
+c1 = 33/49 + 15/49 *sqrt(-3)
+c0 = 207/4802 + 495/4802 *sqrt(-3)
+k = -56416/40353607 + -7968/40353607 *sqrt(-3)
+exact identity A^3 B - x C^2 = k in Q(sqrt-3): True
+\\ session 99: PGammaL(2,8) polynomial dessin over Q(w), w^2 = -3
+A = x^2+x+((11/98)+(5/98)*w);
+B = x^3+((15/7)+(0)*w)*x^2+((123/98)+(3/14)*w)*x+((32/343)+(96/343)*w);
+C = x^4+((18/7)+(0)*w)*x^3+((108/49)+(9/49)*w)*x^2+((33/49)+(15/49)*w)*x+((207/4802)+(495/4802)*w);
+k = ((-56416/40353607)+(-7968/40353607)*w);
+
+## python3 fam99.py 7 0 1 200  (7 s; writes end_7_0_1.pkl)
+start residual 1.8e-11; end branch points 1.53208889, 0.34729636, -1.87938524 (t^3 - 3t + 1); residual 1.0e-12
+
+## python3 -u explore99.py end_7_0_1.pkl  (about 4 min in the background; writes covers99.pkl)
+1 inv (3.70969e-05-0.0011853445j) real: []
+track failed newton failed 72
+2 inv (0.0060720256+0.0088307513j) real: []
+track failed newton failed 32
+track failed newton failed 69
+3 inv (-0.0017577577+0.0006670448j) real: []
+track failed newton failed 112
+4 inv (-0.0017577577-0.0006670448j) real: []
+5 inv (0.0011281476+0.0008535769j) real: []
+track failed newton failed 108
+track failed newton failed 86
+6 inv (3.70969e-05+0.0011853445j) real: []
+7 inv (0.0055157375-0.0014615684j) real: []
+8 inv (0.0011281476-0.0008535769j) real: []
+9 inv (-0.0007931271-0.0008974523j) real: []
+10 inv (0.0060720256-0.0088307513j) real: []
+11 inv (0.0086394339-0.0047830225j) real: []
+12 inv (0.0046182937-0j) real: [[1, 9, 1, 1]]
+13 inv (0.0060606379-0j) real: [[1, 1, 9, 1]]
+14 inv (-0.0007931271+0.0008974523j) real: []
+15 inv (0.005807595+0j) real: [[1, 9, 1, 1]]
+16 inv (0.0022003437+0j) real: [[1, 1, 9, 1]]
+17 inv (0.0055157375+0.0014615684j) real: []
+track failed newton failed 54
+18 inv (0.0086394339+0.0047830225j) real: []
+done 18
+
+## python3 export99.py; python3 jinv99.py  (30 s; writes real99.pkl; j by binary-quartic invariants)
+j = [506.104432 506.104425 506.104429]
+j = [206167.624738 206167.603361 206167.601178]
+j = [14576.428888 14573.681341 14571.613743]
+j = [1690.616394 1690.616386 1690.616386]
+
+## python3 show99.py  (member 0 in a real frame; totally real fibre over t = -1)
+branch points [-1.87938524  0.34729636  1.53208889] real counts [[1, 9, 1, 1]]
+e = (-0.8487680275)x^0 w^1 + (0.4805513486)x^0 w^2 + (-0.0687861746)x^0 w^3 + (0.5707884156)x^1 w^0 + (1.0000000000)x^1 w^1 + (-0.3320019284)x^1 w^2 + (-0.9133464439)x^2 w^0 + (-0.2614823770)x^2 w^1 + (0.3632134773)x^3 w^0
+g = (-0.7660444431)x^0 w^0 + (4.4060510766)x^0 w^1 + (1.6488032744)x^0 w^2 + (0.1416109440)x^0 w^3 + (-0.7829635286)x^1 w^0 + (-1.9777178961)x^1 w^1 + (-0.5674394131)x^1 w^2 + (0.8820159836)x^2 w^0 + (-0.2978673205)x^2 w^1 + (-0.5079612249)x^3 w^0
+fibre over t = -1: max |imag| = 1.5420702635619685e-13
+x-coordinates: [-1.33430458 -0.10890182  1.09936483  1.2915366   1.76849274  1.8335458
+  1.86942879  2.683266    2.68887384]
+monic fibre polynomial in x (coefficients, high->low): [   1.          -11.79130221   54.97586498 -121.13477697   92.41458208
+  121.1299398  -314.74532147  239.91389389  -52.85806463   -9.02353703]
+
+## python3 mono99.py 0  (about 1 min); gap -q mono99.g
+[[8,2,4,3,6,5,9,1,7],[1,5,8,9,2,7,6,3,4],[1,3,2,6,8,4,9,5,7]]
+[ [ 2, 1, 2, 2, 2 ], [ 1, 2, 2, 2, 2 ], [ 1, 2, 2, 2, 2 ] ]
+g4 [ 3, 3, 3 ] [ 3, 3, 3 ]
+504 true PSL(2,8)
+
+## row99.py <member> <seed> <starts> x finite|parallel  (about 6 s per start); rowref99.py <member> <seed> <starts>; rowctl99.py
+-- rowF_0.log
+member 0 min relative residual [0.00577, 0.0061, 0.00691, 0.00734, 0.014, 0.0141]
+  best frame (O, phi): [0.0909 0.0487 0.2766]
+-- rowF_3.log
+member 3 min relative residual [0.0015, 0.00513, 0.00789, 0.0111, 0.0119, 0.0162]
+  best frame (O, phi): [-0.0775  0.0686  0.2824]
+-- rowP_3.log
+member 3 min relative residual [0.182, 0.182, 0.182, 0.182, 0.182, 0.182]
+  best frame (O, phi): [-0.7353  0.092   1.038 ]
+-- rowR_0.log
+start 0.00553 -> refined 0.005527  O=(3.6132,0.9146) phi=3.3306  sing.vals of J: [8.17e+01 1.52e-01 1.41e-01 7.35e-04 2.51e-04 1.59e-04 3.11e-06]
+start 0.00584 -> refined 0.005834  O=(1.3828,0.4461) phi=1.1725  sing.vals of J: [2.70e+02 7.34e-01 2.29e-02 1.53e-03 3.37e-04 2.46e-04 5.25e-06]
+start 0.00598 -> refined 0.002118  O=(0.1155,-0.0157) phi=2.3887  sing.vals of J: [2.32e+02 1.26e+00 1.03e-01 4.09e-04 1.56e-04 8.00e-05 4.57e-07]
+start 0.00693 -> refined 0.006929  O=(1.6590,1.0696) phi=1.1855  sing.vals of J: [1.73e+02 1.20e+00 8.68e-02 1.15e-02 4.21e-03 1.48e-03 2.42e-04]
+-- rowR_3.log
+start 0.00106 -> refined 0.001061  O=(-0.1664,0.3086) phi=2.9843  sing.vals of J: [7.16e+01 4.83e-01 8.21e-02 9.38e-03 3.23e-03 2.93e-03 4.47e-05]
+start 0.00181 -> refined 0.001773  O=(-0.3996,2.5467) phi=2.2852  sing.vals of J: [4.00e+03 3.35e+02 1.19e+01 9.21e-07 3.61e-07 2.22e-07 3.55e-10]
+start 0.00304 -> refined 0.003027  O=(-2.6630,1.0463) phi=2.8110  sing.vals of J: [7.41e+01 5.64e-01 4.91e-02 1.83e-03 3.80e-04 3.12e-04 2.56e-05]
+start 0.00317 -> refined 0.002934  O=(1.4040,-0.5363) phi=2.5717  sing.vals of J: [1.87e+02 4.31e+01 4.33e-01 9.51e-04 3.16e-04 6.60e-06 1.90e-06]
+-- row99.py 0 2 16 x parallel
+member 0 min relative residual [0.112, 0.112, 0.112, 0.112, 0.268, 0.268]
+-- rowctl99.py (planted control, parallel)
+member 0 min relative residual [5.07e-13, 0.0242, 0.0269, 0.0269, 0.0269, 0.0269]  best frame phi = 1.5708 (lines x = s)
