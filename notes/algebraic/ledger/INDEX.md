@@ -17,6 +17,27 @@
 
 ## 1. Where Things Stand (Executive Summary)
 
+**[Inside the section proof](../Wall-gln-Internals.md) · 2026-12-30 UTC
+[proof-review, exact controls].** Filling a single stable puncture
+already gives a section of the filled group. Deprioritize this
+use of the release for selecting sections. [Mixed lifts](../Wall-Mixed-Lifts.md)
+strengthens the earlier failure on a pointed proper curve.
+A lower section through arbitrary $A_5$ layers can be defined
+over the original number field, yet **every** full lift over $T$
+can fail finite descent. An abelian kernel of exponent two
+suffices to detect failure. The choice of lower section matters.
+The general point and root questions remain open.
+
+**[Proper sections](../Wall-Proper-Sections.md) · 2026-12-30 UTC
+[proof-review, exact controls].** Following the constantterm review,
+a full section over Taylor's field descends to a number field iff
+its finite geometric projections have bounded Galois orbit sizes.
+On one fixed proper curve it can agree with a point on all solvable
+and all perfect quotients yet require fields of unbounded degree.
+Geometric towers with steps of degree five already detect this.
+The negative result concerns a chosen section. Finding one with
+bounded orbits and the general point question remain open.
+
 **[Taylor sections](../Wall-Taylor-Sections.md) · 2026-12-29 UTC
 [proof-review].** For (MS-C), bounded finite descent including
 nonabelian tests is automatic if the number field inside $L,M,M_8$

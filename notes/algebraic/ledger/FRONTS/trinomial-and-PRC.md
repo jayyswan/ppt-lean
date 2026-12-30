@@ -94,6 +94,68 @@ All of these are **necessary conditions on restricted towers or map families** �
 
 ## 4. Immediate Next Actions (Top Priority)
 
+### 2026-12-30 UTC · Inside the constantterm section proof
+
+[Inspection result](../../Wall-gln-Internals.md) [proof-review].
+Deprioritize this route to selecting a section. The generic
+diagonal works over the function field. Restricting it to the
+number field uses the given splitting. A stable peripheral orbit
+in one mod-$\ell$ homology layer already gives a section of the
+filled quotient of geometric order at least three. The local
+tower takes a section, and the automorphic companion argument
+transfers Frobenius data for an existing extension.
+
+[Mixed lifts §§1–5](../../Wall-Mixed-Lifts.md) [proof-review],
+[controls](../../scripts/WALL_mixed_lifts.py) [exact].
+On any pointed proper curve of genus at least two over $k\subset T$,
+one can choose a compatible section over $k$ through all $A_5$
+layers above the tests in Proper sections B(1) with $m=5$.
+It can agree with the point on those tests and at any prescribed
+finite set of places, yet **every** full lift of its restriction
+to $G_T$ has unbounded orbits. A single further abelian kernel
+of exponent two already prevents descent over every finite
+$k\subseteq F\subset T$. Each finite level has local point
+classes cofinitely, with no common cofinite set. The obstruction
+concerns a chosen lower section. Choosing one that lifts remains
+open in general.
+
+[Inspection plan](../../PLAN-gln-sections.md) · original test, completed above.
+Trace the once-punctured extension back to its first choice of
+section. Check if the group data can be formed over one allowed
+field before assuming the point. The [reader](../../scripts/WALL_gln_sections.ps1)
+uses pinned GitHub trees and selective in-memory reads. No clone
+or Lean build. The ten-file seed is 32,654 source bytes [exact].
+No change to the mathematical status below.
+
+### 2026-12-30 UTC · Testing constantterm on one fixed proper curve
+
+[Proper sections §§1–2](../../Wall-Proper-Sections.md) [proof-review].
+For one full section over Taylor's field $T$, a uniform bound on
+the Galois orbit sizes of the finite geometric projections is enough
+to descend to one number field. Its least degree is the maximum
+orbit size. [Conditional on the classical section conjecture]
+This gives a point. Section 7 handles the boundary of an open
+curve by choosing a proper double cover before seeking the section.
+
+[§§3–6](../../Wall-Proper-Sections.md) [proof-review],
+[replay](../../scripts/WALL_proper_sections.py) [exact].
+Fix $d\ge0$ and $m=5$ or $m\ge7$. On a pointed proper curve
+of genus at least two over a number field $k\subset T$, a single
+full section over $T$ can agree with a point on all geometric
+quotients of nonsolvable length $\le d$, all perfect quotients
+and all quotients omitting $A_m$, yet fail descent at length
+$d+1$. The detecting covers have geometric towers of individual
+degrees $\le m$. This includes agreement on every pro-$p$
+projection. The drop's recognition of curves would still leave
+the choice of a full section to descend.
+
+Over $k$ itself pure alternating layers excluding $A_6$ always
+admit a compatible section matching the real components. With
+only $A_5$ factors it can match point sections at any prescribed
+finite list of places. Schinzel's quartic separates this from
+full section existence over $\mathbb Q$. No obstruction to other
+sections over $T$, to Taylor's question or to (MS-C).
+
 ### 2026-12-29 UTC · Taylor's field and bounded descent on all real curves
 
 [Taylor sections §§2–4](../../Wall-Taylor-Sections.md) [proof-review].

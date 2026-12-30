@@ -1,0 +1,56 @@
+{
+ "tier": 3,
+ "raw_bytes_chain": 557748,
+ "tier1_body_bytes": 531030,
+ "tier2_skipped_used_before_decl": [
+  "integral_iff_norm",
+  "nsmul_nonneg"
+ ],
+ "tier2_renamed_globals": 498,
+ "tier2_skipped_clash_with_mathlib": [
+  "D",
+  "E",
+  "T",
+  "T_sub",
+  "add",
+  "add_pos_of_pos_of_nonneg",
+  "chain_le",
+  "chain_lt",
+  "f",
+  "g",
+  "mono",
+  "mul",
+  "neg",
+  "one",
+  "pow",
+  "pow_pos",
+  "red",
+  "root",
+  "sub",
+  "sum",
+  "trace_one",
+  "transfer",
+  "val",
+  "val_le_iff",
+  "val_lt_iff",
+  "val_mul",
+  "val_natCast",
+  "val_neg",
+  "val_one",
+  "val_pos_iff",
+  "val_pow",
+  "val_zero",
+  "zero"
+ ],
+ "tier2_body_bytes": 501491,
+ "tier3_renamed_locals": 1799,
+ "tier3_body_bytes": 487703,
+ "private_renamed_for_clash": {
+  "p3": [
+   "VMoves"
+  ]
+ },
+ "submission_bytes": 488149,
+ "limit_bytes_512KiB": 524288,
+ "margin_bytes": 36139
+}
