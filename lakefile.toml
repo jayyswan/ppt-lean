@@ -17,3 +17,10 @@ rev = "v4.33.0"
 
 [[lean_lib]]
 name = "Pptc"
+
+# Scratch development of the MO 214693 disproof (split of Scratch/Mo214693Skeleton.lean).
+# Not a dependency of Pptc; build one module at a time: `lake build Mo214693Skel.Local`.
+[[lean_lib]]
+name = "Mo214693Skel"
+srcDir = "Scratch"
+globs = ["Mo214693Skel.+"]
