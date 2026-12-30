@@ -219,3 +219,23 @@ forces even contact with every $B_i$ and with $E_0\times\{\infty\}$.
 branched along $n$ translates of one elliptic curve $B_0$ and along $E_0\times\{\infty\}$. A proof would need an OG-type
 interpolation argument for this surface, whose squared coordinates span all of $k^n$ (the translates $g\circ\tau_{y_i}$ have
 disjoint poles and are linearly independent), unlike $X_b$. Per the drift stop (AGENTS §5.5) this line is paused here.
+
+## 5. Second pass on (T-E$_0$) (same day): two more angles, both recorded as negative
+
+**5.1 Multiquadratic pigeonhole [proof-review].** Let $C\to C''$ have degree $e$ and suppose every $f_i|_{C''}$ is a square in
+$k(C)$. Then $k(C)\supseteq k(C'')(\sqrt{f_1},\dots,\sqrt{f_n})$, a multiquadratic extension of degree $2^\rho$ with $\rho$ the
+rank of the classes $[f_i]$ in $k(C'')^\times/k(C'')^{\times2}$. So $\rho\le\log_2e$, and the slots fall into at most $e$ square classes.
+Each class is projectively honest on $C''$ with a moving scalar. For $\Gamma=E_0$, $\alpha={\rm id}$ this is empty ($e=1$). It reduces
+general $\alpha$ to large projectively honest subsets only when $e\ll n$. It does not bound gonality.
+
+**5.2 Hodge index on the conjugate lifts (falsified in its crude form).** Over $C''$ the cover $\mathcal W\to E_0\times\mathbb P^1$
+has $2^n$ lifts $\widetilde C_\varepsilon$, permuted by $(\mathbb Z/2)^n$. Their character combinations $D_S=\sum\chi_S(\varepsilon)\widetilde C_\varepsilon$
+satisfy $D_S\cdot\pi^*A=0$, so $D_S^2\le0$ for $S\ne\emptyset$ by the Hodge index theorem against the nef and big class $\pi^*A$.
+Counting lift intersections naively (Hamming-distance-one pairs meet over $C''\cap B_i$, antipodal pairs over $t=\infty$) gives
+$\lambda_{\{i\}}=2k''\delta-8k''-2\delta\le0$, i.e. $\delta\le4k''/(k''-1)$. **This is false.** For $n=1$, any curve $C$ with maps
+$u:C\to E_0$ of degree 2 and $w:C\to\mathbb P^1$, with $t=w^2-g(u)$, has $\delta$ unbounded. The error is local. The branch curves
+$B_i$ are tangent to $E_0\times\{\infty\}$ over the poles of $g$, so $\mathcal W$ is singular there, and every helper curve passes
+through those points. The corrected inequality must still hold at $n=1$, and the binding character $S=\{i\}$ does not involve $n$.
+So this method cannot give an $n$-dependent bound without new input. Recorded so that it is not retried.
+
+**Status.** (T-E$_0$) stays the break point. The line is paused.
