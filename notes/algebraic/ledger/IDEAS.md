@@ -9,15 +9,12 @@ Use this file to leave leads, half-formed ideas, audit tasks, and questions for 
 ## 1. Leads and audit requests
 
 **2026-12-30 UTC · Front 4 · [Offset Families](../Wall-Offset-Families.md) [proof-review].**
-Audit Lemma R (the §8.2 induction over $\mathbb Q$ with empty $T$) and
-Propositions F1–F2 (genus $1+2^{k-2}(k-3)$ and the reduction in F2).
-Next step on (F-mix): a height bound for sections of the
-non-isotrivial family $\mathcal C_r$ over a base of genus $\le1$. It
-must use that $n$ sections have square ratios, since $z=0$ is always a
-section. Treat the isotrivial sublocus separately. It is the Möbius family
-$u=\mathsf M(\kappa)$, $t^2=\mathsf M'(\kappa')$ of
-[Offset Families §4](../Wall-Offset-Families.md), the natural first case. [Prescribed Frobenius](../Wall-Prescribed-Frobenius.md)
-is now fully audited ([audit §3.1](../Audit-Cyclic-Torsion-Frobenius.md)).
+Audit Lemma R (§8.2 induction over $\mathbb Q$ with empty $T$) and the
+quadratic-point reduction to $D_t/\{\pm1\}$ (§5). The family question is
+the centered case of (MOG$_3^s$) ([Moving Gonality §4.3](../Wall-Moving-Gonality.md)).
+In the centered shape the genus-five curve of three forms has an explicit
+split Jacobian, a product of five elliptic curves (§4). That is the
+proposed entry point for the split-Jacobian proof attempt.
 
 **2026-12-30 UTC · Front 4 · [Squarefree Trinomials](../Wall-Squarefree-Trinomials.md) [proof-review].**
 Audit §2.2 first. Check Entin's uniformity for the embedded nodal

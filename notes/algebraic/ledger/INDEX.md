@@ -63,9 +63,9 @@ open. The [direct offset proof](../Wall-Global-Factors.md) uses full $P$.
    infinite order is needed. [Prescribed Frobenius](../Wall-Prescribed-Frobenius.md)
    allows 3 inert in the target [proof-audited]. [Offset Families](../Wall-Offset-Families.md)
    [proof-review] shows that the local tests make the point test an honest
-   $J$-point of $C$ near $(0,1)$. Families that move $t$ or $u$ by a scalar
-   are scaling orbits. Open: families on which both $[t]$ and $[u]$ move
-   (F-mix), or sporadic points.
+   $J$-point of $C$ near $(0,1)$. Families of such points are the
+   centered case of (MOG$_3$) in [Moving Gonality](../Wall-Moving-Gonality.md).
+   Open: (MOG$_3^s$), or sporadic points.
 2. **Audit before reuse.** Check [Squarefree Trinomials §§2–6](../Wall-Squarefree-Trinomials.md)
    [proof-review] on the split pencil and the curve through the marks.
    Independently check [Global Factors §§4–6](../Wall-Global-Factors.md)
