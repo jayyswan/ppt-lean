@@ -175,3 +175,47 @@ contradicts $\operatorname{gon}C\le k_t\gamma$ once $\deg u$ is accounted for, u
 - [Elliptic Shifts](Wall-Elliptic-Shifts.md) Theorem 1, (1).
 - [Joint Families](Wall-Joint-Families.md) §5 (E2)–(E3).
 - I. G. Macdonald, *Symmetric products of an algebraic curve*, Topology 1 (1962) (class of the diagonal).
+
+## 4. Addendum (same day): the translation case on a fixed surface
+
+Session 2 on (OG-τ). Result: a reduction to a statement about one fixed surface, and a check that the obvious tools do not
+decide it. No exclusion and no construction.
+
+### 4.1 Reduction [proof-review]
+
+Let $u=\alpha(\gamma)$ as in §3.1, $C=\Gamma_t$ the helper curve, and $f_i(u,t)=t+g(y_i+u)$ on $S=E_0\times\mathbb P^1_t$. These $n$
+functions are **fixed**: they do not depend on the family. The map $(u,t):C\to S$ has image a curve $C''$, and every $f_i|_{C''}$ is a
+square in $k(C)$. If $\Gamma=E_0$ and $\alpha={\rm id}$, then $k(C)=k(u,t)$, so $C=C''$ birationally and every $f_i|_{C''}$ is already a
+square on $C''$. In general $C\to C''$ has degree at most $\deg\alpha$, and $\operatorname{gon}C''\le\operatorname{gon}C\le2k_t$.
+
+**(T-E$_0$).** Let $k''$ be the degree of an irreducible curve $C''\subset E_0\times\mathbb P^1$ over $E_0$, with $t$ nonconstant on $C''$.
+If $f_1,\dots,f_n$ all become squares in a cover of $C''$ of degree $\le e$, is then $\operatorname{gon}C''\ge F(n)/e$ with $F(n)\to\infty$ faster
+than $2k''$?
+
+The case $e=1$ is the translation family over $\Gamma=E_0$ itself. Writing $C''$ in class $k''f_1+\delta f_2$ (with $f_1=E_0\times{\rm pt}$,
+$f_2={\rm pt}\times\mathbb P^1$), each branch curve $B_i=\{t=-g(y_i+u)\}$ has class $f_1+8f_2$, so $C''\cdot B_i=8k''+\delta$. Squareness
+forces even contact with every $B_i$ and with $E_0\times\{\infty\}$.
+
+### 4.2 Tools that do not decide it
+
+- **Tangency count.** Curves in the class form a family of dimension about $(k''+1)\delta$, and even contact imposes about
+  $n(8k''+\delta)/2+\delta/2$ conditions. With $k''=n-5$ the expected dimension is positive once $\delta\gtrsim8n$. **This count is
+  uninformative.** The same count for fixed slots on $\mathbb P^1_u\times\mathbb P^1_t$ is also positive for large $\delta$. There OG Theorem 1
+  (Helper Gonality Cor. A3) proves that no irreducible solutions exist with $k_t\le n-2$, $n\ge28$; the count is absorbed by
+  degenerate loci (unions of horizontal lines $t=t_0$). So no existence heuristic for translation families follows.
+- **Castelnuovo–Severi.** $C''$ carries maps of degrees $k''$ to $E_0$ and $\delta$ to $\mathbb P^1$, so $g(C'')\le k''+(k''-1)(\delta-1)$ unless they
+  factor through a common map. The genus lower bound of §3.2 grows like $n d/16$. Comparing them excludes only helpers with $\delta$
+  small relative to $n$, and needs a lower bound for $d$ in terms of $k''$ and $\delta$ that I have not proved. This would be
+  exception-shaving (AGENTS §5.8) and is not pursued.
+- **Lazarsfeld's bound** $\operatorname{gon}\ge2^{n-2}$ for the smooth complete intersection $w_i^2-w_1^2=c_i-c_1$ (already used in Joint
+  Families) bounds the **fibres** of $\mathcal D\to\Gamma$, not horizontal multisections. Theorem N shows that horizontal curves can have
+  low gonality when only one constant form is kept, so a fibre bound cannot suffice on its own.
+- **Elementary abelian symmetry.** For $\Gamma=E_0$, $\alpha={\rm id}$ the curve $C''$ carries no involutions from the cover ($\rho=0$, since
+  all $f_i$ are already squares on $C''$), so Castelnuovo–Severi bounds for curves with large $(\mathbb Z/2)^\rho$-actions do not apply.
+
+### 4.3 Status
+
+(T-E$_0$) is the break point. It is a statement about curves on one fixed surface, the $(\mathbb Z/2)^n$-cover of $E_0\times\mathbb P^1$
+branched along $n$ translates of one elliptic curve $B_0$ and along $E_0\times\{\infty\}$. A proof would need an OG-type
+interpolation argument for this surface, whose squared coordinates span all of $k^n$ (the translates $g\circ\tau_{y_i}$ have
+disjoint poles and are linearly independent), unlike $X_b$. Per the drift stop (AGENTS §5.5) this line is paused here.
