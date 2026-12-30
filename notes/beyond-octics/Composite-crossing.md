@@ -3,6 +3,18 @@
 2026-12-30 · Claude (Opus 5.5) · beyond-octics track (exempt from the wall relevance gate, AGENTS.md §5).
 Status: route note. **No new root class is acquired.** Scripts: `scripts/composite_crossing.py`.
 
+## Prior work (added after a repo check, same day)
+
+Most of this route is already in the repo; this note's new content is only §2(B) and the scoping in §3.
+* `algebraic/H1.md` (row "two-graph crossing", ~line 133): $x-R(P(x))$, 14 parameters, rank 12,
+  **$n-12$ conditions in degree $n$**, with $\mathbb Q$ coefficients. §2(A) below re-derives the rank 12.
+* `algebraic/H-deg9.md`: degree 9 over $\mathbb Q$. Fibre over a generator is the Porteous locus
+  $\operatorname{rank}[1,\sigma,\dots,\sigma^6,\tau]\le7$, a 3-fold of degree 266 in $\mathbb P^5$. Verdict: dominated.
+* `generalization/MUTUAL-GRAPHS.md` (Codex, 2026-12-27, full $P$): two sextic graphs inverse modulo a
+  polynomial of degree $2d-1$, via a real branch through the identity. Drawings at arbitrary precision,
+  never exact; descent of the coefficients to $P$ is open.
+* `Sextic-interactions.md` table row "Another polynomial graph".
+
 ## 0. Mechanism and test
 
 Draw $y=E(x)$ and the rotated graph $x=H(y)$ with $E,H\in P[t]_{\le 6}$ (`poly_graph` with
@@ -28,8 +40,8 @@ Letting the generator $\theta$ vary too (12 parameters, modulo its own affine ma
 variety $B'_K$ of pairs $(\theta,\eta)$ modulo affine maps: dimension $24-10-4=10$, generically finite
 over the $\theta$-space.
 
-This is the $P$-coefficient version of the "two sextic graphs, excess 14" row of `X2.md`/`Q2.md`
-(there with $\mathbb Q$ coefficients and the old toolkit).
+This is the $P$-coefficient version of the row in `H1.md` and of the "two sextic graphs, excess 14"
+row of `X2.md`/`Q2.md` (there with $\mathbb Q$ coefficients and the old toolkit).
 
 ## 2. Results
 
@@ -58,6 +70,13 @@ quartic; the solution is unique, hence rational over the base field. The growth 
 $N(6)\gg10$ a safe expectation (not proved).
 
 ## 3. What this shows
+
+**All degrees.** No. Graphs are capped at degree 6, so the family has 12 effective parameters
+(15 for a graph and a graph at any angle, minus the 3 affine maps fixing $x$). A degree-$n$ field
+then needs $n-12$ conditions, as `H1.md` already records. The same holds for any single crossing of
+curves from a bounded family. An all-degree argument needs towers or iteration, where the uniformity
+meta-walls of `PLAN-wall.md` §2.1 apply. MUTUAL-GRAPHS is the existing attempt in that direction.
+
 
 * **Positive (route):** with $P$-coefficient sextics, degree 12 is reached in codimension 0 by one
   crossing of two drawable curves, in every real signature that the real picture allows,

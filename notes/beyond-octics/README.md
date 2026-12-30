@@ -163,7 +163,8 @@ More generally **(Dn)** for degree $n$. (D9) would extend the current degree-8 t
 
 - **Composite crossing (2026-12-30, Claude):** a sextic graph against a rotated sextic graph reaches totally real
   degree 12 in codimension 0 over $\mathbb R$ `[numerical]`. Fibres over a fixed generator have $1,19,330$ points for
-  $d=2,3,4$ `[exact mod p]`, so the route needs a $P$-point on a 10-dimensional variety (`Composite-crossing.md`).
+  $d=2,3,4$ `[exact mod p]`, so the route needs a $P$-point on a 10-dimensional variety (`Composite-crossing.md`). The count $n-12$ and the
+  degree-9 fibre were already in `algebraic/H1.md` and `algebraic/H-deg9.md`; see also `generalization/MUTUAL-GRAPHS.md`.
 
 ## Next steps
 
