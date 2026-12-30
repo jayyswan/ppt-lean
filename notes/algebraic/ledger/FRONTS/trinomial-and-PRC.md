@@ -2,8 +2,10 @@
 
 > **Notation (2026-12-22, `AGENTS.md` §2.1):** text dated before 2026-12-22 writes $P$ for $P_{\mathrm{Alg}}$ (the algebraic PowerPoint-constructible numbers) and $P_{\mathrm{all}}$ for $P$ (all `PConstructible` reals). New entries use the new names.
 
-**Main all-degree front.** See [INDEX](../INDEX.md) for current priorities
-and the [30 December review](../../Wall-Review-2026-12-30.md) for route
+**All-degree reference.** For an unqualified request to continue research,
+follow [the full-toolkit assignment](../INDEX.md) and check [Front 5](engines-and-ppt-primitives.md).
+The Q1–Q3 labels below identify questions without ranking them.
+See the [30 December review](../../Wall-Review-2026-12-30.md) for route
 comparisons. In historical summaries below, read the algebraic wall for
 $P$ as the wall for $P_{\rm Alg}$. Results using the full toolkit do
 not transfer automatically to $M$ or $M_8$.
@@ -99,6 +101,32 @@ All of these are **necessary conditions on restricted towers or map families** �
 ---
 
 ## 4. Results and dated proposals
+
+### 2026-12-30 UTC · Squarefree discriminants with real trinomial steps
+
+[Squarefree Trinomials §§1–7](../../Wall-Squarefree-Trinomials.md)
+[proof-review], [controls](../../scripts/WALL_squarefree_trinomials.mjs)
+[exact]. For each of $M,M_8,P_{\rm Alg}$ take any unbounded degree
+set and prescribe a signature with a real place, a finite list of
+split primes and a finite normal field to avoid at each degree.
+It suffices to obtain one real embedding of every such $S_d$ field
+with **odd squarefree absolute field discriminant**. In particular
+one can take odd primes and a unique real place, or total reality.
+The previous full-$P$ limitation of the criterion is superseded.
+The direct offset implementation of [Global Factors §6](../../Wall-Global-Factors.md)
+still uses full $P$.
+
+The unconditional point construction in §§3–6 uses a pencil with
+a split fibre over every completion, a single nilpotent group acting
+on a product of sets, and a signed degree-one divisor on a curve
+through the resulting marked points. The genus is fixed before
+requiring the marks to split at small primes. Large primes permit
+one ordinary node away from the marks. The relative nilpotent lift
+becomes available only after the pointed sublist and cyclic argument
+of §7, using [Sparse Degrees §§2–5](../../Audit-sparse-degrees.md)
+[proof-audited]. The actual embeddings are still missing. No
+unconditional extra degree for any field. See [IDEAS](../IDEAS.md)
+for the audit order.
 
 ### 2026-12-30 UTC · Translations and moving shifts
 
@@ -210,6 +238,10 @@ from infinity allow a finite obstruction when no point meets them.
 Nothing here supplies an affine point or settles (MS-C).
 
 ### 2026-12-29 UTC · Joining local branches
+
+The restriction to full $P$ for the target list is **superseded**
+by [Squarefree Trinomials](../../Wall-Squarefree-Trinomials.md)
+[proof-review] via a different construction.
 
 [Global factors §§2–6](../../Wall-Global-Factors.md)
 [proof-review]. The old scalar can be kept irreducible

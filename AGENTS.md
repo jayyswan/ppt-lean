@@ -4,9 +4,11 @@ This repository is the **single shared workspace** for all agents (OpenCode, Cod
 
 ## 1. Where to Start (Algebraic World)
 
-1. Read [the research index](notes/algebraic/ledger/INDEX.md) first. It is the single source for current priorities, open questions by field and separate tracks. Follow the user's latest direction when choosing work.
-2. For wall research, read [PLAN-wall §0](notes/algebraic/PLAN-wall.md) and §5 below. Use the plan for methodology and the wall map. Treat dated “next session” blocks in older documents as historical proposals.
-3. Read the relevant section of [Front 4](notes/algebraic/ledger/FRONTS/trinomial-and-PRC.md) for all-degree work or [Front 5](notes/algebraic/ledger/FRONTS/engines-and-ppt-primitives.md) for primitives, then follow the source links. For the separate degree track start at [Beyond octics](notes/beyond-octics/README.md).
+**Default for “continue algebraic research” and similar requests.** Work on $P_{\rm Alg}=\mathbb R_{\rm alg}$ using the **full PowerPoint toolkit $P$**, including for auxiliary steps. Start with the current assignment at the top of [INDEX](notes/algebraic/ledger/INDEX.md). The user's explicit choice of a different task takes precedence.
+
+1. Read the index first and follow the assignment's source links. Before choosing a mechanism, state the missing construction in $P$ and how success would acquire the prescribed root or settle an obstruction to that construction.
+2. For wall research, read [PLAN-wall §0](notes/algebraic/PLAN-wall.md) and §5 below. Use the plan for methodology and the wall map. Dated “next session” blocks, the latest log entry and the audit queue do not set priorities.
+3. For the default assignment check [Front 5](notes/algebraic/ledger/FRONTS/engines-and-ppt-primitives.md) and [Defs](Pptc/Defs.lean) for available operations. Consult [Front 4](notes/algebraic/ledger/FRONTS/trinomial-and-PRC.md) by topic for supporting results. For the separate degree track start at [Beyond octics](notes/beyond-octics/README.md).
 4. Fronts 1–3 are paused historical references (§5.6). The formalization queue in Front 6 is parked. Use [the Lean module index](Pptc/INDEX.md) to locate actual declarations.
 
 Consult on demand:
@@ -68,7 +70,7 @@ Before ending a research or formalization session:
 
 **Scope (2026-12-22, user):** this section governs wall research only. Separate research tracks that the user has opened are not subject to it; they are listed in `notes/algebraic/ledger/INDEX.md` ("Separate tracks"). Current: `notes/beyond-octics/` (polynomials of degree $\ge 9$ over $P$).
 
-The project's goal is the **main wall**: is $P_{\mathrm{Alg}}$ (resp. $M_8$, $M$) real closed, equivalently PRC (`FRONTS/trinomial-and-PRC.md` §1). Sessions have repeatedly drifted into per-field and per-degree work that cannot change its status. Examples: P8 checkpoints, row censuses, and the decic B5 search. The plan for wall work is `notes/algebraic/PLAN-wall.md`.
+The default **main wall** asks whether $P_{\mathrm{Alg}}$ is real closed, equivalently PRC ([Front 4 §1](notes/algebraic/ledger/FRONTS/trinomial-and-PRC.md)). $M$ and $M_8$ are separate, more restrictive questions. Trinomials are valid operations in $P$. Pursue a trinomial subproblem in a default session only when you can identify the specific missing step it would supply in the active full-toolkit construction. Extending a known $P$ reduction to $M$ or $M_8$ alone does not meet this test. If a method stalls, keep the full toolkit available when choosing the next method.
 
 1. **Relevance gate.** Before any computation, write down (i) the *uniform* statement it bears on, meaning one about all fields, all curves or all degrees, or a theorem about a class of constructions, and (ii) what happens to that statement's status under each outcome. If no outcome changes a node on the wall map (`PLAN-wall.md` §3), do not run it. For the purposes in rule 2(a)–(c), the statement may instead be the heuristic, proof chain or family named there.
 2. **Per-instance work is a tool, not a result.** One more field, degree or row, or one more conditional reduction for one degree, is not progress, and benchmarks, censuses and "the next field / degree" stay banned. Per-instance computations are allowed (refined 2026-12-22 at the user's direction):

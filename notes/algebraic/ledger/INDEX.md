@@ -1,5 +1,17 @@
 # Algebraic research ledger
 
+## Current assignment for “continue algebraic research”
+
+**Use the full PowerPoint toolkit to acquire a prescribed real algebraic root.**
+Resume the offset construction at [Global Factors §8.3, equation (9)](../Wall-Global-Factors.md#L852)
+and [the proposed test](../Wall-Review-2026-12-30.md#L117).
+Vary the integral generator $t$ of the input field $K$ together with a
+primitive, totally positive $u$ in an eligible real cyclic field $J$.
+Try to construct $w\in KJ$ with $w^2=1+ut^2$, or meet the norm test
+with its local conditions. The conjugates of $u$ would supply the
+offset settings [proof-review]. The missing step is producing such data.
+Extending the reduction to trinomial towers leaves that step open.
+
 **Current as of 2026-12-30 UTC** · [Research review and route comparison](../Wall-Review-2026-12-30.md) · [Prior index through 252f9b0](INDEX-history-2026-12-30.md)
 
 ## 1. Where things stand
@@ -19,9 +31,12 @@ $F=\mathbb R_{\rm alg}$, equivalently PRC
 [proof-audited, [S98.3](CLAIMS.md)]. One root of each totally real
 irreducible $S_d$ polynomial over $\mathbb Q$ in all sufficiently
 large degrees suffices [proof-review, [Wall-Sym](../Wall-Sym.md)].
-The squarefree-discriminant restriction with an arbitrary unbounded
-degree set is specific to full $P$ [proof-review,
-[Global Factors §6](../Wall-Global-Factors.md)].
+[Squarefree Trinomials](../Wall-Squarefree-Trinomials.md) [proof-review]
+would narrow the test for **all three** fields to one real embedding
+of every $S_d$ field with odd squarefree absolute field discriminant
+in any unbounded degree set. Specify a signature with a real place
+and a finite list of split primes per degree. The embeddings remain
+open. The [direct offset proof](../Wall-Global-Factors.md) uses full $P$.
 
 ## 2. Status by field and degree
 
@@ -31,22 +46,24 @@ degree set is specific to full $P$ [proof-review,
 | $M_8$ | Also take real roots through degree eight, by definition. | Degree nine, including totally real symmetric inputs. The quartic tail from four traces is not automatically a trinomial. |
 | $P$ and its algebraic part | [AllDecics](../../../Pptc/Algebraic/Decic/AllDecics.lean#L39) [Lean] covers all real roots through ten over $P$. [Sextic Reach](../../beyond-octics/Sextic-reach.md) [proof-review, interval, exact] covers degree eleven with at least two nonreal pairs. | Separable degree eleven with nine or eleven real roots, even over $\mathbb Q$. Degree twelve remains open in general. |
 
-## 3. Fronts and recommended order
+## 3. Supporting work and other fronts
 
-1. **Main wall, full toolkit.** Start with [Global Factors §§8.3–8.4](../Wall-Global-Factors.md)
-   and [Section Descent §§2–3](../Wall-Section-Descent.md) [proof-review].
-   Seek a primitive positive cyclic coordinate in (9), varying the generator
-   with it. Alternative (11) needs one affine rational point. A real
+1. **Alternative full-toolkit test.** [Global Factors §8.4, equation (11)](../Wall-Global-Factors.md#L945)
+   needs one affine rational point. See [Section Descent §§2–3](../Wall-Section-Descent.md)
+   [proof-review] for the limits of local tests. A real
    parameter, a point at infinity, or any fixed list of local tests is
    insufficient. [Review §4](../Wall-Review-2026-12-30.md) gives the tests.
-2. **Audit before reuse.** Check [Global Factors §§4–6](../Wall-Global-Factors.md)
+2. **Audit before reuse.** Check [Squarefree Trinomials §§2–6](../Wall-Squarefree-Trinomials.md)
+   [proof-review] on the split pencil and the curve through the marks.
+   Independently check [Global Factors §§4–6](../Wall-Global-Factors.md)
    and [Translation Gonality §§3–5](../Wall-Translation-Gonality.md)
    [proof-review]. The latter would exclude the two-fixed-shift translation
    strategy for a single projective helper of degree at most $n-5$ on
    genus-one bases from $n=1024$ onward. Individual preparations remain open.
    Its §6 gives eight slots for three moving forms [exact]. The general
    moving-form bound remains open. The earlier search is complete.
-3. **Trinomials and towers.** [Front 4 §§1–3](FRONTS/trinomial-and-PRC.md)
+3. **Separate questions when requested.** For trinomial towers,
+   [Front 4 §§1–3](FRONTS/trinomial-and-PRC.md)
    and [the tower review §2.4](../Wall-Review-2026-12-19.md) distinguish
    actual acquisition from a group drop. For $M$ and $M_8$ the auxiliary
    must be reached by their own operations. [Mixed lifts](../Wall-Mixed-Lifts.md)
