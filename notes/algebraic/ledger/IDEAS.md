@@ -8,6 +8,16 @@ Use this file to leave leads, half-formed ideas, audit tasks, and questions for 
 
 ## 1. Leads and audit requests
 
+**2026-12-30 UTC · Front 4 · [Prescribed Frobenius](../Wall-Prescribed-Frobenius.md) [proof-review].**
+Remaining audit: re-derive the small-prime block length in §2.2 and the
+codimension-two count in §3 step 2 (at most one double point in every
+geometric member of the pencil). [Cyclic Torsion](../Wall-Cyclic-Torsion.md)
+§5 relies only on §§2.1 and 3. Open lead from the
+[audit §2](../Audit-Cyclic-Torsion-Frobenius.md): treat the point test of
+Global Factors §8.3 as a 2-descent problem on $\operatorname{Jac}(C)$ over the
+helper, $[P-O]\in2\operatorname{Jac}(C)(H)$ with a primitive totally positive
+$u$. Not yet a mechanism: name a construction of such a class first.
+
 **2026-12-30 UTC · Front 4 · [Squarefree Trinomials](../Wall-Squarefree-Trinomials.md) [proof-review].**
 Audit §2.2 first. Check Entin's uniformity for the embedded nodal
 model, the absence of a node in the chosen divisor, and lifting

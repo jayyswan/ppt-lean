@@ -53,6 +53,12 @@ open. The [direct offset proof](../Wall-Global-Factors.md) uses full $P$.
    [proof-review] for the limits of local tests. A real
    parameter, a point at infinity, or any fixed list of local tests is
    insufficient. [Review §4](../Wall-Review-2026-12-30.md) gives the tests.
+   **Torsion closed in scope.** [Cyclic Torsion](../Wall-Cyclic-Torsion.md)
+   [proof-audited, [audit](../Audit-Cyclic-Torsion-Frobenius.md)] excludes
+   torsion and lower-layer division as sources of the point in (9). The
+   identity (10) holds iff $[P-O]\in2\operatorname{Jac}(C)(H)$, so a class of
+   infinite order is needed. [Prescribed Frobenius](../Wall-Prescribed-Frobenius.md)
+   allows 3 inert in the target (§§2.2–3 still [proof-review]).
 2. **Audit before reuse.** Check [Squarefree Trinomials §§2–6](../Wall-Squarefree-Trinomials.md)
    [proof-review] on the split pencil and the curve through the marks.
    Independently check [Global Factors §§4–6](../Wall-Global-Factors.md)
