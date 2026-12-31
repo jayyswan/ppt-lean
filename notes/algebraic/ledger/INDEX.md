@@ -16,18 +16,20 @@ remains sufficient. Its chain to the wall for
 $P_{\rm Alg}$ is audited at every step
 ([audit §§5–6](../Audit-Cyclic-Torsion-Frobenius.md)); producing its data is open.
 
-Try the last quadratic step $C_{m/2}(a)^2-2$ over $K$, allowing
-the finite square classes supported above 2. A conic point still
-needs a preimage under $C_{m/2}$ in the presented field, with
-the required local behavior. The [rational pencil](../Wall-Scalar-Norms.md)
-settles cyclicity off a fixed set but also needs global parity.
-[Relative Offsets](../Wall-Relative-Offsets.md) remains available
-with moving shifts. [Cyclic Rank](../Wall-Cyclic-Rank.md) and
-[Moving Rectangles](../Wall-Moving-Rectangles.md) [proof-review]
-limit bounded rational formulas and infinitely successful
-bounded-degree families over fixed fields, respectively.
+**Review 2026-12-31** ([Wall-Review-2026-12-31](../Wall-Review-2026-12-31.md)):
+this target, Relative Offsets with helper shifts, [Quadratic Completion](../Wall-Quadratic-Completion.md)
+and identity versions of (9) all land on one node, the $r_0=0$ quotient of the
+[Joint Variety](../Wall-Joint-Variety.md), which is of general type for $6\le n\le20$
+([No Rational Columns](../Wall-Joint-No-Rational-Columns.md), exact mod p). The set of
+admissible $a$ is the rational points of $(R_{K/\mathbb Q}H_m)/\iota$, of general type
+for $m\ge8$ [proof-review]. So **family constructions of the shifts are paused**: what is
+needed is one sporadic point per field. A proposal is on-topic only if it names an
+arithmetic source of points (Mordell–Weil growth, CM or Heegner-type). The uniform family
+node left is (R0-C2). [Cyclic Rank](../Wall-Cyclic-Rank.md) and
+[Moving Rectangles](../Wall-Moving-Rectangles.md) [proof-review] limit bounded rational
+formulas and moving families over fixed fields.
 
-**Current as of 2026-12-31 UTC** · [Research review and route comparison](../Wall-Review-2026-12-30.md) · [Prior index through 252f9b0](INDEX-history-2026-12-30.md)
+**Current as of 2026-12-31 UTC** · [Direction review](../Wall-Review-2026-12-31.md) · [Research review and route comparison](../Wall-Review-2026-12-30.md) · [Prior index through 252f9b0](INDEX-history-2026-12-30.md)
 
 ## 1. Where things stand
 
@@ -88,7 +90,7 @@ open. The [direct offset proof](../Wall-Global-Factors.md) uses full $P$.
    hold there; no singularity proviso is needed and Lemma 4.1 holds ([Canonical Quotient](../Wall-Canonical-Quotient.md), [proof-review]).
    (C1) circuits exist for all $n$ (D-move) [proof-review]. [C2 Induction](../Wall-C2-Induction.md):
    at $r_0=3$ the map is generically finite for every $n$, so Theorem C at $k=n-5$ holds for
-   all $n$ [proof-review; base exact]. Open: $r_0=1,2$ (RU) for $n\ge20$, break (RU-C2) in its §6.
+   all $n$ [proof-review; base exact]. [No Rational Columns](../Wall-Joint-No-Rational-Columns.md): $r_0=0$ (strongest case) is of general type for $6\le n\le20$ [exact mod p], so (RU) holds to $n=20$; open for $n\ge21$, breaks (RU-C2), (R0-C2).
    No part of the wall is closed by this (its §7); the family side of the $r_0=3$ open step is.
 2. **Audit before reuse.** Check [Squarefree Trinomials §§2–6](../Wall-Squarefree-Trinomials.md)
    [proof-review] on the split pencil and the curve through the marks.

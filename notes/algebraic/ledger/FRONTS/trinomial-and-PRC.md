@@ -137,6 +137,28 @@ and the multiplier may then carry arbitrarily many new primes. For
 $g=C_m$ the conic family (3) is sufficient. Still missing: a
 nonrational solution of (3), or any admissible $a$.
 
+[Quadratic Completion](../../Wall-Quadratic-Completion.md) [exact §1,
+proof-review §§2–3] reverses the order: build $g=Q^2-FR^2/c$ from the
+minimal polynomial $F$ of $a$, so the parity is automatic at every
+root. The cost moves to the tower: layer 1 is a Mumford pair on a twist
+$c'y^2=F$ for $\deg g=n+1$ (a Mordell–Weil requirement, as in Global
+Factors (9)) and **free** for $\deg g=2n+2$. A failed square test can
+never be repaired by enlarging the tower (§3). **Break point (QC-tower):**
+layers $\ge2$ need a further totally real inert-only 2-tower splitting;
+heuristically thin, and a degree-7 search found no valid octic
+[numerical]. Follow-up §6: the free layer is only a base change, and
+successful outputs are points of the $r_0=0$ quotient
+$X_{n,n-2}/(N_h\rtimes G)$ of the Joint Variety, so QC-tower **merges**
+with that open quotient question (not a separate route).
+[No Rational Columns](../../Wall-Joint-No-Rational-Columns.md) [proof-review §1, exact mod p §2]:
+that $r_0=0$ quotient is of general type for $6\le n\le20$; it dominates every $r_0\ge1$ variant, so
+(RU) at $r_0=1,2$ now holds to $n=20$. All-$n$ break point (R0-C2): every alternating form vanishes on
+column diagonals, and a proof needs one of order $\ge2$ there.
+[Review 2026-12-31](../../Wall-Review-2026-12-31.md): family constructions of the shifts are
+**paused** as wall routes (all land on this node); the Scalar Norms target is the rational points
+of $(R_{K/\mathbb Q}H_m)/\iota$, of general type for $m\ge8$ [proof-review]. What is needed is an
+arithmetic source of sporadic points.
+
 [Six Sections](../../Wall-Six-Sections.md) [proof-review,
 external logarithmic Miyaoka–Yau], [controls](../../scripts/WALL_six_sections.mjs)
 [exact] and [Moving Rectangles](../../Wall-Moving-Rectangles.md)
