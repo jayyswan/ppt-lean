@@ -54,7 +54,7 @@ per-instance checks marked "GRH-conditional" ([Odd Narrow](Wall-Odd-Narrow.md) c
 by [Ampleness Ladder](Wall-Ampleness-Ladder.md) Prop. SP (no modular or Shimura parametrisation of $C_f$). XXIX does not
 give André's period conjecture for 1-motives, which [Toolkit Escape](Wall-Toolkit-Escape.md) (C) assumes.
 
-## 3. Verdict
+## 3. Verdict on the current node
 
 **The wall did not move.** The one genuinely new tool for this project is (R1): positive rank of hyperelliptic Jacobians
 over tower fields whenever a root number is $-1$, so "find Mordell–Weil growth" is no longer the missing step of the Review's
@@ -62,3 +62,36 @@ lead. What is missing is the **landing condition** (R2): a lattice point of the 
 comes from the curve with the right 2-divisibility. A proposal that cites (R1) must say how it hits that thin set.
 If (R1) is used, cite XII Cor. "abelian" + Dec 19 Ш finiteness as unrefereed inputs and check the root-number formula for
 the twist family.
+
+## 4. Every route on the wall map (added same day, at Arya's request)
+
+The table checks each live route, conditional result and named missing input in the ledger against the release.
+"Release item" names the paper whose claim would bear on it.
+
+| Route or missing input | Where | Release item | Effect |
+|---|---|---|---|
+| Point test (9)/(10), (11), shift routes, Quadratic Completion | [Global Factors §8](Wall-Global-Factors.md), [Review 12-31](Wall-Review-2026-12-31.md) | XII (rank) | §2: rank on demand, landing condition untouched. See the uniform reason below. |
+| Elliptic Shifts (two shifts) and its inductive form (CV$_K$) | [Elliptic Shifts](Wall-Elliptic-Shifts.md), [Ampleness Ladder](Wall-Ampleness-Ladder.md) | XII, VI | Rank forcing by root numbers now works for abelian varieties of any dimension, not only elliptic curves with an isogeny. Three or more fixed shifts live on a curve of genus $\ge5$ ([Lemma F](Wall-Odd-Towers-General.md), Solvable Points Lemma 3.4), so this still caps at two. Moving forms along Mordell–Weil also cap at two ([Rank Growth](Wall-Rank-Growth.md) Cor. MW, whose hypothesis "$E(K)$ not in the division hull of $E(B)$" XII lets one force). (CV$_K$) is a 2-torsion class-group question; GRH does not decide 2-ranks. |
+| Genus $\le1$ families: (F-mix), (MOG$_3^s$), Humbert arrays, (T-E0) | [Offset Families §4](Wall-Offset-Families.md), [Moving Gonality](Wall-Moving-Gonality.md), [Humbert Arrays](Wall-Humbert-Arrays.md) | XII, VI | If an elliptic curve is ever found on these solution varieties, the release would settle its "positive rank" sub-step by a root-number computation. Finding the curve is the open part. Joint Variety B / Joint Families E already exclude covering genus-$\le1$ families in their ranges. |
+| Taylor's Question 5.5, $\mathbb Q^{\rm solv}$ PAC or ample | [Solvable Points §§1.4, 5](Wall-Solvable-Points.md), `Pptc/Taylor/` | none | Not claimed anywhere in the series. Taylor's own motivation (modularity by solvable base change) is bypassed by VIII, but the question about points is untouched. |
+| Genus-one solvable points (Pál's question, (CW$_{\rm TR}$)) | [Solvable Points](Wall-Solvable-Points.md) | VIII, XII + Dec 19 Ш | Plausibly easier: modularity over number fields (VIII), rank = order and finite Ш are the inputs Çiperiani–Wiles lacked outside $\mathbb Q$. Heegner points and Kolyvagin over general fields are still missing; not checked. Even a full answer acts only through genus-$\le4$ curves, which Solvable Points Thm 3.7 confines to the high-weight stratum (GC$^{\rm hw}$). |
+| Section conjecture route | [Taylor Sections](Wall-Taylor-Sections.md), [Section Descent](Wall-Section-Descent.md) | none | Nothing anabelian in the series. |
+| Bombieri–Lang finiteness | [Joint Variety Cor. 5.2](Wall-Joint-Variety.md), CLAIMS "Scalar-norm target" | none (Dec 11 preprint) | Not this release. It limits how many points exist; it never produces one. |
+| Colliot-Thélène for RC varieties (B5-CT, nonics) | CLAIMS B5-CT | none | Brauer–Manin is not treated. |
+| RD meta-walls, N1, CRT, H($F$), the ladder | [Wall-Arith](Wall-Arith.md), [Wall-Ladder](Wall-Ladder.md), [Wall-Complex](Wall-Complex.md) | none | Function-field and geometric statements; no L-function input applies. |
+| Transcendental tools in $P$ (arc length, periods) | [Toolkit Escape](Wall-Toolkit-Escape.md) (C) | XXIX | (C) assumes André's period conjecture for 1-motives and Schanuel. XXIX proves particular independence results ($\gamma$, $\log2\pi$), not those. (C) is an obstruction, so proving it would close a door, not open one. |
+| Class numbers, Chebotarev primes | [Odd Narrow](Wall-Odd-Narrow.md), Global Factors §§8.2–8.3 | II, VII (GRH) | Existence arguments are already unconditional. Only per-instance PARI checks become rigorous. |
+| Beyond octics (degree-35 root, D12 line, Level 13) | [Beyond octics](../beyond-octics/README.md) | none | Geometric constructions over $P$; no arithmetic input is missing there. |
+| Disproof side | PLAN-wall §3.C | none | No invariant of $P$ is expressed through L-functions, so nothing gives an obstruction either. |
+
+**Uniform reason why rank alone cannot close any of these.** Every remaining demand is a point on a subvariety $X$ of an
+abelian variety $A$ that contains no translate of a positive-dimensional abelian subvariety: a curve of genus $\ge2$ in its
+Jacobian, $W_k$ with $k<g$ (Joint Families' window), or $W_2-2\infty$. By Faltings' theorem on subvarieties of abelian
+varieties, $X(H)=X\cap A(H)$ is finite for every number field $H$, however large the rank of $A(H)$. So the size of $A(H)$,
+which is all the release controls, does not decide whether $X(H)$ is empty. The needed input is an existence theorem for
+points on such $X$, and the series contains none.
+
+**Lean status.** openai/math has `OAI.NumberTheory.BirchSwinnertonDyer.EquivariantBSDRank` (about 20,800 files under that
+folder) for the challenge `equivariant_bsd_rank`: order at $s=1$ of each Artin-twisted $L$-function equals the multiplicity
+of $\tau$ in $A(F)\otimes\mathbb C$. The statement has no functional equation, so "root number $-1$ forces rank" still needs
+Paper VI. Not built or audited here.
