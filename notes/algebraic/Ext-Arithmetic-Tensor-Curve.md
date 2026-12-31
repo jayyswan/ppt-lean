@@ -157,5 +157,5 @@ large analytic rank.
 - It gives **no existence**. Proposition N is one-directional for $g\ge2$, and §5.3 is negative for typical inputs.
 - First test if this is pursued (AGENTS §5.2(a), one hour): on any curve family where points have been found (the QC
   degree-7 hits, Humbert arrays, Elliptic Shifts data), compute $w$ for the relevant twisted $L$-function and check that
-  every genuine point sits at a central zero. A point at a nonzero central value would refute Proposition N, or one of its
-  inputs.
+  every genuine point sits at a central zero. A point at a nonzero central value would refute Proposition N.
+  Arya's decision (2026-12-31): take the release's claims as true; do not test them. Use the series as an accepted input and tag uses `[input: OpenAI Dec 30, accepted by Arya]`.
