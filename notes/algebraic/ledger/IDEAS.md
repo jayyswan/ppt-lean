@@ -415,5 +415,5 @@ moduli (Humbert base twist on $\overline M_{0,5}$); first a degree count to see 
 The general-type corollary now rests on canonical singularities of $\widetilde X/(N_h\rtimes S_k)$ over the exceptional locus
 (Joint Variety Lemma 4.1 audit point). Audit that before extending. Then: (C1) a uniform construction of bipartite planar
 rigidity circuits with $n$ rows, $n-2$ columns and even helper degrees (cyclic band graphs?); (C2) generic finiteness of the
-circuit forms for all $n$. Also audit Lemma P step 3 (valuation = min over characters) and the sign computation of §1.5.
+circuit forms for all $n$. *Update 2026-12-31:* (C1) proved by the D-move (note §6, audit the four sparsity cases). (C2) checked to $n=19$; uniform target is lemma (W) (note §7): independence of the block-Wronskian leading terms under scale separation of helper parameters. Also audit Lemma P step 3 (valuation = min over characters) and the sign computation of §1.5.
 

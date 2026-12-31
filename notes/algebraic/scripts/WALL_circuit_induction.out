@@ -1,0 +1,6 @@
+r0=1 base n=6 complement graph: [(0, 0), (0, 1), (0, 2), (1, 0), (1, 1), (1, 2), (2, 1), (2, 2), (2, 3), (3, 0), (3, 2), (3, 3), (4, 0), (4, 2), (4, 3), (5, 1), (5, 2), (5, 3)]
+r0=1: D-induction verified exactly for every 6<=n<=40: True
+r0=2 base n=6 complement graph: [(0, 0), (0, 1), (0, 3), (1, 0), (1, 1), (1, 3), (2, 0), (2, 2), (2, 3), (3, 1), (3, 2), (3, 3), (4, 1), (4, 2), (4, 3), (5, 1), (5, 2), (5, 3)]
+r0=2: D-induction verified exactly for every 6<=n<=40: True
+r0=3 base n=6 complement graph: [(0, 0), (0, 2), (0, 3), (1, 0), (1, 1), (1, 3), (2, 0), (2, 1), (2, 3), (3, 0), (3, 2), (3, 3), (4, 1), (4, 2), (4, 3), (5, 1), (5, 2), (5, 3)]
+r0=3: D-induction verified exactly for every 6<=n<=40: True

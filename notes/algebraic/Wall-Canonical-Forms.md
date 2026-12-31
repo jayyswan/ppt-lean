@@ -144,30 +144,97 @@ $\widetilde X$ restricted to invariant forms. With canonical singularities of th
 
 - **Joint Variety §6 break point.** It said that a divisor of small degree per helper pair "would have to be a relative theta-type
   divisor, not a polynomial in $w$". That is corrected. All canonical forms are polynomials (Lemma P). The missing ones are
-  **alternating sums**, which the product LP cannot represent. Theorem C at $k=n-5$ holds for $9\le n\le11$ (projective), under the proviso.
-- **Lead (RU)** at the open step, $r_0=1,2$, $9\le n\le11$: varieties of general type carry no covering family of curves of genus $\le1$. So
+  **alternating sums**, which the product LP cannot represent. Theorem C at $k=n-5$ holds for $9\le n\le19$ (projective), under the proviso (§7 extends the range from 11 to 19).
+- **Lead (RU)** at the open step, $r_0=1,2$, $9\le n\le19$: varieties of general type carry no covering family of curves of genus $\le1$. So
   (RU) is settled negatively there, under the proviso. Theorem H and (BP) are superseded for these $n$.
 - **(BP)** for all $n$ would follow from the all-$n$ statements below (via RU). The covering-gonality form is not needed.
 - **Uniform statements still open** (each is a clean target):
-  - **(C1)** For every $n\ge6$ and $r_0\in\{1,2,3\}$ there is a bipartite planar rigidity circuit on $n$ rows and $n-2$ columns with helper degrees
-    even $\ge4$ and distinct helper neighbourhoods. Verified to $n=30$; random graphs succeed at once. Known tools: Henneberg/1-extensions and
-    2-sums preserve circuits, but they do not obviously preserve bipartiteness with these degree counts (2-sums push $n-m$ up; §6).
-  - **(C2)** For every $n$ the circuit forms give a generically finite map. Verified to $n=11$.
+  - **(C1)** *Settled 2026-12-31:* proved for every $n\ge6$ and $r_0=1,2,3$ by the D-move (§6, Theorem C1) [proof-review; base cases exact].
+  - **(C2)** For every $n$ the circuit forms give a generically finite map. Verified to $n=19$ (§7); uniform proof breaks at lemma (W), §7.
 - **Audit dependency (earliest step whose failure invalidates the chain):** canonical singularities of $\widetilde X/G$ over the exceptional
   locus (Joint Variety Lemma 4.1 audit point). Without it Theorem R still gives invariant forms on $\widetilde X$, but descent to the quotient's
   resolution may acquire poles. The discrepancy formula (2.1) is [proof-review] and is confirmed by all controls in §2.
 
 The scope is families, as before. Sporadic points and the arithmetic node (B-ar) are untouched, and the wall status is unchanged.
 
-## 6. Notes on (C1)
+## 6. (C1) holds for every $n\ge6$: the D-move [proof-review; base cases exact]
 
-The degree count forces near-regularity: $\sum_{\rm cols}\deg=4n-6$, with helpers $\ge4$, leaves slack $2+r_0$. So almost all helper columns have degree exactly 4,
-and rows average $4-6/n$. Any block decomposition into 2-sums of circuits with even column degrees has $n-m\ge$ the number of blocks,
-since a block with even column degrees $\ge4$ has more rows than columns. So 2-sum chains give at most two blocks at $n-m=2$. A uniform
-construction will more likely come from a cyclic band graph, with rows adjacent to four consecutive columns modulo boundary corrections,
-whose Laman sparsity can be checked by an interval argument. Not attempted here.
+*Added 2026-12-31 (Claude Opus 5.5).* The near-regularity remark that used to stand here (column degree sum $4n-6$, slack $2+r_0$, so
+almost every helper has degree 4; 2-sum chains cannot reach $n-m=2$) is why the induction must add a row and a column together.
 
-## 7. Scripts
+**The D-move.** Let $G$ satisfy (R1)–(R3) on $n$ rows and $m=n-2$ columns. Pick a column $y_1$, three distinct rows
+$x_1,x_2,x_3\in N(y_1)$, and a column $y_2\ne y_1$ adjacent to $x_2$. Form $G'$ by deleting $x_1y_1$ and $x_2y_2$, adding a new row $v$
+with $N(v)=\{y_1,y_2,u\}$ and a new helper column $u$ with $N(u)=\{v,x_1,x_2,x_3\}$.
+
+The choices always exist: in a rigidity circuit every vertex has degree $\ge3$.
+
+**Lemma D.** $G'$ satisfies (R1)–(R3) on $n+1$ rows and $n-1$ columns, with the same $r_0$.
+
+*Proof.*
+1. *Counts and bipartiteness.* $|V'|=|V|+2$ and $|E'|=|E|+4$, so $|E'|=2|V'|-2$. The new edges $vy_1,vy_2,vu,ux_i$ all join a row to a column.
+2. *Degrees.* $y_1$ loses $x_1$ and gains $v$; $y_2$ loses $x_2$ and gains $v$; $x_1,x_2$ each lose one edge and gain $u$; $x_3$ gains one.
+   So every old column keeps its degree, and the new helper $u$ has degree 4. Thus (R2) holds.
+3. *Distinct helper neighbourhoods* (hence (R3), since the alternation permutes columns and fixes rows). Old columns other than
+   $y_1,y_2$ do not contain $v$. $N'(y_1)\ni x_2$ but $\not\ni x_1$, $N'(y_2)\not\ni x_2$, and $N(u)\ni x_1,x_2$. So all of
+   $u,y_1,y_2$ and the unchanged columns have pairwise distinct neighbourhoods.
+4. *Sparsity.* Let $W\subsetneq V'$ with $|W|\ge2$, $W_0=W\cap V$, and write $i(\cdot)$, $i'(\cdot)$ for induced edge counts in $G$, $G'$.
+   Let $\delta\in\{0,1,2\}$ count the deleted edges $x_1y_1,x_2y_2$ inside $W_0$. We show $i'(W)\le2|W|-3$.
+   - *$u,v\notin W$.* $i'(W)\le i(W_0)$. This is $\le2|W|-3$ if $W_0\ne V$. If $W_0=V$ it equals $|E|-2=2|V|-4$.
+   - *$v\in W$, $u\notin W$.* $i'(W)=i(W_0)-\delta+|W_0\cap\{y_1,y_2\}|$. If $W_0=V$ this is $2|V|-2=2|W|-4$. Otherwise it is
+     $\le2|W_0|-3+2=2|W|-3$. The case $|W_0|\le1$ is trivial.
+   - *$u\in W$, $v\notin W$.* $i'(W)=i(W_0)-\delta+t$ with $t=|W_0\cap\{x_1,x_2,x_3\}|$. If $W_0=V$ this is $2|V|-1=2|W|-3$. Let
+     $W_0\ne V$. If $t\le2$, argue as in the previous case. If $t=3$ and $y_1\in W_0$, then $\delta\ge1$, so $i'(W)\le2|W_0|-3-1+3=2|W|-3$. If $t=3$ and
+     $y_1\notin W_0$, then $y_1$ has the three neighbours $x_1,x_2,x_3$ in $W_0$, so $i(W_0)\le i(W_0+y_1)-3$. If $W_0+y_1\ne V$ this gives
+     $i(W_0)\le2|W_0|-4$ and $i'(W)\le2|W|-3$. If $W_0+y_1=V$ then $\delta=1$ and $i'(W)=|E|-\deg y_1-1+3\le2|V|-3=2|W|-3$ by
+     $\deg y_1\ge3$.
+   - *$u,v\in W$.* $W_0\ne V$ since $W\ne V'$. Then $i'(W)=i(W_0)-\delta+a+b+1$ with $a=|W_0\cap\{y_1,y_2\}|$ and $b=|W_0\cap\{x_1,x_2,x_3\}|$.
+     For $|W_0|\le1$ one checks $i'(W)\le|W|$ directly ($N(u)$ and $N(v)\setminus\{u\}$ are disjoint). Otherwise $i(W_0)\le2|W_0|-3$, and it suffices
+     that $c:=a+b-\delta\le3$. This holds whenever $a+b\le3$. If $a+b=5$ then $\delta=2$. If $a+b=4$, the missing vertex leaves at least one
+     of $x_1y_1,x_2y_2$ inside $W_0$ (it is $x_3$, or it kills at most one of the two edges). So $c\le3$ in all cases.
+
+   So $G'$ has $2|V'|-2$ edges and every proper induced subgraph is $(2,3)$-sparse, i.e. $G'$ is a circuit (R1). $\square$
+
+**Theorem C1.** For every $n\ge6$ and $r_0\in\{1,2,3\}$ there is a graph satisfying (R1)–(R3) on $n$ rows and $n-2$ columns. Hence
+$X^{\rm pr}_{r_0,n-2-r_0}$ carries a nonzero invariant canonical form (Theorem R), for every $n\ge6$.
+
+*Proof.* The base case at $n=6$ for each $r_0$ is an explicit graph checked by the pebble game (`scripts/WALL_circuit_induction.out`
+prints the three graphs) [exact]. Apply Lemma D repeatedly. [proof-review]
+
+*Check.* `scripts/WALL_circuit_induction.py` applies random D-moves from those seeds and re-verifies (R1)–(R3) exactly at every step:
+all pass for $6\le n\le40$, $r_0=1,2,3$ [exact].
+
+Remarks. D is a 1-extension followed by an edge exchange. It is not a standard Henneberg move, which is why the sparsity check is done by
+hand. The scope is (C1) only: one nonzero form gives $p_g\ge1$, not general type. Generic finiteness is (C2), §7.
+
+## 7. (C2): the determinant form, checks to larger $n$, and the break point
+
+**Determinant identity** [exact, by expansion]. Let $R_a$ be the set of rows of $S$ in helper column $a$. Then
+$$\sum_{\pi\in S_k}{\rm sgn}(\pi)\,w^{\pi S}=\pm\,w^{S\cap{\rm rat}}\cdot\det\Big[\prod_{i\in R_a}w_{i,h_l}\Big]_{a,l=1}^{k}.$$
+So each circuit form is a rational-column monomial times a $k\times k$ determinant of column products. This makes the forms computable in
+$O(k^3)$ instead of $O(k!)$. `scripts/WALL_canonical_map_rank_det.py` uses it, with the same $\mathbb F_p$-point test as §4, on circuits
+produced by D-moves and by random sampling. It agrees with the $k!$-version on 36/36 gradient vectors ($6\le n\le8$).
+
+Result (`scripts/WALL_canonical_map_rank_det.out`) [exact mod p]: **full rank for every $6\le n\le19$, $r_0=1,2,3$**. By the argument of §4 this extends Corollary G to that range, under the same proviso.
+
+**Attempts at a uniform proof, and where they break.**
+1. *Fibrations (Kodaira dimension).* Forgetting a row, $X_{n+1,m}/G\to X_{n,m}/G$, is $G$-equivariant. Its general fibre is the curve
+   $\{w_j^2=t+z_j\}$ of genus $2^{m-2}(m-4)+1\ge2$ for $m\ge5$. By Viehweg's additivity over a base of general type, general type of
+   $X^{\rm pr}_{r_0,k}$ at $n_0$ rows gives it at every $n\ge n_0$ rows with the same $(r_0,k)$ [proof-review, citing Viehweg 1983]. But
+   the open step adds a helper column with each row, and forgetting a helper column is not $G$-equivariant ($S_k$ moves it). The other
+   equivariant fibrations (onto the rational-column variety $X_{n,r_0}$, fibre ${\rm Sym}^k$ of a curve; onto the $z$-line, fibre a product of
+   curves) have bases that are not of general type ($X_{n,r_0}$ is rational for $r_0\le2$ and has $\kappa\le1$ for $r_0=3$, an elliptic
+   fibration). The variation form $C^+_{n,m}$ needs $\kappa(\text{base})\ge0$. **Break:** no equivariant fibration crosses the diagonal $m=n-2$.
+2. *Separation of scales.* Send the helper parameters to infinity at distinct rates, $z_{h_l}=s_l^{-1}$ with $v(s_1)\gg\dots\gg v(s_k)$, and use
+   the standard fact that algebraically independent initial forms (for any valuation) lift to algebraically independent functions.
+   The leading term of a column product is $s^{-|R|/2}$, blind to which rows. If helper degrees were pairwise distinct, the leading terms
+   would be monomials and the argument would reduce to the rational columns. But the degree count forces almost every helper to degree 4, so
+   equal-size blocks occur. Inside a block the leading part of the determinant is a Wronskian-type determinant
+   $\det[c_p(R_a)]_{a,\,p<b}$ of Taylor coefficients of $\prod_{i\in R_a}(1+Y_is)^{1/2}$, with block size $b\approx n$.
+   **Break (named missing lemma W):** these block Wronskians, together with the rational-column monomials, must generate a field of
+   transcendence degree $n+m-2$ over the residue field. Not proved. A proof of (W) would prove (C2) for all $n$ and, with the proviso,
+   Theorem C and (RU) at $r_0\le2$ for all $n$.
+
+## 8. Scripts
 
 | script | output | tag |
 |---|---|---|
@@ -175,11 +242,14 @@ whose Laman sparsity can be checked by an interval argument. Not attempted here.
 | `scripts/WALL_monomial_forms.py` | flat-by-flat test of $Q_S=1$ forms | [exact] |
 | `scripts/WALL_circuit_forms.py` | `WALL_circuit_forms.out`: existence for $6\le n\le30$, cross-check | [exact] |
 | `scripts/WALL_canonical_map_rank_modp.py` | `WALL_canonical_map_rank_modp.out` | [exact mod p] |
+| `scripts/WALL_circuit_induction.py` | `WALL_circuit_induction.out`: D-move chains, $6\le n\le40$ | [exact] |
+| `scripts/WALL_canonical_map_rank_det.py` | `WALL_canonical_map_rank_det.out`: determinant form, $6\le n\le19$ | [exact mod p] |
 | `scripts/WALL_canonical_map_rank.py` | `WALL_canonical_map_rank.out` | [numerical] |
 
 ## References
 
 - G. Laman, *On graphs and rigidity of plane skeletal structures*, J. Eng. Math. 4 (1970); D. Jacobs, B. Hendrickson, *An algorithm for two-dimensional rigidity percolation: the pebble game*, J. Comput. Phys. 137 (1997).
 - A. Berg, T. Jordán, *A proof of Connelly's conjecture on 3-connected circuits of the rigidity matroid*, JCTB 88 (2003) (1-extensions, 2-sums).
+- E. Viehweg, *Weak positivity and the additivity of the Kodaira dimension for certain fibre spaces*, Adv. Stud. Pure Math. 1 (1983) (additivity over a base of general type).
 - M. Reid, *Young person's guide to canonical singularities* (Reid–Tai criterion).
 - Repo: [Joint Variety](Wall-Joint-Variety.md), [Joint Families](Wall-Joint-Families.md), [RU Families](Wall-RU-Families.md), [BP Horizontal](Wall-BP-Horizontal.md).
