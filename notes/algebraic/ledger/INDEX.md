@@ -68,7 +68,7 @@ open. The [direct offset proof](../Wall-Global-Factors.md) uses full $P$.
    centered case of (MOG$_3$) in [Moving Gonality](../Wall-Moving-Gonality.md).
    Open: (MOG$_3^s$), or sporadic points. [Humbert Arrays](../Wall-Humbert-Arrays.md):
    the centered case is $4\times N$ arrays $a_j+b_i=\square$; $4\times4$ exist (prior work,
-   $F(8)\le1$); rank-dependent bounds only. Route (BP): [BP Horizontal](../Wall-BP-Horizontal.md)
+   $F(8)\le1$); a $5\times4$ array gives $F(10)\le1$ ([Array Five Rows](../Wall-Array-Five-Rows.md)); rank-dependent bounds only. Route (BP): [BP Horizontal](../Wall-BP-Horizontal.md)
    excludes helper curves of gonality $\le n/2$ at $r_0=2$ (Cayley–Bacharach, generic fibres);
    open window $(n/2,n-4]$; (BP) horizontal follows from centered (MOG$_3$).
    **[Canonical Forms](../Wall-Canonical-Forms.md):** alternating monomials from bipartite
