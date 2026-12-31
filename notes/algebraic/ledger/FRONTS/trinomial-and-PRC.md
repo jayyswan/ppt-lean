@@ -129,6 +129,14 @@ The parity at all remaining primes is **open** even allowing
 the full choice of $a$. The old simultaneous variation remains
 available if the fixed polynomial is too restrictive.
 
+[Common Shifts §§1–3](../../Wall-Common-Shifts.md) [proof-review]
+relaxes this condition. Odd valuation of $g(a)$ at a new prime $p$ is
+allowed when $a$ reduces to one common rational root of $\bar g$ at
+every odd-index place over $p$; at unramified $p$ this is a gcd test,
+and the multiplier may then carry arbitrarily many new primes. For
+$g=C_m$ the conic family (3) is sufficient. Still missing: a
+nonrational solution of (3), or any admissible $a$.
+
 [Six Sections](../../Wall-Six-Sections.md) [proof-review,
 external logarithmic Miyaoka–Yau], [controls](../../scripts/WALL_six_sections.mjs)
 [exact] and [Moving Rectangles](../../Wall-Moving-Rectangles.md)

@@ -20,6 +20,12 @@ correction at the split primes. The main gap is (1) for one
 nonrational $a$. In §2 all collision primes must be set aside
 before choosing the split tests.
 
+**2026-12-31 UTC · Front 4 · [Common Shifts](../Wall-Common-Shifts.md) [proof-review].**
+Audit §1 first: the weighted parity rule (1), in particular the
+decomposition-group argument forcing one common root in $\mathbb F_p$.
+Then §2's gcd at unramified primes. §3 is a sufficient subfamily; the
+missing step is a nonrational solution of (3).
+
 **2026-12-31 UTC · Front 4 · [Six Sections](../Wall-Six-Sections.md)
 and [Moving Rectangles](../Wall-Moving-Rectangles.md) [proof-review].**
 Check first the chosen square root bundle on an elliptic base,
@@ -44,17 +50,6 @@ not need either step. [Replay](../scripts/WALL_relative_offsets.mjs)
 on 29–30 December is **superseded as the default** by the
 [broader arithmetic target](INDEX.md). The earlier test remains
 sufficient. Avoid bounded rational formulas for large orbits.
-
-**Previously unindexed, 2026-12-30 UTC · Front 4.**
-**Completed:** both audits below are done
-([audit](../Audit-Cyclic-Torsion-Frobenius.md)).
-Audit [Cyclic Torsion §§2–4](../Wall-Cyclic-Torsion.md)
-[proof-review] on the smallest possible formal parameter
-valuation and on inertia after changing models. Check
-[Prescribed Frobenius §§2–3](../Wall-Prescribed-Frobenius.md)
-[proof-review] on the primitive residue construction and
-the uniformity in the local partition. Neither is needed for
-the new relative descent lemma.
 
 **2026-12-30 UTC · Front 4 · [Offset Families](../Wall-Offset-Families.md) [proof-review].**
 Audit Lemma R (§8.2 induction over $\mathbb Q$ with empty $T$) and the
