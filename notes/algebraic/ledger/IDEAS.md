@@ -26,6 +26,15 @@ decomposition-group argument forcing one common root in $\mathbb F_p$.
 Then §2's gcd at unramified primes. §3 is a sufficient subfamily; the
 missing step is a nonrational solution of (3).
 
+**2026-12-31 UTC · Front 4 · [Quadratic Completion](../Wall-Quadratic-Completion.md) [proof-review].**
+Audit §3 (no late repair: the subgroup argument in $S_n\times H$ and the
+norm step) and the compatibility claim of §2 for $\deg g=2n+2$
+($G(a)$ a square in $KJ_1$, checked on four instances). Open lead: a
+uniform construction of layer 2, i.e. $e_1\in J_1$ with $J_1(\sqrt{e_1})$
+Galois, totally real and ramified only at $K$-inert primes, for the
+polynomial $G=A+\sqrt eB$ of §2; test the general-type heuristic of §5
+before searching larger degrees.
+
 **2026-12-31 UTC · Front 4 · [Six Sections](../Wall-Six-Sections.md)
 and [Moving Rectangles](../Wall-Moving-Rectangles.md) [proof-review].**
 Check first the chosen square root bundle on an elliptic base,

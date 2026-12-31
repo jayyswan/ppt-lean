@@ -137,6 +137,17 @@ and the multiplier may then carry arbitrarily many new primes. For
 $g=C_m$ the conic family (3) is sufficient. Still missing: a
 nonrational solution of (3), or any admissible $a$.
 
+[Quadratic Completion](../../Wall-Quadratic-Completion.md) [exact §1,
+proof-review §§2–3] reverses the order: build $g=Q^2-FR^2/c$ from the
+minimal polynomial $F$ of $a$, so the parity is automatic at every
+root. The cost moves to the tower: layer 1 is a Mumford pair on a twist
+$c'y^2=F$ for $\deg g=n+1$ (a Mordell–Weil requirement, as in Global
+Factors (9)) and **free** for $\deg g=2n+2$. A failed square test can
+never be repaired by enlarging the tower (§3). **Break point (QC-tower):**
+layers $\ge2$ need a further totally real inert-only 2-tower splitting;
+heuristically thin, and a degree-7 search found no valid octic
+[numerical].
+
 [Six Sections](../../Wall-Six-Sections.md) [proof-review,
 external logarithmic Miyaoka–Yau], [controls](../../scripts/WALL_six_sections.mjs)
 [exact] and [Moving Rectangles](../../Wall-Moving-Rectangles.md)

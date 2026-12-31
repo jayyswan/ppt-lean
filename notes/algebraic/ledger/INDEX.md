@@ -22,7 +22,10 @@ needs a preimage under $C_{m/2}$ in the presented field, with
 the required local behavior. The [rational pencil](../Wall-Scalar-Norms.md)
 settles cyclicity off a fixed set but also needs global parity.
 [Relative Offsets](../Wall-Relative-Offsets.md) remains available
-with moving shifts. [Cyclic Rank](../Wall-Cyclic-Rank.md) and
+with moving shifts. [Quadratic Completion](../Wall-Quadratic-Completion.md)
+[proof-review] moves the shifts with $a$: $g=Q^2-FR^2/c$ makes the
+parity automatic and layer 1 free ($\deg g=2n+2$); the open step is
+the higher tower layers (QC-tower). [Cyclic Rank](../Wall-Cyclic-Rank.md) and
 [Moving Rectangles](../Wall-Moving-Rectangles.md) [proof-review]
 limit bounded rational formulas and infinitely successful
 bounded-degree families over fixed fields, respectively.
