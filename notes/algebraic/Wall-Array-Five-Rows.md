@@ -134,8 +134,44 @@ bound in (MOG$_3$; $F$) has $F(10)\le1$. This improves $F(8)\le1$.
 * No root is acquired and no node of the wall map is settled. The
   centered (MOG$_3^s$) target is unchanged.
 
-## 5. Scripts
+## 5. The four columns admit no sixth row of Laurent type [numerical, proof-review in part]
+
+**Reduction [proof-review].** Fix the columns of §2. A row $Z=L^2$ fits
+column $k$ iff $(L_k-L)(L_k+L)=T_k$. If $L$ and $L_k$ are Laurent
+polynomials in $z$, then $A_k=L_k-L$ divides $T_k$ in
+$\overline{\mathbb Q}[z,z^{-1}]$. So $A_k=\kappa z^m\prod_{\rho\in S}(z-\rho)$
+for a subset $S$ of the four roots of $T_k$, and
+$L=(T_k/A_k-A_k)/2$. Equating these expressions for two columns is a
+linear system in $(\kappa_2,\kappa_2^{-1},\kappa_3,\kappa_3^{-1})$. The
+third column is then a square test.
+
+**Search.** Over every $S$ and $|m|\le7$ for all three moving columns,
+the Laurent rows are **exactly the five rows of §2** [numerical,
+`scripts/WALL_array_rows_exhaust.py`]. After the Kummer base change
+$z=y^2$, which keeps gonality one, the Laurent rows in
+$\overline{\mathbb Q}[y,y^{-1}]$ with $|m|\le5$ are again only the five
+pulled-back rows (`scripts/WALL_array_rows_kummer.py`). Non-Laurent rows,
+which are rational functions with other poles, are not covered. Over
+$\overline{\mathbb Q}(z)$ there are finitely many of them, because the curve
+of three forms is a non-isotrivial genus-five curve.
+
+**Constant rows need degree one [proof-review].** In §2 two constant
+rows come from $\phi(u)\pm2$ both being squares. Suppose the columns are
+$\psi(t_kw)+c$ with $\psi(u)=u^2+\alpha u+\beta u^{-1}+\gamma u^{-2}$, $t_k\in\mu_3$.
+Then $\psi(u)+d$ is the square of $u+e+fu^{-1}$ iff $\alpha=2e$,
+$\beta=2ef$, $\gamma=f^2$ and $d=e^2+2f$. Two values of $d$ force
+$f'=-f$ with the same $e$, hence $ef=0$. Then $\psi$ is a function of
+$u^2$, the columns are those of degree one in $w^2$, and the array is
+obtained by substitution. So the $C_3$-symmetric construction does not
+gain rows by raising the degree in this way.
+
+**Consequence.** Larger arrays need genuinely new column sets.
+Substitution, the Kummer double cover and degree two with $C_3$
+symmetry give nothing new. The open question is still (MOG$_3^s$).
+
+## 6. Scripts
 
 * `scripts/WALL_array_45_exact.py`: exact check of Theorem 2.1 (SymPy).
 * `scripts/WALL_array_45_search.py`: least-squares search in degree one.
 * `scripts/WALL_array_deg2_search.py`: exploratory search in degree two (§3).
+* `scripts/WALL_array_rows_exhaust.py`, `scripts/WALL_array_rows_kummer.py` (+ `.out`): Laurent rows for the §2 columns, directly and after $z=y^2$ (§5).
