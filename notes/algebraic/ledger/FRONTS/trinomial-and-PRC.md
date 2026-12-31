@@ -102,6 +102,44 @@ All of these are **necessary conditions on restricted towers or map families** �
 
 ## 4. Results and dated proposals
 
+### 2026-12-31 UTC · Reversing the norm and varying both sets of points
+
+[Relative Tests §§1–3](../../Wall-Relative-Tests.md) [proof-review],
+[controls](../../scripts/WALL_relative_tests.mjs) [exact]. Normalizing
+the signs of square roots by the relative norm gives a second
+proof of the descent below. It allows free support at any finite
+set $R$ containing 2, with new split tests chosen **after** $R$
+and any fixed helper towers. For $S_n,A_n$ input the exact test
+count is $\lceil r/(n-1)\rceil$ for the entire bottom group of
+dimension $r$. The same author rechecked §1. Independent audit
+remains pending.
+
+[Scalar Norms §§1–3](../../Wall-Scalar-Norms.md) [proof-review],
+[controls](../../scripts/WALL_scalar_norms.mjs) [exact]. Fix the
+shift polynomial $g$ first. Its degree is even and at least $n-1$.
+The choice $g=C_{2^r}$ by iteration of $X^2-2$ costs only
+$R=\{2\}$. Consecutive integral shifts cost all primes up to
+$n-2$. For totally real odd $S_n$ inputs seek $a\in K\setminus
+\mathbb Q$ with $g(a)$ of even valuation off $R$ and poles at
+the split tests. The ratios obtained by descent feed
+[Nearby Poles Theorem 1](../../Wall-Nearby-Poles.md)
+[proof-audited]. The cyclic quotient step on the rational
+pencil (2) is **completed** outside an enlarged fixed $R$.
+The parity at all remaining primes is **open** even allowing
+the full choice of $a$. The old simultaneous variation remains
+available if the fixed polynomial is too restrictive.
+
+[Six Sections](../../Wall-Six-Sections.md) [proof-review,
+external logarithmic Miyaoka–Yau], [controls](../../scripts/WALL_six_sections.mjs)
+[exact] and [Moving Rectangles](../../Wall-Moving-Rectangles.md)
+[proof-review] **exclude** a nonconstant configuration with
+infinitely many simultaneous square specializations in the
+bounded-degree range of §1 on a rational or elliptic base.
+Only one side of the array needs degree bounds in the parameter.
+The field of all specialized witnesses after cancellation must
+be fixed. This is a restriction on families, leaving isolated
+arithmetic choices and the unrestricted moving-form bound open.
+
 ### 2026-12-31 UTC · Norms and rational formulas for offset settings
 
 [Relative Offsets §§1–4](../../Wall-Relative-Offsets.md) [proof-review]
@@ -119,8 +157,9 @@ shifts from totally real towers suffice for full $P$ by
 The variant comparing local classes uses $n-1$ conjugates.
 [Replay](../../scripts/WALL_relative_offsets.mjs) [exact] tests
 the separate $n+1$ signed reading with both signs and odd poles.
-**Open** is forcing the numerator parity simultaneously at
-all good integral places. See [INDEX](../INDEX.md).
+Forcing numerator parity simultaneously at all good integral
+places remains open. The original scalar target is **superseded
+as the default** by the fixed polynomial in [INDEX](../INDEX.md).
 
 [Cyclic Rank §§1–5](../../Wall-Cyclic-Rank.md) [proof-review,
 exact controls] **closes** bounded rational formulas mixing

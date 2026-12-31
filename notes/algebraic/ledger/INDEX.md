@@ -3,23 +3,25 @@
 ## Current assignment for “continue algebraic research”
 
 **Use the full PowerPoint toolkit to acquire a prescribed real algebraic root.**
-Start at [Relative Offsets §§1–4](../Wall-Relative-Offsets.md)
-[proof-review]. Audit the relative descent in §1 before relying
-on it. For totally real odd-degree $S_n$ inputs vary an integral
-generator $a$ with minimal polynomial $f$ and a coordinate $z$ in
-a totally real quadratic tower. Ramify only at primes inert and
-unramified in $K$, split the fixed tests and impose the poles
-of §2. Force the **numerator ideal of $f(z)$ to be square**.
-One orbit or several at that same $a$ must supply at least $n-2$
-distinct finite shifts. The global parity is open. Try §4's
-homogeneous norm with cyclic additive quotient, keeping the
-denominator free outside the prescribed poles.
+Start with [Scalar Norms §1](../Wall-Scalar-Norms.md) and
+[Relative Tests §§1–3](../Wall-Relative-Tests.md) [proof-review,
+independent audit pending]. For $m=2^r$ and $n=m+1\ge5$ take a
+prescribed totally real $S_n$ input $K$. Put $C_1=X$ and
+$C_{2d}=C_d^2-2$. Construct **one nonrational $a\in K$** with
+$C_m(a)$ of even valuation at every odd finite place and poles at
+the fixed split tests of §1. The $m$ fixed real shifts would
+supply the offset settings. The global parity is open.
 
-This broadens [Global Factors (9)](../Wall-Global-Factors.md#L852).
-[Cyclic Rank](../Wall-Cyclic-Rank.md) [proof-review] excludes
-bounded rational formulas mixing pure-field elements for a single
-growing orbit of square witnesses. It leaves unrestricted
-arithmetic and pooling small orbits open.
+Try the last quadratic step $C_{m/2}(a)^2-2$ over $K$, allowing
+the finite square classes supported above 2. A conic point still
+needs a preimage under $C_{m/2}$ in the presented field, with
+the required local behavior. The [rational pencil](../Wall-Scalar-Norms.md)
+settles cyclicity off a fixed set but also needs global parity.
+[Relative Offsets](../Wall-Relative-Offsets.md) remains available
+with moving shifts. [Cyclic Rank](../Wall-Cyclic-Rank.md) and
+[Moving Rectangles](../Wall-Moving-Rectangles.md) [proof-review]
+limit bounded rational formulas and infinitely successful
+bounded-degree families over fixed fields, respectively.
 
 **Current as of 2026-12-31 UTC** · [Research review and route comparison](../Wall-Review-2026-12-30.md) · [Prior index through 252f9b0](INDEX-history-2026-12-30.md)
 

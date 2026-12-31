@@ -348,6 +348,16 @@ degree-$n$ algebra even when $s$ has degree $2n$. Use §1.10
 and recover $a=(hs^2+l)/(1+s^2)$. The shorter count in §3
 uses the separate Nearby Poles theorem.
 
+[Scalar Norms §1](../../Wall-Scalar-Norms.md) [proof-review]
+fixes $n-1$ or more real shifts in advance for odd totally
+real symmetric inputs. After the norm and local tests,
+send the two shifts bounding the chosen real slot to zero
+and infinity. For $s=\sqrt{M(a)}$ the other $n-3$ give
+positive definite forms with witnesses in $L(s)$. Apply
+[Nearby Poles Theorem 1](../../Wall-Nearby-Poles.md)
+[proof-audited], invert $M$ on $s^2$ and evaluate the
+inverse power basis. Finding $a$ is still required.
+
 ### 1.16. Modular forms at a constructible real invariant (2026-12-29 UTC)
 
 [Modular values §§2–6](../../../generalization/MODULAR-VALUES.md)
