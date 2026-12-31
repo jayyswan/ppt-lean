@@ -150,6 +150,10 @@ heuristically thin, and a degree-7 search found no valid octic
 successful outputs are points of the $r_0=0$ quotient
 $X_{n,n-2}/(N_h\rtimes G)$ of the Joint Variety, so QC-tower **merges**
 with that open quotient question (not a separate route).
+[No Rational Columns](../../Wall-Joint-No-Rational-Columns.md) [proof-review §1, exact mod p §2]:
+that $r_0=0$ quotient is of general type for $6\le n\le20$; it dominates every $r_0\ge1$ variant, so
+(RU) at $r_0=1,2$ now holds to $n=20$. All-$n$ break point (R0-C2): every alternating form vanishes on
+column diagonals, and a proof needs one of order $\ge2$ there.
 
 [Six Sections](../../Wall-Six-Sections.md) [proof-review,
 external logarithmic Miyaoka–Yau], [controls](../../scripts/WALL_six_sections.mjs)

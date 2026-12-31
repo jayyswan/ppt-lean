@@ -37,6 +37,11 @@ same Mumford-pair problem over $J_1$. Open lead now: Mordell–Weil growth of
 ${\rm Jac}(c\,y^2=F)$ along admissible 2-towers landing on $W_2-2\infty$
 (§6.1). Also recheck the §6.3 LP in exact rational arithmetic.
 
+**2026-12-31 UTC · Front 4 · [No Rational Columns](../Wall-Joint-No-Rational-Columns.md) [proof-review].**
+Audit §1 (Theorem R at $r_0=0$: only step 3 of Canonical Forms' proof changes) and the domination
+$X^{\rm pr}_{r_0,k}\to X^{\rm pr}_{0,m}$ used to transfer the result to $r_0=1,2$. Open: (R0-C2), an
+induction for all $n$ using order $\ge2$ along a column diagonal; it would settle (RU-C2) too.
+
 **2026-12-31 UTC · Front 4 · [Six Sections](../Wall-Six-Sections.md)
 and [Moving Rectangles](../Wall-Moving-Rectangles.md) [proof-review].**
 Check first the chosen square root bundle on an elliptic base,
