@@ -154,6 +154,10 @@ with that open quotient question (not a separate route).
 that $r_0=0$ quotient is of general type for $6\le n\le20$; it dominates every $r_0\ge1$ variant, so
 (RU) at $r_0=1,2$ now holds to $n=20$. All-$n$ break point (R0-C2): every alternating form vanishes on
 column diagonals, and a proof needs one of order $\ge2$ there.
+[Review 2026-12-31](../../Wall-Review-2026-12-31.md): family constructions of the shifts are
+**paused** as wall routes (all land on this node); the Scalar Norms target is the rational points
+of $(R_{K/\mathbb Q}H_m)/\iota$, of general type for $m\ge8$ [proof-review]. What is needed is an
+arithmetic source of sporadic points.
 
 [Six Sections](../../Wall-Six-Sections.md) [proof-review,
 external logarithmic Miyaoka–Yau], [controls](../../scripts/WALL_six_sections.mjs)
