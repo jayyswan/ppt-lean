@@ -187,8 +187,12 @@ alongside.
    not inert in $K$ (`_hit7.py`). **No valid inert-only octic
    tower was found** [numerical search; factorizations exact].
 
-The wider degree-3 run (`_n3e.py`, larger $c$ and $\mu$) looks for a
-case where all dyadic places are square; see its output file.
+4. **Degree 3, wider run** (`_n3e.py`, more $c,c'$ and $\mu$). 39181
+   distinct $g$, 326 (0.83%) inert-only, and **none** square at all
+   dyadic places (so none square). Here 2 is totally ramified in $K$;
+   condition 1 of the numerator test (poles above 2) was not imposed,
+   and it is not obtained for free. So the dyadic condition must be
+   built into $Q$, not hoped for [exact per instance].
 
 ## 5. Break point and wall impact
 
