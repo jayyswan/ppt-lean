@@ -8,7 +8,7 @@ So $X^{\rm pr}_{3,n-5}$ is of **general type for every $n\ge6$**. This is the op
 [Joint Variety](Wall-Joint-Variety.md) §6 ("is $X_{n,n-2}/(N_h\rtimes S_{n-5})$ of general type?"), so it decides Theorem C at
 $k=n-5$ for all $n$. The descent of the forms to the quotient's resolution is the step that
 [Canonical Quotient](Wall-Canonical-Quotient.md) (PR 29) settles; until that is merged, read "general type" with the
-Joint Variety Lemma 4.1 proviso. The cases $r_0=1,2$ (Lead (RU)) stay open for $n\ge20$. The break point is in §5.
+Joint Variety Lemma 4.1 proviso. The cases $r_0=1,2$ (Lead (RU)) stay open for $n\ge20$ (§6). §7 says plainly what this does to the wall: no part of the wall is closed; the family side of the $r_0=3$ open step is.
 
 Scope: families only, as in Joint Variety §5. No root is acquired, and the wall status is unchanged.
 
@@ -98,7 +98,7 @@ parameters are not covered" gap of Joint Variety §4.
 - *End-to-end check of the chain* (AGENTS §5 rule 2(b)). It runs the construction $\mathcal F_n\to\mathcal F_{n+1}$ for $6\le n\le12$.
   Every member is re-verified valid and anchored by the pebble game, and the family's gradient rank is full at every level.
 
-## 5. Tropical attempts, a scoped no-go, and the break point at $r_0\le2$
+## 5. Tropical attempts and a scoped no-go
 
 **Monomial valuations** (`v(Y_i)=-M_i`, `v(z_j)=-N_j`). Then $v(w_{ij})=-\tfrac12\max(M_i,N_j)$. The initial term of $P_G$ is
 governed by an assignment problem. Only the complement graph enters: minimise $\sum_a\sum_{i\in N_G(a)}\max(M_i,N_{\pi a})$. The
@@ -108,16 +108,65 @@ row above all weights and the new helper just below it, every D-image whose lead
 So the tropical rank of a family of D-images falls at least 2 short at every level. The working proof above avoids monomial
 weights and uses the divisor $Z$ instead.
 
-**Break point at $r_0=1,2$.** Steps 1–2 work for $r_0=2$ (take $y_1,y_2=R_1,R_2$). Step 3 needs a form with $\nu_Z>0$, i.e. a valid graph
-in which no helper is adjacent to $v$. With $r_0\le2$ rational columns, $v$ has degree $\ge3$, so some helper is adjacent to $v$ and
-its terms survive on $Z$. No circuit form vanishes on $Z$, unless terms cancel. The missing object is one $\nu_Z$-positive element of
-the field of ratios. Candidates: (a) a difference $f_1-f_2$ of two ratios with equal residues, or (b) a form with a polynomial
-factor $Q=Y_v+z_u$ (allowed by Lemma P, with effective graph "$H$ with $vu$ of weight $-1$"). The obvious choice for (b),
-$H=D_s(G)-vu+e$, fails at the flat $V\setminus\{v\}$. At $r_0=1$, steps 1–2 also need $y_2$ to be a helper, which adds a second surviving term.
+## 6. One or two rational columns (Lead RU): what works and the exact break point
 
-## 6. Scripts
+*Added later on 2026-12-31.* Steps 1–2 of Theorem C2-3 work for $r_0=2$ with $y_1,y_2=R_1,R_2$: (F1) holds because $u$ is still the only
+helper adjacent to $v$. The missing piece is step 3, an element with positive order along $Z=\{w_{vu}=0\}$.
+
+**No-go 6.1 (scope: single forms) [proof-review].** For $r_0\le2$, no circuit form and no Lemma P form $\omega\sum_\pi{\rm sgn}(\pi)\,\pi\cdot(w^S(Y_v+z_u))$
+vanishes on $Z$.
+- *Circuit forms.* $v$ has degree $\ge3$ and at most two rational neighbours, so some helper $a\sim v$. The terms with $a$ placed at
+  $u$ survive on $Z$. They are distinct basis monomials, so they do not cancel.
+- *$Q=Y_v+z_u$ forms.* These vanish on $Z$ only if $v$ is adjacent to no helper in $H=S^c\setminus\{vu\}$. But the flat
+  $V\setminus\{v\}$ requires $e_H(V\setminus v)=2|V|-1-\deg_Hv\le2|V|-5$, so $\deg_Hv\ge4$. With at most two rational columns that is impossible.
+- *Test* (`scripts/WALL_C2_restriction_kernel.py` + `.out`) [exact mod p]. The restrictions to $Z$ of 40 random circuit forms stay linearly
+  independent for $7\le n\le9$, $r_0=1,2,3$ (rank 40 on $Z$ and on $X'$). So a vanishing combination, if one exists, is not visible
+  in small random spans.
+
+**Half of a fix: the column swap (proof-review).** Use instead the flag $\Delta\supset L$, where
+$\Delta=\{w_{\cdot u}=w_{\cdot R_1}\}$ is a component of $\{z_u=z_{R_1}\}$ (a prime divisor along which $X'$ is generically smooth), and
+$L=\Delta\cap Z$. On $L$, columns $u$ and $R_1$ coincide, $Y_v=-z_u$, and the old coordinates are free. So $L$ is a cover of $X_n$ with
+$\dim L=n+m-2$.
+- D-images have value $(0,0)$, and by (F1) their residues on $L$ are the pull-backs $P_G/P_{G_0}$: transcendence degree $n+m-2$.
+- Let $G_b=\tau_{uR_1}D_s(G)$ be the D-image with columns $u$ and $R_1$ exchanged. It is valid when $\deg R_1$ is even and $\ge4$, and
+  it is anchored at $(v,p,s)$, since $N_b(R_1)=\{v,q,p,s\}$. On $L$ only the terms with $\pi(u)=u$ survive in both, and those agree term
+  by term because columns $u$ and $R_1$ coincide there. So $P_{D_s(G)}-P_{G_b}$ has value $(0,\ge1)$.
+- What is still missing is one element with **positive order along $\Delta$** that the induction can carry, i.e. one that is a ratio of
+  anchored forms. The natural candidate is the $S_{k+1}$-alternation $\Psi$ that treats $R_1$ as a helper (an $r_0=1$-type circuit form). It
+  is a valid $r_0=2$ form, since the $r_0=2$ flat conditions are a subset of the $r_0=1$ ones. It vanishes on $\Delta$ by antisymmetry.
+  But it is a sum of graphs $\tau_{R_1h}G$ whose $R_1$-neighbourhoods vary with $h$, so they cannot share an anchor. With $\Psi$, the
+  rank count closes at any single level. Without an anchored replacement it does not propagate.
+
+**Break point (RU-C2).** Find, at each level, a ratio of anchored circuit forms with positive order along $\Delta$ or along $Z$.
+Alternatively, replace the anchor by "admissibility chains": members linked by a shared D-choice, plus a hub member whose $R_1$ is adjacent
+to almost every row, which keeps the $A$-factors in the field. A complete proof at this point gives (RU) at $r_0=1,2$ for every $n$, a node.
+It is not a reformulation of the earlier gap: the $(0,1)$ direction is now supplied, and the remaining object is one named element.
+For $r_0=1$ the D-move also needs a helper $y_2$, which adds a second survivor to (F1).
+
+## 7. What this does to the wall
+
+Plainly: **no part of the wall itself is closed.** The wall asks for a root of every prescribed input in $P_{\rm Alg}$. Nothing here
+acquires a root or rules one out. What changes is the status of one family of constructions.
+
+- **Closed for every $n$ (families, $r_0=3$).** At the open step $(r_0,k)=(3,n-5)$ of the Elliptic Shifts route with a fourth
+  (helper) form and varying helper field, the solution variety is of general type. Before, [Joint Families](Wall-Joint-Families.md) had
+  excluded rational families (Theorem U) and covering families of genus $\le1$ curves (Theorem E), and listed "$\kappa=0$ families without
+  elliptic curves" as open. Now no dominant family parametrised by any variety that is not of general type exists (Joint Variety Cor. 5.1,
+  easy addition). That family side is done.
+- **Fixed number field (reduction, not a closure).** With OpenAI's strong Bombieri–Lang (unrefereed, [proof-review] input, Joint Variety
+  Cor. 5.2), for each fixed number field $K$ the solutions lie in a proper closed subset, now at the open step for every $n$. This is one
+  field at a time. It is not effective, and it says nothing over $P$, which is not finitely generated.
+- **Still open on this route:** (i) the sporadic and special points, i.e. points over the fields the construction can actually reach
+  (the (B-ar)-type demand recorded in Joint Families §5); (ii) $r_0=1,2$ for $n\ge20$ (§6); (iii) the $S_n$ quotient (varying generator
+  field) and the row-scalar variant of Elliptic Shifts §6, which Joint Variety §5 lists as untreated.
+- **Unaffected:** the current assignment (the offset point test, Global Factors §8.3) and the (B-ar) node. The joint-variety route is a
+  family-level no-go, so it removes one way a uniform construction could have worked. It cannot supply the missing root.
+
+## 8. Scripts
 
 | script | output | tag |
 |---|---|---|
 | `scripts/WALL_C2_anchor_induction.py` | `WALL_C2_anchor_induction.out`: base case, chain $6\le n\le12$ | [exact mod p] |
 | `scripts/WALL_C2_factorization_check.py` | `WALL_C2_factorization_check.out`: (F1), (F2) | [exact mod p] |
+| `scripts/WALL_C2_restriction_kernel.py` | `WALL_C2_restriction_kernel.out`: No-go 6.1 test | [exact mod p] |
+| `scripts/WALL_C2_tropical.py`, `scripts/WALL_C2_tropical_dchains.py` | §5 tropical tests (printed, not kept) | [numerical weights; exact rank] |

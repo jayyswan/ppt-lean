@@ -24,25 +24,26 @@ def form_value(n, m, r0, G, W):
         if j < r0: rat = rat * W[i][j] % P
     return rat * det % P
 
-rng = random.Random(31)
-fam, rich, anc, w = base_family()
-n, m = 6, 4; pp, q, s, s2 = anc
-ok1 = ok2 = tot = 0
-for G in rng.sample(fam, 20) + [rich]:
-    Y, z, W = point(n, m, rng)
-    while True:
-        zu = rng.randrange(1, P)
-        cu = [sqrt_mod(Y[i] + zu) for i in range(n)]; cv = [sqrt_mod(z[j] - zu) for j in range(m)]
-        if all(cu) and all(x is not None for x in cv) and all(cv[j] for j in range(1, m)): break
-    W2 = [W[i][:] + [cu[i]] for i in range(n)] + [cv + [0]]   # row v = n, column u = m, w_vu = 0
-    Dg = Dmove(n, m, G, q, pp, s)
-    lhs = form_value(n + 1, m + 1, 3, Dg, W2)
-    A = W2[n][R3]
-    for i in range(n):
-        if i not in (q, pp, s): A = A * W2[i][m] % P
-    for l in range(3, m): A = A * W2[n][l] % P
-    rhs = A * W[q][R1] % P * W[pp][R2] % P * form_value(n, m, 3, G, W) % P
-    tot += 1; ok1 += lhs in (rhs, (-rhs) % P) and lhs != 0
-    Gpp = swap_rows(Dmove(n, m, rich, q, pp, s), n, w)
-    ok2 += form_value(n + 1, m + 1, 3, Gpp, W2) == 0
-print(f"(F1) factorization holds and is nonzero: {ok1}/{tot};  (F2) P_G'' vanishes on Z: {ok2}/{tot}")
+if __name__ == "__main__":
+  rng = random.Random(31)
+  fam, rich, anc, w = base_family()
+  n, m = 6, 4; pp, q, s, s2 = anc
+  ok1 = ok2 = tot = 0
+  for G in rng.sample(fam, 20) + [rich]:
+      Y, z, W = point(n, m, rng)
+      while True:
+          zu = rng.randrange(1, P)
+          cu = [sqrt_mod(Y[i] + zu) for i in range(n)]; cv = [sqrt_mod(z[j] - zu) for j in range(m)]
+          if all(cu) and all(x is not None for x in cv) and all(cv[j] for j in range(1, m)): break
+      W2 = [W[i][:] + [cu[i]] for i in range(n)] + [cv + [0]]   # row v = n, column u = m, w_vu = 0
+      Dg = Dmove(n, m, G, q, pp, s)
+      lhs = form_value(n + 1, m + 1, 3, Dg, W2)
+      A = W2[n][R3]
+      for i in range(n):
+          if i not in (q, pp, s): A = A * W2[i][m] % P
+      for l in range(3, m): A = A * W2[n][l] % P
+      rhs = A * W[q][R1] % P * W[pp][R2] % P * form_value(n, m, 3, G, W) % P
+      tot += 1; ok1 += lhs in (rhs, (-rhs) % P) and lhs != 0
+      Gpp = swap_rows(Dmove(n, m, rich, q, pp, s), n, w)
+      ok2 += form_value(n + 1, m + 1, 3, Gpp, W2) == 0
+  print(f"(F1) factorization holds and is nonzero: {ok1}/{tot};  (F2) P_G'' vanishes on Z: {ok2}/{tot}")

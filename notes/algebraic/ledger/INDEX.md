@@ -76,7 +76,8 @@ open. The [direct offset proof](../Wall-Global-Factors.md) uses full $P$.
    hold there, given canonical quotient singularities (Joint Variety Lemma 4.1, audit running).
    (C1) circuits exist for all $n$ (D-move) [proof-review]. [C2 Induction](../Wall-C2-Induction.md):
    at $r_0=3$ the map is generically finite for every $n$, so Theorem C at $k=n-5$ holds for
-   all $n$ [proof-review; base exact]. Open: $r_0=1,2$ (RU) for $n\ge20$; break in its §5.
+   all $n$ [proof-review; base exact]. Open: $r_0=1,2$ (RU) for $n\ge20$, break (RU-C2) in its §6.
+   No part of the wall is closed by this (its §7); the family side of the $r_0=3$ open step is.
 2. **Audit before reuse.** Check [Squarefree Trinomials §§2–6](../Wall-Squarefree-Trinomials.md)
    [proof-review] on the split pencil and the curve through the marks.
    Independently check [Global Factors §§4–6](../Wall-Global-Factors.md)
