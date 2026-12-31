@@ -27,7 +27,8 @@ tests and check optimality for the entire group of allowed classes.
 First recheck the earlier descent without using its conclusion.
 This is a same-author check and a separate proof, not an independent
 audit. For the group calculation test the signs, dimensions and
-necessity of oddness exactly within one hour.
+necessity of oddness exactly within one hour. See the application
+to [scalar norms](Wall-Scalar-Norms.md).
 
 ## 1. Descent by normalized square roots [proof-review]
 
