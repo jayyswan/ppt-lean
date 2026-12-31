@@ -112,7 +112,7 @@ $m_\rho=\operatorname{ord}_{s=1}L(\operatorname{Jac}H_\delta\otimes\rho,s)$ by X
 **Proposition N.** Let $P\in H_\delta(K)$ with $x(P)$ generating $K$, and let $P_1,\dots,P_n$ be its conjugates. If
 $m_\rho=0$, then $n[P_1]-\sum_i[P_i]$ is torsion in $\operatorname{Jac}(H_\delta)$. Applying $\sigma\in S_n$ and subtracting,
 every difference $[P_i-P_j]$ is then torsion. For $g\ge2$ the points of $H_\delta$ pairwise differing by torsion form finitely
-many torsion packets (Raynaud), so only finitely many $a$ arise this way, uniformly for all $K$. Hence:
+many torsion packets (Raynaud applied to the surface $H_\delta-H_\delta\subset\operatorname{Jac}$), so only finitely many $a$ arise this way, uniformly for all $K$. **Caveat:** this needs $H_\delta-H_\delta$ to contain no translate of an elliptic curve. $\operatorname{Jac}(H_m)$ is likely split (Chebyshev symmetry), so check this before relying on it. Hence:
 
 > outside a finite exceptional set depending only on $(m,\delta)$, an admissible $a$ for $K$ with multiplier $\delta$ exists
 > **only if** $L(\operatorname{Jac}H_\delta\otimes\rho,s)$ vanishes at the centre.
