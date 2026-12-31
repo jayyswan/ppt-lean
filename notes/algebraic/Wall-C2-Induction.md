@@ -143,6 +143,35 @@ to almost every row, which keeps the $A$-factors in the field. A complete proof 
 It is not a reformulation of the earlier gap: the $(0,1)$ direction is now supplied, and the remaining object is one named element.
 For $r_0=1$ the D-move also needs a helper $y_2$, which adds a second survivor to (F1).
 
+### 6.1 Why the anchored induction does not reach $r_0=2$ (scoped no-go, later on 2026-12-31) [proof-review]
+
+*Scope:* inductions of the shape of Theorem C2-3. They use D-moves with both deleted edges at rational columns (needed so that $u$ is
+the only helper adjacent to $v$, which keeps (F1) to one term), residues on a codimension-2 locus $L\subset Z\cap\{w_{\cdot u}=w_{\cdot R_c}\}$,
+and one element of positive order along a divisor $D_1\supset L$ chosen among $Z$, $\Delta_c=\{w_{\cdot u}=w_{\cdot R_c}\}$ and
+$Z_{R_c}=\{w_{vR_c}=0\}$.
+
+1. *The factor that must be common.* On $L$, (F1) gives the residue $M_c\,P_X$ with
+   $M_c=w_{x'R_{c'}}/(w_{x'R_c}w_{x_3R_c})$. Here $x'$ is the row whose edge to the other rational column $R_{c'}$ is deleted. So
+   $x'$ and $x_3$ must be the same for all members, or the ratios of the $M_c$ must be supplied separately.
+2. *Supply.* D-moves preserve column degrees, and the rational degrees are bounded ($\deg R_1+\deg R_2\le10$, since the helpers take
+   $\ge4(n-4)$ of the $4n-6$ edges). The only row that enters a rational neighbourhood at a step is the new row $v$. So the common row
+   $x'$, which is consumed from $R_{c'}$, must be the newest $v$ at every step.
+3. *The positive-order element.*
+   - $D_1=Z$ is impossible (No-go 6.1).
+   - $D_1=Z_{R_c}$ needs a member with $v\not\sim R_c$. That member is compatible with $x'=v$ only when $x'$ is deleted from $R_{c'}$,
+     i.e. $y_1=R_{c'}$. Then $x_2$ is consumed from $R_c$ and must lie in $N(R_1)\cap N(R_2)\setminus\{v,x_3\}$. That pool loses $x_2$ at
+     each step and never gains a row, since the new common row $v$ is taken as the next $x'$. So it runs out after a bounded number of
+     steps.
+   - $D_1=\Delta_c$ needs the $S_{k+1}$-alternation $\Psi$. Its summands $\tau_{R_ch}Y$ have $R_c$-neighbourhoods $N_Y(h)$, so with
+     $y_1=R_c$ they cannot share $x'$.
+
+**The one variant still alive.** Take $D_1=\Delta_1$ and D-moves with $y_1=R_2$, $y_2=R_1$. Then $M_c=w_{x_1R_2}/(w_{x_1R_1}w_{x_3R_1})$
+depends only on $x_1,x_3\in N(R_2)$, which is the same for every summand of $\Psi$. Each summand $\tau_{R_1h}Y$ still needs its own
+$x_2\in N_Y(R_2)\cap N_Y(h)$. That holds if $N_Y(R_2)$ contains a row adjacent to all but one helper. By the row-degree count
+($\sum\deg=4n-6$, every row $\ge3$) such a row (degree $\ge n-4$) exists only in near-extreme graphs in which all but at most two other rows have degree exactly 3. So
+the invariant would have to keep that shape. **Break point (RU-C2′):** an induction that keeps a row of degree $\ge n-4$ adjacent to $R_2$
+together with the $\Psi$-structure, or a proof that this extreme shape is not preserved. Not attempted further here.
+
 ## 7. What this does to the wall
 
 Plainly: **no part of the wall itself is closed.** The wall asks for a root of every prescribed input in $P_{\rm Alg}$. Nothing here
