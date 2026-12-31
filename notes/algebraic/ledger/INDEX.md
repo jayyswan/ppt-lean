@@ -74,7 +74,7 @@ open. The [direct offset proof](../Wall-Global-Factors.md) uses full $P$.
    **[Canonical Forms](../Wall-Canonical-Forms.md):** alternating monomials from bipartite
    rigidity circuits are canonical forms on the open-step helper varieties; their canonical map
    is generically finite for $6\le n\le19$ [exact mod p], so Theorem C at $k=n-5$ and (RU)
-   hold there, given canonical quotient singularities (Joint Variety Lemma 4.1, audit running).
+   hold there; no singularity proviso is needed and Lemma 4.1 holds ([Canonical Quotient](../Wall-Canonical-Quotient.md), [proof-review]).
    (C1) circuits exist for all $n$ (D-move) [proof-review]. [C2 Induction](../Wall-C2-Induction.md):
    at $r_0=3$ the map is generically finite for every $n$, so Theorem C at $k=n-5$ holds for
    all $n$ [proof-review; base exact]. Open: $r_0=1,2$ (RU) for $n\ge20$, break (RU-C2) in its §6.

@@ -151,6 +151,7 @@ $\widetilde X$ restricted to invariant forms. With canonical singularities of th
 - **Uniform statements still open** (each is a clean target):
   - **(C1)** *Settled 2026-12-31:* proved for every $n\ge6$ and $r_0=1,2,3$ by the D-move (§6, Theorem C1) [proof-review; base cases exact].
   - **(C2)** For every $n$ the circuit forms give a generically finite map. *$r_0=3$ settled 2026-12-31* for every $n\ge6$ by induction on the divisor $\{w_{vu}=0\}$ ([C2 Induction](Wall-C2-Induction.md)) [proof-review; base exact mod p]. $r_0=1,2$: verified to $n=19$ (§7), open beyond; break point in C2 Induction §5.
+- *Update 2026-12-31:* [Canonical Quotient](Wall-Canonical-Quotient.md) shows Corollary G needs no singularity hypothesis (Theorem A there) and proves Lemma 4.1 (Theorem B). The audit-dependency paragraph below is superseded.
 - **Audit dependency (earliest step whose failure invalidates the chain):** canonical singularities of $\widetilde X/G$ over the exceptional
   locus (Joint Variety Lemma 4.1 audit point). Without it Theorem R still gives invariant forms on $\widetilde X$, but descent to the quotient's
   resolution may acquire poles. The discrepancy formula (2.1) is [proof-review] and is confirmed by all controls in §2.
