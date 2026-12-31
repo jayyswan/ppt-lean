@@ -209,8 +209,9 @@ trials.
 **New break point (QC-tower):** for $m=2n+2$, find $c',B',\mu$ and
 $R$ such that $G=A+\sqrt e B$ splits further over a totally real
 2-tower ramified only at $K$-inert primes, uniformly in $K$.
-Layer 1 is free and the parity propagates (§2), so the parity
-condition of Scalar Norms has disappeared. What remains is a
+Layer 1 is free and the parity propagates (§2). **Correction
+(§6.1):** this free layer is only a base change, so the parity
+condition has not disappeared; it reappears one layer up. What remains is a
 tower condition on polynomials built from $F$ (they still depend
 on $a$ through $D$ and $A$). Whether this point is strictly smaller
 in the sense of AGENTS §5.7–5.8 depends on whether the higher
@@ -225,3 +226,86 @@ costs nothing (for $m=2n+2$). It leaves the higher tower layers
 open, and the searches found no example. General acquisition in
 $P_{\rm Alg}$ stays open; nothing changes for $M$ or $M_8$; no Lean
 changes.
+
+## 6. Follow-up: what the higher layers are (same day)
+
+### 6.1 Free layers are base changes [proof-review]
+
+For $\deg g=2n+2$, §2 writes $g=N_{J_1/\mathbb Q}(G)$ with
+$G\in J_1[X]$ of degree $n+1$ and $G(a)$ a square in $KJ_1$. So
+$G=Q_1^2-FS$ over $J_1$, and every root of $G$ already passes the
+parity. The open task for $G$ over $J_1$ is exactly the task for
+$\deg g=n+1$ over $\mathbb Q$: split it into two halves over a quadratic
+extension, i.e. a Mumford pair on a twist of $C$, now over $J_1$.
+In general, layers whose remaining degree exceeds $n$ can be filled
+from Riemann–Roch ($Q+wR$ on $C_c$), but they only move the base
+field. The first layer of remaining degree $\le n+1$ always asks for
+a non-degenerate divisor class on a twist of
+$C_c:\ c\,y^2=F(x)$ over the current tower field. So §2's
+"conservation of parity" holds at every depth, and the free layer of
+§2 is not progress toward QC-tower.
+
+Equivalently: shifts from quadratic completion are the points of
+$C_c$ over admissible towers, with $x$ generating. Points over the
+quadratic step $J_r=J_{r-1}(\sqrt e)$ are either hyperelliptic pairs
+$(x,\pm y)$ with $x\in J_{r-1}$, which push the parity down one layer
+(by the slot fact of §3), or non-hyperelliptic quadratic points,
+which are $J_{r-1}$-points of $W_2-2\infty\subset{\rm Jac}(C_c)$. For
+$g(C)=(n-1)/2\ge3$ these are finite for each fixed $J_{r-1}$
+(Faltings), so infinitely many candidates need Mordell–Weil growth
+along towers. This is the same kind of requirement as the
+infinite-order class in Global Factors (10).
+
+### 6.2 QC-tower is a node already on the map [proof-review]
+
+Relative Offsets §1 turns shifts passing the numerator test into
+columns that are squares **up to a scalar of $J$**: $z-a\in
+F(z)\,(KJ)^{\times2}$. So any success of quadratic completion with
+$n-2$ shifts gives a rational point on a twist of
+$X_{n,n-2}/(N_h\rtimes G)$ of [Joint Variety](Wall-Joint-Variety.md)
+§1, with $G$ a 2-group acting on the columns and **no rational
+columns** ($r_0=0$). The quadratic-completion polynomials are a
+parametrization of candidate points of that variety, not a new
+variety. Its Kodaira dimension at $r_0=0$ is not settled in
+[Canonical Forms](Wall-Canonical-Forms.md) or
+[C2 Induction](Wall-C2-Induction.md), which treat $r_0\ge1$ (proved
+for $r_0=3$, open for $r_0=1,2$ once $n\ge20$). So break point
+QC-tower **merges** with the open quotient question at $r_0=0$; do
+not treat it as a separate route.
+
+### 6.3 The norm-level variety for a fixed helper field [numerical LP, proof-review]
+
+Before descent the condition is only on norms:
+$$
+ W_{n,m}:\quad s_j^2=\prod_{i=1}^n (Y_i+z_j)\quad(1\le j\le m),
+$$
+a $(\mathbb Z/2)^m/\langle\mathbf 1\rangle$ Kummer cover of $\mathbb P(V)$, i.e.
+$X_{n,m}/H$ with $H$ the sign changes that flip an even number of
+entries in each column. $X_{n,m}\to W_{n,m}$ is étale in codimension 1,
+so $K$ has the same degree $d=(n-2)(m-2)-2$. On the De Concini–Procesi
+model, $E_F$ ($F=L_{A,B}$) is branched iff $a$ is odd and $B\ne[m]$.
+In base units $K_{\widetilde W}=\beta^*\mathcal O(\delta)-\sum\varepsilon_FE_F$ with
+$\delta=d/2$ and $\varepsilon_F=((a-2)(b-2)-[\text{branched}])/2$.
+Singularities are canonical by the support argument of Joint
+Variety §2.2. The test-divisor LP of Joint Variety §2.3, with
+symmetric weights on $Y_i-Y_k$, $z_j-z_l$ and $Y_i+z_j$, gives $t>1$
+for all $m\ge5$ at $n\in\{5,7,9,11,15,21,31,51,101\}$ (margins about
+$1/n^2$), and fails at $m=3$
+(`scripts/WALL_quadratic_completion_lpW.py`, float LP: **[numerical]**,
+exact rational recheck pending). So for a fixed helper field the
+norm-level condition is already of general type once $m\ge5$. This
+extends Joint Variety Theorem B (fixed fields) from honest squares
+to norms. It is a scoped no-go for fixed $J$ only and says nothing
+about varying $J$.
+
+### 6.4 Status
+
+The wall did not move. Quadratic completion is a useful
+parametrization of candidate shifts (parity is free, and layers
+above degree $n+1$ are free), but every candidate still needs a
+non-degenerate class on a twist of $C$ over a tower field, and
+the successful outputs are points of the $r_0=0$ quotient of the
+Joint Variety. Next constructive step if this line is resumed:
+look for Mordell–Weil growth of ${\rm Jac}(C_c)$ along admissible
+2-towers that lands on $W_2-2\infty$ (§6.1). Do not rerun bigger
+searches of §4.

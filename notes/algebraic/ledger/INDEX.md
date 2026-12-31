@@ -24,8 +24,8 @@ settles cyclicity off a fixed set but also needs global parity.
 [Relative Offsets](../Wall-Relative-Offsets.md) remains available
 with moving shifts. [Quadratic Completion](../Wall-Quadratic-Completion.md)
 [proof-review] moves the shifts with $a$: $g=Q^2-FR^2/c$ makes the
-parity automatic and layer 1 free ($\deg g=2n+2$); the open step is
-the higher tower layers (QC-tower). [Cyclic Rank](../Wall-Cyclic-Rank.md) and
+parity automatic; its open step merges with the $r_0=0$ quotient
+of the [Joint Variety](../Wall-Joint-Variety.md) (§6). [Cyclic Rank](../Wall-Cyclic-Rank.md) and
 [Moving Rectangles](../Wall-Moving-Rectangles.md) [proof-review]
 limit bounded rational formulas and infinitely successful
 bounded-degree families over fixed fields, respectively.

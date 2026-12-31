@@ -146,7 +146,10 @@ Factors (9)) and **free** for $\deg g=2n+2$. A failed square test can
 never be repaired by enlarging the tower (§3). **Break point (QC-tower):**
 layers $\ge2$ need a further totally real inert-only 2-tower splitting;
 heuristically thin, and a degree-7 search found no valid octic
-[numerical].
+[numerical]. Follow-up §6: the free layer is only a base change, and
+successful outputs are points of the $r_0=0$ quotient
+$X_{n,n-2}/(N_h\rtimes G)$ of the Joint Variety, so QC-tower **merges**
+with that open quotient question (not a separate route).
 
 [Six Sections](../../Wall-Six-Sections.md) [proof-review,
 external logarithmic Miyaoka–Yau], [controls](../../scripts/WALL_six_sections.mjs)
