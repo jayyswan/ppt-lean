@@ -3,16 +3,25 @@
 ## Current assignment for “continue algebraic research”
 
 **Use the full PowerPoint toolkit to acquire a prescribed real algebraic root.**
-Resume the offset construction at [Global Factors §8.3, equation (9)](../Wall-Global-Factors.md#L852)
-and [the proposed test](../Wall-Review-2026-12-30.md#L117).
-Vary the integral generator $t$ of the input field $K$ together with a
-primitive, totally positive $u$ in an eligible real cyclic field $J$.
-Try to construct $w\in KJ$ with $w^2=1+ut^2$, or meet the norm test
-with its local conditions. The conjugates of $u$ would supply the
-offset settings [proof-review]. The missing step is producing such data.
-Extending the reduction to trinomial towers leaves that step open.
+Start at [Relative Offsets §§1–4](../Wall-Relative-Offsets.md)
+[proof-review]. Audit the relative descent in §1 before relying
+on it. For totally real odd-degree $S_n$ inputs vary an integral
+generator $a$ with minimal polynomial $f$ and a coordinate $z$ in
+a totally real quadratic tower. Ramify only at primes inert and
+unramified in $K$, split the fixed tests and impose the poles
+of §2. Force the **numerator ideal of $f(z)$ to be square**.
+One orbit or several at that same $a$ must supply at least $n-2$
+distinct finite shifts. The global parity is open. Try §4's
+homogeneous norm with cyclic additive quotient, keeping the
+denominator free outside the prescribed poles.
 
-**Current as of 2026-12-30 UTC** · [Research review and route comparison](../Wall-Review-2026-12-30.md) · [Prior index through 252f9b0](INDEX-history-2026-12-30.md)
+This broadens [Global Factors (9)](../Wall-Global-Factors.md#L852).
+[Cyclic Rank](../Wall-Cyclic-Rank.md) [proof-review] excludes
+bounded rational formulas mixing pure-field elements for a single
+growing orbit of square witnesses. It leaves unrestricted
+arithmetic and pooling small orbits open.
+
+**Current as of 2026-12-31 UTC** · [Research review and route comparison](../Wall-Review-2026-12-30.md) · [Prior index through 252f9b0](INDEX-history-2026-12-30.md)
 
 ## 1. Where things stand
 

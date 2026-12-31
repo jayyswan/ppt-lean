@@ -338,6 +338,16 @@ The [exact replay](../../scripts/WALL_global_factors.py)
 checks the signed endpoint on a separate four-metric
 control. The required global point is not a primitive.
 
+[Relative Offsets §§2–5](../../Wall-Relative-Offsets.md)
+[proof-review, [exact controls](../../scripts/WALL_relative_offsets.mjs)]
+allows either sign of real shift. For $n+1$ finite shifts take
+$s^2=(a-l)/(h-a)$ with a rational interval isolating the
+chosen slot from all shifts. The factor $s$ is common in the
+vertical equation. The dependence is computed in the original
+degree-$n$ algebra even when $s$ has degree $2n$. Use §1.10
+and recover $a=(hs^2+l)/(1+s^2)$. The shorter count in §3
+uses the separate Nearby Poles theorem.
+
 ### 1.16. Modular forms at a constructible real invariant (2026-12-29 UTC)
 
 [Modular values §§2–6](../../../generalization/MODULAR-VALUES.md)
