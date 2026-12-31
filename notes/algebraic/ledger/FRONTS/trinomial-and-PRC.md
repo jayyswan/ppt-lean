@@ -149,15 +149,23 @@ heuristically thin, and a degree-7 search found no valid octic
 [numerical]. Follow-up §6: the free layer is only a base change, and
 successful outputs are points of the $r_0=0$ quotient
 $X_{n,n-2}/(N_h\rtimes G)$ of the Joint Variety, so QC-tower **merges**
-with that open quotient question (not a separate route).
-[No Rational Columns](../../Wall-Joint-No-Rational-Columns.md) [proof-review §1, exact mod p §2]:
-that $r_0=0$ quotient is of general type for $6\le n\le20$; it dominates every $r_0\ge1$ variant, so
-(RU) at $r_0=1,2$ now holds to $n=20$. All-$n$ break point (R0-C2): every alternating form vanishes on
-column diagonals, and a proof needs one of order $\ge2$ there.
-[Review 2026-12-31](../../Wall-Review-2026-12-31.md): family constructions of the shifts are
-**paused** as wall routes (all land on this node); the Scalar Norms target is the rational points
-of $(R_{K/\mathbb Q}H_m)/\iota$, of general type for $m\ge8$ [proof-review]. What is needed is an
-arithmetic source of sporadic points.
+with the joint variety approach. Check the number of columns and
+any common row factors before transferring a quotient result.
+
+[Sign Rank](../../Wall-Sign-Rank.md) [proof-review] **completes**
+(R0-C2) and (RU-C2) for $n\ge6$ and exactly $m=n-2$ columns.
+The determinant differential at signs separates the degrees
+of a movable hub and the cofactor weights of the one column
+of degree six. Top forms extend by an independent integration
+argument. [Direct expansion](../../scripts/WALL_sign_rank.mjs)
+[exact mod p] handles $n=6,7,8$ at two primes. This supersedes the
+diagonal-order proposal of [No Rational Columns](../../Wall-Joint-No-Rational-Columns.md).
+The full helper quotient and every subgroup quotient are of
+general type. [Review §3](../../Wall-Review-2026-12-31.md) needs
+a scope qualification. This rules out **covering** families
+of rational or elliptic curves. Proper subvarieties and points
+remain possible. The review's pause on family constructions
+stands. An arithmetic source of a point is missing.
 
 [Six Sections](../../Wall-Six-Sections.md) [proof-review,
 external logarithmic Miyaoka–Yau], [controls](../../scripts/WALL_six_sections.mjs)
@@ -716,7 +724,7 @@ No missing root acquired; the wall status is unchanged. New proofs [proof-review
 * **Fresh mechanisms** ([Fresh Mechanisms](../../Wall-Fresh-Mechanisms.md)). (a) trinomial/engine steps inside witness towers: closed (Lemma ER: every engine is linear in one dial, so free-dial families are rational, then G0); (b) special generators and (d) norm-torus/Hilbert 90: exact reformulations; (c) forms at different generators: closed inside offset crossings (Prop. C); (e) 2-adic/Pythagorean structure of $P$: **Theorem B** (Becker): wall ⟺ $P_{\rm Alg}$ hereditarily Pythagorean ⟺ $\mathrm{Gal}(P_{\rm Alg}(i))$ abelian; Lemma W (trace-form transfers are hyperbolic), Prop. J (odd $n$: honest ⟺ $R_\zeta\in2J_f(F)$; odd torsion honest). Route (e) has no leverage short of the wall. New proposal N1 (odd-torsion witnesses) has a named exact test; N2 reduces to R5; N3 closed.
 * **Lead (RU), families at $r_0\le2$** ([RU Families](../../Wall-RU-Families.md)). The named mechanism (Mordell–Weil sections of the pulled-back Legendre surface) fails: a section gives a row only if its $u$-coordinate descends to the base, and descended sections are points of a non-isotrivial curve of genus $1+2^k(k-1)\ge5$ (Prop. 5). Decided: Lemma 1 (isotrivial column curve ⇒ constant family at $r_0\ge2$), Lemma 2 (no fixed-generator family for $k_t\gamma<2^{n-3}$, every $n\ge5$; supersedes Helper Gonality Cor. A3), Theorem H (covering families of genus $\le1$ curves at $r_0\le2$ need helper curves of genus $\ge2$; open step covered for $n\ge9$). **Break point (BP):** covering gonality of the $r_0=3$ variety with $n-5$ projective helpers exceeds $k$ ($r_0=2$) or $k(k-1)$ ($r_0=1$); only horizontal curves remain.
   *Update 2026-12-31:* [BP Horizontal](../../Wall-BP-Horizontal.md) [proof-review]: Theorem K bounds the horizontal covering gonality of $X_{n,3}$ below by $\lfloor n/2\rfloor$ (Cayley–Bacharach against $\lambda^*|\mathcal O((n-4)/2)|$, fibre condition). So (BP) at $r_0=2$ is open only for helper curves of gonality in $(n/2,n-4]$ or with paired gonal fibres. $r_0=1$ is out of reach. Horizontal (BP) follows from centered (MOG$_3$), so the two routes merge on single curves.
-  *Update 2026-12-31 (later):* [Canonical Forms](../../Wall-Canonical-Forms.md): the missing canonical forms are alternating sums of monomials $\sum{\rm sgn}(\pi)w^{\pi S}$ with $S^c$ a bipartite rigidity circuit (Theorem R). At the open step they give a generically finite canonical map for $6\le n\le11$ [exact mod p], so the RU varieties ($r_0=1,2$) are of general type there and (RU) is settled negatively for $9\le n\le11$, given canonical quotient singularities. (BP) is superseded wherever this holds. *Update (C1/C2):* circuits exist for every $n$ (D-move, §6) [proof-review]; the determinant form of the circuit forms extends the rank check to $n\le19$ [exact mod p]. Remaining uniform gap: (C2), break at lemma (W) (§7); equivariant fibrations cannot cross the diagonal $m=n-2$. *Update (C2 Induction):* at $r_0=3$, (C2) holds for every $n\ge6$ ([C2 Induction](../../Wall-C2-Induction.md), Theorem C2-3) [proof-review; base exact mod p], so $X^{\rm pr}_{3,n-5}$ is of general type for all $n$: Joint Variety §6 target 1 is decided, and Corollary 5.1 now covers the Elliptic Shifts parameters for every $n$. Still open: $r_0=1,2$ for $n\ge20$, break (RU-C2) (note §6): the column swap $\tau_{uR_1}$ supplies one of the two missing valuation directions; the other needs an anchored ratio vanishing on $\{w_{\cdot u}=w_{\cdot R_1}\}$ (the $S_{k+1}$-alternation $\Psi$ works at one level but cannot be anchored). **Wall impact (note §7):** none on the wall itself; the family side of the $r_0=3$ open step is now closed for every $n$, including the $\kappa=0$ families that Joint Families left open. *Update (Canonical Quotient):* [Canonical Quotient](../../Wall-Canonical-Quotient.md) [proof-review] removes the canonical-singularity proviso: top forms descend over rational (quotient) singularities, so Corollary G is unconditional; Joint Variety Lemma 4.1 is also proved over the exceptional locus.
+  *Update 2026-12-31.* [Canonical Forms](../../Wall-Canonical-Forms.md) gave the alternating determinants and D-move. [C2 Induction](../../Wall-C2-Induction.md) settled the three-rational-column case. [Sign Rank](../../Wall-Sign-Rank.md) [proof-review, base exact mod p] now resolves the generic finiteness question at $m=n-2$ for every $n\ge6$ and every helper subgroup. This supersedes (BP) for the covering-family question and the proposed (W), (RU-C2), (RU-C2′) routes. [Canonical Quotient](../../Wall-Canonical-Quotient.md) remains relevant to pluricanonical arguments.
 * **Audits.** [Witness Traces](../../Audit-Witness-Traces.md): T, T1–T3, Prop. 4.1 [proof-audited] (same family); T2 needs $\ge m-3$ forms (any if $m\le8$); T1: $L$ is contained in, not generated by, $B(s_i,y_i)$; the Arena E retirement now rests on Lemma V (unaudited). [Elliptic Shifts](../../Audit-Elliptic-Shifts.md): Thm 1 passes (repair R1); its only external input is finiteness of Ш$[2^\infty]$ over ℚ and $K$, which has a complete Lean proof (statement-identical, text-clean). **Theorem 1 is unconditional** (user's decision, 2026-12-23).
 * **Next (wall).** T1 and T3 end independently at the same point: extend Offset Gonality Thm 1 to moving configurations (relative $\mathcal X_b\to M_{0,n}$); pre-registered failure: low-gonality curves created at collisions (Lemma Col). Do not reopen (a)–(e), Mordell–Weil cosets, solvable-point theorems on genus $\le4$ curves, or infinite shift fields.
 

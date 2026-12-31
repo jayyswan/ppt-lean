@@ -37,10 +37,14 @@ same Mumford-pair problem over $J_1$. Open lead now: Mordell–Weil growth of
 ${\rm Jac}(c\,y^2=F)$ along admissible 2-towers landing on $W_2-2\infty$
 (§6.1). Also recheck the §6.3 LP in exact rational arithmetic.
 
-**2026-12-31 UTC · Front 4 · [No Rational Columns](../Wall-Joint-No-Rational-Columns.md) [proof-review].**
-Audit §1 (Theorem R at $r_0=0$: only step 3 of Canonical Forms' proof changes) and the domination
-$X^{\rm pr}_{r_0,k}\to X^{\rm pr}_{0,m}$ used to transfer the result to $r_0=1,2$. Open: (R0-C2), an
-induction for all $n$ using order $\ge2$ along a column diagonal; it would settle (RU-C2) too.
+**2026-12-31 UTC · Front 4 · [Sign Rank](../Wall-Sign-Rank.md) [proof-review].**
+(R0-C2) and (RU-C2) **completed** by a different specialization.
+The proposed induction in [No Rational Columns](../Wall-Joint-No-Rational-Columns.md)
+is superseded. Audit §1 first, especially radial convergence on
+every collision cluster and the finite-mass descent to resolutions.
+Then check §4's change of hub at a fixed sign point, the exception
+$m=6$ and the [direct base checks](../scripts/WALL_sign_rank.mjs).
+Do not infer that proper subfamilies are impossible.
 
 **2026-12-31 UTC · Front 4 · [Six Sections](../Wall-Six-Sections.md)
 and [Moving Rectangles](../Wall-Moving-Rectangles.md) [proof-review].**
@@ -475,4 +479,4 @@ moduli (Humbert base twist on $\overline M_{0,5}$); first a degree count to see 
 The general-type corollary now rests on canonical singularities of $\widetilde X/(N_h\rtimes S_k)$ over the exceptional locus
 (Joint Variety Lemma 4.1 audit point). Audit that before extending. Then: (C1) a uniform construction of bipartite planar
 rigidity circuits with $n$ rows, $n-2$ columns and even helper degrees (cyclic band graphs?); (C2) generic finiteness of the
-circuit forms for all $n$. *Update 2026-12-31:* (C1) proved by the D-move (note §6, audit the four sparsity cases). (C2) checked to $n=19$; uniform target is lemma (W) (note §7): independence of the block-Wronskian leading terms under scale separation of helper parameters. *Later:* (W) bypassed at $r_0=3$ by [C2 Induction](../Wall-C2-Induction.md); audit its (F1) sign bookkeeping first. For $r_0=1,2$: No-go 6.1 rules out single forms and $(Y_v+z_u)$-forms; next is (RU-C2): an anchored ratio vanishing on $\{w_{\cdot u}=w_{\cdot R_1}\}$, or admissibility chains with a hub member (C2 Induction §6). *Later:* hubs are impossible (rational degrees $\le10$) and §6.1 shows the anchored versions deplete; only (RU-C2′) (a row of degree $\ge n-4$ next to $R_2$, with the $\Psi$-structure) is left on this line. Also audit Lemma P step 3 (valuation = min over characters) and the sign computation of §1.5.
+circuit forms for all $n$. **Completed** by the D-move for existence and by [Sign Rank](../Wall-Sign-Rank.md) for generic finiteness [proof-review, base exact mod p]. The Wronskian and anchored-ratio proposals are superseded. The independent audits of Lemma P and [C2 Induction](../Wall-C2-Induction.md) (F1) remain relevant to those proofs.

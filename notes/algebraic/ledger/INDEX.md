@@ -16,18 +16,17 @@ remains sufficient. Its chain to the wall for
 $P_{\rm Alg}$ is audited at every step
 ([audit §§5–6](../Audit-Cyclic-Torsion-Frobenius.md)); producing its data is open.
 
-**Review 2026-12-31** ([Wall-Review-2026-12-31](../Wall-Review-2026-12-31.md)):
-this target, Relative Offsets with helper shifts, [Quadratic Completion](../Wall-Quadratic-Completion.md)
-and identity versions of (9) all land on one node, the $r_0=0$ quotient of the
-[Joint Variety](../Wall-Joint-Variety.md), which is of general type for $6\le n\le20$
-([No Rational Columns](../Wall-Joint-No-Rational-Columns.md), exact mod p). The set of
-admissible $a$ is the rational points of $(R_{K/\mathbb Q}H_m)/\iota$, of general type
-for $m\ge8$ [proof-review]. So **family constructions of the shifts are paused**: what is
-needed is one sporadic point per field. A proposal is on-topic only if it names an
-arithmetic source of points (Mordell–Weil growth, CM or Heegner-type). The uniform family
-node left is (R0-C2). [Cyclic Rank](../Wall-Cyclic-Rank.md) and
-[Moving Rectangles](../Wall-Moving-Rectangles.md) [proof-review] limit bounded rational
-formulas and moving families over fixed fields.
+**Family constructions are paused** following the
+[31 December review](../Wall-Review-2026-12-31.md). Seek an
+arithmetic source of an individual point, such as Mordell–Weil
+growth on the Chebyshev curves or a twist. [Common Shifts](../Wall-Common-Shifts.md)
+[proof-review] allows varying rational multipliers with a common
+residue condition. [Sign Rank](../Wall-Sign-Rank.md) [proof-review,
+base exact mod p] completes (R0-C2) and (RU-C2). At $m=n-2$
+and every $n\ge6$ the full column quotient is of general type.
+This excludes **covering** rational and elliptic families.
+Smaller images, other column counts and sporadic points need
+separate arguments.
 
 **Current as of 2026-12-31 UTC** · [Direction review](../Wall-Review-2026-12-31.md) · [Research review and route comparison](../Wall-Review-2026-12-30.md) · [Prior index through 252f9b0](INDEX-history-2026-12-30.md)
 
@@ -84,14 +83,12 @@ open. The [direct offset proof](../Wall-Global-Factors.md) uses full $P$.
    $F(8)\le1$); a $5\times4$ array gives $F(10)\le1$ ([Array Five Rows](../Wall-Array-Five-Rows.md)); rank-dependent bounds only. Route (BP): [BP Horizontal](../Wall-BP-Horizontal.md)
    excludes helper curves of gonality $\le n/2$ at $r_0=2$ (Cayley–Bacharach, generic fibres);
    open window $(n/2,n-4]$; (BP) horizontal follows from centered (MOG$_3$).
-   **[Canonical Forms](../Wall-Canonical-Forms.md):** alternating monomials from bipartite
-   rigidity circuits are canonical forms on the open-step helper varieties; their canonical map
-   is generically finite for $6\le n\le19$ [exact mod p], so Theorem C at $k=n-5$ and (RU)
-   hold there; no singularity proviso is needed and Lemma 4.1 holds ([Canonical Quotient](../Wall-Canonical-Quotient.md), [proof-review]).
-   (C1) circuits exist for all $n$ (D-move) [proof-review]. [C2 Induction](../Wall-C2-Induction.md):
-   at $r_0=3$ the map is generically finite for every $n$, so Theorem C at $k=n-5$ holds for
-   all $n$ [proof-review; base exact]. [No Rational Columns](../Wall-Joint-No-Rational-Columns.md): $r_0=0$ (strongest case) is of general type for $6\le n\le20$ [exact mod p], so (RU) holds to $n=20$; open for $n\ge21$, breaks (RU-C2), (R0-C2).
-   No part of the wall is closed by this (its §7); the family side of the $r_0=3$ open step is.
+   **General type on the diagonal.** [Sign Rank](../Wall-Sign-Rank.md)
+   applies to every subgroup of column signs and permutations,
+   including the three-rational-column open step. The [front](FRONTS/trinomial-and-PRC.md)
+   records the separate [Canonical Forms](../Wall-Canonical-Forms.md),
+   [C2 Induction](../Wall-C2-Induction.md) and
+   [quotient](../Wall-Canonical-Quotient.md) arguments.
 2. **Audit before reuse.** Check [Squarefree Trinomials §§2–6](../Wall-Squarefree-Trinomials.md)
    [proof-review] on the split pencil and the curve through the marks.
    Independently check [Global Factors §§4–6](../Wall-Global-Factors.md)
