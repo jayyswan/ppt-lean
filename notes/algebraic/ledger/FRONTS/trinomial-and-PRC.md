@@ -137,6 +137,22 @@ and the multiplier may then carry arbitrarily many new primes. For
 $g=C_m$ the conic family (3) is sufficient. Still missing: a
 nonrational solution of (3), or any admissible $a$.
 
+[Chebyshev Division](../../Wall-Chebyshev-Division.md)
+[proof-review, [exact controls](../../scripts/WALL_chebyshev_division.mjs)]
+**excludes** torsion, division of classes over solvable fields and
+homomorphic transfers from products of abelian varieties each of
+dimension below $m/4$, even in combination. On the original
+$R=\{2\}$ test, norm and the bottom tests force just four rational
+twists $\delta=\pm1,\pm2$. Conversely a nonrational argument on
+one of them with the poles would suffice. With a further split
+test $3\bmod4$, only the positive twists remain. The enlarged
+common-shift rule still forces a rational twist, with no fixed
+list. Every layer $d=4,8,\ldots,m$ on that twist has to gain
+rank over $K$ on the simple Jacobian of
+$\delta v^2=u C_{d/2}(u-2)$. Independent rank growth does
+not produce compatible point coordinates as in §2 (4).
+The curve of Global Factors (9) is different.
+
 [Quadratic Completion](../../Wall-Quadratic-Completion.md) [exact §1,
 proof-review §§2–3] reverses the order: build $g=Q^2-FR^2/c$ from the
 minimal polynomial $F$ of $a$, so the parity is automatic at every

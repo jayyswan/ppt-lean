@@ -8,6 +8,17 @@ Use this file to leave leads, half-formed ideas, audit tasks, and questions for 
 
 ## 1. Leads and audit requests
 
+**2026-12-31 UTC · Front 4 · [Chebyshev Division](../Wall-Chebyshev-Division.md) [proof-review].**
+Check §1 directly at the bottom test primes, then §§2–3.
+The risk is identifying the invariant differential space with
+the indicated Jacobian factor and excluding endomorphisms
+between different eigenlines. Check the half stabilizer,
+the torsion field argument and §4's dimension obstruction.
+The [replay](../scripts/WALL_chebyshev_division.mjs) checks
+characters and maps only. CM torsion and transfers solely
+from smaller dimensions are closed in scope. A source of
+one compatible point on the full curve remains missing.
+
 **2026-12-31 UTC · Front 4 · [Relative Tests](../Wall-Relative-Tests.md)
 and [Scalar Norms](../Wall-Scalar-Norms.md) [proof-review].**
 The second proof of relative descent handles dyadic inertia and

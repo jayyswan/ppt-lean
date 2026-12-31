@@ -8,9 +8,12 @@ Start with [Scalar Norms §1](../Wall-Scalar-Norms.md) and
 independent audit pending]. For $m=2^r$ and $n=m+1\ge5$ take a
 prescribed totally real $S_n$ input $K$. Put $C_1=X$ and
 $C_{2d}=C_d^2-2$. Construct **one nonrational $a\in K$** with
-$C_m(a)$ of even valuation at every odd finite place and poles at
-the fixed split tests of §1. The $m$ fixed real shifts would
-supply the offset settings. The global parity is open.
+poles above the fixed split tests and
+$\delta b^2=C_m(a)$ for $b\in K$ and $\delta=1,-1,2,-2$.
+[Chebyshev Division §1](../Wall-Chebyshev-Division.md) [proof-review]
+shows this is equivalent to the original even-valuation target
+off 2 with those poles. The $m$ real shifts would supply the
+offset settings. Existence is open.
 The earlier point test ([Global Factors §8.3 (9)](../Wall-Global-Factors.md#L852))
 remains sufficient. Its chain to the wall for
 $P_{\rm Alg}$ is audited at every step
@@ -18,8 +21,11 @@ $P_{\rm Alg}$ is audited at every step
 
 **Family constructions are paused** following the
 [31 December review](../Wall-Review-2026-12-31.md). Seek an
-arithmetic source of an individual point, such as Mordell–Weil
-growth on the Chebyshev curves or a twist. [Common Shifts](../Wall-Common-Shifts.md)
+arithmetic source of an individual point. [Chebyshev Division §§2–4](../Wall-Chebyshev-Division.md)
+[proof-review] excludes torsion, division of solvable-field
+points and transfers entirely from abelian varieties of
+dimension below $m/4$. The point must give new classes on
+every factor at the same twist. [Common Shifts](../Wall-Common-Shifts.md)
 [proof-review] allows varying rational multipliers with a common
 residue condition. [Sign Rank](../Wall-Sign-Rank.md) [proof-review,
 base exact mod p] completes (R0-C2) and (RU-C2). At $m=n-2$
