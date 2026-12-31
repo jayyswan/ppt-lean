@@ -116,8 +116,11 @@ Moving Gonality (D2)–(D3), and the open part is (MOG$_3^s$). The Klein
 boundary of [Wall-Loop2](../../Wall-Loop2.md) does not apply to the offset
 varieties, which are not twists of a fixed $S_n$-variety (§5).
 Global Factors §§8.2–8.3 are audited
-([audit §5](../../Audit-Cyclic-Torsion-Frobenius.md)). So the implication
-from the point test to the wall for $P_{\rm Alg}$ is audited at every step.
+([audit §5](../../Audit-Cyclic-Torsion-Frobenius.md)), and so is the
+reduction to odd-degree totally real $S_n$ inputs, Global Factors §§3–6
+([audit §6](../../Audit-Cyclic-Torsion-Frobenius.md), 2026-12-31). Only
+then is the implication from the point test to the wall for
+$P_{\rm Alg}$ audited at every step.
 
 
 **Centered MOG$_3$ via the split Jacobian (2026-12-30)** — [Humbert Arrays](../../Wall-Humbert-Arrays.md) [proof-review]. The family question is the $4\times N$ array problem $a_j+b_i=\square$ over a function field (Guy D14). $4\times4$ arrays exist parametrically (prior work), so at gonality one there are 8 honest slots with non-Möbius-constant forms (Lemma A makes non-isotriviality automatic). Through the five elliptic quotients, uniform Mordell–Lang bounds slots only by $c^{1+\text{rank}}$. **Break:** a rank-free count, i.e. (MOG$_3^s$) itself (not smaller). The adjunction heuristic fails at $3\times N$. Next: a $4\times5$ array over $\overline{\mathbb Q}(\mu)$, or route (BP).
