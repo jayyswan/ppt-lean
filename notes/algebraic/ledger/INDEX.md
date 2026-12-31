@@ -11,6 +11,10 @@ $C_{2d}=C_d^2-2$. Construct **one nonrational $a\in K$** with
 $C_m(a)$ of even valuation at every odd finite place and poles at
 the fixed split tests of §1. The $m$ fixed real shifts would
 supply the offset settings. The global parity is open.
+The earlier point test ([Global Factors §8.3 (9)](../Wall-Global-Factors.md#L852))
+remains sufficient. Its chain to the wall for
+$P_{\rm Alg}$ is audited at every step
+([audit §§5–6](../Audit-Cyclic-Torsion-Frobenius.md)); producing its data is open.
 
 Try the last quadratic step $C_{m/2}(a)^2-2$ over $K$, allowing
 the finite square classes supported above 2. A conic point still
@@ -64,6 +68,28 @@ open. The [direct offset proof](../Wall-Global-Factors.md) uses full $P$.
    [proof-review] for the limits of local tests. A real
    parameter, a point at infinity, or any fixed list of local tests is
    insufficient. [Review §4](../Wall-Review-2026-12-30.md) gives the tests.
+   **Torsion closed in scope.** [Cyclic Torsion](../Wall-Cyclic-Torsion.md)
+   [proof-audited, [audit](../Audit-Cyclic-Torsion-Frobenius.md)] excludes
+   torsion and lower-layer division as sources of the point in (9). The
+   identity (10) holds iff $[P-O]\in2\operatorname{Jac}(C)(H)$, so a class of
+   infinite order is needed. [Prescribed Frobenius](../Wall-Prescribed-Frobenius.md)
+   allows 3 inert in the target [proof-audited]. [Offset Families](../Wall-Offset-Families.md)
+   [proof-review] shows that the local tests make the point test an honest
+   $J$-point of $C$ near $(0,1)$. Families of such points are the
+   centered case of (MOG$_3$) in [Moving Gonality](../Wall-Moving-Gonality.md).
+   Open: (MOG$_3^s$), or sporadic points. [Humbert Arrays](../Wall-Humbert-Arrays.md):
+   the centered case is $4\times N$ arrays $a_j+b_i=\square$; $4\times4$ exist (prior work,
+   $F(8)\le1$); a $5\times4$ array gives $F(10)\le1$ ([Array Five Rows](../Wall-Array-Five-Rows.md)); rank-dependent bounds only. Route (BP): [BP Horizontal](../Wall-BP-Horizontal.md)
+   excludes helper curves of gonality $\le n/2$ at $r_0=2$ (Cayley–Bacharach, generic fibres);
+   open window $(n/2,n-4]$; (BP) horizontal follows from centered (MOG$_3$).
+   **[Canonical Forms](../Wall-Canonical-Forms.md):** alternating monomials from bipartite
+   rigidity circuits are canonical forms on the open-step helper varieties; their canonical map
+   is generically finite for $6\le n\le19$ [exact mod p], so Theorem C at $k=n-5$ and (RU)
+   hold there; no singularity proviso is needed and Lemma 4.1 holds ([Canonical Quotient](../Wall-Canonical-Quotient.md), [proof-review]).
+   (C1) circuits exist for all $n$ (D-move) [proof-review]. [C2 Induction](../Wall-C2-Induction.md):
+   at $r_0=3$ the map is generically finite for every $n$, so Theorem C at $k=n-5$ holds for
+   all $n$ [proof-review; base exact]. Open: $r_0=1,2$ (RU) for $n\ge20$, break (RU-C2) in its §6.
+   No part of the wall is closed by this (its §7); the family side of the $r_0=3$ open step is.
 2. **Audit before reuse.** Check [Squarefree Trinomials §§2–6](../Wall-Squarefree-Trinomials.md)
    [proof-review] on the split pencil and the curve through the marks.
    Independently check [Global Factors §§4–6](../Wall-Global-Factors.md)

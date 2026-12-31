@@ -1,0 +1,23 @@
+0 0 True 4 - 2*sqrt(3)
+0 1 True (z - I)**2*(z + I)**2/z**2
+0 2 True (-1 + sqrt(3)*I)*(z - sqrt(3)/2 + I/2)**2*(z + sqrt(3)/2 - I/2)**2/(z**2*(-1 - sqrt(3)*I))
+0 3 True (-1 - sqrt(3)*I)*(z - sqrt(3)/2 - I/2)**2*(z + sqrt(3)/2 + I/2)**2/(z**2*(-1 + sqrt(3)*I))
+1 0 True -2*sqrt(3)
+1 1 True (z - 1)**2*(z + 1)**2/z**2
+1 2 True (-1 + sqrt(3)*I)*(z - 1/2 - sqrt(3)*I/2)**2*(z + 1/2 + sqrt(3)*I/2)**2/(z**2*(-1 - sqrt(3)*I))
+1 3 True (-1 - sqrt(3)*I)*(z - 1/2 + sqrt(3)*I/2)**2*(z + 1/2 - sqrt(3)*I/2)**2/(z**2*(-1 + sqrt(3)*I))
+2 0 True -(z - 1)**2*(z + 1)**2/z**2
+2 1 True 2*sqrt(3)
+2 2 True 2*sqrt(3)*I*(z**2 - sqrt(3)/2 + I/2)**2/(z**2*(-1 - sqrt(3)*I))
+2 3 True -2*sqrt(3)*I*(z**2 - sqrt(3)/2 - I/2)**2/(z**2*(-1 + sqrt(3)*I))
+3 0 True (1 - sqrt(3)*I)*(z - 1/2 - sqrt(3)*I/2)**2*(z + 1/2 + sqrt(3)*I/2)**2/(z**2*(-1 - sqrt(3)*I))
+3 1 True -2*sqrt(3)*I*(z**2 + sqrt(3)/2 - I/2)**2/(z**2*(-1 - sqrt(3)*I))
+3 2 True 2*sqrt(3)
+3 3 True 4*sqrt(3)*I*(z**2 - I)**2/(z**2*(-1 - sqrt(3)*I)*(-1 + sqrt(3)*I))
+4 0 True (1 + sqrt(3)*I)*(z - 1/2 + sqrt(3)*I/2)**2*(z + 1/2 - sqrt(3)*I/2)**2/(z**2*(-1 + sqrt(3)*I))
+4 1 True 2*sqrt(3)*I*(z**2 + sqrt(3)/2 + I/2)**2/(z**2*(-1 + sqrt(3)*I))
+4 2 True -4*sqrt(3)*I*(z**2 + I)**2/(z**2*(-1 - sqrt(3)*I)*(-1 + sqrt(3)*I))
+4 3 True 2*sqrt(3)
+rows distinct: True  columns distinct: True
+T3/T2 nonconstant: True
+ALL SQUARES: True
