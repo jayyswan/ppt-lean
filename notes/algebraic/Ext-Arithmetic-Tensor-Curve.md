@@ -95,3 +95,67 @@ points on such $X$, and the series contains none.
 folder) for the challenge `equivariant_bsd_rank`: order at $s=1$ of each Artin-twisted $L$-function equals the multiplicity
 of $\tau$ in $A(F)\otimes\mathbb C$. The statement has no functional equation, so "root number $-1$ forces rank" still needs
 Paper VI. Not built or audited here.
+
+## 5. Toward a theory of where the points land (Arya's question, same day)
+
+Question: can the release's results or methods predict *where* the needed points lie, not only how many Jacobian points
+there are? Three layers, from solid to speculative. Running example: the INDEX target, $a\in K\setminus\mathbb Q$ with
+$C_m(a)\in\delta K^{\times2}$, i.e. a point $P=(a,\cdot)\in H_\delta(K)$, $H_\delta:\ \delta y^2=C_m(x)$, genus $g=m/2-1$.
+Write $\rho$ for the standard $(n-1)$-dimensional representation of $S_n$ attached to $K$, so that
+$\operatorname{Ind}_{S_{n-1}}^{S_n}1=1\oplus\rho$.
+
+### 5.1 A necessary L-function criterion [proof-review; inputs XII, VI, Dec 19 Ш, unrefereed]
+
+$\operatorname{Jac}(H_\delta)(K)\otimes\mathbb C=\operatorname{Jac}(H_\delta)(\mathbb Q)\otimes\mathbb C\ \oplus\ \mathbb C^{m_\rho}$, with
+$m_\rho=\operatorname{ord}_{s=1}L(\operatorname{Jac}H_\delta\otimes\rho,s)$ by XII Cor. "abelian" and finite Ш.
+
+**Proposition N.** Let $P\in H_\delta(K)$ with $x(P)$ generating $K$, and let $P_1,\dots,P_n$ be its conjugates. If
+$m_\rho=0$, then $n[P_1]-\sum_i[P_i]$ is torsion in $\operatorname{Jac}(H_\delta)$. Applying $\sigma\in S_n$ and subtracting,
+every difference $[P_i-P_j]$ is then torsion. For $g\ge2$ the points of $H_\delta$ pairwise differing by torsion form finitely
+many torsion packets (Raynaud), so only finitely many $a$ arise this way, uniformly for all $K$. Hence:
+
+> outside a finite exceptional set depending only on $(m,\delta)$, an admissible $a$ for $K$ with multiplier $\delta$ exists
+> **only if** $L(\operatorname{Jac}H_\delta\otimes\rho,s)$ vanishes at the centre.
+
+$V_\ell\operatorname{Jac}\otimes\rho$ is symplectic ⊗ orthogonal, hence symplectic, so it has a root number $w_\delta(K)=\pm1$,
+computable from local data. When $w_\delta(K)=-1$ the centre is a zero automatically (VI). When $w_\delta(K)=+1$, vanishing
+is "accidental" (the minimalist expectation is that it is rare; this is a heuristic, not a theorem).
+
+**Prediction (falsifiable).** Admissible $a$ land in the twists $\delta$ with $w_\delta(K)=-1$, apart from the finite torsion
+exceptions and rare accidental zeros. The same argument applies to the point test (9) (curve $C$, helper field $J$ in place
+of $\mathbb Q$, the relevant isotypic piece in place of $\rho$) and to each column of the Joint Variety.
+
+In genus one ($m=4$) Proposition N is an **equivalence**: a new point of $E_\delta(K)$ has $x$ generating $K$, so points exist
+iff $m_\rho\ge1$. This is the Elliptic Shifts mechanism, now with no isogeny or parity hypothesis.
+
+### 5.2 Where on the Jacobian: Chabauty–Kim [cited; implication not re-proved here]
+
+[Kim, Publ. RIMS 45 (2009)](https://arxiv.org/abs/math/0510441) shows that his Conjecture 2 on Selmer dimensions implies
+finiteness of the depth-$n$ Chabauty–Kim loci, which contain the rational points of a curve of genus $\ge2$ as zeros of
+explicit $p$-adic iterated integrals. His Observation 1 says that a fragment of Bloch–Kato implies Conjecture 2. XIII claims
+Bloch–Kato, so the release would make this "landing locus" theory unconditional for every such curve over $\mathbb Q$.
+For hyperelliptic curves over $\mathbb Q$ this was already known unconditionally
+([Ellenberg–Hast](https://arxiv.org/abs/1706.00525), solvable covers of $\mathbb P^1$). The new part would be curves that are
+not solvable covers, and points over number fields through restriction of scalars (not checked). This locates points
+inside a finite $p$-adic set. It is an upper bound, not an existence theorem.
+
+### 5.3 A dimension heuristic for whether points exist [heuristic, untested]
+
+$K$-points of $H_\delta$ are $\mathbb Q$-points of the $n$-dimensional $R_{K/\mathbb Q}H_\delta$ inside the $ng$-dimensional
+$R_{K/\mathbb Q}\operatorname{Jac}$, whose $\mathbb Q$-points have rank $r=r_{\mathbb Q}+m_\rho$. Restriction-of-scalars Chabauty
+(Siksek) applies when $r\le n(g-1)$, and the $p$-adic expected dimension $r+n-ng$ of the intersection is negative there.
+Typical $m_\rho$ is 0 or 1 (minimalist), while $n(g-1)\approx n^2/2$. So the heuristic predicts that **for typical $K$ and
+any single $\delta$, no admissible $a$ exists**. Points can occur only for $K,\delta$ with abnormally high central vanishing,
+or through the infinitely many choices of $\delta$ and helper fields $J$, whose combined count this heuristic does not
+settle. This sharpens the Review's "sporadic point" into a statement about where to look: twists with $w=-1$ and
+large analytic rank.
+
+### 5.4 What this does and does not give
+
+- It gives a **filter**: a computable necessary condition (central vanishing) and a sign test that predicts which twists can
+  carry points. A search for the INDEX target or for (9) can be restricted to $w=-1$ twists.
+- It gives **no existence**. Proposition N is one-directional for $g\ge2$, and §5.3 is negative for typical inputs.
+- First test if this is pursued (AGENTS §5.2(a), one hour): on any curve family where points have been found (the QC
+  degree-7 hits, Humbert arrays, Elliptic Shifts data), compute $w$ for the relevant twisted $L$-function and check that
+  every genuine point sits at a central zero. A point at a nonzero central value would refute Proposition N, or one of its
+  inputs.
