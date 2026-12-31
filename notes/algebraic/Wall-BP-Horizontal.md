@@ -137,6 +137,45 @@ excluded uniformly in $n$, under a stated genericity condition. A proof on the r
   curve this route needs gonality $>k(k-1)$, so it only helps if the base twist has degree of order $n^2$. A degree count first:
   $w$-degree $2n-6$ on $X_{n,4}$ suggests it does not, which would close this extension.
 
+## 7. Continuation (same day): the fibre condition, and what closing the window needs
+
+**7.1 The fibre condition is a birationality condition [proof-review].** For a curve $C$ with a degree-$c$ map $f$ and $\lambda|_C$ of
+degree $e$, let $\delta$ be the degree of $(f,\lambda|_C):C\to\mathbb P^1\times\mathbb P^1$ onto its image. Then the hypothesis of Theorem K
+holds iff $\delta=1$.
+- If $\delta=1$, a general point $x$ is the only point with its value of $(f,\lambda)$. So no other point of its $f$-fibre has its $\lambda$-value.
+- If $\delta\ge2$, every point shares its $(f,\lambda)$-value.
+
+Since both $f$ and $\lambda|_C$ factor through the image, $\delta\mid c$ and $\delta\mid e$. **So the condition holds automatically when
+$\gcd(c,e)=1$**, for instance when the gonality is prime and does not divide $\deg\lambda|_C$. Theorem K is restated: horizontal covering
+families with $(f,\lambda|_C)$ birational onto its image have $\operatorname{gon}\ge\lfloor(n-4)/2\rfloor+2$.
+
+In the paired case ($\delta\ge2$), every canonical form of $X_{n,3}$ is constant along $\lambda$-fibres (the fibres are abelian varieties
+modulo $\pm$, and $K$ is trivial on them). So Cayley–Bacharach holds automatically, and no argument through $|K_{X_{n,3}}|$ can treat
+this case. I tried passing to a quotient $X_{n,3}/\langle g\rangle$ by a fibrewise involution that preserves the curve. It fails: a single
+coordinate sign $w_{ij}\mapsto-w_{ij}$ makes the residue form anti-invariant. The cheapest anti-invariant correction $w_{ij}\cdot M$, with $M$ a
+monomial in column differences, misses the flat $A=[n]\setminus\{i\}$, $B=[3]$ by one order. Relaxing one entry makes the quotient
+uniruled (row $i$ then lies on a conic), so this was expected.
+
+**7.2 The window is a factor-two budget gap [proof-review].** Cayley–Bacharach is not limited to gonal maps. The trace argument works for
+any covering family of maps $C\to\mathbb P^1$ of fixed degree. At $r_0=2$ the helper curve carries the degree-$k$ map $\rho:B'\to\Gamma$, whose
+fibres are the $k$ helper conjugates with pairwise distinct $\lambda=t_j$. For $\rho$ the fibre condition holds, but Theorem K only says
+$k\ge a+2$, which is true. To exclude every helper curve of gonality $\le k=n-4$ by this method, one needs canonical forms of the shape
+$\eta\cdot\lambda^*H^0(\mathcal O(a'))$ with $a'\ge n-5$ on a variety through which the helper curves pass horizontally. $X_{n,3}$ gives only
+$a=(n-4)/2$, and that is sharp up to the Remark of §1. Every flat next to the vertex forces a canonical section to be a polynomial in
+column differences.
+
+**7.3 A simpler sufficient target for $r_0=2$, rational families (recorded, not new as a method).** If a resolution of
+$X^{\rm ho}_{2,n-4}$ (resp. $X^{\rm pr}_{2,n-4}$) has one nonzero canonical form, it is not uniruled. Then (RU) at $r_0=2$ for rational
+families holds outright, with no gonality window and no fibre condition. This is the canonical-form question of Joint Variety §4 at
+$r_0=2$, where no table exists yet. The $r_0=3$ projective LP already fails to reach $t=1$ in the window (Joint Variety §4: optimum
+$0.97$ at $n=9$), so polynomial certificates are not expected to give it. Like the relative-theta divisor of Joint Variety §6, it needs
+non-polynomial forms.
+
+**Status after the continuation.** The genericity condition is now explicit ($\delta=1$, automatic for $\gcd(c,e)=1$), and the paired
+case is shown out of reach of canonical forms of $X_{n,3}$. The window $(n/2,n-4]$ is a budget gap of exactly a factor two in the
+$\lambda$-degree of canonical forms. Neither is closed. Both close by the same missing object: canonical forms on the helper variety beyond
+polynomials in $w$. That object also decides Joint Variety's Theorem C at $k=n-5$. This is the convergence point of (BP), (RU) and Theorem C.
+
 ## 6. Checks
 
 Paper proofs only. Lemma 1 rests on the exact certificate `check_lemma1` of Joint Families. The sign computation for $\langle c_3\rangle$ is
