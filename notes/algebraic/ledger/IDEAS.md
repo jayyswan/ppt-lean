@@ -8,6 +8,18 @@ Use this file to leave leads, half-formed ideas, audit tasks, and questions for 
 
 ## 1. Leads and audit requests
 
+**2026-12-30 UTC · Front 4 · [Offset Families](../Wall-Offset-Families.md) [proof-review].**
+Audit Lemma R (§8.2 induction over $\mathbb Q$ with empty $T$) and the
+quadratic-point reduction to $D_t/\{\pm1\}$ (§5). The family question is
+the centered case of (MOG$_3^s$) ([Moving Gonality §4.3](../Wall-Moving-Gonality.md)).
+In the centered shape the genus-five curve of three forms has an explicit
+split Jacobian, a product of five elliptic curves (§4). That is the
+proposed entry point for the split-Jacobian proof attempt.
+*Update 2026-12-30:* attempted in [Humbert Arrays](../Wall-Humbert-Arrays.md); no smaller break
+(uniform Mordell–Lang depends on rank). Open lead: a $4\times5$ array over $\overline{\mathbb Q}(\mu)$,
+starting from Choudhry's parametric $4\times4$ families (arXiv 2508.07806). Audit request: Lemma A
+and (H3); check the CHM/Abramovich–Voloch conditional step of §5 against the sources.
+
 **2026-12-30 UTC · Front 4 · [Squarefree Trinomials](../Wall-Squarefree-Trinomials.md) [proof-review].**
 Audit §2.2 first. Check Entin's uniformity for the embedded nodal
 model, the absence of a node in the chosen divisor, and lifting
@@ -34,7 +46,8 @@ search for a finite maximum. Older items below retain their original dates.
 
 * **2026-12-29 UTC · Fronts 4–5 · [Global factors](../Wall-Global-Factors.md) [proof-review].**
   Audit the uniform local divisor lemma and the two-section
-  argument in §§4–5. The earlier priority for §8.4 is superseded
+  argument in §§4–5. *Done 2026-12-31: §§3–6 sound
+  ([audit §6](../Audit-Cyclic-Torsion-Frobenius.md)).* The earlier priority for §8.4 is superseded
   by [INDEX §3](INDEX.md). As an alternative, vary the integral generator and positive multiplier
   in (11) while preserving the single-slot and fixed-test
   arguments. For (13) the allowed cyclic fields can be
@@ -393,3 +406,15 @@ Prioritized across both Claude and Codex proofs:
 6. **Imports missing from the GitHub repo (2026-12-17).** `notes/imports/codex-2026-12/` (cited throughout the ledger, e.g. `real-points.md`, `nonic-b5.md`, `translated-offset.md`) and RA sessions S73–S123 under `notes/imports/RealAlgebraicsProject/claude/` are not on `main` or any branch. Cloud sessions therefore cannot run the queued audits (`real-points.md` §§2–4, `nonic-b5.md` §6) or Lead E. Pushing them, or sharing the local folder with cloud sessions, would unblock those audits.
 
 7. **Older PowerPoint versions and chart formulas (2026-12-22, `../../ppt-curves/PLAN-probes-screenlock.md` §4).** (a) Does a construction done in an older PowerPoint (e.g. 2003 with Microsoft Graph, where chart data markers could be dragged), with the file then opened in a current version, count as inside PowerPoint? With screenlocking it would give P-coefficient sextic graphs. (b) Is building formulas in the chart data sheet by clicking cells (no digits typed) legal? That would reach only closed-form values. **Ruled (a), 2026-12-22, Jason:** older versions count enough to test. Moot in practice: the drag works in current 365's Microsoft Graph (`../../ppt-curves/PROBE-RESULTS-batch2.md` F5). **Also ruled:** the dragged value may be idealized to any P-number even if it is stored to 3 decimals, and the trendline's floating-point fit and polyline render may be idealized as the exact interpolant. **Ruled 2026-12-22:** screen-locked drags are idealized at the pixel level (the edge is a real line, not a pixel row), because the mechanism is the cursor stopping at the boundary; a clamped Graph column drag stores the exact level of the edge (`PROBE-RESULTS-batch2.md`, F5 screen-lock). Open: making the edge coincide with a *constructed* level of Graph's axis (in-place view vs slide view mismatch at 125 % scaling). (b) not ruled. **Ruled 2026-12-22, against the end-to-end recipe:** (c) pressing exactly on a bar's end is *not* idealizable: only boundary mechanisms (cursor stopping at an edge, and the like) count as exact, not aim. Graph's drag is relative, so a press offset carries into the stored value. (d) No values may be typed anywhere: no data-sheet entries, axis bounds, plot-area or object sizes and positions. The recipe in `PROBE-RESULTS-batch2.md` (F5 end to end, consistency, video) typed all of these, so it is a demonstration of the transfer, not a legal construction. **Ruled 2026-12-22:** menu picks and spinner arrows are allowed; Graph's default sample data and its automatic axis are allowed; the Delete key is not allowed when it acts on text (clearing cells, for instance). **Ruled 2026-12-22:** snapping a shape's edge into line with a constructed shape is exact. **Update 2026-12-24 (beyond-octics):** P-coefficient **quintic** graphs already suffice for much more than the r ≤ 7 route. Under rule (R5), or equivalently one extra dial b in y = x⁵ ± x³ + bx², (D9) and (D10) hold over P in every signature, totally real included [proof-review] (`../../beyond-octics/D9-D10-quintic-graphs.md`). The F5 sextic recipe gives quintics as a special case. Open for Jason: add (R5) (or P-coefficient `poly_graph` of degree ≤ 6) to `Defs.lean`? No wall effect.
+
+**2026-12-31 UTC · Front 4 · [BP Horizontal](../Wall-BP-Horizontal.md) [proof-review].**
+Audit Theorem K: the canonical sections of Lemma 1 on $X_{n,3}/\langle c_3\rangle$ (sign of the residue form, Reid–Tai caveat) and the
+generality of all gonal-fibre points. Open lead: canonical forms on $X_{n,4}/N_h$ separating points over distinct column
+moduli (Humbert base twist on $\overline M_{0,5}$); first a degree count to see whether gonality of order $n^2$ is even possible.
+
+**2026-12-31 UTC · Front 4 · [Canonical Forms](../Wall-Canonical-Forms.md) — audit first.**
+The general-type corollary now rests on canonical singularities of $\widetilde X/(N_h\rtimes S_k)$ over the exceptional locus
+(Joint Variety Lemma 4.1 audit point). Audit that before extending. Then: (C1) a uniform construction of bipartite planar
+rigidity circuits with $n$ rows, $n-2$ columns and even helper degrees (cyclic band graphs?); (C2) generic finiteness of the
+circuit forms for all $n$. *Update 2026-12-31:* (C1) proved by the D-move (note §6, audit the four sparsity cases). (C2) checked to $n=19$; uniform target is lemma (W) (note §7): independence of the block-Wronskian leading terms under scale separation of helper parameters. *Later:* (W) bypassed at $r_0=3$ by [C2 Induction](../Wall-C2-Induction.md); audit its (F1) sign bookkeeping first. For $r_0=1,2$: No-go 6.1 rules out single forms and $(Y_v+z_u)$-forms; next is (RU-C2): an anchored ratio vanishing on $\{w_{\cdot u}=w_{\cdot R_1}\}$, or admissibility chains with a hub member (C2 Induction §6). *Later:* hubs are impossible (rational degrees $\le10$) and §6.1 shows the anchored versions deplete; only (RU-C2′) (a row of degree $\ge n-4$ next to $R_2$, with the $\Psi$-structure) is left on this line. Also audit Lemma P step 3 (valuation = min over characters) and the sign computation of §1.5.
+

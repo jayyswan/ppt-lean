@@ -102,6 +102,46 @@ All of these are **necessary conditions on restricted towers or map families** �
 
 ## 4. Results and dated proposals
 
+### 2026-12-30 UTC · Families of doubled points for the offset test
+
+[Offset Families](../../Wall-Offset-Families.md) [proof-review]. With the
+local tests of §8.3 the helper needs no list $T$, and the point test is
+exactly an honest point of $C$ over $J$ near $(0,1)$ at $S\cup T_0$.
+Such points are automatically doubled (§1). When $u$ lies in the
+index-two subfield, the test is a point of $D_t/\{\pm1\}$ over that
+subfield (§5). The family question is the centered-form case of
+**(MOG$_3$)** ([Moving Gonality §4.2](../../Wall-Moving-Gonality.md)). Its
+scalar and isotrivial cases follow from Offset Gonality Thm 1 and
+Moving Gonality (D2)–(D3), and the open part is (MOG$_3^s$). The Klein
+boundary of [Wall-Loop2](../../Wall-Loop2.md) does not apply to the offset
+varieties, which are not twists of a fixed $S_n$-variety (§5).
+Global Factors §§8.2–8.3 are audited
+([audit §5](../../Audit-Cyclic-Torsion-Frobenius.md)), and so is the
+reduction to odd-degree totally real $S_n$ inputs, Global Factors §§3–6
+([audit §6](../../Audit-Cyclic-Torsion-Frobenius.md), 2026-12-31). Only
+then is the implication from the point test to the wall for
+$P_{\rm Alg}$ audited at every step.
+
+
+**Centered MOG$_3$ via the split Jacobian (2026-12-30)** — [Humbert Arrays](../../Wall-Humbert-Arrays.md) [proof-review]. The family question is the $4\times N$ array problem $a_j+b_i=\square$ over a function field (Guy D14). $4\times4$ arrays exist parametrically (prior work), so at gonality one there are 8 honest slots with non-Möbius-constant forms (Lemma A makes non-isotriviality automatic). Through the five elliptic quotients, uniform Mordell–Lang bounds slots only by $c^{1+\text{rank}}$. **Break:** a rank-free count, i.e. (MOG$_3^s$) itself (not smaller). The adjunction heuristic fails at $3\times N$. Next: a $4\times5$ array over $\overline{\mathbb Q}(\mu)$, or route (BP).
+
+### 2026-12-30 UTC · Torsion in the cyclic offset test, and prescribed Frobenius
+
+[Cyclic Torsion](../../Wall-Cyclic-Torsion.md) [proof-audited in its scopes,
+[audit](../../Audit-Cyclic-Torsion-Frobenius.md)], [controls](../../scripts/WALL_cyclic_torsion_controls.gp)
+[exact]. In the point test of [Global Factors §8.3](../../Wall-Global-Factors.md#L852),
+torsion points and classes divisible from proper subfields of the helper
+cannot give a primitive $u$ when the helper ramifies only at primes inert
+in $K$. With 3 inert, pooled quadratic torsion settings are bounded by 18.
+**Closed in scope:** torsion and lower-layer division as sources of the
+point. **Open:** the point test itself. By 2-descent, (10) is equivalent to
+$[P-O]\in2\operatorname{Jac}(C)(H)$, which needs a class of infinite order
+([audit §2](../../Audit-Cyclic-Torsion-Frobenius.md)).
+[Prescribed Frobenius](../../Wall-Prescribed-Frobenius.md) lets the sufficient
+target for $P_{\rm Alg}$ carry any unramified local types at finitely many
+primes chosen after the degree, for example 3 inert. Its §§2.1 and 4 are
+audited in full after a second pass.
+
 ### 2026-12-30 UTC · Squarefree discriminants with real trinomial steps
 
 [Squarefree Trinomials §§1–7](../../Wall-Squarefree-Trinomials.md)
@@ -572,6 +612,8 @@ No missing root acquired; the wall status is unchanged. New proofs [proof-review
 * **Infinite bases** ([Infinite Bases](../../Wall-Infinite-Bases.md)). Scope table of every finiteness result (geometric / field-theoretic / self-limiting / arithmetic). **Theorem I:** for a non-entangled real base $B\subseteq P_{\rm Alg}$, finite or infinite, honesty over $B(s)$ ⟺ projective honesty over the configuration number field with scalar in $B^{\times2}$ (automatic if $B$ is Euclidean). Infinite shift fields are retired as a separate source. **Labelled repair:** Lemma F's reading ("at most two fixed forms on infinitely many generators") and Quadratic-Layer §3(ii) are proved for honest witnesses only; for projective witnesses the object is the union of twists $X_T$ (dimension $n$, general type for $m\ge3$), whose finiteness off the diagonal is open (Bombieri–Lang type). Decided parts: Lemma 4.2/Cor. 4.3 (bounded index support), Prop. 4.4 (finitely many genus $\le1$ curves for $m\ge7$, via Bogomolov).
 * **Fresh mechanisms** ([Fresh Mechanisms](../../Wall-Fresh-Mechanisms.md)). (a) trinomial/engine steps inside witness towers: closed (Lemma ER: every engine is linear in one dial, so free-dial families are rational, then G0); (b) special generators and (d) norm-torus/Hilbert 90: exact reformulations; (c) forms at different generators: closed inside offset crossings (Prop. C); (e) 2-adic/Pythagorean structure of $P$: **Theorem B** (Becker): wall ⟺ $P_{\rm Alg}$ hereditarily Pythagorean ⟺ $\mathrm{Gal}(P_{\rm Alg}(i))$ abelian; Lemma W (trace-form transfers are hyperbolic), Prop. J (odd $n$: honest ⟺ $R_\zeta\in2J_f(F)$; odd torsion honest). Route (e) has no leverage short of the wall. New proposal N1 (odd-torsion witnesses) has a named exact test; N2 reduces to R5; N3 closed.
 * **Lead (RU), families at $r_0\le2$** ([RU Families](../../Wall-RU-Families.md)). The named mechanism (Mordell–Weil sections of the pulled-back Legendre surface) fails: a section gives a row only if its $u$-coordinate descends to the base, and descended sections are points of a non-isotrivial curve of genus $1+2^k(k-1)\ge5$ (Prop. 5). Decided: Lemma 1 (isotrivial column curve ⇒ constant family at $r_0\ge2$), Lemma 2 (no fixed-generator family for $k_t\gamma<2^{n-3}$, every $n\ge5$; supersedes Helper Gonality Cor. A3), Theorem H (covering families of genus $\le1$ curves at $r_0\le2$ need helper curves of genus $\ge2$; open step covered for $n\ge9$). **Break point (BP):** covering gonality of the $r_0=3$ variety with $n-5$ projective helpers exceeds $k$ ($r_0=2$) or $k(k-1)$ ($r_0=1$); only horizontal curves remain.
+  *Update 2026-12-31:* [BP Horizontal](../../Wall-BP-Horizontal.md) [proof-review]: Theorem K bounds the horizontal covering gonality of $X_{n,3}$ below by $\lfloor n/2\rfloor$ (Cayley–Bacharach against $\lambda^*|\mathcal O((n-4)/2)|$, fibre condition). So (BP) at $r_0=2$ is open only for helper curves of gonality in $(n/2,n-4]$ or with paired gonal fibres. $r_0=1$ is out of reach. Horizontal (BP) follows from centered (MOG$_3$), so the two routes merge on single curves.
+  *Update 2026-12-31 (later):* [Canonical Forms](../../Wall-Canonical-Forms.md): the missing canonical forms are alternating sums of monomials $\sum{\rm sgn}(\pi)w^{\pi S}$ with $S^c$ a bipartite rigidity circuit (Theorem R). At the open step they give a generically finite canonical map for $6\le n\le11$ [exact mod p], so the RU varieties ($r_0=1,2$) are of general type there and (RU) is settled negatively for $9\le n\le11$, given canonical quotient singularities. (BP) is superseded wherever this holds. *Update (C1/C2):* circuits exist for every $n$ (D-move, §6) [proof-review]; the determinant form of the circuit forms extends the rank check to $n\le19$ [exact mod p]. Remaining uniform gap: (C2), break at lemma (W) (§7); equivariant fibrations cannot cross the diagonal $m=n-2$. *Update (C2 Induction):* at $r_0=3$, (C2) holds for every $n\ge6$ ([C2 Induction](../../Wall-C2-Induction.md), Theorem C2-3) [proof-review; base exact mod p], so $X^{\rm pr}_{3,n-5}$ is of general type for all $n$: Joint Variety §6 target 1 is decided, and Corollary 5.1 now covers the Elliptic Shifts parameters for every $n$. Still open: $r_0=1,2$ for $n\ge20$, break (RU-C2) (note §6): the column swap $\tau_{uR_1}$ supplies one of the two missing valuation directions; the other needs an anchored ratio vanishing on $\{w_{\cdot u}=w_{\cdot R_1}\}$ (the $S_{k+1}$-alternation $\Psi$ works at one level but cannot be anchored). **Wall impact (note §7):** none on the wall itself; the family side of the $r_0=3$ open step is now closed for every $n$, including the $\kappa=0$ families that Joint Families left open.
 * **Audits.** [Witness Traces](../../Audit-Witness-Traces.md): T, T1–T3, Prop. 4.1 [proof-audited] (same family); T2 needs $\ge m-3$ forms (any if $m\le8$); T1: $L$ is contained in, not generated by, $B(s_i,y_i)$; the Arena E retirement now rests on Lemma V (unaudited). [Elliptic Shifts](../../Audit-Elliptic-Shifts.md): Thm 1 passes (repair R1); its only external input is finiteness of Ш$[2^\infty]$ over ℚ and $K$, which has a complete Lean proof (statement-identical, text-clean). **Theorem 1 is unconditional** (user's decision, 2026-12-23).
 * **Next (wall).** T1 and T3 end independently at the same point: extend Offset Gonality Thm 1 to moving configurations (relative $\mathcal X_b\to M_{0,n}$); pre-registered failure: low-gonality curves created at collisions (Lemma Col). Do not reopen (a)–(e), Mordell–Weil cosets, solvable-point theorems on genus $\le4$ curves, or infinite shift fields.
 
