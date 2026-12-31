@@ -3,20 +3,31 @@
 ## Current assignment for “continue algebraic research”
 
 **Use the full PowerPoint toolkit to acquire a prescribed real algebraic root.**
-Resume the offset construction at [Global Factors §8.3, equation (9)](../Wall-Global-Factors.md#L852)
-and [the proposed test](../Wall-Review-2026-12-30.md#L117).
-Vary the integral generator $t$ of the input field $K$ together with a
-primitive, totally positive $u$ in an eligible real cyclic field $J$.
-Try to construct $w\in KJ$ with $w^2=1+ut^2$, or meet the norm test
-with its local conditions. The conjugates of $u$ would supply the
-offset settings. The chain from this point test to the wall for
-$P_{\rm Alg}$ is now audited at every step, including the reduction to
-odd-degree inputs in Global Factors §§3–6
-([audit §§5–6](../Audit-Cyclic-Torsion-Frobenius.md)). The missing step is
-producing such data.
-Extending the reduction to trinomial towers leaves that step open.
+Start with [Scalar Norms §1](../Wall-Scalar-Norms.md) and
+[Relative Tests §§1–3](../Wall-Relative-Tests.md) [proof-review,
+independent audit pending]. For $m=2^r$ and $n=m+1\ge5$ take a
+prescribed totally real $S_n$ input $K$. Put $C_1=X$ and
+$C_{2d}=C_d^2-2$. Construct **one nonrational $a\in K$** with
+$C_m(a)$ of even valuation at every odd finite place and poles at
+the fixed split tests of §1. The $m$ fixed real shifts would
+supply the offset settings. The global parity is open.
+The earlier point test ([Global Factors §8.3 (9)](../Wall-Global-Factors.md#L852))
+remains sufficient. Its chain to the wall for
+$P_{\rm Alg}$ is audited at every step
+([audit §§5–6](../Audit-Cyclic-Torsion-Frobenius.md)); producing its data is open.
 
-**Current as of 2026-12-30 UTC** · [Research review and route comparison](../Wall-Review-2026-12-30.md) · [Prior index through 252f9b0](INDEX-history-2026-12-30.md)
+Try the last quadratic step $C_{m/2}(a)^2-2$ over $K$, allowing
+the finite square classes supported above 2. A conic point still
+needs a preimage under $C_{m/2}$ in the presented field, with
+the required local behavior. The [rational pencil](../Wall-Scalar-Norms.md)
+settles cyclicity off a fixed set but also needs global parity.
+[Relative Offsets](../Wall-Relative-Offsets.md) remains available
+with moving shifts. [Cyclic Rank](../Wall-Cyclic-Rank.md) and
+[Moving Rectangles](../Wall-Moving-Rectangles.md) [proof-review]
+limit bounded rational formulas and infinitely successful
+bounded-degree families over fixed fields, respectively.
+
+**Current as of 2026-12-31 UTC** · [Research review and route comparison](../Wall-Review-2026-12-30.md) · [Prior index through 252f9b0](INDEX-history-2026-12-30.md)
 
 ## 1. Where things stand
 

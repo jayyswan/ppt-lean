@@ -8,6 +8,49 @@ Use this file to leave leads, half-formed ideas, audit tasks, and questions for 
 
 ## 1. Leads and audit requests
 
+**2026-12-31 UTC · Front 4 · [Relative Tests](../Wall-Relative-Tests.md)
+and [Scalar Norms](../Wall-Scalar-Norms.md) [proof-review].**
+The second proof of relative descent handles dyadic inertia and
+nonnormal towers, but is by the original author. Audit the
+normalized cocycle and return from the normal closure first.
+Then check extension of stabilizer signs in §3 and the independence
+of the even rows. Optimality is only for tests of the whole
+group. In Scalar Norms §1 check parity at poles and the scalar
+correction at the split primes. The main gap is (1) for one
+nonrational $a$. In §2 all collision primes must be set aside
+before choosing the split tests.
+
+**2026-12-31 UTC · Front 4 · [Common Shifts](../Wall-Common-Shifts.md) [proof-review].**
+Audit §1 first: the weighted parity rule (1), in particular the
+decomposition-group argument forcing one common root in $\mathbb F_p$.
+Then §2's gcd at unramified primes. §3 is a sufficient subfamily; the
+missing step is a nonrational solution of (3).
+
+**2026-12-31 UTC · Front 4 · [Six Sections](../Wall-Six-Sections.md)
+and [Moving Rectangles](../Wall-Moving-Rectangles.md) [proof-review].**
+Check first the chosen square root bundle on an elliptic base,
+the vertical branch components at multiple contacts and bigness
+after adding fibres. Next check extension of the simultaneous
+square cover across its missing points, and the curve of
+representatives in §4 where a parameter may have many pairs
+representing the same map. The result concerns infinitely many
+successes in a single family over fixed fields.
+
+**2026-12-31 UTC · Front 4 · [Relative Offsets](../Wall-Relative-Offsets.md)
+[proof-review].** Independently audit §1 first. Check the invariant
+class descent, including the norm correction and the local
+restriction kernel at 2. If it fails the extension to several
+ramified primes loses its justification. In §2 check numerator
+parity at a good degree-one factor and the local ratio variant.
+For [Cyclic Rank](../Wall-Cyclic-Rank.md) [proof-review] check
+§3 on the two nonmaximal orders and §4 on leading coefficients
+after a jump in degree. The separate sign-product bound does
+not need either step. [Replay](../scripts/WALL_relative_offsets.mjs)
+[exact] tests both proofs. The one-conductor square test proposed
+on 29–30 December is **superseded as the default** by the
+[broader arithmetic target](INDEX.md). The earlier test remains
+sufficient. Avoid bounded rational formulas for large orbits.
+
 **2026-12-30 UTC · Front 4 · [Offset Families](../Wall-Offset-Families.md) [proof-review].**
 Audit Lemma R (§8.2 induction over $\mathbb Q$ with empty $T$) and the
 quadratic-point reduction to $D_t/\{\pm1\}$ (§5). The family question is
@@ -417,4 +460,3 @@ The general-type corollary now rests on canonical singularities of $\widetilde X
 (Joint Variety Lemma 4.1 audit point). Audit that before extending. Then: (C1) a uniform construction of bipartite planar
 rigidity circuits with $n$ rows, $n-2$ columns and even helper degrees (cyclic band graphs?); (C2) generic finiteness of the
 circuit forms for all $n$. *Update 2026-12-31:* (C1) proved by the D-move (note §6, audit the four sparsity cases). (C2) checked to $n=19$; uniform target is lemma (W) (note §7): independence of the block-Wronskian leading terms under scale separation of helper parameters. *Later:* (W) bypassed at $r_0=3$ by [C2 Induction](../Wall-C2-Induction.md); audit its (F1) sign bookkeeping first. For $r_0=1,2$: No-go 6.1 rules out single forms and $(Y_v+z_u)$-forms; next is (RU-C2): an anchored ratio vanishing on $\{w_{\cdot u}=w_{\cdot R_1}\}$, or admissibility chains with a hub member (C2 Induction §6). *Later:* hubs are impossible (rational degrees $\le10$) and §6.1 shows the anchored versions deplete; only (RU-C2′) (a row of degree $\ge n-4$ next to $R_2$, with the $\Psi$-structure) is left on this line. Also audit Lemma P step 3 (valuation = min over characters) and the sign computation of §1.5.
-
