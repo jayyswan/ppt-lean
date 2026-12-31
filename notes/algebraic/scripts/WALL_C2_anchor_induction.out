@@ -1,0 +1,8 @@
+n=6: 307 valid anchored circuits (anchor p,q,s,s2 = (0, 1, 2, 3)), rich member found: True
+n=6: family 31, all valid+anchored: True, rank 9 of 9 -> FULL
+n=7: family 33, all valid+anchored: True, rank 11 of 11 -> FULL
+n=8: family 35, all valid+anchored: True, rank 13 of 13 -> FULL
+n=9: family 37, all valid+anchored: True, rank 15 of 15 -> FULL
+n=10: family 39, all valid+anchored: True, rank 17 of 17 -> FULL
+n=11: family 41, all valid+anchored: True, rank 19 of 19 -> FULL
+n=12: family 43, all valid+anchored: True, rank 21 of 21 -> FULL

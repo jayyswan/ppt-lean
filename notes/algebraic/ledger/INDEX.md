@@ -74,8 +74,9 @@ open. The [direct offset proof](../Wall-Global-Factors.md) uses full $P$.
    rigidity circuits are canonical forms on the open-step helper varieties; their canonical map
    is generically finite for $6\le n\le19$ [exact mod p], so Theorem C at $k=n-5$ and (RU)
    hold there, given canonical quotient singularities (Joint Variety Lemma 4.1, audit running).
-   (C1) circuits exist for all $n$ (D-move) [proof-review]. Open: (C2) generic finiteness for
-   all $n$; break point lemma (W) on block Wronskians (note §7).
+   (C1) circuits exist for all $n$ (D-move) [proof-review]. [C2 Induction](../Wall-C2-Induction.md):
+   at $r_0=3$ the map is generically finite for every $n$, so Theorem C at $k=n-5$ holds for
+   all $n$ [proof-review; base exact]. Open: $r_0=1,2$ (RU) for $n\ge20$; break in its §5.
 2. **Audit before reuse.** Check [Squarefree Trinomials §§2–6](../Wall-Squarefree-Trinomials.md)
    [proof-review] on the split pencil and the curve through the marks.
    Independently check [Global Factors §§4–6](../Wall-Global-Factors.md)

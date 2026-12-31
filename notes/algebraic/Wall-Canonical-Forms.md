@@ -150,7 +150,7 @@ $\widetilde X$ restricted to invariant forms. With canonical singularities of th
 - **(BP)** for all $n$ would follow from the all-$n$ statements below (via RU). The covering-gonality form is not needed.
 - **Uniform statements still open** (each is a clean target):
   - **(C1)** *Settled 2026-12-31:* proved for every $n\ge6$ and $r_0=1,2,3$ by the D-move (§6, Theorem C1) [proof-review; base cases exact].
-  - **(C2)** For every $n$ the circuit forms give a generically finite map. Verified to $n=19$ (§7); uniform proof breaks at lemma (W), §7.
+  - **(C2)** For every $n$ the circuit forms give a generically finite map. *$r_0=3$ settled 2026-12-31* for every $n\ge6$ by induction on the divisor $\{w_{vu}=0\}$ ([C2 Induction](Wall-C2-Induction.md)) [proof-review; base exact mod p]. $r_0=1,2$: verified to $n=19$ (§7), open beyond; break point in C2 Induction §5.
 - **Audit dependency (earliest step whose failure invalidates the chain):** canonical singularities of $\widetilde X/G$ over the exceptional
   locus (Joint Variety Lemma 4.1 audit point). Without it Theorem R still gives invariant forms on $\widetilde X$, but descent to the quotient's
   resolution may acquire poles. The discrepancy formula (2.1) is [proof-review] and is confirmed by all controls in §2.
@@ -230,7 +230,7 @@ Result (`scripts/WALL_canonical_map_rank_det.out`) [exact mod p]: **full rank fo
    would be monomials and the argument would reduce to the rational columns. But the degree count forces almost every helper to degree 4, so
    equal-size blocks occur. Inside a block the leading part of the determinant is a Wronskian-type determinant
    $\det[c_p(R_a)]_{a,\,p<b}$ of Taylor coefficients of $\prod_{i\in R_a}(1+Y_is)^{1/2}$, with block size $b\approx n$.
-   **Break (named missing lemma W):** these block Wronskians, together with the rational-column monomials, must generate a field of
+   **Break (named missing lemma W; superseded at $r_0=3$ by [C2 Induction](Wall-C2-Induction.md), which avoids it):** these block Wronskians, together with the rational-column monomials, must generate a field of
    transcendence degree $n+m-2$ over the residue field. Not proved. A proof of (W) would prove (C2) for all $n$ and, with the proviso,
    Theorem C and (RU) at $r_0\le2$ for all $n$.
 
