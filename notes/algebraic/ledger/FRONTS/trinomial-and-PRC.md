@@ -136,6 +136,11 @@ every odd-index place over $p$; at unramified $p$ this is a gcd test,
 and the multiplier may then carry arbitrarily many new primes. For
 $g=C_m$ the conic family (3) is sufficient. Still missing: a
 nonrational solution of (3), or any admissible $a$.
+[Local controls](../../scripts/WALL_common_shifts.mjs) [exact]
+compare norm correction with 584,472 weighted arrays. Over
+$\mathbb Z_5^5$ two valuation lists of five ones have opposite
+verdicts when the residues change from common to mixed. The
+ramified factor can meet a different shift to even order.
 
 [Chebyshev Division](../../Wall-Chebyshev-Division.md)
 [proof-review, [exact controls](../../scripts/WALL_chebyshev_division.mjs)]
@@ -813,18 +818,18 @@ No missing root acquired; the wall status is unchanged. New proofs [proof-review
 * [§2](../../Wall-Ampleness-Ladder.md) [proof-review]. **Prop. SP:** $C_f$ ($D\ge6$, group $\supseteq A_D$) is not dominated by modular, Shimura or Fermat curves, so no Heegner/CM supply of solvable points. With S98.1 and Offset Gonality, every known ampleness mechanism is blocked on $C_f$.
 * Recommendation (§4): attack (CV) with a governing-field mechanism. Elliptic Shifts Theorem 1 is usable: its Sha input has an external Lean proof in openai/math, `lean/OAI/NumberTheory/ShaAV/Comparator.lean`. A text audit of the import closure is clean (`scripts/EXT_lean_closure_audit.py`); not yet kernel-checked here (2026-12-22).
 
-### 2026-12-21 · The open step admits no rational or elliptic family (Claude Code)
+### 2026-12-21 · The open step admits no covering rational or elliptic family (Claude Code)
 
-* [Joint Families §§1–3](../../Wall-Joint-Families.md) [proof-review]. Forgetting the helper columns fibres $X_{n,r_0+k}/(N_h\rtimes S_k)$ over $X_{n,r_0}$ with fibre ${\rm Sym}^kD_Y$. Lemma 1: $\kappa(X_{n,3})=1$ for $n\ge5$, by a $t=1$ certificate in the $z$-differences [exact]; its Iitaka fibration is the cross-ratio $\lambda$, with abelian fibres. **Theorem U:** for $r_0\ge3$ the helper-varying variety is uniruled iff $k\ge g(D_Y)+1$ (honest: $g(C_Y)+1$). So the open step ($r_0=3$, $k=n-5$) has no rational family of solutions.
+* [Joint Families §§1–3](../../Wall-Joint-Families.md) [proof-review]. Forgetting the helper columns fibres $X_{n,r_0+k}/(N_h\rtimes S_k)$ over $X_{n,r_0}$ with fibre ${\rm Sym}^kD_Y$. Lemma 1: $\kappa(X_{n,3})=1$ for $n\ge5$, by a $t=1$ certificate in the $z$-differences [exact]; its Iitaka fibration is the cross-ratio $\lambda$, with abelian fibres. **Theorem U:** for $r_0\ge3$ the helper-varying variety is uniruled iff $k\ge g(D_Y)+1$ (honest: $g(C_Y)+1$). So the open step ($r_0=3$, $k=n-5$) has no covering rational family of solutions.
 * [§4](../../Wall-Joint-Families.md) [proof-review]. **Theorem G:** with $r_0\ge4$ rational columns the helper-varying variety is of general type for every $k\le g-1$ (subadditivity over the general-type base).
 * [§5](../../Wall-Joint-Families.md) [proof-review]. **Theorem E:** for $r_0=3$ and $k\le\min(g(D_Y)-1,2^{n-2}-n)$ there is no covering family of genus-$\le1$ curves. The images lie in the abelian fibres of $\lambda$. Every pair of rows collides along such a curve, so the $K/\mathbb C$-trace of ${\rm Jac}\,D_Y$ has codimension $\ge2^{n-2}-n+1$; function-field Mordell–Lang then contradicts density. [Script](../../scripts/WALL_joint_families.py) [exact].
-* Scope: families only; $r_0\le2$ variants and $\kappa=0$ families without elliptic curves are open. Prop. K: $\kappa\ge k+1$; $\ge\dim-4$ under $C^+_{n,m}$ (citation to check). **Assessment:** the family side of the open step is closed. What remains is individual points: degree-$k$ points on $D_Y$ as $Y$ moves in a Mordell–Weil set, a (B-ar)-type demand. Do not continue Kodaira-dimension refinements here.
+* **Superseded on the diagonal.** [Sign Rank](../../Wall-Sign-Rank.md) [proof-review, base exact mod p] covers $r_0\le2$ as well for $m=n-2$, $n\ge6$. Individual points remain open.
 
 ### 2026-12-21 · The joint generator–helper variety is of general type (Claude Code)
 
 * [Joint Variety §§1–3](../../Wall-Joint-Variety.md) [proof-review]. The simultaneous squares $w_{ij}^2=Y_i+z_j$ form a Kummer cover $X_{n,m}$ of the $K_{n,m}$ graphic arrangement. Its wonderful model has canonical singularities, and the discrepancy over the flat $L_{A,B}$ is $(a-2)(b-2)-1$. **Theorem B:** $X_{n,m}$ is of general type iff $\min(n,m)\ge4$. The proof is an exact certificate for $X_{4,4}$ plus induction by curve fibrations (Viehweg/Kollár). Projective witnesses (helper columns up to scalar, $X/N_h$): general type iff $n\ge5$. So with a fixed helper field the abelian-fibration mechanism of Elliptic Shifts Theorem 1 does not extend to a fourth form.
 * [§4](../../Wall-Joint-Variety.md) [proof-review; base cases exact]. With the helper field varying, the quotients $X/S_k$ and $X/(N_h\rtimes S_k)$ are of general type for $n\ge n_0$. In the tables $n_0^{\rm proj}=2k+3$ for $k\le12$, and $n_0\le13$ for honest squares with $k\le8$. They are uniruled for $k>g(C_Y)$ resp. $g(D_Y)$. [Script](../../scripts/WALL_joint_variety.py) [exact].
-* Scope: no covering families only (Cor. 5.1 unconditional; Cor. 5.2 `[proof-review]` via OpenAI's strong Bombieri–Lang, formerly conditional on Bombieri–Lang). Sporadic points and special subvarieties are untouched. **The open step itself, projective with $k=n-5$, is not certified:** the LP optimum is $<1$ for $9\le n\le20$. Break point: a relative-theta certificate on ${\rm Sym}^kD_Y$ (§6). The §6 route of Elliptic Shifts (row scalars) and the $S_n$ quotient are not treated.
+* Scope: no covering families only (Cor. 5.1 unconditional; Cor. 5.2 `[proof-review]` via OpenAI's strong Bombieri–Lang, formerly conditional on Bombieri–Lang). Sporadic points and special subvarieties are untouched. The LP gap at $k=n-5$ is superseded by [C2 Induction](../../Wall-C2-Induction.md) and [Sign Rank](../../Wall-Sign-Rank.md) [proof-review, base exact mod p]. The §6 route of Elliptic Shifts (row scalars) and the $S_n$ quotient are not treated.
 
 ### 2026-12-21 · Cusp engines and power-class transfer (Codex proposals, assessed)
 
