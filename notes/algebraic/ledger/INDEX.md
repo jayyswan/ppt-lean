@@ -70,6 +70,11 @@ open. The [direct offset proof](../Wall-Global-Factors.md) uses full $P$.
    $F(8)\le1$); rank-dependent bounds only. Route (BP): [BP Horizontal](../Wall-BP-Horizontal.md)
    excludes helper curves of gonality $\le n/2$ at $r_0=2$ (Cayley–Bacharach, generic fibres);
    open window $(n/2,n-4]$; (BP) horizontal follows from centered (MOG$_3$).
+   **[Canonical Forms](../Wall-Canonical-Forms.md):** alternating monomials from bipartite
+   rigidity circuits are canonical forms on the open-step helper varieties; their canonical map
+   is generically finite for $6\le n\le11$ [exact mod p], so Theorem C at $k=n-5$ and (RU)
+   hold there, given canonical quotient singularities (audit Joint Variety Lemma 4.1 first).
+   Open for all $n$: (C1) circuits exist, (C2) generic finiteness.
 2. **Audit before reuse.** Check [Squarefree Trinomials §§2–6](../Wall-Squarefree-Trinomials.md)
    [proof-review] on the split pencil and the curve through the marks.
    Independently check [Global Factors §§4–6](../Wall-Global-Factors.md)
