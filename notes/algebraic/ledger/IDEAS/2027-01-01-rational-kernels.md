@@ -33,7 +33,16 @@ degree of the $n=2$ main component is unfinished (parametrise $C_s$ first).
 
 *Update 2027-01-01 ([Partners §7](../../Wall-Rational-Kernels-Partners.md)):* the §6 emptiness came from using only
 $m=2$ terms. A 10-term partner with rational settings works for $n=2$, and $n=3$ works through positive-rank elliptic
-shift curves. The cheapest family coincides with the Reciprocal Sections simultaneous-squares route.
+shift curves. Its *cheapest family* coincides with the Reciprocal Sections simultaneous-squares route. Novelty is qualified: the generator and adaptive-shift freedoms were studied in Elliptic Shifts, Helper After Field and Count Before Searching.
 **Sharpest open step:** a generator $\theta=Xc^2$ of the input algebra and a shift $b$ with $n+1$
 $P$-points on $\{\beta:(\theta+b)(\theta+\beta)\in A^2\}$ (genus $\ge5$ for $n\ge4$). This is the current
 assignment's square-identity problem, with the generator free.
+
+*Update 2027-01-01, after the user's review ([Partners §8](../../Wall-Rational-Kernels-Partners.md)). Kept separate, not merged into the main assignment.*
+Arya's $n=4$ projective construction checked [exact]: settings lie in $\mathbb Q(\sqrt{f(q)})$, so a degree-4 test would say nothing.
+[proof-review] Within the offset class (Double Offsets Thm 7) square witnesses are forced term by term, but in the
+*crossing field*, where $Z$'s classes come free. The only geometric escape left is arc length, governed by Toolkit Escape
+`[conditional]`. The degree-5 slice gives a new $S_5$ quintic [exact, one instance].
+**Sharpest open step:** exploit the free $Z$-classes of the crossing field (twists by $\prod_S(X+b_i)$, projective multipliers)
+in a way the input-field formulation cannot, or find a primitive outside Thm 7 that accumulates without witnesses.
+A failed search would deprioritise this direction, not rule it out.

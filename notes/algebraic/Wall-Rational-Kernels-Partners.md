@@ -364,12 +364,18 @@ shifts with $\sum_jw_ju_j^{-1}=0$ in $A$. End-to-end check for $n=3$
 with the shifts $2,x(3P),x(5P),x(7P)$: the signed sum vanishes to
 $10^{-61}$ at **all three** real roots, with the same rational weights and signs
 decided at each root (same script) [exact weights, numerical check].
-So the two-slope mechanism's cheapest family **coincides with** the
-known "simultaneous squares" route (Reciprocal Sections §2, Double
+So the two-slope mechanism's **cheapest family** (not the mechanism as a
+whole, see §8) coincides with the known "simultaneous squares" route (Reciprocal Sections §2, Double
 Offsets §5, and the square identities of the
 [current assignment](ledger/INDEX/10-assignment.md)). For non-constant
 $c\in A$ the same holds with the generator $\theta=Xc^2$ in place of
 $X$. That freedom is the "move the generator" freedom of Local Sections §9.
+*Novelty is limited* (added after the user's review). Varying the generator
+is studied in [Elliptic Shifts](Wall-Elliptic-Shifts.md) and
+[Elliptic Multiples](Wall-Elliptic-Multiples.md). Shifts chosen after the
+field are studied in [Helper After Field](Wall-Helper-After-Field.md).
+Both freedoms enter the heuristic of
+[Count Before Searching](Wall-Count-Before-Searching.md).
 
 **7.5 What this gives, and where it stops.**
 * For $n\le3$ the mechanism works with rational settings. For $n=2$ the
@@ -381,8 +387,10 @@ $X$. That freedom is the "move the generator" freedom of Local Sections §9.
   are not expected. For the wall ($n\ge9$, $d\ge9$) the genus is at least
   769, and the needed points are $P$-points. This is the same open step as
   before, now identified with the known simultaneous-squares problem. The
-  free choice of the generator $\theta=Xc^2$, $c\in A$, is one extra
-  freedom, and the twists $X+b_i$ with $b_i$ chosen after $F$ are another.
+  choice of generator $\theta=Xc^2$, $c\in A$, and the twists $X+b_i$ with
+  $b_i$ chosen after $F$ are freedoms that earlier notes already studied (see above).
+  A failed search or a negative expected count for them would deprioritise
+  this family. It would not show that the freedoms can never help.
 * **The wall does not move.** The sharpest open step is $n+1$ $P$-points on
   $\{\beta:(\theta+b)(\theta+\beta)\in A^2\}$ for *some* generator
   $\theta$ of the form $Xc^2$ and some shift $b$. Equivalently: a
@@ -392,3 +400,136 @@ $X$. That freedom is the "move the generator" freedom of Local Sections §9.
   (its rank-4 multiquadratic structure predicts hyperelliptic
   quotients $y^2=\prod_{i\in S}(x+c_i)$). It no longer matters for $n=2$,
   since §7.2 avoids it.
+
+## 8. Where the individual square witnesses come from (after the user's review)
+
+The user raised three points: degree 4 is too easy once a scalar multiplier is
+allowed; the generator and shift freedoms were studied before; and the real
+question for this front is whether two independently parametrised
+offset curves can accumulate a contribution **without** individual
+square witnesses. This section answers each in turn. Rational Kernels stays a
+separate direction.
+
+### 8.1 Arya's degree-4 construction — checked [exact]
+
+*Construction (due to Arya, 2027-01-01).* For a primitive element $a$ of a quartic
+algebra $A=\mathbb Q[a]/f$, seek $v^2=\lambda(1+ua)$ with
+$v=A+Ba+a^2+ra^3$.
+
+*Check* ([script](scripts/WALL_rk_arya_quartic.py),
+[output](scripts/WALL_rk_arya_quartic.out)), for a general monic quartic
+$f=a^4+p_3a^3+p_2a^2+p_1a+p_0$:
+* The coefficients of $a^2$ and $a^3$ in $v^2$ are linear in $A$. Only the
+  $a^2$-coefficient is quadratic in $B$. The $a^3$-coefficient has $A$-coefficient
+  $2r$, so $A$ is eliminated for $r\ne0$, and a quadratic in $B$ remains. All as
+  Arya stated.
+* **Refinement:** the discriminant of that quadratic is
+  $4r^4f(1/r-p_3)$. So $B,A,\lambda,u$ lie in
+  $\mathbb Q\bigl(\sqrt{f(q)}\bigr)$ with $q=1/r-p_3\in\mathbb Q$. This is a
+  real quadratic field whenever $f(q)>0$. It lies in $P$ and is computed from the
+  coefficients alone, without the root.
+* Instance $f=a^4-4a^2+a+1$ (irreducible, four real roots). At
+  $r=-1/10,-1/50,-1/200$ one branch has $u=0.1958,\ 0.03997,\ 0.0099995$,
+  which is close to $-2r$ as Arya's expansion predicts, with $\lambda>0$. The identity
+  $v^2=\lambda(1+ua)$ is verified exactly. At $r=1/10$ both branches have $u<0$.
+
+*Meaning.* At $n=4$ projective witnesses are cheap: arbitrarily many
+positive settings $u$, each in its own real quadratic field
+$\mathbb Q(\sqrt{f(q)})$. With $X+\beta\propto1+uX$ ($u=1/\beta$) this
+feeds the Reciprocal Sections readout with weights in those fields. **A
+degree-4 test of the generator freedom is therefore uninformative**, as Arya said.
+
+### 8.2 The forcing statement [proof-review]
+
+**Proposition 3 (witnesses are forced by the offset class).** Let $Z$ and $W$ be
+drawn over $K\subseteq P$ by chains of the class of
+[Double Offsets Thms 5 and 7](Wall-Double-Offsets.md). That class covers
+rationally parametrised bases, invertible affine maps, whole-arc offsets,
+**offsets of offsets**, any number of terms and any placement. Let $p_*\in Z\cap W$,
+and let $\tilde p_Z,\tilde p_W$ be the branch points on the normalisations
+through which the crossing is taken. Then:
+1. Every radical $\sqrt{q_j}$ that survives in the chain of $W$ takes at
+   $\tilde p_W$ a value in $K(\tilde p_W)$, and likewise for $Z$. Hence
+   $$K(\tilde p_W)=K(s_*)\bigl(\sqrt{q_j(s_*)}:j\bigr),\qquad
+   K(\tilde p_Z)=K(t_*)\bigl(\sqrt{q_i^Z(t_*)}:i\bigr).$$
+2. $K(p_*)\subseteq K(\tilde p_Z)\cap K(\tilde p_W)$, with equality at
+   points that are smooth on both curves.
+
+*Proof.* The proof of Theorem 7 shows that **each** surviving radical lies in
+the image field $K(W)$ (averaging over the subgroup fixing the
+multiquadratic field isolates each singleton). A rational function on
+the curve that is regular at a branch point takes a value in that point's
+residue field. The radicals are integral over $K(s)$, so they are regular
+wherever $s$ is finite. $\square$
+
+**What is forced and what is not.** If the crossing is to carry the root,
+then $K(\tilde p_W)\supseteq K(X_*)$, and each partner radicand
+$q_j(s_*)$ must be a square in the crossing field. This is forced
+**term by term by the geometry of the offset class**. It is not an artefact of
+asking the identity to hold on the whole Galois orbit, or as functions. Those
+demands only make the settings $K$-rational. There is no "only the sum lies
+in the field" partner inside this class, because Theorem 7 puts every
+summand's radical into the function field separately. What the crossing does
+buy is that the witnesses are needed in the **crossing field**
+$K(\tilde p_Z)$, not in $A$. $Z$'s own radicals enter that field for free,
+so a partner radicand only has to lie in the square classes that $Z$
+generates (§7: twists by $\prod_{i\in S}(X+b_i)$ for any subset $S$).
+
+**Scope, and what is not covered.**
+* *Scalar multipliers transfer.* If the terms of $W$ may have settings in
+  $K(\sqrt{\lambda_j})$ with $\lambda_j\in K_{>0}$, which is legitimate in $P$, the
+  witness condition becomes $q_j(s_*)\in\lambda\,L_*^2$. The genus drops to
+  the projective value $1+(n-4)2^{n-3}$ of
+  [Local Sections §10](Wall-Local-Sections.md#L809).
+* *Singular crossings* (nodes, cusps) only replace $K(p_*)$ by the branch
+  field, which is at most a small extension. Cusp readouts such as
+  $\sum_jK_j\beta_j\gamma_j^{-3}=0$ still have individual radicals.
+* *Towers.* Settings taken from earlier crossings enlarge $K$, and the statement
+  applies with the enlarged $K$. This is the only way the class changes its
+  witness field.
+* *Outside the class:* arc-length primitives and transcendental bases. Arc
+  length of a guarded chain is additive, $\sum_jk_j\ell_{\beta_j}(s)$, so only the
+  sum enters an `arc_of_length` endpoint, which is exactly the
+  accumulation the user asked about. But the summands are elliptic integrals
+  of the second kind on different curves, and
+  [Toolkit Escape Thm A](Wall-Toolkit-Escape.md) `[conditional: Huber–Wüstholz]`
+  says one arc-length step transfers torsion and does not create it
+  (algebraic endpoints lie on level sets of exact arc-length functions or in
+  fibres over generalised Jacobians). So this route is governed by an existing
+  conditional no-go. Its break point, drawable curves with
+  $\ell$-descent arc-length differentials, is open there.
+
+**Answer to the user's question.** Within every algebraic drawing class known
+here, two independently parametrised offset curves **do not** escape
+individual square witnesses. They move them from the input field to the
+crossing field, where $Z$ supplies free classes. An escape would need a
+primitive outside the Theorem 7 class, and arc length is the only candidate;
+it is covered conditionally by Toolkit Escape. This is a scoped obstruction.
+It does not show that the freedoms can never help.
+
+### 8.3 The degree-5 analogue of §8.1 [exact]
+
+Permitted auxiliary fields: $\mathbb Q$, and real fields of the form
+$\mathbb Q(\sqrt{f(q)})$ or real radical fields not containing a root of $f$.
+For $f=a^5-a-1$ ($S_5$) and $v=A+Ba+Ca^2+a^3+ra^4$, the three conditions
+on the $a^2,a^3,a^4$ coefficients have, at $r=-1/10$ and $r=-1/7$, a
+0-dimensional fibre. Its eliminant in $B$ is an **irreducible quintic with group
+$S_5$** and one real root, and PARI `nfisisom` says it is not isomorphic to
+$\mathbb Q[a]/f$ ([Singular](scripts/WALL_rk_quintic_fibre.sing), PARI check in the
+LOG entry). So the coordinate slice that gives quadratic settings at $n=4$
+gives, at $n=5$, settings in a *new* $S_5$ quintic field, which is as hard as the input
+degree. That number is in $P$ anyway by the octic theorem, so this is evidence about
+the slice, not a no-go. The projective witness curve at $n=5$ has genus 5. Other
+slices and other auxiliary fields were not searched.
+
+### 8.4 Status
+
+Rational Kernels stays **separate and active**. What this section established:
+(i) Arya's $n=4$ construction is correct, with settings in
+$\mathbb Q(\sqrt{f(q)})$; (ii) within the offset class, witnesses are forced
+term by term, but in the crossing field; (iii) the remaining geometric escape
+is arc length, which is governed by Toolkit Escape. Sharpest open step for this
+front: a partner whose contribution enters through a primitive outside the
+Theorem 7 class (an arc-length differential of $\ell$-descent type on a
+drawable curve), or a way to use the free $Z$-classes in the crossing field
+that the input-field formulation cannot see.

@@ -1,0 +1,25 @@
+// Degree-5 analogue of Arya's quartic construction (Wall-Rational-Kernels-Partners §8.4).
+// f = a^5 - a - 1 (S5).  v = A + B a + C a^2 + a^3 + r a^4, require v^2 = lam (1 + u a) in Q[a]/f,
+// i.e. the coefficients of a^2, a^3, a^4 of v^2 vanish.  Fix r = -1/10 and r = -1/7.
+// Output: dimension, vdim (fibre degree), eliminant in B and its factorisation over Q.
+LIB "primdec.lib";
+ring R = 0,(A,B,C,a),lp;
+proc fibre(number rv) {
+  poly f = a^5 - a - 1;
+  poly v = A + B*a + C*a^2 + a^3 + rv*a^4;
+  poly w = reduce(v^2, std(ideal(f)));
+  matrix M = coef(w, a);
+  // collect coefficients of a^2, a^3, a^4
+  poly c2 = diff(diff(w,a),a)/2; c2 = subst(c2, a, 0);
+  poly c3 = diff(diff(diff(w,a),a),a)/6; c3 = subst(c3, a, 0);
+  poly c4 = diff(diff(diff(diff(w,a),a),a),a)/24; c4 = subst(c4, a, 0);
+  ideal I = c2, c3, c4;
+  ideal G = std(I);
+  "r =", rv, ": dim", dim(G) - 1, " (a is a dummy variable)";
+  ideal E = eliminate(I, A*C);
+  "eliminant in B (and dummy a):"; E;
+  "factorisation:"; factorize(E[1]);
+}
+fibre(-1/10);
+fibre(-1/7);
+quit;
