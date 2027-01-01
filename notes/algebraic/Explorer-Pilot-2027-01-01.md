@@ -1,4 +1,4 @@
-# Explorer pilot — random PowerPoint constructions, screened for hidden algebraic outputs (rule 2(c), evidence only)
+# Explorer pilot — random PowerPoint constructions and targeted period division, screened for hidden algebraic outputs (evidence only)
 
 2027-01-01 · Claude Code (Opus 5.5) · Front 5 (engines and primitives) · [numerical] evidence; no theorem
 
@@ -21,8 +21,13 @@ direction 8b in `notes/algebraic/Directions-Unconventional-2026-12-31.md` (PR 34
 - So the pilot is consistent with Toolkit Escape Theorem A and Theorem C (conditional on GPC1): chains of
   transcendental steps produce algebraic numbers only through motivic coincidences. **The wall did not move.**
 - Verdict on direction 8b: as a blind random search it is low-yield and is **paused** (kill criterion of the
-  directions note met: every detected algebraic output lies in a catalogued family). §5 says which targeted
-  variants could still be worth running.
+  directions note met: every detected algebraic output lies in a catalogued family).
+- **Targeted run (§6), added the same day.** Aimed at the one open mechanism that could let the transcendental tools
+  *create* torsion data: walking exact fractions of perimeters (and remainder-cancelling combinations of them) on
+  iterated offset-then-stretch words of an ellipse, the open node (BP) of Toolkit Escape §6. 3,077 walks; an exact
+  height-free landing test (after a control showed the lattice test alone misses most genuine torsion landings);
+  **no landing except circles, symmetry and the perimeter identity Per_d = Per_0 + 2π|d|**. Evidence for (BP) on
+  short words; the wall did not move.
 
 ## 0. Relevance gate (written before computing)
 
@@ -140,6 +145,122 @@ kind.
 - The two variants that are not blind and could still pay: (a) sample on the *special-position loci* themselves
   (e.g. start points and lengths on Legendre critical points, torsion translates as in Toolkit Escape Lemma D), where
   Theorem A (b) says algebraic outputs do occur, and look for unexpected Galois groups there; (b) the degree track:
-  aim outputs at the one-real-root degree-35 auxiliary of directions §5. Neither is started here.
+  aim outputs at the one-real-root degree-35 auxiliary of directions §5. Variant (a) in its period-division form is
+  done in §6; the Legendre-point form and (b) are not started.
 - The earlier agent's dismissal of simulation (not recorded in the repo) is consistent with this outcome; the
   structural reason is Toolkit Escape §2–4 plus R6 §3 (chains add numbers, not equation shapes).
+
+---
+
+## 6. Targeted run: division of perimeters on offset-then-stretch words (added later on 2027-01-01, at Arya's request)
+
+Arya asked for more effort, with setups that exploit a hypothesis of special structure. The blind pilot cannot
+hit special position (§4), so this run puts every construction there by design.
+
+### 6.1 Hypothesis and relevance gate
+
+*Special structure.* [Toolkit Escape §0](Wall-Toolkit-Escape.md) pre-registered one positive mechanism for
+creating torsion data with the transcendental tools: **remainder-cancelling division of periods.** Walk a rational
+fraction of a perimeter, (k/ℓ)·Per, or a combination of several perimeters, with `arc_of_length`. If the arc-length
+differential *descends along [ℓ]* on an elliptic quotient of the speed cover (Lemma D's identity), the walk lands on
+a torsion translate of the start point, which is an algebraic point with ℓ-division data. Theorem B
+[proof-review] rules this out for base curves, their affine images and one offset (bounded deg f). The open node
+is §6 (BP) there: iterated offset-then-affine words, whose speed covers have growing genus and whose deg f grows.
+Lemma D needs deg f ≥ ℓ² − 1, i.e. 8 for ℓ = 3 and 24 for ℓ = 5; descent at ℓ = 2, 3 is solvable and harmless
+for the wall, but finding it would show that iterated words do reach the descent identity, which is the
+structural fact (BP) asks for.
+
+*Uniform statement.* (BP) in Toolkit Escape §6: no drawable curve has an ℓ-descent arc-length differential. This
+run is a counterexample search for it at small ℓ and short words (rule 2, first bullet).
+
+*Outcomes.* A landing that no symmetry explains, on a word not covered by Theorem B: the descent identity occurs
+on drawable iterated words. That would reopen the period-division route to (T) and revise PLAN-wall §4's
+"no escape" premise. No such landing: evidence that (BP) holds for short words, with the scope below.
+
+*Time box.* About 2.5 hours on 4 cores (raised from the one-hour default at Arya's request).
+
+### 6.2 Setup
+
+Script [`scripts/EXPLORER_period_division.py`](scripts/EXPLORER_period_division.py); classifier
+[`scripts/EXPLORER_period_division_classify.py`](scripts/EXPLORER_period_division_classify.py); output
+[`scripts/EXPLORER_period_division_2027-01-01.out`](scripts/EXPLORER_period_division_2027-01-01.out).
+
+- *Curves.* Ellipse (a cos t, b sin t) with small rational a, b, followed by a word of rational linear maps
+  (`rotate` + `scale_x/y` give every rational matrix) and offsets by small rational d, kept regular
+  (1 − dκ > 0.2 on a 400-point grid). Kinds: **new** words (2–4 operations containing an offset followed by a
+  linear map); **long** words (3–4 offset-then-linear pairs, ℓ = 3 only, aimed at deg f ≥ 8); **thmB** words
+  (linear map then one offset) and plain **ellipses** as negative controls; **circles** as positive controls.
+- *Speed, exactly.* After a word the velocity is φ(t)·M e′(t), with M the product of the linear maps and φ the
+  product of offset factors 1 − dκ, where κ = det M · ab / (φ |M e′|³) at the time of the offset. So the speed is an
+  explicit algebraic function of (cos t, sin t); no symbolic algebra or numerical differentiation is involved.
+- *Lengths.* Perimeters by the trapezoid rule on the period (spectrally accurate, doubled until stable at 330
+  digits). λ = Σ_j (k_j/ℓ)·Per_j (+ m·π/ℓ), where Per_j runs over the perimeter of the word and of every word
+  obtained by deleting some offsets (all drawable closed curves, so all λ are constructible), and π enters because
+  an offset changes a perimeter by 2π|d|. The first trial of each word is a single fraction k/ℓ·Per; the next two
+  use random combinations (the "remainder-cancelling" couplings M1, M3).
+- *Start points.* Base parameter with cos t₀ ∈ {1, 0, 3/5, 5/13, −3/5, 8/17, −7/25} (constructible points).
+- *Test.* The endpoint is algebraic iff cos t₁ is (the word map is algebraic over ℚ). Newton with rising precision
+  gives t₁ to about 300 digits; two lattice tests (flint LLL): degree ≤ 24 with coefficients < 10¹¹, and degree ≤ 12
+  with coefficients < 10²², residual < 10⁻²⁵⁰; the relation is reduced to its irreducible factor.
+
+### 6.3 Results
+
+Two runs, 2027-01-01 (about 3.5 core-hours in all):
+
+- **Run A** (01:56–02:50 UTC, 330 digits, lattice test only): 532 walks. Output
+  [`EXPLORER_period_division_runA_2027-01-01.out`](scripts/EXPLORER_period_division_runA_2027-01-01.out).
+- **Sensitivity check** ([`EXPLORER_torsion_control.py`](scripts/EXPLORER_torsion_control.py) →
+  [`.out`](scripts/EXPLORER_torsion_control.out)). On an ellipse, walking k/ℓ of the period of the *holomorphic*
+  differential dt/w lands exactly on a torsion translate, so the endpoint is algebraic. The lattice test detected
+  **only 3 of 11** such landings (all ℓ = 3, degree 8, coefficients ≈ 10¹³); it missed every ℓ = 5 case and most
+  ℓ = 3 cases, because the heights are larger than it can see. So run A alone is weak evidence.
+- **Run B** (about 70 minutes on 4 cores, stopped early when memory ran out; one worker was killed by the kernel and
+  its saved records are kept): 100 digits, plus an **exact translate test** that does not depend on heights. For
+  every linear part M occurring in the word (identity and every prefix product), E_M: w² = |M e′(t)|² is an elliptic
+  curve through which the speed factors, and dt/|M e′| is its holomorphic differential. The endpoint is the torsion
+  translate R + t_{j/m} on E_M exactly when U = ∫_{t₀}^{t₁} dt/|M e′| is j/m times the real period; the test checks
+  this to 40 digits for every m ≤ 60. It catches the holomorphic control landings that the lattice missed, and it
+  flagged every circle control (621 of 621). Output
+  [`EXPLORER_period_division_runB_2027-01-01.out`](scripts/EXPLORER_period_division_runB_2027-01-01.out).
+
+| | run A | run B |
+| --- | --- | --- |
+| walks | 532 | 2,545 |
+| circle controls | 141 | 621 (all detected by the translate test) |
+| non-circle walks with ℓ ∈ {3, 5} | 287 | 1,395 |
+| … on new words / long words / Theorem B words / plain ellipses | 134 / 17 / 37 / 99 | 800 / 121 / 105 / 369 |
+| non-circle walks with a combination λ (more than one perimeter or π) | 101 | 546 |
+| landings (translate or lattice) | 197 | 948 |
+| landings not explained by circles or symmetry | **0** | **0** |
+
+Every landing falls into one of four classes, listed in the `.out` files walk by walk:
+
+- **C, circles** (words on a circle with similarities only are circles): rotation by 2πk/ℓ. Positive control.
+- **S2, half perimeter**: linear maps and offsets commute with the central symmetry, so every word is centrally
+  symmetric and half the perimeter ends at the antipode. Positive control (ℓ = 2, 4).
+- **S4, quarter perimeter** from a vertex of a word without rotation or shear: ends at the next vertex.
+- **Z, perimeter identity**: a combination λ that equals 0, the full perimeter or half of it because an offset by d
+  changes a perimeter by exactly 2π|d| (e.g. 2/3·Per + 1/3·Per_sub + π/3 = Per when Per_sub = Per − π). A check of
+  that identity, not a landing.
+
+No walk on a plain ellipse or a Theorem B word landed with ℓ = 3 or 5, as Theorem B predicts, and no walk on a new or
+long word did either.
+
+### 6.4 What this says
+
+- **Nothing against (BP).** On 1,395 targeted walks (run B), including 921 on offset-then-stretch words that
+  Theorem B does not cover and 546 remainder-cancelling combinations of perimeters, no walk landed on a torsion
+  translate of any of the word's elliptic curves E_M, for any torsion order up to 60, except by circles or symmetry.
+  This is [numerical] evidence that short iterated words do not reach the ℓ-descent identity of Lemma D.
+- **Scope.** Words of at most 4 operations (long words: 3–4 offset/stretch pairs), rational data of small height,
+  start points with rational cosine, ℓ ∈ {2, 3, 4, 5} (run B tests every order m ≤ 60 once the walk is done). The
+  exact test sees landings on the curves E_M only. A landing in another quotient of the speed cover's Jacobian
+  (the genus ≥ 2 parts, or the elliptic quotients of the products |M e′||M′ e′|) would only be caught by the lattice
+  test, whose reach is small (degree ≤ 6 with coefficients < 10⁸ in run B). Lemma D needs deg f ≥ 8 at ℓ = 3 and
+  ≥ 120 at ℓ = 11, and words this short may simply be below the needed degree; the run says nothing about long
+  words of the size (BP) needs.
+- **What would strengthen it.** A genus-g version of Theorem B (listed as open in Toolkit Escape §6) would turn this
+  into a proof for bounded words; the data say the statement is worth attempting. A run on the other quotients
+  needs their explicit equations (the products σ_M σ_{M′} give genus-3 covers with an involution) and is the next
+  step if the simulation line is continued.
+- **Wall impact: none.** (BP) stays open, now with evidence on its side for short words.

@@ -1,0 +1,12 @@
+a=1.333 b=1.5 l=5 k=3 start cos=-7/25 -> NOT DETECTED
+a=1.0 b=2.5 l=3 k=1 start cos=5/13 -> degree 8, max coeff 10^13.5
+a=2.0 b=0.6667 l=3 k=1 start cos=8/17 -> NOT DETECTED
+a=0.75 b=2.0 l=5 k=2 start cos=3/5 -> NOT DETECTED
+a=0.5 b=0.3333 l=3 k=1 start cos=8/17 -> NOT DETECTED
+a=3.0 b=2.0 l=3 k=2 start cos=5/13 -> degree 8, max coeff 10^12.2
+a=3.0 b=1.0 l=3 k=1 start cos=5/13 -> degree 8, max coeff 10^13.4
+a=1.5 b=0.6667 l=3 k=1 start cos=5/13 -> NOT DETECTED
+a=0.5 b=0.3333 l=3 k=1 start cos=-3/5 -> NOT DETECTED
+a=0.3333 b=3.0 l=3 k=2 start cos=3/5 -> NOT DETECTED
+a=0.6667 b=1.5 l=5 k=1 start cos=-7/25 -> NOT DETECTED
+detected 3 of 11 torsion landings
