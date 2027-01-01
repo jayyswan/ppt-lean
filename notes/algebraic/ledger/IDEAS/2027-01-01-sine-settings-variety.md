@@ -23,3 +23,11 @@ canonical class and proves it big for $p\ge4$. General type of every
 $W_N$, $N\ge5$, follows from (Can5), canonical singularities of the
 normalized $W_5$. (Can5) is proved on the binomial-square curve and open
 at excess strata. Step (2) is open: start with the excess strata of §5.
+
+**Way around (same day).** [Sine Way Around](../../Wall-Sine-Way-Around.md):
+general type excludes covering families only. Unordered settings are
+rational (Prop. A). Engine curves (Lemma E) have dense $P$-points and
+unbounded gonality, so they escape Special Curves Theorems Q and G.
+Open test: a non-isotrivial map from an engine curve into $Y^f$ or $W_K$.
+Rational and elliptic curves are expected to be isotrivial or degenerate
+(Brownawell–Masser heuristic, §4). Prove that first.
