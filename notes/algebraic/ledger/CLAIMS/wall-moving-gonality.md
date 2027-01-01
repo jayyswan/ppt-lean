@@ -1,0 +1,9 @@
+# Wall-Moving-Gonality (Thm N, Prop D, Lemma C)
+
+- **Field / scope:** Geometric (over $\bar k$); the $kP$ slots are not Galois conjugate, so no family for a prescribed $K$ is claimed. Failure is global (Mordell–Weil), not at collisions. Family node of Arena B now reads (MOG$_3$; $F$) (three honest forms on $\operatorname{gon}C<F(n)$ are Möbius-constant), threshold three sharp; break point (MOG$_3^s$): section count uniform in the number of singular fibres. Full $P$.
+- **Tag:** [proof-review] (2026-12-23); [exact] `notes/algebraic/scripts/WALL_moving_gonality.py`; infinite order by specialisation `scripts/WALL_moving_gonality.gp` (PARI); §4.3 citations: Caporaso 2002 checked 2026-12-30 (Thm 2.1 is $N(q,g,d)$ in the modular degree $d$, independent of the number of singular fibres, so (MOG$_3^s$) reads "uniform in $d$"; IDEAS 2026-12-30); Szpiro, Esnault–Viehweg still to check
+- **Source:** notes/algebraic/Wall-Moving-Gonality.md
+
+(N) The relative version of Offset Gonality Thm 1 over a moving configuration is false for $b\le4$: over $\mathbb P^1$, for every $n$, non-isotrivial configurations with (N1) one constant honest form ($s=(u-u^{-1})/2$), (N2) two honest positive definite forms $X^2+1$, $X^2+\lambda(\mu)$, one moving (Mordell–Weil multiples on an elliptic curve over $\mathbb Q(\mu)$); (N3) over $\mathbb Q(\lambda)$, square slots $Y=s^2$ with (T1) honest for the degree-2 helper $t=a+\sqrt\lambda$, so the Helper Gonality §6 bound fails at $k_t=2$ for every $n$. (D) Honest forms: $J\le2$ no bound on $n$; $J\ge3$ and forms not Möbius-constant: finitely many slots per family (Manin–Grauert); forms constant up to $\mu$, configuration not Möbius-constant: $\operatorname{gon}C\ge2^{J-3}$. (C) Coupled slots through $\tau$ freeze to slots pulled back from the $\tau$-curve.
+
+<!-- migrated from CLAIMS.md line 337 -->

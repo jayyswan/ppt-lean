@@ -1,0 +1,5 @@
+# 2026-12-22 · Reorientation, Wall-Review-2026-12-22
+
+**2026-12-22 · Reorientation, [Wall-Review-2026-12-22](../../Wall-Review-2026-12-22.md) (Jason asked whether sessions are on track).** Next sessions in order: **R-d** audit Entry-Steps Thm A, Thm C, Prop. 3.2 (the audit items in [the Entry Steps entry](2026-12-22-offset-line-r5-entry-steps.md)); **R-b** R5 from Entry-Steps Thm C, i.e. a monotone invariant across root-free entries, first item (R5-dir); **R-c** one session on the quadratic layer of the offset line (shifts chosen after $s$, $q$ varying, $\ge n-3$ forms?), then stop or continue; **R-e** R4 of the 2026-12-19 review once. **Paused:** the R5 per-engine one-step exclusions ((c″), (ES-s)); they now fail the §0.1 exception-shaving clause unless done as a labelled repair. **Do not** add method no-gos at (HJ) unless they settle (HJ). The [Engine S Conductor audit items](2026-12-22-r5-line-engine-s-conductor.md) stay valid as an audit of a repair (S94.4), at low priority.
+
+<!-- migrated from IDEAS.md line 265 -->

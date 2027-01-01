@@ -1,0 +1,9 @@
+# Wall-Tschirnhaus-Stable (Lemma 1, Lemma 2, Thm SR, Lemma 3–4, Thm Q, Thm C)
+
+- **Field / scope:** $P$, engines $x^D=$ quadratic/cubic, one step, Hilbert-generic fibres of pencils on curves of bounded degree; $E_{D,d}$ finite per $d$, not uniform in $d$; $D=7$ ($m=2$), $D=8,9$ ($m=3$) not covered; pencils of degree $>c_m+1$ on non-stable curves not covered
+- **Tag:** `[proof-review]`; Lemma 1 also `[exact]` (Gröbner, 4 small cases); numbers `[exact]`; cites BDELU arXiv:1511.01359 Def 1.1, Thm 1.10, Cor 1.11 (statements read), Grothendieck–Lefschetz, Harris–Mumford admissible covers, Loop3 citations
+- **Source:** `notes/algebraic/Wall-Tschirnhaus-Stable.md`; `scripts/WALL_tschirnhaus_stable.py` (+ `_out.txt`)
+
+(1) $V_{D-m-1}=\{e_1=\dots=e_{D-m-1}=0\}\subset\mathbb P^{D-1}$ is a smooth irreducible complete intersection for every $m<D$; $K_V=\mathcal O(c_m)$, $c_m=k(k+1)/2-D$; $\operatorname{cov.gon}(V)\ge c_m+2$. (2) $A_D$-stable surfaces in $V_{D-4}$ lie in $|\mathcal O(e)|^{A_D}$ with $e\ge D-3$; canonical ones have cov.gon $\ge c_3+e+2$. (SR) For a closed $S_D$-invariant property $\mathcal P$ of curves of degree $\le d$: a curve of $V_f$ over a field in $\mathbb Q^{[D]}$ with $\mathcal P$ is, unless $N_f\subseteq\tilde\kappa\mathbb Q^{[D]}$ (finitely many targets), $A_D$-stable or in an irreducible $A_D$-stable $\mathcal P$-family covering an $A_D$-stable subvariety of dim $\ge2$; rigid non-stable curves serve finitely many targets. (Q) $m=2$, $D\ge8$: outside a finite set $E_{D,d}$, no curve of degree $\le d$ in $V_f$ over an $\mathfrak S_D$-field has a pencil of degree $<D$ over it; pencils with $\mathfrak S_D$-monodromy of degree $\le c_2+1$ only via (GP$_0''$) on finitely many fixed $A_D$-curves. (C) $m=3$, $D\ge10$: same, except via non-canonical $A_D$-stable surfaces covered by curves of gonality $<D$ (break point (c$'$))
+
+<!-- migrated from CLAIMS.md line 277 -->

@@ -1,0 +1,7 @@
+# 2026-12-22 · After R-d and R-c (Audit, Quadratic Layer)
+
+**2026-12-22 · After R-d and R-c ([Audit](../../Audit-Entry-Steps-Odd-Towers.md), [Quadratic Layer](../../Wall-Quadratic-Layer.md)).** The audit passed; R-c is stopped. **Next: Arena E.** Open audit item: Elliptic Shifts Thm 1, non-Lean parts.
+- *Lead for Arena E, trinomials (unchecked sketch; under the §0.1 exception-shaving clause it counts only if it settles a named route).* For $g=x^m+ax+b$ over $B\subseteq P$, put $u=a^m/b^{m-1}$. Suppose some prime of $\hat B'$ not dividing $m$ has $v(u)>0$ and $\gcd(v(u),m)=1$. Then the Newton polygon of $y^m+uy+u$ is one segment, so inertia gives an $m$-cycle in $H$. Primitive groups with a regular cyclic subgroup (Jones 2002, CFSG) have no $A_n$ quotient for $n\ge9$ except natural $A_n$. Going down through block systems (Lemma 3.1) should force a level with the natural $A_n$ action, and then Thm C(2) over that level's base gives a root. So a trinomial root-free entry would need $u$ without such primes. The kernel-case recursion is **not checked**.
+- *Pointer.* A root-free entry at dial value $u_0$ is a $B$-point of the $N$-twist of the $A_n$-cover $Y_\pi\to X_H$ of the engine's Hurwitz quotient (Entry-Steps §5 anticipates this). So Arena E is also a points-on-explicit-curves problem over $P$-fields. A session should name a positive construction before writing down any more of these loci.
+
+<!-- migrated from IDEAS.md line 259 -->

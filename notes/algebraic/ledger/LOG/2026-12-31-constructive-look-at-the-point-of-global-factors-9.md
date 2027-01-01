@@ -1,0 +1,8 @@
+# 2026-12-31 · Claude Code (Opus 5.5) · Front 4 · constructive look at the point of Global Factors (9)–(12)
+
+- Coordinator (relaying Arya): weight work that could produce the point over P. Sanity check against `Pptc/Defs.lean`: P is the full PowerPoint toolkit (ellipses, polynomial graphs ≤6, Béziers, power/sine/exp curves, affine maps, crossings, arc length, bounding boxes); the offset route of Global Factors §§7–8 is a full-P construction and on track.
+- Relaxation tested on paper: let each metric carry a rational multiplier, i.e. ask for rational u_j with 1+u_j t² ∈ Q^×K^{×2} (witness in K(√d_j), d_j ≡ D_t(u_j)); by Global Factors §8.2 (base case over K) this is decided by valuations plus local squares at 2 and T, with no helper field. Verdict: **not new.** It is the all-rational-column case of Joint Variety X_{n,m}/N_h (Theorem B^proj, general type), equivalently n+1 trivial-class points on one Humbert-type curve of genus 2^{n-3}(n-4)+1 (cf. Humbert-class-search.md §1, where a quintic has exactly two such points). Only sporadic points could supply it. Do not reopen.
+- Side lemma [proof-review, sketch only, not written up]: for u in a field F and any 2-extension F'/F, identity (10) in KF' forces v_p(D(u)) even at every good prime of F (at such a prime the slot prime is unique of degree 1 and the other primes above p see the same ramification). So adjoining √D(u) after choosing u never helps; this refines the remark after Global Factors (8) and Solvable Points Lemma 3.2.
+- No computation run. Next: (RU-C2′) per the coordinator's fallback, time-boxed.
+
+<!-- migrated from LOG/2026-12.md line 1434 -->
