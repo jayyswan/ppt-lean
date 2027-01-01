@@ -1,0 +1,7 @@
+# Rational Kernels: an $n=2$ merging partner with settings in $P$, and the degree bound of the method (2027-01-01)
+
+- **Field / scope:** $F=X^2-6X+7$, $Z=V_2+h_2V_3$, $s=t(1+\omega)$. Shifts, multipliers and $\kappa_j$ lie in the compositum $K$ of seven $S_4$ quartic fields (real points, so in $L\subseteq P$), with $\sqrt2\notin K$. The drawn weights lie in $K(\sqrt{e_j})\subseteq L$. Validation only: $X_*$ is solvable. The bound (Prop 11.3) concerns plane-section constructions on projective witness curves.
+- **Tag:** Construction [exact] (PARI Galois groups, discriminant classes) + [numerical, 60 digits] crossing at $10^{-59}$, determinant $-0.136$, genuinely two-term; field argument "quadratic subfields of the compositum come from the discriminants" [proof-review]; Prop 11.3 [proof-review]. Script `notes/algebraic/scripts/WALL_rk_merging_partner.py`.
+- **Source:** [Rational Kernels Partners §11.3](../../Wall-Rational-Kernels-Partners.md)
+
+Plane sections of the genus-1 projective witness curve (two quadrics in $\mathbb P^3$) give points over solvable quartic fields. Seven of them give a merging partner whose weights solve a Galois-stable $8\times8$ system over $K$. No rational point was found on that curve for twelve choices of $(P,Q)$. For general $d=\deg_Ks_*^2$ the sections have degree $2^{d-2}$, minus at most about $d$ absorbed points. So the method gives settings of degree $\le8$ only for $d\le5$, far below the $d\ge9$ that Proposition 2 requires.

@@ -64,3 +64,11 @@ nothing accumulates across classes that are independent over $K_1$.
 **Sharpest open step for the front:** the cases outside that scope: singular crossings (branch fields differ), non-symmetric placements
 ($K_1$ may contain $t$-classes), and arc length over chains. Also open: a main-component partner with settings in a known subfield of $P$
 (it needs 6 points on one genus-5 curve for fixed $s$).
+
+*Update 2027-01-01 ([Partners §11](../../Wall-Rational-Kernels-Partners.md), at Arya's request).* [proof-review] Any placement and nested offsets: at smooth
+crossings every radical is forced into $L_*$, radical by radical ([claim](../CLAIMS/rational-kernels-general-placement-witnesses.md)). Witness-free means
+a rational curve through the orbit (the original kernel problem). Singular crossings relax only to the branch field. Conjugate-branch nodes with
+$v\in K_0$ give one extra class and axis readouts. An $n=2$ merging partner with settings in $L\subseteq P$ was built from $S_4$ plane sections
+([claim](../CLAIMS/rational-kernels-merging-partner-in-p.md)). The method is capped at $d\le5$.
+**Sharpest open steps:** nodes with $v\notin K_0\langle t,\rho_i\rangle$; points with $\ge3$ branches; drawable high-degree rational kernels through the
+Galois orbit; arc-length chains (Toolkit Escape (C), conditional only).

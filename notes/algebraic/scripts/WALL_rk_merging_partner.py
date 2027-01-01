@@ -1,0 +1,183 @@
+"""A merging (main-component) n = 2 partner with settings in P: Wall-Rational-Kernels-Partners.md §11.2.
+2027-01-01, Claude.
+
+F = X^2-6X+7 (X* = 3+sqrt2), Z = V_2(t) + h2 V_3(t), partner slope s = t(P + Q omega), omega = rho1 rho2,
+so K1 = K0(omega) merges both classes (Thm 10.1).  Witness condition per term (projective form):
+    w_j^2 = e_j (s^2 + beta_j)(X+2),   w_j in K1 (x) F_j,   e_j, beta_j in F_j.
+In w-space P^3 this is the genus-1 curve C = {Q1 = Q2 = 0} (two quadrics, Local Sections §10 projective
+genus at d = 4).  A rational plane meets C in 4 points over a quartic field F_j (Galois group <= S4,
+solvable, so real points lie in L, a subfield of P).  Seven planes give seven terms; the weights k_j and h2
+solve an 8x8 linear system over the compositum K = F_1...F_7 (unique solution, so in K).
+Checks [exact where stated, numerical at 60 digits]: Galois groups and discriminant classes of the F_j
+(sqrt2 not in K, classes 2,7,23,34 not hit), the crossing at all four sibling points, transversality.
+"""
+import sympy as sp
+import mpmath as mp
+import cypari2
+import itertools
+mp.mp.dps = 60
+pari = cypari2.Pari()
+pari.allocatemem(10**9)
+z = sp.Symbol('z')
+MZ = z**4 - 64 * z**2 + 782
+r2 = (z**2 - 32) / 11
+X = 3 + r2
+Pp, Qq = 1, 1                       # P = 1, Q = 1  (s = t(1 + omega))
+w = sp.symbols('w0:4')
+basis = [1, r2, z, z * r2]          # Q-basis of K1: 1, sqrt2, z, z sqrt2
+
+
+def red(e):
+    return sp.Poly(sp.expand(e), z).rem(sp.Poly(MZ, z)).as_expr()
+
+
+def coords(e):
+    """coordinates of e in the basis 1, z, z^2, z^3"""
+    p = sp.Poly(red(e), z)
+    return [sp.nsimplify(p.coeff_monomial(z**k)) for k in range(4)]
+
+
+def inverse(e):
+    d = sp.symbols('d0:4')
+    x = sum(d[k] * z**k for k in range(4))
+    sol = sp.solve(coords(x * e - 1), d, dict=True)[0]
+    return sp.expand(x.subs(sol))
+
+
+omega = inverse(z)
+s2 = red(X * (Pp + Qq * omega)**2)
+ixp2 = inverse(X + 2)
+W = sum(w[k] * basis[k] for k in range(4))
+v = coords(red(sp.expand(W**2) * ixp2))          # quadratic forms
+sig = coords(s2)
+one = [1, 0, 0, 0]
+# two linear forms vanishing on span(one, sig)
+M = sp.Matrix([one, sig])
+ann = M.nullspace()
+Q1 = sp.expand(sum(ann[0][k] * v[k] for k in range(4)))
+Q2 = sp.expand(sum(ann[1][k] * v[k] for k in range(4)))
+
+
+def e_beta(wv):
+    """given numeric w (in the basis 1, sqrt2, z, z sqrt2) return e, beta with v = e s^2 + e beta"""
+    vv = [complex(sp.N(c.subs(dict(zip(w, wv))), 40)) for c in v]
+    return None
+
+
+planes = [(1, 0, 0), (0, 1, 0), (0, 0, 1), (1, 1, 0), (1, 0, 1), (0, 1, 1), (1, -1, 0), (1, 0, -1), (2, 1, 0),
+          (1, 2, 0), (0, 1, -1), (1, 1, 1), (2, 0, 1), (1, -1, 1)]
+u = sp.Symbol('u')
+terms = []
+discs = []
+for (a, b, c) in planes:
+    # plane: w3 = a w0 + b w1 + c w2; affine chart w0 = 1, parameter w1 = u, w2 from resultant
+    sub = {w[0]: 1, w[3]: a + b * w[1] + c * w[2]}
+    q1 = sp.expand(Q1.subs(sub)); q2 = sp.expand(Q2.subs(sub))
+    R = sp.Poly(sp.resultant(q1, q2, w[2]), w[1])
+    R = sp.Poly(sp.factor_list(R.as_expr())[1][-1][0], w[1]) if R.degree() > 0 else R
+    facs = [f for f, _ in sp.factor_list(R.as_expr())[1] if sp.degree(f, w[1]) > 0]
+    for f in facs:
+        if sp.degree(f, w[1]) != 4:
+            continue
+        fp = pari(str(sp.Poly(f, w[1]).as_expr()).replace('w1', 'x').replace('**', '^'))
+        gal = pari.polgalois(fp)
+        for root in sp.Poly(f, w[1]).nroots(n=60):
+            if abs(sp.im(root)) > 1e-40:
+                continue
+            w1v = sp.re(root)
+            # solve for w2 from q1 = q2 = 0 (common root)
+            g = sp.gcd(sp.Poly(q1.subs(w[1], w1v), w[2]), sp.Poly(q2.subs(w[1], w1v), w[2]))
+            cands = sp.Poly(q1.subs(w[1], w1v), w[2]).nroots(n=60)
+            best = min(cands, key=lambda r: abs(complex(q2.subs({w[1]: w1v, w[2]: r}))))
+            if abs(sp.im(best)) > 1e-30:
+                continue
+            w2v = sp.re(best)
+            wv = [1, w1v, w2v, a + b * w1v + c * w2v]
+            vv = [sp.N(cc.subs(dict(zip(w, wv))), 60) for cc in v]
+            # v = e * sig + f * one
+            kk = next(k for k in (1, 2, 3) if sig[k] != 0)
+            e = vv[kk] / sig[kk]
+            fco = vv[0] - e * sig[0]
+            if e <= 0:
+                continue
+            beta = fco / e
+            terms.append(dict(plane=(a, b, c), w=[mp.mpf(str(sp.N(x, 60))) for x in wv], e=mp.mpf(str(e)),
+                              beta=mp.mpf(str(beta)), gal=str(gal), pol=str(fp)))
+            discs.append(int(pari.core(pari.nfdisc(fp))))
+            break
+        break
+    if len(terms) >= 7:
+        break
+print("terms found:", len(terms))
+for T in terms:
+    print("  plane", T['plane'], " quartic", T['pol'], " Galois", T['gal'], " beta =", mp.nstr(T['beta'], 15),
+          " e =", mp.nstr(T['e'], 12))
+print("squarefree discriminant classes of the quartic fields:", discs)
+# is 2 (or 7, 23, 34=2*17, products with them) in the group generated by the classes?  (F2-linear algebra)
+primes = sorted({p for d in discs + [2, 7, 23, 17] for p in sp.factorint(abs(d))} | {-1})
+def vec(d):
+    f = sp.factorint(d)
+    return [1 if (p == -1 and d < 0) else (f.get(p, 0) % 2 if p != -1 else 0) for p in primes]
+gen = [vec(d) for d in discs]
+for bad in (2, 7, 23, 34, 14, 46, 161, 782, 17):
+    target = vec(bad)
+    hit = False
+    for r in range(0, len(gen) + 1):
+        for cmb in itertools.combinations(range(len(gen)), r):
+            sm = [sum(gen[i][k] for i in cmb) % 2 for k in range(len(primes))]
+            if sm == target:
+                hit = True; break
+        if hit: break
+    print(f"  class {bad} in the group generated by the discriminant classes: {hit}")
+
+# ---- the linear system at the four sibling points ----
+sq2 = mp.sqrt(2)
+sib = []
+for sgn2 in (1, -1):
+    Xv = 3 + sgn2 * sq2
+    for eps in (1, -1):
+        zv = eps * mp.sqrt((Xv + 2) * (Xv + 3))
+        sib.append((sgn2, Xv, eps, zv))
+
+
+def K1eval(coeffs, sgn2, zv):
+    # element c0 + c1 sqrt2 + c2 z + c3 z sqrt2 under the embedding sqrt2 -> sgn2 sqrt2, z -> zv
+    return coeffs[0] + coeffs[1] * sgn2 * sq2 + coeffs[2] * zv + coeffs[3] * zv * sgn2 * sq2
+
+
+rows = []; rhs = []
+m = len(terms)
+for (sgn2, Xv, eps, zv) in sib:
+    t = mp.sqrt(Xv); q1 = 1 / mp.sqrt(Xv + 2); q2 = eps / mp.sqrt(Xv + 3); om = q1 * q2
+    s = t * (Pp + Qq * om)
+    gam = [K1eval(T['w'], sgn2, zv) * q1 / mp.sqrt(T['e']) for T in terms]
+    for T, g in zip(terms, gam):
+        assert abs(g**2 - (s**2 + T['beta'])) < mp.mpf(10)**-40
+    # unknowns k_1..k_m, h2 ; x: sum k s/g - t h2 q2 = t q1 ; y: -sum k beta/g + 3 h2 q2 = -2 q1
+    rows.append([s / g for g in gam] + [-t * q2]); rhs.append(t * q1)
+    rows.append([-T['beta'] / g for T, g in zip(terms, gam)] + [3 * q2]); rhs.append(-2 * q1)
+A = mp.matrix(rows); bvec = mp.matrix(rhs)
+print("linear system:", A.rows, "x", A.cols, " smallest singular value:",
+      mp.nstr(min(mp.svd_r(A, compute_uv=False)), 5))
+sol = mp.lu_solve(A, bvec)
+k = [sol[i] for i in range(m)]; h2 = sol[m]
+print("weights k_j:", [mp.nstr(x, 12) for x in k], " h2 =", mp.nstr(h2, 12))
+# crossing check at the drawn sibling point (X* = 3+sqrt2, eps = +1) with drawn signs
+sgn2, Xv, eps, zv = sib[0]
+t = mp.sqrt(Xv); q1 = 1 / mp.sqrt(Xv + 2); q2 = 1 / mp.sqrt(Xv + 3); om = q1 * q2
+s_star = t * (Pp + Qq * om)
+gam = [K1eval(T['w'], sgn2, zv) * q1 / mp.sqrt(T['e']) for T in terms]
+drawn = [kj * mp.sign(g) for kj, g in zip(k, gam)]
+Bs = [T['beta'] for T in terms]
+def Wf(sv):
+    return (sum(d * sv / mp.sqrt(sv**2 + B) for d, B in zip(drawn, Bs)), -sum(d * B / mp.sqrt(sv**2 + B) for d, B in zip(drawn, Bs)))
+def Zf(tv):
+    return (tv * (1 / mp.sqrt(tv**2 + 2) + h2 / mp.sqrt(tv**2 + 3)), -(2 / mp.sqrt(tv**2 + 2) + 3 * h2 / mp.sqrt(tv**2 + 3)))
+Wp, Zp = Wf(s_star), Zf(t)
+print("|W(s*) - Z(t*)| =", mp.nstr(mp.sqrt((Wp[0] - Zp[0])**2 + (Wp[1] - Zp[1])**2), 3))
+dW = [mp.diff(lambda x: Wf(x)[i], s_star) for i in range(2)]
+dZ = [mp.diff(lambda x: Zf(x)[i], t) for i in range(2)]
+print("crossing determinant det(W', Z') =", mp.nstr(dW[0] * dZ[1] - dW[1] * dZ[0], 8))
+# single-term test: is the crossing carried by one Z term? (merging => it must not be)
+print("|W(s*) - V_2(t*)| =", mp.nstr(mp.sqrt((Wp[0] - t * q1)**2 + (Wp[1] + 2 * q1)**2), 6),
+      " |W(s*) - h2 V_3(t*)| =", mp.nstr(mp.sqrt((Wp[0] - h2 * t * q2)**2 + (Wp[1] + 3 * h2 * q2)**2), 6))
