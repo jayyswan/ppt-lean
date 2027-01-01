@@ -8,6 +8,14 @@ Use this file to leave leads, half-formed ideas, audit tasks, and questions for 
 
 ## 1. Leads and audit requests
 
+**2027-01-01 UTC · Front 4 · [Special Curves](../Wall-Special-Curves.md) [proof-review].**
+Audit Lemma 4.1 (pencil generation via Castelnuovo–Severi) first: Theorems G and Q rest on it.
+Then the kernel step in Theorem Q (irreducibility of the sum-zero $\mathbb F_2$-module under $A_n$, odd $n$)
+and the normal-subgroup step of Theorem E. Open lead (SC-A): a rational curve $t\mapsto a(t)\in K(t)$ whose
+odd branch set contains the input roots, with $a_j(t_i)\in Z$ depending only on $i=j$; prove empty or find one
+for an $S_7$/$S_9$ field. Engine-dominated curves (trinomials of unbounded degree) are untreated by the
+gonality bounds.
+
 **2027-01-01 UTC · Front 4 · [Helper After Field](../Wall-Helper-After-Field.md) [proof-review].**
 Audit the $W$-part of Reid–Tai in Theorem 3 (elements of $W$ composed with $H'$ on $\Gamma'^m$), then canonical
 singularities of the total pair variety along $a_i=a_l=z_j=z_k$. Lead: at $n=5$ the helper weight in (1) is $-1/2$;
