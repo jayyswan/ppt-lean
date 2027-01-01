@@ -216,3 +216,82 @@ coefficients) could not be carried out. The fibre degree and its field are still
 The exact route is Gröbner elimination of (4) over $\mathbb Q(\sqrt2)$
 (Singular/msolve, [PLAYBOOK](ledger/PLAYBOOK.md)). These tools were not
 available in this container.
+
+## 6. Exact computations for $n=2$ (Singular/msolve)
+
+Setting: $F=X^2-6X+7$, $b=(2,3)$, $h_1=k_1=1$, and the symmetric
+two-term partner with the ansatz (4). The system has 16 coefficient
+equations in 18 unknowns
+([generator](scripts/WALL_rk_partner_system.py), output
+[WALL_rk_partner_system.sing](scripts/WALL_rk_partner_system.sing)).
+All sign and $\gamma_j\ne0$ conditions below are imposed through
+norms from $A=\mathbb Q(\sqrt2)$. That is valid for $K$-points, where $A$
+is a field.
+
+**6.1 The stratum $Q=0$ is exactly the trivial component** [exact].
+[WALL_rk_partner_Q0.sing](scripts/WALL_rk_partner_Q0.sing)
+([output](scripts/WALL_rk_partner_Q0.out)) splits into the four cases
+$A_j=0$ or $B_j=0$. Two cases give the unit ideal. The other two force
+$P_1=0$ (so $P\in\mathbb Q$), $\{\beta_1,\beta_2\}\propto\{3,2\}$ or
+$\{2,3\}$, and $a^2=h^2$, $e P_0=a$. This is the curve of
+reparametrisations $W(s)=Z(s/P_0)$ up to scaling, and there the crossing is
+not isolated. This confirms §2 exactly.
+
+**6.2 The stratum $P=0$ has no $K$-points** [exact].
+[WALL_rk_partner_P0.sing](scripts/WALL_rk_partner_P0.sing)
+([output](scripts/WALL_rk_partner_P0.out)): with $a e k h\ne0$,
+$N(Q)\ne0$ and $\gamma_j\ne0$, all four cases give the unit ideal over
+$\mathbb Q$. Without the norm condition on $\gamma_j$, spurious
+geometric solutions with $\gamma_j=0$ and $\beta_1=\beta_2$ appear. They
+are not partners.
+
+**6.3 The genus of every nontrivial partner's shift curve** [proof-review], [exact] arithmetic.
+We have $s^2=X(P+Q\omega)^2$, which lies in the quartic field
+$\mathbb Q(X_*,\omega)$, $\omega^2=1/((X_*+2)(X_*+3))$. The norm of
+$(X+2)(X+3)$ from $A$ is $F(-2)F(-3)=782=2\cdot17\cdot23$. This is neither
+a square nor twice a square, so the quartic field has Galois closure
+$D_4$ and the single quadratic subfield $A$. Hence $s^2$ has $d=4$
+conjugates unless $s^2\in A$, that is unless $PQ=0$. Those are the two
+strata above. So **every nontrivial $K$-partner has $d=4$**. The relevant twist
+$C_s^{(X+2)}=\{\beta:(X+2)(s^2+\beta)\in\mathbb Q(X,\omega)^2\}$
+(the ansatz puts $\gamma_j$ in the class of $\rho_1$) has components of
+genus $1+(4-3)2^{2}=5$ by (6).
+
+**Consequence (the hoped-for degeneration is impossible for $n=2$).**
+The genus (6) depends only on $d$, and the branch values are the $d$
+distinct conjugates of $-s^2$. Using the two spare parameters cannot
+make $C_s$ reducible or of lower genus. The only lower-$d$ loci are
+$P=0$ (no $K$-points) and $Q=0$ (trivial). Each partner term of a
+nontrivial $n=2$ partner over $K$ is therefore a $K$-point of a genus-5 curve.
+For fixed $s$ there are finitely many over a number field (Faltings). A
+$K$-partner needs an $s$ whose genus-5 curve has two such points *and*
+satisfies the four linear-compatibility conditions of §2. Whether
+$\mathcal V_f(\mathbb Q)\ne\emptyset$ is open.
+
+**6.4 Dimension and degree of the main component: not finished.** The
+dimension 2 rests on the rank-8 Jacobian of the review [numerical]. An exact
+0-dimensional slice ($P_0,P_1$ fixed mod $65521$ or $32003$,
+Rabinowitsch variable for $aekhQ_0\ne0$) did not finish:
+msolve ([export](scripts/WALL_rk_partner_tomsolve.sing)) ran out of
+memory at Gröbner degree 9, and Singular `std`
+([script](scripts/WALL_rk_partner_slicestd.sing)) was still running after
+about 20 minutes with more than 31,000 pairs. Both were stopped inside the time box.
+Eliminating the weights by hand
+([WALL_rk_partner_reduced.sing](scripts/WALL_rk_partner_reduced.sing),
+a Singular library that the caller loads into its own ring) gives one equation
+of degree 19 with about $4\cdot10^5$ terms, which is worse. The
+degree of $\mathcal V_f$, its components beyond the two strata, and
+its field of definition are open. The next attempt should parametrise
+the genus-5 curve $C_s$ for fixed $s$ and eliminate over it, rather than solve
+in all 18 coordinates.
+
+**6.5 What this means for general $n$.** The same mechanism sets
+$d\ge\deg_P X_*$ for any nontrivial partner crossing that acquires a
+root (Proposition 2 and the $S_n$-part of $\operatorname{Gal}(L_*/P)$).
+So the genus of $C_s$ is at least $1+(n-3)2^{n-2}$ and cannot be lowered
+by choice of settings. The constructive step left is therefore
+arithmetic, not geometric. One needs points on these fixed-genus square curves.
+Under Proposition 2 and the $S_n$ structure, the minimal-$d$ choice
+$s^2\in A$ is the analogue of the two strata. For $n=2$ it is empty or
+trivial. Whether it is empty for larger $n$ is the cheapest next test.
+It is the "square identities in the input algebra" form of §4.

@@ -1,0 +1,38 @@
+// Reduced n=2 partner system, built inside Singular (Wall-Rational-Kernels-Partners.md §6).
+// A = Q[X]/F, F = X^2-6X+7, r1 = 1/(X+2), r2 = 1/(X+3);  s = t(P+Q w), w = rho1 rho2,
+// gamma_j = A_j rho1 + B_j rho2.  gamma-eqs: A_j B_j = X P Q, [E_j]_1 = 0, be_j = [E_j]_0,
+// E_j = A_j^2 r1 + B_j^2 r2 - X P^2 - X Q^2 r1 r2.  1/gamma_j = (A_j rho1 - B_j rho2)/D_j,
+// D_j = A_j^2 r1 - B_j^2 r2, 1/D = Dbar/N(D).  x: a sum k_j u_j = 1, a sum k_j v_j = h;
+// y: e sum k_j be_j A_j/D_j = 2, -e sum k_j be_j B_j/D_j = 3h  (k_1 = 1, k_2 = k).
+// Conditions C0..C3: X-coefficients of the four sums vanish; C4: the two values of h agree.
+// Defines: ideal I (11 eqs in 13 unknowns), polys N1 N2 Uc Vc Yc Zc be1 be2.
+// Expects the ring to be defined by the caller with variables
+//   (X,P0,P1,Q0,Q1,A10,A11,B10,B11,A20,A21,B20,B21,k) and a poly F = X^2-6X+7 (or another
+//   monic quadratic with trace TR and norm NM, given as ints TR, NM).
+ideal FF = std(F);
+proc nf(poly f) { return(reduce(f, FF)); }
+proc c0(poly f) { f = nf(f); return(subst(f, X, 0)); }
+proc c1(poly f) { f = nf(f); return(diff(f, X)); }   // f = c0 + c1 X after reduction
+proc bar(poly f) { poly a0 = c0(f); poly a1 = c1(f); return((a0 + TR*a1) - a1*X); }
+proc nrm(poly f) { poly a0 = c0(f); poly a1 = c1(f); return(a0^2 + TR*a0*a1 + NM*a1^2); }
+proc inv(poly f) { return(bar(f) / nrm(f)); }   // f constant-coefficient element
+poly r1 = inv(X+2); poly r2 = inv(X+3);
+poly P = P0 + P1*X; poly Q = Q0 + Q1*X;
+poly Aa1 = A10 + A11*X; poly Bb1 = B10 + B11*X;
+poly Aa2 = A20 + A21*X; poly Bb2 = B20 + B21*X;
+poly pr1 = nf(Aa1*Bb1 - X*P*Q); poly pr2 = nf(Aa2*Bb2 - X*P*Q);
+poly E1 = nf(Aa1^2*r1 + Bb1^2*r2 - X*P^2 - X*Q^2*r1*r2);
+poly E2 = nf(Aa2^2*r1 + Bb2^2*r2 - X*P^2 - X*Q^2*r1*r2);
+poly be1 = c0(E1); poly be2 = c0(E2);
+poly D1 = nf(Aa1^2*r1 - Bb1^2*r2); poly D2 = nf(Aa2^2*r1 - Bb2^2*r2);
+poly N1 = nrm(D1); poly N2 = nrm(D2);
+poly Db1 = bar(D1); poly Db2 = bar(D2);
+proc comb0(poly n1, poly n2) { return(c0(n1*Db1)*N2 + k*c0(n2*Db2)*N1); }
+proc comb1(poly n1, poly n2) { return(c1(n1*Db1)*N2 + k*c1(n2*Db2)*N1); }
+poly u1 = P*Aa1 - Q*Bb1*r2; poly u2 = P*Aa2 - Q*Bb2*r2;
+poly v1 = Q*Aa1*r1 - P*Bb1; poly v2 = Q*Aa2*r1 - P*Bb2;
+poly y1 = be1*Aa1; poly y2 = be2*Aa2; poly z1 = be1*Bb1; poly z2 = be2*Bb2;
+poly Uc = comb0(u1,u2); poly Vc = comb0(v1,v2); poly Yc = comb0(y1,y2); poly Zc = comb0(z1,z2);
+ideal I = c0(pr1), c1(pr1), c1(E1), c0(pr2), c1(pr2), c1(E2),
+          comb1(u1,u2), comb1(v1,v2), comb1(y1,y2), comb1(z1,z2),
+          2*Zc*Uc + 3*Vc*Yc;

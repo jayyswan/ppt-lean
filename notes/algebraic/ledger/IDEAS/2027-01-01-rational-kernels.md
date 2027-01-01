@@ -23,3 +23,10 @@ shifts $\beta\in P$ such that $s^2+\beta$ is a square in $L_*$. These are $P$-po
 conjugate-branched square curve of genus $\ge769$. The weights then follow by linear algebra.
 First try: $s=t_*u(X_*)$, which gives square identities in the input algebra with the classes
 $\langle X,X+b_i\rangle$ allowed. Also: exact Gröbner for the $n=2$ fibre of (4).
+
+*Update 2027-01-01 (exact $n=2$, [Partners §6](../../Wall-Rational-Kernels-Partners.md)):* $Q=0$ is exactly the trivial
+reparametrisation component, and $P=0$ has no $K$-points [exact, Singular over Q]. Every nontrivial
+$n=2$ partner has $d=4$, so each shift is a point on a genus-5 curve. The spare parameters cannot lower
+this genus [proof-review]. Sharpest open step: for $n\ge3$, decide whether partners with $s^2\in A$
+(minimal genus $1+(n-3)2^{n-2}$) exist. Then find points on the fixed-genus shift curves. The Gröbner
+degree of the $n=2$ main component is unfinished (parametrise $C_s$ first).
