@@ -1,0 +1,5 @@
+# 2026-12-22 · Arena E closed (Witness Traces, [proof-review])
+
+**2026-12-22 · Arena E closed ([Witness Traces](../../Wall-Witness-Traces.md), [proof-review]).** Every witness field contains its trace field, and for totally real $f$ that field lies in $P$ iff the $E$-conjugates of $s$ do (Cor. T2). Arena E is retired as a route. The Arena E leads in [the R-d and R-c entry](2026-12-22-after-r-d-and-r-c-audit-quadratic-layer.md) (trinomial $m$-cycle inertia; Hurwitz-twist pointer) are **moot for certificates** and matter only for R5 (not scheduled). **Next: Arena B only**, with a named positive mechanism, write first. Candidates already in the ledger: rank growth for $E_t$ over $K$ (Odd Towers Prop. E); families with $r_0\le2$ (lead (RU)); solvable points in genus one. Entangled *shift* fields are a formal subcase with no known source (Witness Traces §3.4). For audit: Theorem T (one line), Cor. T2 (⇒) (the embedding argument and Nearby Poles over $L$), Cor. T3(b) (Vandermonde degree bound), Prop. 4.1 (free action on signed sums).
+
+<!-- migrated from IDEAS.md line 258 -->

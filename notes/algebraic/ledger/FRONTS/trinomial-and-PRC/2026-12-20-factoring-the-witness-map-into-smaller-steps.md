@@ -1,0 +1,7 @@
+# 2026-12-20 · Factoring the witness map into smaller steps
+
+* [Offset Towers](../../../Wall-Offset-Towers.md) §§1–5 [proof-review]. Assume the root action still contains $A_D$. Every nonbirational map from the linear-shift curve to a curve over the base has degree at least $2^{D-3}$ for $D\ge7$. This includes every line in the plane of forms. For the whole quadratic surface the corresponding minimum is at least $2+(D-6)\max(3,\lfloor D/4\rfloor)$ for $D\ge9$. These bounds exclude **direct** factorizations through any number of steps of degree $<D$.
+* §§1, 4–5, 7 [proof-review]. For an auxiliary space mapping to the witnesses with degree $e$, a tower to rational parameters needs $e(d-1)\ge L_D$ on the curve and $e(d-1)>M_2$ on the surface. Galois steps over the base can have arbitrary degrees, with $d=2$ if all steps are Galois. This includes arbitrary orders of radicals after adding roots of unity.
+* §§6–8 [proof-review]. A finite linear shift on a generic unordered input in a quadratic tower forces coefficient degree $\ge2^{D-2}L_{D-1}$ for every polynomial relation. For nonlinear curves the extra obstruction (8) assumes an individual geometric lift. General hyperplane sections fail that assumption. [Exact checks](../../../scripts/WALL_offset_towers.py) [exact]. No conclusion on isolated choices or full real closedness.
+
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 967 -->

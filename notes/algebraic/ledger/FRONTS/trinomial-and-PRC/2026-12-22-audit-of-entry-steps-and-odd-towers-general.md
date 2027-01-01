@@ -1,0 +1,6 @@
+# 2026-12-22 · Audit of Entry Steps and Odd Towers General; quadratic layer (R-c) stopped (Claude Code)
+
+* [Audit](../../../Audit-Entry-Steps-Odd-Towers.md) **[proof-audited]** (same model family): Entry Steps Thm A, Lemma A1, Cor. A2, Ex. 2.3, Thm C, Prop. 3.2, Cor. 4.1–4.3 and Odd Towers General Thm C′, Cor. C′1, Prop. E, Lemma F pass. All three check scripts were rerun with GAP 4.12, PARI 2.15 and SymPy, and match. Dixon–Mortimer 5.2B is replaced by a Bochert argument. Scope: C′ needs an $n$-cycle in $G$, so it is vacuous for $A_n$ with $n$ even.
+* [Quadratic Layer](../../../Wall-Quadratic-Layer.md) [proof-review]. **Lemma Q1:** both roots of $x^2+px+r$ are honest shifts at $s$ iff $(2ws)^2=\Delta w^4+2pw^2+1$, $w\in K^\times$. One quartic covers ES Thm 1 ($\Delta$ square) and Prop. E ($\Delta$ non-square). The layer is finite per generator (Audit-RL-4 Prop. B) and has no families at ES generators (Joint Families via a finite map). Neither pre-registered outcome occurred: no uniform bound is provable (uniform Mordell–Lang depends on rank), and there is no many-pairs mechanism. **R-c stopped.** Check `[exact]`: `scripts/WALL_quadratic_layer.py`.
+
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 837 -->

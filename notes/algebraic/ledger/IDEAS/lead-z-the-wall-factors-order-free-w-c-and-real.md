@@ -1,0 +1,8 @@
+# Lead Z — The wall factors: order-free $W_\mathbb C$ and real descent CRT (2026-12-18, Claude Code, Opus 5.5) — **OPEN**
+
+`notes/algebraic/Wall-Complex.md`.
+- **Settled `[proof-review]`:** $M=\mathbb R_{\rm alg}\iff W_\mathbb C\wedge\mathrm{CRT}(M)$. $W_\mathbb C$ ($T_\mathbb C(\mathbb Q)=\overline{\mathbb Q}$) is order-free, implied by $\mathbb Q^{\rm solv}$ PAC, RD-excluded over generic bases, and first open at $A_6/S_6$ sextics. CRT ($M(i)$ closed under complex trinomial roots) is the only place the ordering enters. It is not excluded by RD or the ladder, and $\mathrm{CRT}_5$ contains the totally real quintic case.
+- **Next:** (a) $\mathrm{CRT}_5$ over a generic real closed base. Is $\operatorname{Re}z$, for $z$ a root of $x^5+\alpha x+\beta$ with generic $\alpha,\beta\in R(i)$, in the real trinomial closure of $\mathbb Q(\operatorname{Re}\alpha,\dots)$? A proof is the first instance of dichotomy branch (a); an obstruction is N1$_5$ unconditionally. ~~At the first step the Isaacs reduction has nothing to grip (`Wall-Complex.md` Remark 4.2).~~ **Corrected 2026-12-18 (Lead I, `Wall-Isaacs.md`):** it does. The first nonsolvable step is decisive, with $q\ge25$. (b) **Question for Jason:** post the order-free half to experts? "Is the smallest subfield of $\mathbb C$ closed under all roots of all trinomials over it equal to $\overline{\mathbb Q}$ (equivalently, PAC)?" It is the iterated version of MO 214693 and is implied by $\mathbb Q^{\rm solv}$ PAC.
+- **Do not:** test sextics or quintics numerically; search for towers of particular fields.
+
+<!-- migrated from IDEAS.md line 400 -->

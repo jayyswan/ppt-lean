@@ -1,0 +1,9 @@
+# Wall-Offset-Certificate (`Wall-Offset-Certificate` Thm P, Prop 3.1, Lemmas 3.2–3.4, 4.1, Thms G0, L, Prop 4.2, Prop 5.1)
+
+- **Field / scope:** $P$; (G0), (L) for $f$ with group $\supseteq A_D$ and curves over fields where the roots keep group $\supseteq A_D$ (e.g. $\tilde E$ when $s\notin P$); not $P(i)$ in general. (4.2) over $\mathbb C$, any $f$
+- **Tag:** `[proof-review]`; window (L) `[exact]` for $D\le60$ plus hand proof for $D\ge21$; cites BDELU Ex. 1.2(iv), Thm 1.10 (read), Castelnuovo, refined Bézout, Mortimer
+- **Source:** `notes/algebraic/Wall-Offset-Certificate.md`; `scripts/WALL_certificate_window.py` (+ `_out.txt`)
+
+(P) Lemma 2 point theorem over larger bases: $\deg_P(s)-2$ points of $S_f=\{w^2\in\langle1,X,X^2\rangle\}$ over $P$ with distinct positive definite forms give $s\in P$. One point over $\tilde E$ (largest Galois-stable field with real part in $P$, $\supseteq\mathbb Q^{\rm solv}$) with totally real, totally positive definite form having $\ge D-2$ conjugates gives all real roots. (3.1) $S_f$ is a smooth complete intersection of $D-3$ quadrics, a $V$-cover of $\mathbb P^2$ branched on $D$ tangents of the conic $\Delta$, with $K=\mathcal O(D-6)$. (3.2) Its only lines are the $2^{D-1}$ translates $\varepsilon\ell_0$, which lie over $\Delta$. (3.3, 3.4) Over $A_D$-generic fields a curve is sign-free (birational to a plane curve with even contacts) or sign-stable (degree $\ge2^{D-3}$, genus $\ge2$). (4.1) Even-contact plane curves $\ne\Delta$: $\gamma\ge1+e(D-8)/8$. (G0) $D\ge9$: no genus-$\le1$ curve but $\ell_0$; $D\ge8$: no rational one. (L) $D\ge11$: no curve of degree $<D$ but $\ell_0$. (4.2) Covering gonality and irr $\ge D-4$. (5.1) Curve induction (CI$_D$) for all $D\ge9$ would give $P=\mathbb R_{\rm alg}$; break point (CI$^\flat$)
+
+<!-- migrated from CLAIMS.md line 282 -->

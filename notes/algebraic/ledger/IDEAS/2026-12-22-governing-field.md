@@ -1,0 +1,5 @@
+# 2026-12-22 · Governing Field
+
+**2026-12-22 · Front 4, [Governing Field](../../Wall-Governing-Field.md) [proof-review].** For audit: (i) Lemma 1, especially (T3) (the only quadratic subextension of $X^{\rm gal}/X$ is the ramified $\sqrt{\operatorname{disc}G}$); (ii) §1's claim that each test at $z$ depends only on the $\mathcal D_z$-set; (iii) GF3: the core/commutator argument for ramification, and the exact statement of Corvaja–Demeio–Javanpeykar–Lombardo–Zannier (Compositio 2022), cited from memory. **Do not pursue governing fields, Rédei matrices or Smith-type statistics on this step** (Theorem GF). **Next (strictly smaller break point, §4.4):** for a rational base $\Gamma$, a moving square generator and $u$ with deep poles at bad places, can the class $c_1\in{\rm Pic}^0(\Gamma')[2]$ of $\tfrac12{\rm div}(d)$ on the helper curve vanish? First decide whether $g(\Gamma')=0$ is possible, then use Lemma R degenerations towards constant-$Y$ families, where Lemma 1 says the class is nonzero. A further restatement of §4.4 is not a result (PLAN §0.1).
+
+<!-- migrated from IDEAS.md line 287 -->

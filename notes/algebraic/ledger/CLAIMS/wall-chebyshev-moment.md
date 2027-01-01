@@ -1,0 +1,9 @@
+# Wall-Chebyshev-Moment (Lemma Q, Prop S, Thm K, Lemma 4′, Thm Ch, Remark R, Prop N)
+
+- **Field / scope:** One step, $\mathfrak S_n$-bases, Hilbert-generic fibres, bounded curve degree (exceptional set not uniform in $d$), base $\mathbb Q$; Engine S transfer stops at break point (ES-c) (conductor of the branch germ); no wall status change
+- **Tag:** `[proof-review]`; identities, singular locus ($5\le n\le12$), discriminant tangent cones ($7\le n\le12$), numbers `[exact]`; Prop N rank `[numerical]`; cites BDELU Thm 1.10 (as TS)
+- **Source:** `notes/algebraic/Wall-Chebyshev-Moment.md`; `scripts/WALL_chebyshev_moment.py` (+ `_out.txt`)
+
+(Q) $\gcd(T_n+ax+c,\,T_n'+a)$ divides $q=n^2(1-(ax+c)^2)-a^2(1-x^2)$ (from $n^2(1-T_n^2)=(1-x^2)T_n'^2$), so deficiency $\le2$ except at $(a,c)=(0,\pm1)$, where it is $\lfloor n/2\rfloor$ / $\lceil n/2\rceil-1$. (S) The closure $\bar M_n\subset\mathbb P^n$ of the Chebyshev moment surface is a normal irreducible c.i. ($K=\mathcal O(m_n)$, $m_n=(n-2)(n-1)/2-n-1$), smooth except over $(0,\pm1)$, where each singular point is a cone over the Humbert curve $H_r$ (genus $1+2^{r-3}(r-4)$, discrepancy $3-r$). (K) $\operatorname{cov.gon}(\bar M_n)\ge\gamma_n\sim n^2/4$, $>n$ for $n\ge9$ (section $a^{k}$, $2k\ge r-3$). (4′) TS Lemma 4(a) holds for $\delta<1+\sqrt{1+D!/168}$, so TS Thm Q(b) is a full exclusion and Thm C ($\delta=c_3+1$) has no (GP$_0''$) clause. (Ch) For $n\ge9$, $d\ge1$, outside finitely many targets (any signature, **totally real included**): no curve of degree $\le d$ on $\bar M_{n,f}$ over an $\mathfrak S_n$-field carries an $\mathfrak S_n$-pencil of degree $<\gamma_n$ over it. (R) $X^D-q$, $\deg q\le m$, has $\le m+2$ distinct real roots, so the TS/Adjoint exclusions are automatic for totally real targets. (N) Engine S $(p,1)$ z-model $W_p$ is singular along the divisor $\Sigma_0$ ($p-1$ roots at $z=0$), with $(p-2)!$ branches, hence non-normal, for $p\ge4$
+
+<!-- migrated from CLAIMS.md line 279 -->

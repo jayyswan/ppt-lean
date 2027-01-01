@@ -1,140 +1,24 @@
 # Algebraic research ledger
 
-## Current assignment for “continue algebraic research”
+**Start with [the current assignment](INDEX/10-assignment.md)**, then read the rest of
+[INDEX/](INDEX/). The whole index is under 10 KB:
+`py notes/algebraic/scripts/ledger.py show index`, or `cat notes/algebraic/ledger/INDEX/*.md`.
 
-**Use the full PowerPoint toolkit to acquire a prescribed real algebraic root.**
+This page is fixed. Each topic below has its own file, so that separate branches
+can update different topics. Edit the topic file, never this page, when a status changes.
 
-**An alternative to starting with a prescribed auxiliary field.**
-[Local Sections §§9–10](../Wall-Local-Sections.md#L610) [proof-review]
-builds fields with all $k$ square identities in the offset degree
-$k2^{k-1}$. The linear cut fails at that generator. Seek **one
-positive setting** of (12) over $P$ per rational center. Different
-fields can supply different centers. Local matching is **paused**.
-Even matching every old ramified prime can leave disjoint fields.
+| Topic | File |
+| --- | --- |
+| Current assignment for “continue algebraic research” | [10-assignment](INDEX/10-assignment.md) |
+| Direction review of the assignment | [12-direction-review](INDEX/12-direction-review.md) |
+| §1 Where things stand | [20-where-things-stand](INDEX/20-where-things-stand.md) |
+| §2 Status by field and degree | [30-status-by-field](INDEX/30-status-by-field.md) |
+| §3 Supporting work and other fronts | files `40-` to `60-` in [INDEX/](INDEX/) |
+| Separate tracks | [70-separate-tracks](INDEX/70-separate-tracks.md) |
 
-**The four fixed twists fail** [proof-review], [exact] arithmetic.
-[Dyadic Descent §§5–6](../Wall-Dyadic-Descent.md) gives totally real
-$S_9,S_{17}$ counterexamples, even without the poles. In the latter
-field multiplying $\pm1,\pm2$ by any product of odd inert primes
-still fails. The every-field version of
-[Scalar Norms §1](../Wall-Scalar-Norms.md) with $g=C_m,R=\{2\}$
-is **abandoned**. Fields split at 2 and other degree sets remain open.
-
-Seek an individual point with a **varying rational multiplier**.
-For $m=2^r$, $n=m+1\ge5$ and prescribed totally real $S_n$ field
-$K$, use $C_1=X$, $C_{2d}=C_d^2-2$. Find $a\in K\setminus\mathbb Q$
-with $\delta b^2=C_m(a)$, $b\in K$, $\delta\in\mathbb Q^\times$,
-poles at the [split tests](../Wall-Relative-Tests.md) and the common residues of
-[Common Shifts §1](../Wall-Common-Shifts.md) [proof-review].
-The $m$ real shifts would give the settings. Existence is open.
-The earlier point test ([Global Factors §8.3 (9)](../Wall-Global-Factors.md#L852))
-remains sufficient. Its chain to the wall for
-$P_{\rm Alg}$ is audited at every step
-([audit §§5–6](../Audit-Cyclic-Torsion-Frobenius.md)); producing its data is open.
-
-**Family constructions are paused** following the
-[31 December review](../Wall-Review-2026-12-31.md).
-[Chebyshev Division §§2–4](../Wall-Chebyshev-Division.md)
-[proof-review] excludes torsion, division of solvable-field
-points and transfers entirely from abelian varieties of
-dimension below $m/4$. The point must give new classes on
-every factor at the same twist. [Sign Rank](../Wall-Sign-Rank.md) [proof-review,
-base exact mod p] completes (R0-C2) and (RU-C2). At $m=n-2$
-and every $n\ge6$ the full column quotient is of general type.
-This excludes **covering** rational and elliptic families.
-Smaller images, other column counts and sporadic points need
-separate arguments.
-[Count Before Searching](../Wall-Count-Before-Searching.md) [heuristic, calibrated]: sporadic points
-are **not expected**, even with the helper chosen after $K$
-([Helper After Field](../Wall-Helper-After-Field.md); density-zero set of fields).
-The node can hold for every $K$ only via **special curves**, (SC) in the count note §8 [proof-review];
-work on this node must target (SC). [Special Curves](../Wall-Special-Curves.md) [proof-review]: of
-single curves only $x$-determined ones of gonality $\le10$ branched at the input roots (SC-A).
-
-**Current as of 2027-01-01 UTC** · [Direction review](../Wall-Review-2026-12-31.md) · [Research review and route comparison](../Wall-Review-2026-12-30.md) · [Prior index through 252f9b0](INDEX-history-2026-12-30.md)
-
-## 1. Where things stand
-
-**All three real-closedness questions are open.** The unrestricted degree
-bound for the full PowerPoint model is **ten** [Lean]. The main obstacle
-is a root of an arbitrary prescribed input.
-
-$L=\mathbb R\cap\mathbb Q^{\rm solv}\subseteq M\subseteq M_8\subseteq P_{\rm Alg}=P\cap\overline{\mathbb Q}\subseteq\mathbb R_{\rm alg}$.
-Here $P$ includes transcendentals. Before 2026-12-22 the notes used
-$P$ for $P_{\rm Alg}$ and $P_{\rm all}$ for $P$.
-
-For each algebraic field $F=M,M_8,P_{\rm Alg}$ the wall is
-$F=\mathbb R_{\rm alg}$, equivalently PRC
-[proof-audited, [S98.3](CLAIMS.md)]. One root of each totally real
-irreducible $S_d$ polynomial over $\mathbb Q$ in all sufficiently
-large degrees suffices [proof-review, [Wall-Sym](../Wall-Sym.md)].
-[Squarefree Trinomials](../Wall-Squarefree-Trinomials.md) [proof-review]
-would narrow the test for **all three** fields to one real embedding
-of every $S_d$ field with odd squarefree absolute field discriminant
-in any unbounded degree set. Specify a signature with a real place
-and a finite list of split primes per degree. The embeddings remain
-open. The [direct offset proof](../Wall-Global-Factors.md) uses full $P$.
-
-## 2. Status by field and degree
-
-| Field | Established scope | First unresolved general cases |
-| --- | --- | --- |
-| $M$ | Start at $L$ and close under real roots of $x^n+ax+b$. [Front 4 §2.1](FRONTS/trinomial-and-PRC.md) [proof-review] handles quintics with one or three real roots. | Totally real nonsolvable quintics, including $S_5$. The one-round result on MO 214693 does not answer MO 518307. |
-| $M_8$ | Also take real roots through degree eight, by definition. | Degree nine, including totally real symmetric inputs. The quartic tail from four traces is not automatically a trinomial. |
-| $P$ and its algebraic part | [AllDecics](../../../Pptc/Algebraic/Decic/AllDecics.lean#L39) [Lean] covers all real roots through ten over $P$. [Sextic Reach](../../beyond-octics/Sextic-reach.md) [proof-review, interval, exact] covers degree eleven with at least two nonreal pairs. | Separable degree eleven with nine or eleven real roots, even over $\mathbb Q$. Degree twelve remains open in general. |
-
-## 3. Supporting work and other fronts
-
-1. **Alternative full-toolkit test.** [Global Factors §8.4, equation (11)](../Wall-Global-Factors.md#L945)
-   needs one affine rational point. See [Section Descent §§2–3](../Wall-Section-Descent.md)
-   [proof-review] for the limits of local tests. A real
-   parameter, a point at infinity, or any fixed list of local tests is
-   insufficient. [Review §4](../Wall-Review-2026-12-30.md) gives the tests.
-   **Torsion closed in scope.** [Cyclic Torsion](../Wall-Cyclic-Torsion.md)
-   [proof-audited, [audit](../Audit-Cyclic-Torsion-Frobenius.md)] excludes
-   torsion and lower-layer division as sources of the point in (9). The
-   identity (10) needs an infinite-order class. [Prescribed Frobenius](../Wall-Prescribed-Frobenius.md)
-   allows 3 inert [proof-audited]. See the [front](FRONTS/trinomial-and-PRC.md)
-   for [Moving Gonality](../Wall-Moving-Gonality.md), [Humbert Arrays](../Wall-Humbert-Arrays.md)
-   and [BP Horizontal](../Wall-BP-Horizontal.md), open in $(n/2,n-4]$ at $r_0=2$.
-   **General type on the diagonal.** [Sign Rank](../Wall-Sign-Rank.md)
-   applies to every subgroup of column signs and permutations,
-   including the three-rational-column open step. The [front](FRONTS/trinomial-and-PRC.md)
-   records the separate [Canonical Forms](../Wall-Canonical-Forms.md),
-   [C2 Induction](../Wall-C2-Induction.md) and
-   [quotient](../Wall-Canonical-Quotient.md) arguments.
-2. **Audit before reuse.** Check [Squarefree Trinomials §§2–6](../Wall-Squarefree-Trinomials.md)
-   [proof-review] on the split pencil and the curve through the marks.
-   Independently check [Global Factors §§4–6](../Wall-Global-Factors.md)
-   and [Translation Gonality §§3–5](../Wall-Translation-Gonality.md)
-   [proof-review]. The latter would exclude the two-fixed-shift translation
-   strategy for a single projective helper of degree at most $n-5$ on
-   genus-one bases from $n=1024$ onward. Individual preparations remain open.
-   Its §6 gives eight slots for three moving forms [exact]. The general
-   moving-form bound remains open. The earlier search is complete.
-3. **Separate questions when requested.** For trinomial towers,
-   [Front 4 §§1–3](FRONTS/trinomial-and-PRC.md)
-   and [the tower review §2.4](../Wall-Review-2026-12-19.md) distinguish
-   actual acquisition from a group drop. For $M$ and $M_8$ the auxiliary
-   must be reached by their own operations. [Mixed lifts](../Wall-Mixed-Lifts.md)
-   [proof-review] obstruct selected sections, leaving existence open.
-4. **References.** Check [Front 5](FRONTS/engines-and-ppt-primitives.md)
-   and [Defs](../../../Pptc/Defs.lean#L239) for primitives. Graphs through
-   degree six accept $P$ coefficients [Lean]. Fronts [1](FRONTS/totally-real-nonics.md),
-   [2](FRONTS/nonics-over-P.md) and [3](FRONTS/decics-over-Q.md) are paused
-   and historical. [Front 6](FRONTS/lean-queue.md) is parked. Use
-   [the module index](../../../Pptc/INDEX.md) for current Lean paths.
-
-### Separate tracks
-
-[Beyond octics](../../beyond-octics/README.md) is independent of the wall gate.
-[Legendre Shears §§5–6](../../generalization/LEGENDRE-SHEARS.md) [proof-review,
-exact] leaves one special degree-35 root for degrees eleven and twelve.
-[Two-real degree twelve](../../beyond-octics/D12-two-real.md) [proof-review,
-numerical] needs a line defined over $P$. [Mutual sextics](../../beyond-octics/Composite-crossing.md)
-do not yet give the settings. [Level 11](../../beyond-octics/Level11-sextic.md)
-[proof-review, exact] gives elliptic $11^r$-division over $P(i)$ for curves
-over $P$. [Level 13](../../beyond-octics/Level13-landing.md) remains open.
+Reviews behind the current direction: [31 December](../Wall-Review-2026-12-31.md),
+[30 December with route comparison](../Wall-Review-2026-12-30.md),
+[prior index through 252f9b0](INDEX-history-2026-12-30.md).
 
 ## 4. Using the record
 
@@ -142,7 +26,7 @@ Follow [AGENTS §§2–5](../../../AGENTS.md) and [PLAN-wall §0](../PLAN-wall.m
 Use this index for current priorities. Dated “next” blocks record proposals
 at the time. Check [CLAIMS](CLAIMS.md) for tags, hypotheses and retractions
 before citing a result. Search the relevant front for the named mechanism,
-[IDEAS](IDEAS.md) for audit requests and the [log](LOG/2027-01.md) for
+[IDEAS](IDEAS.md) for audit requests and the [log](LOG/) for
 chronology. [PLAYBOOK](PLAYBOOK.md) holds computational recipes.
-When a status changes, replace its short entry here and put session detail
-in the log.
+When a status changes, replace its short entry in the topic file and put session
+detail in a log file.
