@@ -382,8 +382,14 @@ the primitive of a polynomial square root.
   PH cubics, semicubical parabola, algebraic box endpoints, rational 2^x
   crossings, a reused length). Consistent with
   [Toolkit Escape](../../Wall-Toolkit-Escape.md) Thms A, C, also in Thm C's
-  gaps. Blind random search is paused; sampling on special-position loci is
-  the open variant.
+  gaps. Blind random search is paused.
+* Targeted run ([Explorer pilot §6](../../Explorer-Pilot-2027-01-01.md))
+  [numerical, evidence only]: k/ℓ fractions and remainder-cancelling
+  combinations of perimeters walked on offset-then-stretch words of an
+  ellipse (node (BP) of Toolkit Escape §6). 3,077 walks, exact height-free
+  test for landings on torsion translates of each curve E_M of the word: no
+  landing except circles, central or axis symmetry and the identity
+  Per_d = Per_0 + 2π|d|. Scope: words of ≤ 4 operations, ℓ ≤ 5.
 
 ---
 
