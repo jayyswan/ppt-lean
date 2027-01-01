@@ -16,3 +16,10 @@ $Y/S_N$ is of general type. (2) Classify its special subvarieties
 whether any carries a primitive squarefree-discriminant $S_N$ twist.
 Either outcome settles the sine route's place on the wall map.
 Write-up: project file `analyses/sine-line-next-step-2027-01-01.md`.
+
+**Update (same day).** Step (1) done up to one hypothesis:
+[Sine Settings Variety](../../Wall-Sine-Settings-Variety.md) computes the
+canonical class and proves it big for $p\ge4$. General type of every
+$W_N$, $N\ge5$, follows from (Can5), canonical singularities of the
+normalized $W_5$. (Can5) is proved on the binomial-square curve and open
+at excess strata. Step (2) is open: start with the excess strata of §5.
