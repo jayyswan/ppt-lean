@@ -28,8 +28,10 @@ arithmetic source of points (Mordell–Weil growth, CM or Heegner-type). The uni
 node left is (R0-C2). [Cyclic Rank](../Wall-Cyclic-Rank.md) and
 [Moving Rectangles](../Wall-Moving-Rectangles.md) [proof-review] limit bounded rational
 formulas and moving families over fixed fields.
+[Special Curves](../Wall-Special-Curves.md) [proof-review]: of single curves only
+$x$-determined ones of gonality $\le10$ branched at the input roots (SC-A).
 
-**Current as of 2026-12-31 UTC** · [Direction review](../Wall-Review-2026-12-31.md) · [Research review and route comparison](../Wall-Review-2026-12-30.md) · [Prior index through 252f9b0](INDEX-history-2026-12-30.md)
+**Current as of 2027-01-01 UTC** · [Direction review](../Wall-Review-2026-12-31.md) · [Research review and route comparison](../Wall-Review-2026-12-30.md) · [Prior index through 252f9b0](INDEX-history-2026-12-30.md)
 
 ## 1. Where things stand
 
@@ -39,7 +41,6 @@ is to construct a root of an arbitrary prescribed input. Many mechanisms
 already produce special families of unbounded degree.
 
 $L=\mathbb R\cap\mathbb Q^{\rm solv}\subseteq M\subseteq M_8\subseteq P_{\rm Alg}=P\cap\overline{\mathbb Q}\subseteq\mathbb R_{\rm alg}$.
-Use [the field definitions](../../../AGENTS.md) for the exact operations.
 Here $P$ includes transcendentals. Before 2026-12-22 the notes used
 $P$ for $P_{\rm Alg}$ and $P_{\rm all}$ for $P$.
 

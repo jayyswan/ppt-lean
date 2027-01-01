@@ -158,6 +158,13 @@ column diagonals, and a proof needs one of order $\ge2$ there.
 **paused** as wall routes (all land on this node); the Scalar Norms target is the rational points
 of $(R_{K/\mathbb Q}H_m)/\iota$, of general type for $m\ge8$ [proof-review]. What is needed is an
 arithmetic source of sporadic points.
+[Special Curves](../../Wall-Special-Curves.md) [proof-review; exact checks] (2027-01-01): single non-covering
+curves in $(R_{K/F_0}H_m)/\iota$ (direction 3 of the 12-31 directions note). Rational curves beyond the diagonal
+exist on $H_m^{2m}/\iota$ for $g=C_m$ (Chebyshev exception to Pakovich) but lie in no $W_K$. Theorem E: a curve of
+small genus relative to its degree has branch points generating the input's Galois closure. Theorem Q: curves of
+gonality $\le10$ are $x$-determined for $n\ge11$. Theorem G: twists of curves with $S_n$-action have gonality
+$\ge1+\sqrt{1+n!/168}$. Break point (SC-A): $x$-determined low-gonality curves branched at the input roots,
+which lead back to $c'y^2=F(x)$. Engine-dominated curves untreated. Wall unchanged.
 
 [Six Sections](../../Wall-Six-Sections.md) [proof-review,
 external logarithmic Miyaoka–Yau], [controls](../../scripts/WALL_six_sections.mjs)

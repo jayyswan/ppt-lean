@@ -1,0 +1,43 @@
+(1) m=8: C_m(lz+1/(lz)) == l^m z^m + l^-m z^-m : True
+(1) m=16: C_m(lz+1/(lz)) == l^m z^m + l^-m z^-m : True
+(2) m=8 k= 0: g(phi_l)/g(phi_1) = 1, phi_l constant on fibres of phi_1: True
+(2) m=8 k= 1: g(phi_l)/g(phi_1) = -1, phi_l constant on fibres of phi_1: False
+(2) m=8 k= 2: g(phi_l)/g(phi_1) = 1, phi_l constant on fibres of phi_1: False
+(2) m=8 k= 3: g(phi_l)/g(phi_1) = -1, phi_l constant on fibres of phi_1: False
+(2) m=8 k= 4: g(phi_l)/g(phi_1) = 1, phi_l constant on fibres of phi_1: False
+(2) m=8 k= 5: g(phi_l)/g(phi_1) = -1, phi_l constant on fibres of phi_1: False
+(2) m=8 k= 6: g(phi_l)/g(phi_1) = 1, phi_l constant on fibres of phi_1: False
+(2) m=8 k= 7: g(phi_l)/g(phi_1) = -1, phi_l constant on fibres of phi_1: False
+(2) m=8 k= 8: g(phi_l)/g(phi_1) = 1, phi_l constant on fibres of phi_1: True
+(2) m=8 k= 9: g(phi_l)/g(phi_1) = -1, phi_l constant on fibres of phi_1: False
+(2) m=8 k=10: g(phi_l)/g(phi_1) = 1, phi_l constant on fibres of phi_1: False
+(2) m=8 k=11: g(phi_l)/g(phi_1) = -1, phi_l constant on fibres of phi_1: False
+(2) m=8 k=12: g(phi_l)/g(phi_1) = 1, phi_l constant on fibres of phi_1: False
+(2) m=8 k=13: g(phi_l)/g(phi_1) = -1, phi_l constant on fibres of phi_1: False
+(2) m=8 k=14: g(phi_l)/g(phi_1) = 1, phi_l constant on fibres of phi_1: False
+(2) m=8 k=15: g(phi_l)/g(phi_1) = -1, phi_l constant on fibres of phi_1: False
+(3) m=8: Moebius maps preserving Z_m: 2 (expect 2: x, -x)
+(3) m=16: Moebius maps preserving Z_m: 2 (expect 2: x, -x)
+(4) n=5: every nonzero A_n-orbit in F_2^n_0 spans F_2^n_0 : True
+(4) n=7: every nonzero A_n-orbit in F_2^n_0 spans F_2^n_0 : True
+(4) n=9: every nonzero A_n-orbit in F_2^n_0 spans F_2^n_0 : True
+(4) n=11: every nonzero A_n-orbit in F_2^n_0 spans F_2^n_0 : True
+(5) resolved (HxH)/iota: c1^2 = 4*h**2 - 8*h + 4, c2 = 8*h**2 + 8*h + 8, chi = h**2 + 1, c1^2 - c2 = -4*(h**2 + 4*h + 1)  (<0 for all h)
+    h=2: c1^2=4, c2=56
+    h=3: c1^2=16, c2=104
+    h=4: c1^2=36, c2=168
+    h=5: c1^2=64, c2=248
+    h=6: c1^2=100, c2=344
+    h=7: c1^2=144, c2=456
+    h=8: c1^2=196, c2=584
+(6) Theorem G bound 1+sqrt(1+|A_n|/84) and Theorem Q bound 1+sqrt(2^(n-3)-2):
+    n= 6: gon(curve with faithful A_n) >= 3.30;  case B gonality >= 3.45
+    n= 7: gon(curve with faithful A_n) >= 6.57;  case B gonality >= 4.74
+    n= 8: gon(curve with faithful A_n) >= 16.52;  case B gonality >= 6.48
+    n= 9: gon(curve with faithful A_n) >= 47.49;  case B gonality >= 8.87
+    n=11: gon(curve with faithful A_n) >= 488.44;  case B gonality >= 16.94
+    n=17: gon(curve with faithful A_n) >= 1455056.69;  case B gonality >= 128.99
+    n=33: gon(curve with faithful A_n) >= 227346463349861248.00;  case B gonality >= 32769.00
+    sanity Klein quartic, PSL(2,7): bound 2.73 <= actual gonality 3
+    sanity Bring curve, A_5: bound 2.31 <= actual gonality 3
+    pencil-generation recursion never exceeds (gamma-1)^2 for gamma<=40: True
