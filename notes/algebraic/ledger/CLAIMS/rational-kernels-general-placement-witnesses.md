@@ -4,4 +4,6 @@
 - **Tag:** [proof-review]. Prompted by Arya's question and $y=x^4$ example.
 - **Source:** [Rational Kernels Partners §11.1–11.2](../../Wall-Rational-Kernels-Partners.md)
 
-The base parameter and every radical of $W$ take values in $L_*=K(p_*)$; by Kummer theory each radical lies in (field of the earlier data)$^\times\cdot$monomial in $t,\rho_i$. A chain with no witness has no radicals, i.e. is a $K$-rational curve through the Galois orbit of $p_*$, which is the original kernel problem. At a singular point of $W$ the radicals are needed only in the branch field, of degree at most the number of branches over $L_*$. For a node with branches conjugate over $L_*(\sqrt v)$, $v\in K_0$ outside $\langle X,X+b_i\rangle$, the crossing splits into zero groups or coordinate-axis crossings, which are reciprocal-sum readouts with one common class $v(X+b_i)$ (Prop 11.2). Tangency at smooth points relaxes nothing.
+The base parameter and every radical of $W$ take values in $L_*=K(p_*)$. By Kummer theory each nonzero radical lies in (field of the earlier data)$^\times\cdot$monomial in $t,\rho_i$. A chain with no radicals gives a $K$-rational curve through the Galois orbit of $p_*$. At a singular point of $W$ the radicals are needed only in the branch field, of degree at most the number of branches over $L_*$. Tangency at smooth points relaxes nothing.
+
+**[RETRACTED]** The general axis conclusion of Proposition 11.2 fails for mixed slopes. See the [correction](retractions/2027-01-01-rational-kernels-node-parity.md) and [replacement](rational-kernels-partner-nodes.md).

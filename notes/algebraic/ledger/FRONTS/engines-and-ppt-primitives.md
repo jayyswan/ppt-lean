@@ -391,6 +391,145 @@ the primitive of a polynomial square root.
   landing except circles, central or axis symmetry and the identity
   Per_d = Per_0 + 2π|d|. Scope: words of ≤ 4 operations, ℓ ≤ 5.
 
+### 1.18. Rational Kernels at singular points (2027-01-01 UTC)
+
+[Partner Nodes §§2–6](../../Wall-Partner-Nodes.md) [proof-review,
+exact certificates] reads any two real lifts of a pure offset sum
+by drawing the signed branches separately. A mixed quadratic
+slope defeats the axis conclusion of Partners Proposition 11.2
+([correction](../CLAIMS/retractions/2027-01-01-rational-kernels-node-parity.md)).
+Twelve tangent-plane steps give eight columns for both a node
+outside the multiquadratic case and a four-branch point. These
+targets are solvable.
+
+For diagonal pure sums, split the two drawings by square class
+over $K(X,s/t)$, including at singular points. In a single group
+with independent first classes, full first point field, distinct
+images and natural group containing $A_N$ over the setting field
+in degree $N\ge5$, the largest class of shifts over $K(s^2)$
+grows without bound with $N$, even at unbounded branch count.
+[Partner Translates](../../Wall-Partner-Translates.md) [proof-review]
+also excludes smooth rational partners from the indicated power
+and bounded rational bases for $k\ge15$ independent terms.
+The unresolved step is producing shifts and weights for a
+prescribed input in growing degree. The quartic interpolation
+does not do this. [Audit request](../IDEAS/2027-01-01-partner-nodes-audit.md).
+
+### 1.19. Dependent shifts in the circle construction (2027-01-01 UTC)
+
+[Matched Pair](../../Wall-Partner-Matched-Pair.md) [proof-review].
+At a centered axis-aligned ellipse crossing the absence of a
+pair with square ratio over $K(t^2)$ forces $[K(t^2):K]\le3$.
+Towers of such isolated steps and square roots remain solvable.
+This permits dependencies of arbitrarily many other signs.
+
+One matched pair gives an exact averaged equation for every
+prescribed input of degree at least three. The coefficients
+are accessible. The actual signs still fail [exact control in
+§5]. **Abandoned** linear-size repairs with just the pair
+$1,4$ matched and the other shifts between them. Under §4.2's
+conjugate hypothesis, positive quadrature and the sign equations
+force $\Omega(N^2)$ extra shifts for $N$ slots. This leaves
+several matched classes and general two-slope crossings open.
+[Audit](../IDEAS/2027-01-01-matched-pair-audit.md).
+
+---
+
+### 1.20. Two classes and recovery from coefficients (2027-01-01 UTC)
+
+[Hidden Crossings §§2–3](../../Wall-Hidden-Crossings.md)
+[proof-review]. A nonidentity product class on $v$ shifts with
+$r$ components forces degree at most $v2^{v-r-2}$. Two pairs
+alone give at most eight. Two larger blocks can hit the unit
+circle at a prescribed quintic generator of degree five over
+the settings. [Replay](../../scripts/WALL_two_class_circle.py)
+[interval] checks both signs and the guarded construction on
+the separate 22-shift example. **Paused** independent interpolation
+of both coordinates. No saving in square witnesses yet.
+
+§§4–7 [proof-review, [exact checks](../../scripts/WALL_hidden_crossings.py)].
+The failed degree-eleven sign test has a direct power crossing.
+For a degree-$n$ factor of an $s$-term binary form of degree
+$n+b$ in hidden linear coordinates, both endpoints present,
+$n>2sb+(2s-1)(2s-2)$ forces the two poles to descend as a pair.
+The supported power or Engine S crossing is then recoverable in
+the respective real types of §5. This includes special totally
+real $S_\ell$ families for every prime $\ell>82$. The support
+assumption remains restrictive. [Audit](../IDEAS/2027-01-01-hidden-crossings-audit.md).
+
+---
+
+### 1.21. Nonlinear changes into two sines (2027-01-01 UTC)
+
+[Sine Generators §4](../../Wall-Sine-Generators.md) [proof-review].
+For the quadratic images (5)–(6) the first two Newton sums recover
+the settings through a quartic, then (8) filters candidates.
+[Exact replay](../../scripts/WALL_sine_generators.py) of a degree-83
+image gives a linear gcd using a third sum. The example has no
+five-term linear fractional presentation with up to nine extra
+degrees. The field is unchanged. §§3,5 recover general hidden
+maps only with their degree and symmetry hypotheses.
+
+§6 [proof-review] excludes bounded coefficient degrees for
+arbitrary forward generators uniformly. **Abandoned** as a
+universal strategy on totally real inputs of fixed degree
+$n\ge83$ the one five-term equation on the full orbit with
+degree-ten number-field preparations and either bounded length
+or bounded frequency. The obstruction leaves unrestricted
+preparations and the squarefree-discriminant target open.
+[Audit](../IDEAS/2027-01-01-sine-generators-audit.md).
+
+---
+
+### 1.22. Two sine frequencies without a frequency cap (2027-01-01 UTC)
+
+[Sine Ramification](../../Wall-Sine-Ramification.md) [proof-review].
+**Closed in scope** the simultaneous growth possibility of §1.21
+for support $0,\pm m,\pm n$ up to translation. For each fixed
+number-field step bound, in every sufficiently large degree some
+totally real $S_N$ inputs have no such separating generator on
+the whole orbit. Tower length and frequencies can both be arbitrary.
+The proof counts distinct prime inertia orbits on a bidegree-$(2,2)$
+curve. One orbit alone can survive [exact
+checks](../../scripts/WALL_sine_ramification.py).
+
+Repeated sparse steps require additional ramification over
+the target on the §8 examples. Large preliminary radicals can
+already incur it. No decision for arbitrary $P$ preparations,
+arbitrary five exponents without bounds, or the squarefree
+target. [Audit](../IDEAS/2027-01-01-sine-ramification-audit.md).
+
+---
+
+### 1.23. High phase extraction and successive crossings (2027-01-01 UTC)
+
+[Radical Sine §§2–4](../../Wall-Radical-Sine.md) [proof-review].
+For $aF^M+\bar a\bar F^M$ with coprime forms, zero
+multiplicities $m,1$ and $M\ge12$, $m\ge2$, a linear
+system with 18 unknowns and two quadratic factors recovers
+the settings. An $M$th phase and one two-sine crossing
+give the prescribed real root. The totally real irreducible
+examples have an intermediate field of degree $M$. They
+escape the five-term fractional linear chart with fewer
+than $N-20$ extra degrees. [Exact recovery](../../scripts/WALL_radical_sine.py).
+On some symmetric inputs §§5–6 require unbounded joint
+coefficient span for a generator on the entire orbit, even
+when the individual scalars are arbitrary complex numbers.
+This last part uses the analytic argument of §1.22.
+
+[Wild Sine](../../Wall-Wild-Sine.md) [proof-review] independently
+**closes bounded rounds** of (1) from rational settings, even
+with all powers of the previous elements, arbitrary extra
+fields obtained by the rules, and arbitrarily many bounded-degree
+steps between rounds. Wild inertia has derived length at most
+15 per two-sine round at $p>23$. There is also a uniform bound
+for any fixed bidegree in two unrestricted powers. This includes
+a rational power law against a bounded-degree curve with
+nonzero substitution. [Exact checks](../../scripts/WALL_wild_sine.py)
+and [audit request](../IDEAS/2027-01-01-radical-sine-audit.md).
+No bound here for starting with all of $L$, unboundedly many
+rounds or arbitrary $P$ primitives.
+
 ---
 
 ## 2. Explicitly NOT Allowed / Unavailable (Hard Toolkit Limits)

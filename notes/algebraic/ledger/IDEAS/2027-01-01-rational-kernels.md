@@ -67,8 +67,44 @@ nothing accumulates across classes that are independent over $K_1$.
 
 *Update 2027-01-01 ([Partners §11](../../Wall-Rational-Kernels-Partners.md), at Arya's request).* [proof-review] Any placement and nested offsets: at smooth
 crossings every radical is forced into $L_*$, radical by radical ([claim](../CLAIMS/rational-kernels-general-placement-witnesses.md)). Witness-free means
-a rational curve through the orbit (the original kernel problem). Singular crossings relax only to the branch field. Conjugate-branch nodes with
-$v\in K_0$ give one extra class and axis readouts. An $n=2$ merging partner with settings in $L\subseteq P$ was built from $S_4$ plane sections
+a rational curve through the orbit (the original kernel problem). Singular crossings relax only to the branch field. The general axis assertion
+for $v\in K_0$ is [withdrawn](../CLAIMS/retractions/2027-01-01-rational-kernels-node-parity.md). An $n=2$ merging partner with settings in $L\subseteq P$ was built from $S_4$ plane sections
 ([claim](../CLAIMS/rational-kernels-merging-partner-in-p.md)). The method is capped at $d\le5$.
-**Sharpest open steps:** nodes with $v\notin K_0\langle t,\rho_i\rangle$; points with $\ge3$ branches; drawable high-degree rational kernels through the
-Galois orbit; arc-length chains (Toolkit Escape (C), conditional only).
+
+*Update 2027-01-01, [Partner Nodes](../../Wall-Partner-Nodes.md).*
+**Completed in the existence sense** for a node outside the multiquadratic case and a point with four branches [exact, proof-review].
+Two real lifts already give a direct readout. For diagonal sums the split over $K(X,s/t)$ works at any branch count.
+In the independent single group with the full first point field, distinct images and group containing $A_N$ over $K$,
+an unbounded number of partner shifts must share a square class as $N$ grows [proof-review, §3].
+**Closed in scope** for the smooth rational partners and independent orbits of
+[Partner Translates](../../Wall-Partner-Translates.md) [proof-review].
+**Open** for prescribed inputs. A way forward would have to produce the growing collection of shifts
+or use a mechanism outside these hypotheses, such as preparing dependent first shifts. More solvable nodes
+alone would not test that. Arc-length chains remain open.
+
+*Update 2027-01-01, [Matched Pair](../../Wall-Partner-Matched-Pair.md).*
+**Completed** the test of product dependencies without a matched
+pair for towers of centered diagonal ellipse cuts [proof-review].
+They give only solvable extensions. One deliberately matched
+pair supplies the averaged equation uniformly, with a guaranteed
+failure of the actual signs for the independent extra shifts in
+§3.3. **Abandoned** the small-residue limit of that construction
+for fixed term count even with moving interior shifts under §4.1.
+**Abandoned** linear-size repairs under §4.2's hypotheses.
+Even balanced weights require quadratically many interior
+shifts there. A further interpolation of the average alone
+would not advance this. A possible way past the proof is a
+second matched class whose internal cross term changes the
+positive measure in (10). Such a construction would still
+need the vanishing of the other sign coefficients.
+
+*Update 2027-01-01, [Hidden Crossings §§2–3](../../Wall-Hidden-Crossings.md).*
+**Completed** the existence test for two classes [proof-review,
+interval]. Two pairs alone force degree at most eight. Two
+larger classes can supply a true transverse circle crossing for
+a prescribed quintic, with the root still of degree five over
+the settings. **Paused** the method of interpolating both axes
+independently. Each block has enough witnesses to read the root
+on its own. A saving would require using the mixed equations
+before either block spans the two coordinates. The separate
+power and sine pivot recovers roots in special families (§§4–7).
