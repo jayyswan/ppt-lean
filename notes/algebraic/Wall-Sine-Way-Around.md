@@ -141,3 +141,74 @@ is consistent with the heuristic.
 (isotrivial or vanishing subsum). Then test $\gamma\ge2$ engine curves
 in the smallest non-solvable case $N=5$, where everything is already
 known to be in $P$. This checks the mechanism, not the instance.
+
+## 5. Low-genus curves are rigid at large frequency [proof-review]
+
+**Theorem C.** Let $D$ be a smooth projective curve of genus $\gamma$
+over $\mathbb C$. Let $\psi_1,\dots,\psi_5\in\mathbb C(D)^\times$ be distinct
+marked roots of one five-term equation $F_S$, $S\in\mathbb P^4(\mathbb C(D))$,
+i.e. a map $D\to W_5$ with all five roots in $\mathbb C^*$. Normalize by
+the scaling symmetry so that $\psi_1=1$. Suppose the Leibniz expansion
+$$
+0=\det[\psi_i^{e_j}]=\sum_{\sigma\in S_5}{\rm sgn}(\sigma)\prod_{i=1}^5\psi_i^{e_{\sigma(i)}},
+\qquad e\in\{0,p-q,p,p+q,2p\},
+$$
+has no proper vanishing subsum. Then
+$$
+(2p-56168)\sum_{i=2}^5h(\psi_i)\le28084\,(2\gamma-2).
+$$
+In particular, for $p>28084$: if $\gamma\le1$ the map is isotrivial
+(all $\psi_i$ constant), and otherwise $\gamma\ge p/28084$.
+
+*Proof.* The 120 terms are $T$-units for the set $T$ of zeros and poles
+of $\psi_2,\dots,\psi_5$, and $|T|\le2\sum_{i\ge2}h(\psi_i)$. The
+function-field $S$-unit theorem (Brownawell–Masser 1986; Voloch)
+bounds the projective height of a vanishing sum of $k$ $T$-units with
+no vanishing subsum by $\binom{k-1}2(|T|+2\gamma-2)$. Here that is
+$7021(|T|+2\gamma-2)$. Take $\sigma$ with $e_{\sigma(1)}=0$,
+$e_{\sigma(i)}=2p$ and $\tau=\sigma\circ(1\,i)$. Then
+$u_\sigma/u_\tau=\pm\psi_i^{2p}$, so $2p\,h(\psi_i)\le7021(|T|+2\gamma-2)$.
+Sum over $i=2,\dots,5$. $\square$
+
+**What it says.** Rational and elliptic curves on the settings variety
+are either isotrivial or **degenerate**: the determinant identity splits
+into smaller vanishing sums, as in the radical example of §4. This
+proves the §4 heuristic for $p>28084$, modulo classifying the
+degenerate splittings. It holds for every $N\ge5$, applied to any five
+marked roots, and so for every twist $Y^f$. Any positive construction
+through a single crossing at frequency $p$ needs a curve of genus at
+least $p/28084$, or a degenerate one. The constants are crude.
+
+**The design rule is compatible with engine curves.** $F_{S(x)}(y)=0$ in
+bidegree $(m,2p)$ has genus up to $(m-1)(2p-1)$, far above $p/28084$.
+
+## 6. Where the difficulty now sits
+
+*Tautological engine curves lie in the untwisted variety.* Restrict
+$W_N$ to a rational curve $\gamma\subset\mathbb P^4$. Each component is
+an engine tower ($z_1$ is a root of $F_{S(x)}$ over $K(x)$, $z_2$ a root
+of the same equation over $K(x,z_1)$, ...), so it has dense $P$-points.
+But its marked roots are $K$-rational functions. So it maps to the
+**trivial** twist, not to $Y^f$.
+
+*Twisting removes the engine structure.* The twist of such a curve by
+$f$ lies in $Y^f$. Its $P$-points are exactly the crossings that read
+$\alpha$, so density of $P$-points there is the original question.
+
+*What would be new.* An engine curve $D$ over $K$ and $x\in K(D)$ such
+that, over $K(D)$, $F_{S(x)}$ acquires a factor whose splitting field
+is the **constant** extension $K(D)\cdot{\rm Spl}(f)$. By Theorem C,
+$D$ must have genus at least $p/28084$. A blind search is
+overdetermined: there are about $|\lambda|/5\ge2$ times more equations
+than unknowns for $p\ge4$. So a construction needs structure that
+forces the constant factor. **Not found.**
+
+*Small cases.* For $p=3$, $W_5$ and $W_6$ are Calabi–Yau ($K=0$ by
+Proposition 3.1). These are the only non-rational cases with
+$K\not>0$. They concern sextics missing two coefficients, i.e.
+degree $\le6$, which is already in $P$.
+
+**Wall unchanged.** The sine route's positive possibilities are now
+pinned down: high-genus curves (genus $\gtrsim p$) in the twist, with
+dense $P$-points and a constant factor. That is the same shape as node
+(SC) of the main assignment.
