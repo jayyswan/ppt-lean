@@ -1,0 +1,21 @@
+== Part A: identities ==
+V_b' = b(1,t)/(t^2+b)^(3/2): True
+|V_b|^2 = 1 + b(b-1)/(t^2+b): True
+(1),(2) with b_j=2,3,5: (True, True)
+(1),(2) with b_j=1/2,3,5 (b<1 allowed): (True, True)
+b=1 gives constant length: True
+conic: coefficient of r1*r2 = h1*h2*(2*b1*b2*g02 - b1*g11*t - b2*g11*t + 2*g20*t**2)
+  centred circle case: 2*h1*h2*(b1*b2 + t**2)
+conic: coefficients of r1, r2 = h1*(-b1*g01 + g10*t) | h2*(-b2*g01 + g10*t)
+Z' = (1,t) sum h_i b_i (t^2+b_i)^(-3/2): True
+
+== Part B: orbit of p* for n=2 ==
+deg minpoly x(p*) = 8  y(p*) = 8  x+3y = 16
+  (16 = 2 roots x 2 signs of t x 4 signs of (r1,r2): full orbit)
+
+== Part C: symmetric two-term partner through the orbit (numerical) ==
+nondegenerate real solutions found (fixed beta, random signs): 10
+  signs [1, -1, 1, -1] beta_sqrt [-0.3559, -1.1414] h2,a,e,k2 = [1.103415, -1.006533, 2.075701, 1.039023]
+  signs [-1, 1, -1, 1] beta_sqrt [-0.6534, 2.3743] h2,a,e,k2 = [-0.890372, -1.381001, 2.040988, 0.313075]
+  signs [-1, -1, 1, -1] beta_sqrt [2.7132, -0.4052] h2,a,e,k2 = [0.329501, -19.523519, 0.492095, 0.916906]
+singular values of the 8x10 Jacobian: ['5.8', '2.89', '1.67', '1.37', '1.0', '0.464', '0.263', '0.0789']

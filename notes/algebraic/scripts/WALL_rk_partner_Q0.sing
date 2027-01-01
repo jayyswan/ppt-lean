@@ -1,0 +1,21 @@
+// n=2 partner system restricted to Q = 0 (s = t P, review: only W = Z reparametrised).
+// and the shift curve C_s has genus 0).  With P = 0 the equations A_j B_j = X P Q force
+// A_j = 0 or B_j = 0 (A is a field); we treat the four cases.  Claim: in every case the ideal
+// contains 1 once a e k h != 0, Q != 0 and gamma_j != 0 (norms; valid for K-points).
+LIB "primdec.lib";
+ring R = 0,(P0,P1,A10,A11,B10,B11,A20,A21,B20,B21,a,e,k,h,be1,be2,z,w,v1,v2,Q0,Q1),dp;
+< "WALL_rk_partner_system.sing";
+ideal base = subst(subst(I, Q0, 0), Q1, 0), z*a*e*k*h - 1, w*(P0^2 + 6*P0*P1 + 7*P1^2) - 1;
+// gamma_j != 0: the surviving coordinate of gamma_j has nonzero norm (A is a field for K-points)
+proc Nm(poly c0, poly c1) { return(c0^2 + 6*c0*c1 + 7*c1^2); }
+list cases = list(ideal(A10,A11,A20,A21, v1*Nm(B10,B11)-1, v2*Nm(B20,B21)-1),
+                  ideal(A10,A11,B20,B21, v1*Nm(B10,B11)-1, v2*Nm(A20,A21)-1),
+                  ideal(B10,B11,A20,A21, v1*Nm(A10,A11)-1, v2*Nm(B20,B21)-1),
+                  ideal(B10,B11,B20,B21, v1*Nm(A10,A11)-1, v2*Nm(A20,A21)-1));
+int i;
+for (i = 1; i <= 4; i++) {
+  ideal G = std(base + cases[i]);
+  "case", i, ": standard basis is", G;
+  kill G;
+}
+quit;

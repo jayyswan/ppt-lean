@@ -1,0 +1,14 @@
+// Singular std on a 0-dim slice (P0,P1 fixed), be_j substituted from their linear equations.
+ring R = 32003,(Q0,Q1,A10,A11,B10,B11,A20,A21,B20,B21,a,e,k,h,z,P0,P1,be1,be2),dp;
+< "WALL_rk_partner_system.sing";
+ideal J = subst(subst(I, P0, 1234), P1, 777);
+// J[4], J[8] are -782*be_j + (...): solve for be_j
+poly s1 = J[4] + 782*be1; poly s2 = J[8] + 782*be2;
+J = subst(J, be1, s1/782); J = subst(J, be2, s2/782);
+J = simplify(J, 2);
+J = J, z*a*e*k*h*Q0 - 1;
+option(redSB); option(prot);
+ideal G = std(J);
+"dim, vdim:"; dim(G); vdim(G);
+write(":w /tmp/rk_G.txt", G);
+quit;

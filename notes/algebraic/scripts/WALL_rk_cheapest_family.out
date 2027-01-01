@@ -1,0 +1,11 @@
+== Part 1: n = 2 ==
+shifts per class: [['2', '466/49', '2410/1849', '232', '1024/121'], ['3', '923/81', '139/1089', '6627/3025', '411']]
+solution space: free parameters [K4, K9, h2]
+h2 = 1  K = [107753419/46471040, 355490653/35849088, -7641746591/1380189888, 31547929/20538540, 1, 105511/4634880, 17232882003/2060976640, -1050612651/1057370624, -6292878295/1257906432, 1]
+|W(s*) - Z(t*)| = 3.1895e-40
+slopes at the crossing: Z 2.101003  W 4.202006 (transversal if different)
+det[W'(s*), -Z'(t*)] = -1.08004
+
+== Part 2: n = 3, shift curve C_1 = {beta: (X+2)(X+beta) square in A} ==
+F irreducible over Q: True  real roots: [0.120615, 2.34730, 3.53209]
+beta != 2 with (X+2)(X+beta) in A^2, height <= 120/12: []

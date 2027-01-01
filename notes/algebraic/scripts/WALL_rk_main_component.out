@@ -1,0 +1,12 @@
+real solution found at trial 158
+Newton iterations: 9  residual: 5.5273e-2531
+h2, k, a, e = ['-0.8921846563827118841', '-0.72393616132323294847', '-1.0979776385419764386', '0.71319508928645997931']
+(i) at X*=3+sqrt2: P(X*) = -0.57654031661874  Q(X*) = 6.63215295216838  -> Q != 0, s*^2 not in K(X*)
+(ii) term 1: A=1.96535284876, B=-8.58809863914; (s^2+beta)(X+2) - (A+B(X+2)omega)^2 = -5.57e-2530
+(ii) term 2: A=-8.79264834104, B=1.91963143199; (s^2+beta)(X+2) - (A+B(X+2)omega)^2 = 1.67e-2529
+(iii) |W(s*) - Z(t*)| = 1.95e-2531 ; |W - Z_1| = 1.20007 ; |W - Z_2| = 1.14534 ; W-terms separately: ['0.373658', '-0.232497']
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+(iv) h2: no algebraic relation of degree <= 48 found at 2500 digits
+(iv) k: no algebraic relation of degree <= 48 found at 2500 digits
+(iv) a^2: no algebraic relation of degree <= 48 found at 2500 digits
+(iv) e^2: no algebraic relation of degree <= 48 found at 2500 digits

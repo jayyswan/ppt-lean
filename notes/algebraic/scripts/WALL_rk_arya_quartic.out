@@ -1,0 +1,18 @@
+== Part 1: general monic quartic ==
+c2: degree in A = 1, degree in B = 2
+c3: degree in A = 1, degree in B = 1
+c3 solved for A (unique, linear): True
+after eliminating A, c2 has degree in B: 2
+coefficient of c3 in A: 2*r
+
+== Part 2: f = a^4 - 4a^2 + a + 1 ==
+irreducible: True  real roots: [-2.0615, -0.39634, 0.69382, 1.7640]  discriminant: {19: 1, 103: 1}
+discriminant in B as a function of r: 4*(r**4 + r**3 - 4*r**2 + 1)
+r=-1/10: disc 3.83640 (squarefree part {2: 2, 3: 1, 5: 4, 23: 1, 139: 1}), (u, lam, c2=c3=0): [(-0.46577531, 3.4776061, True), (0.19581294, 39192.607, True)]
+r=-1/50: disc 3.99357 (squarefree part {2: 2, 5: 8, 757: 1, 8243: 1}), (u, lam, c2=c3=0): [(-0.36355958, 3.0828503, True), (0.039967717, 24979993., True)]
+r=-1/200: disc 3.99960 (squarefree part {2: 10, 5: 8, 7: 1, 228548543: 1}), (u, lam, c2=c3=0): [(-0.34105631, 3.0201758, True), (0.0099994989, 6.3996800e+9, True)]
+r=1/10: disc 3.84440 (squarefree part {2: 2, 5: 4, 7: 1, 1373: 1}), (u, lam, c2=c3=0): [(-0.15754667, 2.6652289, True), (-0.19616507, 39193.420, True)]
+
+== Part 3: the quadratic extension is Q(sqrt(f(1/r))) for a general monic quartic ==
+disc_B = 4*(p0*r**4 - p1*p3*r**4 + p1*r**3 + p2*p3**2*r**4 - 2*p2*p3*r**3 + p2*r**2 - p3**3*r**3 + 3*p3**2*r**2 - 3*p3*r + 1)
+disc_B / (r^4 f(1/r)) = 4*(p0*r**4 - p1*p3*r**4 + p1*r**3 + p2*p3**2*r**4 - 2*p2*p3*r**3 + p2*r**2 - p3**3*r**3 + 3*p3**2*r**2 - 3*p3*r + 1)/(p0*r**4 + p1*r**3 + p2*r**2 + p3*r + 1)

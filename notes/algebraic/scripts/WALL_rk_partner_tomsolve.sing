@@ -1,0 +1,21 @@
+// Export a 0-dim slice of the full n=2 partner system (WALL_rk_partner_system.sing) to msolve.
+// Slice: P0 = p0v, P1 = p1v (random residues); Rabinowitsch variable z removes
+// a e k h Q0 = 0 (gamma_j = 0 would force P = 0; be1 = be2 is a one-term partner, excluded).
+// Called as: Singular -q -c 'int pr=...; int p0v=...; int p1v=...; string fn="...";' WALL_rk_partner_tomsolve.sing
+ring R = (pr),(P0,P1,Q0,Q1,A10,A11,B10,B11,A20,A21,B20,B21,a,e,k,h,be1,be2,z),dp;
+< "WALL_rk_partner_system.sing";
+// norms of D_j = A_j^2 r1 - B_j^2 r2 are not needed: gamma_j = 0 forces be_j = -s^2 in A,
+// impossible for be_j rational unless s^2 rational; we exclude with N(A_j) N(B_j) instead.
+poly NA1 = A10^2 + 6*A10*A11 + 7*A11^2; poly NA2 = A20^2 + 6*A20*A21 + 7*A21^2;
+poly NB1 = B10^2 + 6*B10*B11 + 7*B11^2; poly NB2 = B20^2 + 6*B20*B21 + 7*B21^2;
+ideal J = I, P0 - p0v, P1 - p1v, z*a*e*k*h*Q0 - 1;
+J = subst(J, P0, p0v); J = subst(J, P1, p1v);
+link l = ":w " + fn;
+write(l, "Q0,Q1,A10,A11,B10,B11,A20,A21,B20,B21,a,e,k,h,be1,be2,z");
+write(l, string(pr));
+int i; string sep;
+J = simplify(J, 2); for (i = 1; i <= ncols(J); i++) {
+  if (J[i] != 0) { if (i < ncols(J)) { sep = ","; } else { sep = ""; } write(l, string(J[i]) + sep); }
+}
+close(l);
+quit;
