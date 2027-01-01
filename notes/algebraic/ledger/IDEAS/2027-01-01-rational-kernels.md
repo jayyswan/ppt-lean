@@ -30,3 +30,10 @@ $n=2$ partner has $d=4$, so each shift is a point on a genus-5 curve. The spare 
 this genus [proof-review]. Sharpest open step: for $n\ge3$, decide whether partners with $s^2\in A$
 (minimal genus $1+(n-3)2^{n-2}$) exist. Then find points on the fixed-genus shift curves. The Gröbner
 degree of the $n=2$ main component is unfinished (parametrise $C_s$ first).
+
+*Update 2027-01-01 ([Partners §7](../../Wall-Rational-Kernels-Partners.md)):* the §6 emptiness came from using only
+$m=2$ terms. A 10-term partner with rational settings works for $n=2$, and $n=3$ works through positive-rank elliptic
+shift curves. The cheapest family coincides with the Reciprocal Sections simultaneous-squares route.
+**Sharpest open step:** a generator $\theta=Xc^2$ of the input algebra and a shift $b$ with $n+1$
+$P$-points on $\{\beta:(\theta+b)(\theta+\beta)\in A^2\}$ (genus $\ge5$ for $n\ge4$). This is the current
+assignment's square-identity problem, with the generator free.

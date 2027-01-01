@@ -295,3 +295,100 @@ Under Proposition 2 and the $S_n$ structure, the minimal-$d$ choice
 $s^2\in A$ is the analogue of the two strata. For $n=2$ it is empty or
 trivial. Whether it is empty for larger $n$ is the cheapest next test.
 It is the "square identities in the input algebra" form of §4.
+
+## 7. The cheapest partner family, for every $n$
+
+**7.1 Which family is cheapest** [proof-review]. By (6) the genus of the
+shift curve depends only on $d=\deg s_*^2$. The smallest value allowed for a
+crossing that carries the root is $d=n$, reached when $s^2\in A$. For a
+Klein-symmetric partner, $s\in t\cdot A\langle\rho_S:|S|\text{ even}\rangle$.
+The condition $s^2\in A$ makes every mixed class of $s^2$ vanish. For
+independent square classes this forces a single monomial
+$s=t\,c\,\rho_S$ (for $n=3$: two monomials would need $r_2r_3\in A^2$).
+The monomial $S=\emptyset$, $s=ct$, is the analogue of the stratum
+$Q=0$. The terms of $W$ then lie in single classes,
+$\gamma_j=g_j\rho_i$, and
+$$
+g_j^2=(X+b_i)(c^2X+\beta_j)\ \text{ in }A,\qquad
+\sum_{j\in J_i}K_j\frac{c(X+b_i)}{g_j}=h_i,\qquad
+\lambda\sum_{j\in J_i}K_j\frac{\beta_j(X+b_i)}{g_j}=h_ib_i ,       \tag{7}
+$$
+with $W=\operatorname{diag}(1,\lambda)\sum_jK_jV_{\beta_j}(s)$. Every shift
+is a point of
+$$
+C_i=\{\beta\in K:(X+b_i)(X+\beta/c^2)\in A^2\},\qquad
+g(C_i)=1+(n-3)2^{n-2}:\ \ 0,\ 1,\ 5,\ 17,\ 49,\dots\ (n=2,3,4,5,6),
+$$
+which always has the point $\beta=c^2b_i$. A point $\beta$ gives a
+point $(\beta,y)$ on the hyperelliptic curve
+$-F(-b_i)\,y^2=-F(-x)$ of genus $\lfloor(n-1)/2\rfloor$. For $n=3$, $C_i$ is a 2-covering of this quadratic twist of $y^2=-F(-x)$
+that contains $(b_i,1)$. Its shifts are the $x$-coordinates of the coset $(b_i,1)+2E(K)$.
+
+**7.2 Why $n=2$ looked empty, and the fix** [exact + numerical check].
+The emptiness in §6 came from the **number of terms** ($m=2$), not
+from the rational field. With $m$ free, (7) is linear. For
+$F=X^2-6X+7$, $c=1$ and $\lambda=2$, the conics $C_1,C_2$ are
+parametrised through $\beta=b_i$. Five shifts per class
+($2,\ 466/49,\ 2410/1849,\ 232,\ 1024/121$ and
+$3,\ 923/81,\ 139/1089,\ 6627/3025,\ 411$) and the rational solution of
+(7) give a **10-term partner with rational settings**. It meets $Z$ at the
+root's point: $|W(s_*)-Z(t_*)|<10^{-39}$ at $X_*=3+\sqrt2$. The
+slopes there are $2.10$ and $4.20$, and the crossing Jacobian is $-1.08$, so the crossing is
+transversal and isolated
+([script](scripts/WALL_rk_cheapest_family.py),
+[output](scripts/WALL_rk_cheapest_family.out)). On the other fields: the
+emptiness of the $P=0$ stratum in §6.2 holds over **every** field $K'$
+with $\sqrt2\notin K'$. There $A\otimes K'$ is a field, the case split is
+valid, and the ideal is the unit ideal over $\mathbb Q$. A field that
+contains $\sqrt2$ already contains the root, so it is not a test. This
+covers all quadratic fields $\mathbb Q(\sqrt c)$ with $c\notin2\mathbb Q^{\times2}$,
+and all real radical fields without $\sqrt2$.
+
+**7.3 $n=3$: positive-rank elliptic curves give infinitely many shifts** [exact, PARI].
+Take $F=X^3-6X^2+9X-1$ (three positive roots) and $b=2,3,5$. The curves
+$C_i$ are the twists $m_iy^2=x^3+6x^2+9x+1$ with $m_i=51,109,321$. PARI
+`ellrank` gives ranks $2,2,1$, and $(b_i,1)$ has infinite order in each.
+The odd multiples give new shifts, for instance $\beta=40046/6627$
+and $4195283200010/7596985725169$ for $b=2$. Each is checked exactly:
+$(X+b)(X+\beta)\in A^2$
+([script](scripts/WALL_rk_n3_elliptic.py),
+[output](scripts/WALL_rk_n3_elliptic.out)).
+
+**7.4 The cheapest family is the Reciprocal Sections route** [proof-review].
+Take $c=1$ and write $\sqrt{X+\beta_j}=u_j\sqrt{X+b}$ with $u_j\in A$. The first
+equation of (7) is the statement that the signed reciprocal sum
+$\sum_jK_j/\sqrt{X+\beta_j}-1/\sqrt{X+b}$ vanishes at $X_*$. That is a
+[Reciprocal Sections Thm 1](Wall-Reciprocal-Sections.md) readout on
+its own, a single curve crossed with a line. It needs only $n+1$
+shifts with $\sum_jw_ju_j^{-1}=0$ in $A$. End-to-end check for $n=3$
+with the shifts $2,x(3P),x(5P),x(7P)$: the signed sum vanishes to
+$10^{-61}$ at **all three** real roots, with the same rational weights and signs
+decided at each root (same script) [exact weights, numerical check].
+So the two-slope mechanism's cheapest family **coincides with** the
+known "simultaneous squares" route (Reciprocal Sections §2, Double
+Offsets §5, and the square identities of the
+[current assignment](ledger/INDEX/10-assignment.md)). For non-constant
+$c\in A$ the same holds with the generator $\theta=Xc^2$ in place of
+$X$. That freedom is the "move the generator" freedom of Local Sections §9.
+
+**7.5 What this gives, and where it stops.**
+* For $n\le3$ the mechanism works with rational settings. For $n=2$ the
+  shift curves have genus 0. For $n=3$ they are elliptic curves, and
+  positive rank gives infinitely many shifts. The roots are solvable, so this
+  validates the mechanism and adds no new numbers.
+* For $n\ge4$ the shift curves have genus $\ge5$. Over a number field $K$
+  they have finitely many points (Faltings), and $n+1$ shifts on one curve
+  are not expected. For the wall ($n\ge9$, $d\ge9$) the genus is at least
+  769, and the needed points are $P$-points. This is the same open step as
+  before, now identified with the known simultaneous-squares problem. The
+  free choice of the generator $\theta=Xc^2$, $c\in A$, is one extra
+  freedom, and the twists $X+b_i$ with $b_i$ chosen after $F$ are another.
+* **The wall does not move.** The sharpest open step is $n+1$ $P$-points on
+  $\{\beta:(\theta+b)(\theta+\beta)\in A^2\}$ for *some* generator
+  $\theta$ of the form $Xc^2$ and some shift $b$. Equivalently: a
+  generator of the input algebra with $n+1$ simultaneous square
+  identities at shifts in $P$.
+* Not done: the Jacobian splitting of the $n=2$, $m=2$ genus-5 curve
+  (its rank-4 multiquadratic structure predicts hyperelliptic
+  quotients $y^2=\prod_{i\in S}(x+c_i)$). It no longer matters for $n=2$,
+  since §7.2 avoids it.

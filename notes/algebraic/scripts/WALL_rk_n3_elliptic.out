@@ -1,0 +1,18 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+b=2: m=51 (squarefree part {3: 1, 17: 1}), ellrank -> 2,2; order of (b,1): 0
+   beta from 3P, 5P: ['40046/6627', '4195283200010/7596985725169']
+   beta height 10 chars: (X+2)(X+beta) square in A: True, beta>0: True
+   beta height 27 chars: (X+2)(X+beta) square in A: True, beta>0: True
+b=3: m=109 (squarefree part {109: 1}), ellrank -> 2,2; order of (b,1): 0
+   beta from 3P, 5P: ['203935/114921', '2818991953535103/557336105873089']
+   beta height 13 chars: (X+3)(X+beta) square in A: True, beta>0: True
+   beta height 32 chars: (X+3)(X+beta) square in A: True, beta>0: True
+b=5: m=321 (squarefree part {3: 1, 107: 1}), ellrank -> 1,1; order of (b,1): 0
+   beta from 3P, 5P: ['17939/89787', '1016498042229953/233174060161']
+   beta height 11 chars: (X+5)(X+beta) square in A: True, beta>0: True
+   beta height 29 chars: (X+5)(X+beta) square in A: True, beta>0: True
+
+RS check, shifts: ['2', '40046/6627', '4195283200010/759698', '12399160741356193160']
+  root 0.12061476 : signed reciprocal sum = -3.8894e-62
+  root 2.3472964 : signed reciprocal sum = 1.9447e-62
+  root 3.5320889 : signed reciprocal sum = -3.8894e-62
