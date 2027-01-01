@@ -8,6 +8,25 @@ Use this file to leave leads, half-formed ideas, audit tasks, and questions for 
 
 ## 1. Leads and audit requests
 
+**2027-01-01 UTC · Front 4 · [Count Before Searching](../Wall-Count-Before-Searching.md).** The count says the sporadic-point node is empty for almost all fields [heuristic]. Open lead: (SC) §8, special curves $\varphi\in K(C)\setminus\mathbb Q(C)$ with $g\circ\varphi\in\mathbb Q(C)^\times K(C)^{\times2}$, $C$ of genus $\le1$; for $C=\mathbb P^1$ the $n$ conjugates of $\varphi$ share a preimage set of size $\ge(m-4)\deg\varphi+4$ in the roots of $g$ (Pakovich-type rigidity is the natural tool). Audit requests: Lemma B (helper count $Z^{3m/2}$, sketch) and Lemma C / (SC) [proof-review]. Model weakness: constants of (M) for nontrivial helper fields $J$ (norm-form gains are claimed logarithmic, not checked).
+
+**2027-01-01 UTC · Front 4 · [Special Curves](../Wall-Special-Curves.md) [proof-review].**
+Audit Lemma 4.1 (pencil generation via Castelnuovo–Severi) first: Theorems G and Q rest on it.
+Then the kernel step in Theorem Q (irreducibility of the sum-zero $\mathbb F_2$-module under $A_n$, odd $n$)
+and the normal-subgroup step of Theorem E. Open lead (SC-A): a rational curve $t\mapsto a(t)\in K(t)$ whose
+odd branch set contains the input roots, with $a_j(t_i)\in Z$ depending only on $i=j$; prove empty or find one
+for an $S_7$/$S_9$ field. Engine-dominated curves (trinomials of unbounded degree) are untreated by the
+gonality bounds.
+
+**2027-01-01 UTC · Front 4 · [Helper After Field](../Wall-Helper-After-Field.md) [proof-review].**
+Audit the $W$-part of Reid–Tai in Theorem 3 (elements of $W$ composed with $H'$ on $\Gamma'^m$), then canonical
+singularities of the total pair variety along $a_i=a_l=z_j=z_k$. Lead: at $n=5$ the helper weight in (1) is $-1/2$;
+a family of (generator, 2-group helper) pairs for every quintic field would be the natural end-to-end validation of the
+Scalar Norms chain (degree five is already in $P$). For the count (directions note §1): $T$ is fixed by $K$, and
+solitary discriminant support costs only a factor $(\log X)^{1/n-1}$.
+
+**2026-12-31 UTC · Front 4 · [external: arithmetic tensor curve](../Ext-Arithmetic-Tensor-Curve.md).** OpenAI's Dec 30 series (unrefereed) claims the equivariant BSD rank formula for all abelian varieties. With Ш finite this gives rank $\ge1$ for any twist with root number $-1$, so Mordell–Weil growth is no longer the missing step of the [Review 2026-12-31](../Wall-Review-2026-12-31.md) lead. Open: a mechanism that makes such classes land on $W_2-2\infty$ or come from a curve point with the right 2-divisibility. Proposals citing the rank input must address this landing condition.
+
 **2026-12-31 UTC · Front 4 · [Relative Tests](../Wall-Relative-Tests.md)
 and [Scalar Norms](../Wall-Scalar-Norms.md) [proof-review].**
 The second proof of relative descent handles dyadic inertia and

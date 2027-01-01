@@ -158,6 +158,21 @@ column diagonals, and a proof needs one of order $\ge2$ there.
 **paused** as wall routes (all land on this node); the Scalar Norms target is the rational points
 of $(R_{K/\mathbb Q}H_m)/\iota$, of general type for $m\ge8$ [proof-review]. What is needed is an
 arithmetic source of sporadic points.
+[Special Curves](../../Wall-Special-Curves.md) [proof-review; exact checks] (2027-01-01): single non-covering
+curves in $(R_{K/F_0}H_m)/\iota$ (direction 3 of the 12-31 directions note). Rational curves beyond the diagonal
+exist on $H_m^{2m}/\iota$ for $g=C_m$ (Chebyshev exception to Pakovich) but lie in no $W_K$. Theorem E: a curve of
+small genus relative to its degree has branch points generating the input's Galois closure. Theorem Q: curves of
+gonality $\le10$ are $x$-determined for $n\ge11$. Theorem G: twists of curves with $S_n$-action have gonality
+$\ge1+\sqrt{1+n!/168}$. Break point (SC-A): $x$-determined low-gonality curves branched at the input roots,
+which lead back to $c'y^2=F(x)$. Engine-dominated curves untreated. Wall unchanged.
+
+[Helper After Field](../../Wall-Helper-After-Field.md) (2027-01-01): choosing the helper after the
+field or the generator is legitimate at no test cost when its discriminant lies on solitary primes
+(Lemma 1, Corollary 2) [proof-review], but for $n\ge7$ the 2-group helpers in each degree $m$ form a
+variety of general type (Theorem 3 for a fixed generator [proof-review]; total space [heuristic]).
+It merges with the expected count over all $m$ (directions note §1).
+
+[Count Before Searching](../../Wall-Count-Before-Searching.md) (2027-01-01) [heuristic, calibrated numerically]: sporadic points are **not expected**. Summed over every 2-group helper of every degree, every $\delta$, $R$ and bounded-degree base, the expected number of certificates for $K$ is $\asymp2^{\rho}\lambda(K)^{1-(n-1)(n-3)/2}\to0$; only a density-zero set of fields carries one. What survives is special curves, (SC) there §8: $\varphi\in K(C)\setminus\mathbb Q(C)$ on a curve $C/\mathbb Q$ of genus $\le1$ with $g\circ\varphi\in\mathbb Q(C)^\times K(C)^{\times2}$ [proof-review]. Direction 2 ([PR #35](https://github.com/jayyswan/ppt-lean/pull/35)) reduces to this count.
 
 [Six Sections](../../Wall-Six-Sections.md) [proof-review,
 external logarithmic Miyaoka–Yau], [controls](../../scripts/WALL_six_sections.mjs)

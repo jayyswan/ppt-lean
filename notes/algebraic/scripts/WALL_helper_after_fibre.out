@@ -1,0 +1,4 @@
+n=3 m=4 a=[-12, 16, -16] eps=[-14, -23, 1]: deg_t disc = 6 (expected 6), squarefree = True
+n=5 m=6 a=[8, 10, 4, -7, -14] eps=[1, -29, 27, 23, -6]: deg_t disc = 10 (expected 10), squarefree = True
+n=7 m=8 a=[7, 18, -20, 8, -3, -6, -14] eps=[27, -10, -29, -29, -29, 11, 4]: deg_t disc = 14 (expected 14), squarefree = True
+curve-case count confirmed
