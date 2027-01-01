@@ -373,6 +373,18 @@ numerical]. At 13 the Lambert series (2) for $a=1$ remains open.
 gives a coefficient test at almost all primes for algebraicity of
 the primitive of a polynomial square root.
 
+### 1.17. Random-construction explorer (2027-01-01 UTC)
+
+* [Explorer pilot](../../Explorer-Pilot-2027-01-01.md) [numerical, evidence only].
+  Random depth-≤3 chains of the `Defs.lean` constructors with small rational
+  settings: 7,724 outputs that passed through a transcendental step, 151 of
+  them algebraic (degree ≤ 8, height ≤ 10⁴), all catalogued collapses (lines,
+  PH cubics, semicubical parabola, algebraic box endpoints, rational 2^x
+  crossings, a reused length). Consistent with
+  [Toolkit Escape](../../Wall-Toolkit-Escape.md) Thms A, C, also in Thm C's
+  gaps. Blind random search is paused; sampling on special-position loci is
+  the open variant.
+
 ---
 
 ## 2. Explicitly NOT Allowed / Unavailable (Hard Toolkit Limits)

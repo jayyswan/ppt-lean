@@ -33,18 +33,22 @@ and every $n\ge6$ the full column quotient is of general type.
 This excludes **covering** rational and elliptic families.
 Smaller images, other column counts and sporadic points need
 separate arguments.
+[Count Before Searching](../Wall-Count-Before-Searching.md) [heuristic, calibrated]: sporadic points
+are **not expected**, even with the helper chosen after $K$
+([Helper After Field](../Wall-Helper-After-Field.md); density-zero set of fields).
+The node can hold for every $K$ only via **special curves**, (SC) in the count note §8 [proof-review];
+work on this node must target (SC). [Special Curves](../Wall-Special-Curves.md) [proof-review]: of
+single curves only $x$-determined ones of gonality $\le10$ branched at the input roots (SC-A).
 
-**Current as of 2026-12-31 UTC** · [Direction review](../Wall-Review-2026-12-31.md) · [Research review and route comparison](../Wall-Review-2026-12-30.md) · [Prior index through 252f9b0](INDEX-history-2026-12-30.md)
+**Current as of 2027-01-01 UTC** · [Direction review](../Wall-Review-2026-12-31.md) · [Research review and route comparison](../Wall-Review-2026-12-30.md) · [Prior index through 252f9b0](INDEX-history-2026-12-30.md)
 
 ## 1. Where things stand
 
 **All three real-closedness questions are open.** The unrestricted degree
 bound for the full PowerPoint model is **ten** [Lean]. The main obstacle
-is to construct a root of an arbitrary prescribed input. Many mechanisms
-already produce special families of unbounded degree.
+is a root of an arbitrary prescribed input.
 
 $L=\mathbb R\cap\mathbb Q^{\rm solv}\subseteq M\subseteq M_8\subseteq P_{\rm Alg}=P\cap\overline{\mathbb Q}\subseteq\mathbb R_{\rm alg}$.
-Use [the field definitions](../../../AGENTS.md) for the exact operations.
 Here $P$ includes transcendentals. Before 2026-12-22 the notes used
 $P$ for $P_{\rm Alg}$ and $P_{\rm all}$ for $P$.
 

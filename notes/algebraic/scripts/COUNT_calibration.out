@@ -1,0 +1,12 @@
+# python3 COUNT_calibration.py 5 3 4 1
+n=5 m=4 R=[2, 3] D=24217 f=x^5 - 5*x^3 - x^2 + 3*x + 1 box=3 elements=16800 predicted=18.261 square-norms=10 hits=8 [(1, -1, 1, 1, 0), (1, 0, 0, -1, -1), (1, 0, 0, 0, 1), (1, 1, -1, 0, 0), (2, -1, 1, 0, 0)]
+n=5 m=4 R=[2, 3] D=144209 f=x^5 - 6*x^3 - x^2 + 6*x - 1 box=3 elements=16800 predicted=27.144 square-norms=25 hits=21 [(-3, -2, -2, 0, 2), (-3, 2, -2, 2, 0), (-2, -2, -2, 0, 2), (0, -1, 1, -1, -1), (0, 0, 2, 0, 0)]
+n=5 m=4 R=[2, 3] D=274129 f=x^5 - 6*x^3 - x^2 + 4*x + 1 box=3 elements=16800 predicted=2.578 square-norms=1 hits=0 []
+n=5 m=4 R=[2, 3] D=419969 f=x^5 - 6*x^3 - x^2 + 6*x + 1 box=3 elements=16800 predicted=8.011 square-norms=15 hits=12 [(-3, -3, 0, 3, 3), (-3, -2, 0, 2, 3), (0, -1, 0, 1, 0), (0, 0, 1, -1, 0), (0, 1, 0, 1, -1)]
+# python3 COUNT_calibration.py 7 3 4 5
+n=7 m=6 R=[2, 3, 5] D=130548149 f=x^7 - 7*x^5 + 13*x^3 - x^2 - 6*x + 1 box=3 elements=823536 predicted=1.448 square-norms=0 hits=0 []
+n=7 m=6 R=[2, 3, 5] D=1477217713 f=x^7 - 8*x^5 - x^4 + 14*x^3 - 6*x + 1 box=3 elements=823536 predicted=0.003 square-norms=2 hits=0 []
+n=7 m=6 R=[2, 3, 5] D=1802915417 f=x^7 - 8*x^5 - x^4 + 15*x^3 + x^2 - 6*x + 1 box=3 elements=823536 predicted=0.066 square-norms=0 hits=0 []
+n=7 m=6 R=[2, 3, 5] D=3518837944 f=x^7 - 8*x^5 + 15*x^3 - x^2 - 6*x + 1 box=3 elements=823536 predicted=0.073 square-norms=0 hits=0 []
+# python3 COUNT_calibration.py 7 4 1 5   (smallest field, larger box; C=2 gave predicted 0.779)
+n=7 m=6 R=[2, 3, 5] D=130548149 f=x^7 - 7*x^5 + 13*x^3 - x^2 - 6*x + 1 box=4 elements=4782960 predicted=1.790 square-norms=1 hits=0 []
