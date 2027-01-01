@@ -115,6 +115,17 @@ term $2\gamma-2$ is what leaves room. Engine curves have genus about
 $(m-1)(2p-1)$ in bidegree $(m,2p)$. So they sit on the open side
 of this bound.
 
+**Example: the degenerate case really occurs [exact, by hand].** Four
+$p$th roots of unity $\zeta$ give rows
+$v(\zeta)=(1,\zeta^q,1,\zeta^{-q},1)$ that span only a 3-dimensional space.
+So for every fifth point $y$ the five rows have rank at most $4$, and
+$\{(1,\zeta_2,\zeta_3,\zeta_4,y)\}$ is a rational curve in $W_5$. Here $S$
+is forced to have $c=d=0$ and $a+e+b=0$, i.e.
+$F_S=(z^p-1)(az^p-b)$ with $y^p=b/a$. The curve is non-isotrivial but
+has a vanishing subsum: it is the radical family, which the
+binomial-square stratum of the previous note also carries. This
+is consistent with the heuristic.
+
 **Pre-registered outcomes.**
 - *Positive:* an explicit non-isotrivial $\psi$ on an engine curve
   for one $S_N$ input with $N\ge5$. That would be the first
