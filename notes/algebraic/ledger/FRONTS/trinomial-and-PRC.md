@@ -166,6 +166,12 @@ gonality $\le10$ are $x$-determined for $n\ge11$. Theorem G: twists of curves wi
 $\ge1+\sqrt{1+n!/168}$. Break point (SC-A): $x$-determined low-gonality curves branched at the input roots,
 which lead back to $c'y^2=F(x)$. Engine-dominated curves untreated. Wall unchanged.
 
+[Helper After Field](../../Wall-Helper-After-Field.md) (2027-01-01): choosing the helper after the
+field or the generator is legitimate at no test cost when its discriminant lies on solitary primes
+(Lemma 1, Corollary 2) [proof-review], but for $n\ge7$ the 2-group helpers in each degree $m$ form a
+variety of general type (Theorem 3 for a fixed generator [proof-review]; total space [heuristic]).
+It merges with the expected count over all $m$ (directions note §1).
+
 [Six Sections](../../Wall-Six-Sections.md) [proof-review,
 external logarithmic Miyaoka–Yau], [controls](../../scripts/WALL_six_sections.mjs)
 [exact] and [Moving Rectangles](../../Wall-Moving-Rectangles.md)
