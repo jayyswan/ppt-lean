@@ -212,7 +212,8 @@ proved here.
   The partial-fraction shape plays no role after the orbit step.
   The conic and single-chain partners are excluded on the orbit under
   (H). The note's two-term partners are *not* excluded over $\mathbb R$.
-* No node of the wall map changes. There is no new claim file. The
-  direction is **paused**. It should be reopened only with a proposed
-  structure on $\mathcal V_f$, for example a rational curve of partners
-  over the coefficient field for unbounded $n$.
+* No node of the wall map changes. ~~The direction is paused.~~
+  *Reopened the same day at the user's direction.* The development is in
+  [Rational Kernels Partners](Wall-Rational-Kernels-Partners.md). It gives
+  the Partner Lemma (linear weights, sibling conditions over $P$) and
+  locates the break point at $P$-points on conjugate-branched square curves.

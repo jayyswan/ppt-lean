@@ -9,10 +9,17 @@ No construction of the signed sum is known here.
 
 <!-- migrated from IDEAS.md line 11 -->
 
-*Paused 2027-01-01 (Claude review, [Rational Kernels Review](../../Wall-Rational-Kernels-Review.md)):*
+*~~Paused~~ 2027-01-01 (Claude review, [Rational Kernels Review](../../Wall-Rational-Kernels-Review.md)):*
 §1 is correct but restates the wall. §2 holds only as a functional identity and is covered by
 Square Sections §2. The two-slope crossing of §3 reduces to finding a $P$-point
 on a partner variety (the Double Offsets §5 partner problem with target $F(t^2)$). The
 partial-fraction shape drops out at that step. Conics and single-chain readouts
 are excluded on the orbit under (H). Two-term partners exist over $\mathbb R$ for $n=2$ [numerical].
 Reopen only with structure on that variety, for example a rational family of partners for unbounded $n$.
+
+*Active again 2027-01-01, at the user's direction ([Partners](../../Wall-Rational-Kernels-Partners.md)).*
+Sharpest open step: find one $s\in L_*=P(t_*,\rho_i)$, $s\ne\pm t_*$, with about $n2^{n-2}$
+shifts $\beta\in P$ such that $s^2+\beta$ is a square in $L_*$. These are $P$-points on a
+conjugate-branched square curve of genus $\ge769$. The weights then follow by linear algebra.
+First try: $s=t_*u(X_*)$, which gives square identities in the input algebra with the classes
+$\langle X,X+b_i\rangle$ allowed. Also: exact Gröbner for the $n=2$ fibre of (4).
