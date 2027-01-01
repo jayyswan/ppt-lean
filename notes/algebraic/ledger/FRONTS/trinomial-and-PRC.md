@@ -158,6 +158,7 @@ column diagonals, and a proof needs one of order $\ge2$ there.
 **paused** as wall routes (all land on this node); the Scalar Norms target is the rational points
 of $(R_{K/\mathbb Q}H_m)/\iota$, of general type for $m\ge8$ [proof-review]. What is needed is an
 arithmetic source of sporadic points.
+[Count Before Searching](../../Wall-Count-Before-Searching.md) (2027-01-01) [heuristic, calibrated numerically]: sporadic points are **not expected**. Summed over every 2-group helper of every degree, every $\delta$, $R$ and bounded-degree base, the expected number of certificates for $K$ is $\asymp2^{\rho}\lambda(K)^{1-(n-1)(n-3)/2}\to0$; only a density-zero set of fields carries one. What survives is special curves, (SC) there §8: $\varphi\in K(C)\setminus\mathbb Q(C)$ on a curve $C/\mathbb Q$ of genus $\le1$ with $g\circ\varphi\in\mathbb Q(C)^\times K(C)^{\times2}$ [proof-review]. Direction 2 ([PR #35](https://github.com/jayyswan/ppt-lean/pull/35)) reduces to this count.
 
 [Six Sections](../../Wall-Six-Sections.md) [proof-review,
 external logarithmic Miyaoka–Yau], [controls](../../scripts/WALL_six_sections.mjs)
