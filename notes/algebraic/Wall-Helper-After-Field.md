@@ -164,6 +164,9 @@ type for $n\ge5$. No shortcut escapes.
   question is whether the expected number of pairs, summed over all $m$ and all helpers of degree $m$
   with solitary discriminant, diverges for every $K$. By (1), raising $m$ adds helper coordinates with
   positive weight $(n-6)/2$, so this section gives no reason to expect divergence.
+  *Update:* [Count Before Searching](Wall-Count-Before-Searching.md) ([PR #37](https://github.com/jayyswan/ppt-lean/pull/37))
+  finds the sum converges, dominated by $m=n-1$, and tends to 0 with the discriminant [heuristic];
+  solitary support enters only as a log factor. Direction 2 survives only through special curves (its §8).
 - **Audit first.** The $W$-part of Reid–Tai in Theorem 3. Then canonical singularities of the total
   space at $a_i=a_l=z_j=z_k$.
 - **Wall unchanged.** No new certificate; no claim for $M,M_8$.
