@@ -102,6 +102,65 @@ All of these are **necessary conditions on restricted towers or map families** �
 
 ## 4. Results and dated proposals
 
+### 2027-01-01 UTC · Fixed shifts, global square identities and a missing embedding
+
+[Local Sections §§9–10](../../Wall-Local-Sections.md#L610) [proof-review,
+[exact checks](../../scripts/WALL_local_sections.mjs)] chooses the auxiliary
+field **after** the input. For $k$ large, $d=k2^{k-1}$, the field has
+normal group $S_d$, is totally real of odd squarefree discriminant,
+and a single positive generator has every one of the $k$ fixed square
+shifts in the field. The unique relation in the offset pole space
+has a bounded number of radicals per term. The prescribed linear
+cut **fails** there for $k>e+3$. Only that generator and shift list
+are excluded.
+
+For arbitrary input (6) one embedding suffices, with $e=2^{n(n+1)}$.
+For (12) take $e=2^{n-1}$ and collect $n+1$ positive settings even
+from unrelated fields. It suffices to acquire **one** for each
+prescribed center. A missing root implies that for all but at most
+$n$ rational centers the entire corresponding family has no embedding
+in $P$. **Open** how to reach one setting for arbitrary input and
+center. The proof uses [Prescribed Frobenius](../../Wall-Prescribed-Frobenius.md)
+[audited](../../Audit-Cyclic-Torsion-Frobenius.md) on the fixed base.
+
+**Local matching completed in scope and paused.** [§§1–8, 11](../../Wall-Local-Sections.md)
+[proof-review] match the entire field at every completion by these
+fixed shifts under the specified unramified exceptions. One rational
+cut can match any finite list with at most $3d$ new ramified primes
+and still have disjoint normal closure. Even eliminating ramification
+over a drawable base can preserve the full group. The smaller prime
+bound $(2+\eta)d$ in §7 for the input fields does not impose the
+square identities of §9. No new membership in $M$ or $M_8$ follows.
+
+### 2026-12-31 UTC · The four fixed twists fail for some prescribed fields
+
+[Dyadic Descent §§1–6](../../Wall-Dyadic-Descent.md) [proof-review],
+[replay](../../scripts/WALL_dyadic_descent.gp) and
+[units](../../scripts/WALL_dyadic_units.gp) [exact]. **Completed
+negative test.** For the totally real $S_{17}$ field of prime
+discriminant in §6, the four curves $\delta b^2=C_m(a)$ with
+$\delta=\pm1,\pm2$ have no nonrational argument for **any**
+power of two $m\ge4$, including 16. Poles are immaterial. The
+same failure holds in the $S_9$ example with $m=8$. Thus the
+original every-field assignment is **abandoned**. This leaves
+open restricted input classes, including fields split at 2.
+
+The projection to $E_d:y^2=x(x^2-4dx+2d^2)$ already fails.
+With 2 inert and odd narrow class number, the abscissa classes
+of one isogenous pair are scalar for every odd squarefree
+$s>0$ supported on primes having a unique place. For the other
+pair §4 takes units of specified signs in $K(\sqrt2)$ and tests
+their residues modulo 4.
+In degree 17 both maps have rank 16 on the even-sign subspace,
+so all four $E_{\pm s},E_{\pm2s}$ have only rational points
+over $K$. The second map has rank 6 of 8 in degree 9. The
+argument uses neither the higher CM factors nor relative descent
+up towers. A successful Common Shifts multiplier for the degree-17
+field needs at least one odd prime with several places in $K$,
+with the common residue condition. Existence for varying
+multipliers and [Global Factors (9)](../../Wall-Global-Factors.md#L852)
+remains open. See [INDEX](../INDEX.md) for the active assignment.
+
 ### 2026-12-31 UTC · Reversing the norm and varying both sets of points
 
 [Relative Tests §§1–3](../../Wall-Relative-Tests.md) [proof-review],
@@ -125,9 +184,10 @@ the split tests. The ratios obtained by descent feed
 [Nearby Poles Theorem 1](../../Wall-Nearby-Poles.md)
 [proof-audited]. The cyclic quotient step on the rational
 pencil (2) is **completed** outside an enlarged fixed $R$.
-The parity at all remaining primes is **open** even allowing
-the full choice of $a$. The old simultaneous variation remains
-available if the fixed polynomial is too restrictive.
+The universal parity target for $C_{2^r}$ with $R=\{2\}$ and
+the split poles **fails** by [Dyadic Descent](../../Wall-Dyadic-Descent.md).
+Other polynomials, larger exceptional sets and simultaneous
+variation remain available.
 
 [Common Shifts §§1–3](../../Wall-Common-Shifts.md) [proof-review]
 relaxes this condition. Odd valuation of $g(a)$ at a new prime $p$ is
@@ -149,7 +209,8 @@ homomorphic transfers from products of abelian varieties each of
 dimension below $m/4$, even in combination. On the original
 $R=\{2\}$ test, norm and the bottom tests force just four rational
 twists $\delta=\pm1,\pm2$. Conversely a nonrational argument on
-one of them with the poles would suffice. With a further split
+one of them with the poles would suffice. Universal existence
+is disproved above. With a further split
 test $3\bmod4$, only the positive twists remain. The enlarged
 common-shift rule still forces a rational twist, with no fixed
 list. Every layer $d=4,8,\ldots,m$ on that twist has to gain

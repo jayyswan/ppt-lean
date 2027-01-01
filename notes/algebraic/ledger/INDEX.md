@@ -3,31 +3,42 @@
 ## Current assignment for “continue algebraic research”
 
 **Use the full PowerPoint toolkit to acquire a prescribed real algebraic root.**
-Start with [Scalar Norms §1](../Wall-Scalar-Norms.md) and
-[Relative Tests §§1–3](../Wall-Relative-Tests.md) [proof-review,
-independent audit pending]. For $m=2^r$ and $n=m+1\ge5$ take a
-prescribed totally real $S_n$ input $K$. Put $C_1=X$ and
-$C_{2d}=C_d^2-2$. Construct **one nonrational $a\in K$** with
-poles above the fixed split tests and
-$\delta b^2=C_m(a)$ for $b\in K$ and $\delta=1,-1,2,-2$.
-[Chebyshev Division §1](../Wall-Chebyshev-Division.md) [proof-review]
-shows this is equivalent to the original even-valuation target
-off 2 with those poles. The $m$ real shifts would supply the
-offset settings. Existence is open.
+
+**An alternative to starting with a prescribed auxiliary field.**
+[Local Sections §§9–10](../Wall-Local-Sections.md#L610) [proof-review]
+builds fields with all $k$ square identities in the offset degree
+$k2^{k-1}$. The linear cut fails at that generator. Seek **one
+positive setting** of (12) over $P$ per rational center. Different
+fields can supply different centers. Local matching is **paused**.
+Even matching every old ramified prime can leave disjoint fields.
+
+**The four fixed twists fail** [proof-review], [exact] arithmetic.
+[Dyadic Descent §§5–6](../Wall-Dyadic-Descent.md) gives totally real
+$S_9,S_{17}$ counterexamples, even without the poles. In the latter
+field multiplying $\pm1,\pm2$ by any product of odd inert primes
+still fails. The every-field version of
+[Scalar Norms §1](../Wall-Scalar-Norms.md) with $g=C_m,R=\{2\}$
+is **abandoned**. Fields split at 2 and other degree sets remain open.
+
+Seek an individual point with a **varying rational multiplier**.
+For $m=2^r$, $n=m+1\ge5$ and prescribed totally real $S_n$ field
+$K$, use $C_1=X$, $C_{2d}=C_d^2-2$. Find $a\in K\setminus\mathbb Q$
+with $\delta b^2=C_m(a)$, $b\in K$, $\delta\in\mathbb Q^\times$,
+poles at the [split tests](../Wall-Relative-Tests.md) and the common residues of
+[Common Shifts §1](../Wall-Common-Shifts.md) [proof-review].
+The $m$ real shifts would give the settings. Existence is open.
 The earlier point test ([Global Factors §8.3 (9)](../Wall-Global-Factors.md#L852))
 remains sufficient. Its chain to the wall for
 $P_{\rm Alg}$ is audited at every step
 ([audit §§5–6](../Audit-Cyclic-Torsion-Frobenius.md)); producing its data is open.
 
 **Family constructions are paused** following the
-[31 December review](../Wall-Review-2026-12-31.md). Seek an
-arithmetic source of an individual point. [Chebyshev Division §§2–4](../Wall-Chebyshev-Division.md)
+[31 December review](../Wall-Review-2026-12-31.md).
+[Chebyshev Division §§2–4](../Wall-Chebyshev-Division.md)
 [proof-review] excludes torsion, division of solvable-field
 points and transfers entirely from abelian varieties of
 dimension below $m/4$. The point must give new classes on
-every factor at the same twist. [Common Shifts](../Wall-Common-Shifts.md)
-[proof-review] allows varying rational multipliers with a common
-residue condition. [Sign Rank](../Wall-Sign-Rank.md) [proof-review,
+every factor at the same twist. [Sign Rank](../Wall-Sign-Rank.md) [proof-review,
 base exact mod p] completes (R0-C2) and (RU-C2). At $m=n-2$
 and every $n\ge6$ the full column quotient is of general type.
 This excludes **covering** rational and elliptic families.
@@ -82,17 +93,10 @@ open. The [direct offset proof](../Wall-Global-Factors.md) uses full $P$.
    **Torsion closed in scope.** [Cyclic Torsion](../Wall-Cyclic-Torsion.md)
    [proof-audited, [audit](../Audit-Cyclic-Torsion-Frobenius.md)] excludes
    torsion and lower-layer division as sources of the point in (9). The
-   identity (10) holds iff $[P-O]\in2\operatorname{Jac}(C)(H)$, so a class of
-   infinite order is needed. [Prescribed Frobenius](../Wall-Prescribed-Frobenius.md)
-   allows 3 inert in the target [proof-audited]. [Offset Families](../Wall-Offset-Families.md)
-   [proof-review] shows that the local tests make the point test an honest
-   $J$-point of $C$ near $(0,1)$. Families of such points are the
-   centered case of (MOG$_3$) in [Moving Gonality](../Wall-Moving-Gonality.md).
-   Open: (MOG$_3^s$), or sporadic points. [Humbert Arrays](../Wall-Humbert-Arrays.md):
-   the centered case is $4\times N$ arrays $a_j+b_i=\square$; $4\times4$ exist (prior work,
-   $F(8)\le1$); a $5\times4$ array gives $F(10)\le1$ ([Array Five Rows](../Wall-Array-Five-Rows.md)); rank-dependent bounds only. Route (BP): [BP Horizontal](../Wall-BP-Horizontal.md)
-   excludes helper curves of gonality $\le n/2$ at $r_0=2$ (Cayley–Bacharach, generic fibres);
-   open window $(n/2,n-4]$; (BP) horizontal follows from centered (MOG$_3$).
+   identity (10) needs an infinite-order class. [Prescribed Frobenius](../Wall-Prescribed-Frobenius.md)
+   allows 3 inert [proof-audited]. See the [front](FRONTS/trinomial-and-PRC.md)
+   for [Moving Gonality](../Wall-Moving-Gonality.md), [Humbert Arrays](../Wall-Humbert-Arrays.md)
+   and [BP Horizontal](../Wall-BP-Horizontal.md), open in $(n/2,n-4]$ at $r_0=2$.
    **General type on the diagonal.** [Sign Rank](../Wall-Sign-Rank.md)
    applies to every subgroup of column signs and permutations,
    including the three-rational-column open step. The [front](FRONTS/trinomial-and-PRC.md)
@@ -138,7 +142,7 @@ Follow [AGENTS §§2–5](../../../AGENTS.md) and [PLAN-wall §0](../PLAN-wall.m
 Use this index for current priorities. Dated “next” blocks record proposals
 at the time. Check [CLAIMS](CLAIMS.md) for tags, hypotheses and retractions
 before citing a result. Search the relevant front for the named mechanism,
-[IDEAS](IDEAS.md) for audit requests and the [log](LOG/2026-12.md) for
+[IDEAS](IDEAS.md) for audit requests and the [log](LOG/2027-01.md) for
 chronology. [PLAYBOOK](PLAYBOOK.md) holds computational recipes.
 When a status changes, replace its short entry here and put session detail
 in the log.

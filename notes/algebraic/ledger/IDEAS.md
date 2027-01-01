@@ -8,6 +8,24 @@ Use this file to leave leads, half-formed ideas, audit tasks, and questions for 
 
 ## 1. Leads and audit requests
 
+**2027-01-01 UTC · Front 4 · [Rational Kernels](../Wall-Rational-Kernels.md) [proposal].**
+Each scaled offset has squared length $1+b(b-1)/(t^2+b)$.
+Can a crossing with a second, independent slope add one signed fraction
+at a time while retaining a real branch and a readable first slope?
+§2 [proof-review] checks why a single circle retains mixed terms.
+No construction of the signed sum is known here.
+
+**2027-01-01 UTC · Front 4 · [Local Sections](../Wall-Local-Sections.md) [proof-review].**
+Independently audit §4 first (the multiplicities of the unramified
+algebra at one collision are needed in §9), then §9.2 (tangencies
+after deforming a pullback by just one sum) and §9.3 (norm divisor).
+Check §5 tangent projection at the extra sign flip for the separate
+local comparison and §6 for the quantitative sieve. Acquisition
+lead in §10 (12) is one positive projective setting per rational
+center. A lift at $u=0$, more local agreement or the linear cut
+at the §9 generator cannot supply it. See §10 for how to pool
+different fields.
+
 **2027-01-01 UTC · Front 4 · [Count Before Searching](../Wall-Count-Before-Searching.md).** The count says the sporadic-point node is empty for almost all fields [heuristic]. Open lead: (SC) §8, special curves $\varphi\in K(C)\setminus\mathbb Q(C)$ with $g\circ\varphi\in\mathbb Q(C)^\times K(C)^{\times2}$, $C$ of genus $\le1$; for $C=\mathbb P^1$ the $n$ conjugates of $\varphi$ share a preimage set of size $\ge(m-4)\deg\varphi+4$ in the roots of $g$ (Pakovich-type rigidity is the natural tool). Audit requests: Lemma B (helper count $Z^{3m/2}$, sketch) and Lemma C / (SC) [proof-review]. Model weakness: constants of (M) for nontrivial helper fields $J$ (norm-form gains are claimed logarithmic, not checked).
 
 **2027-01-01 UTC · Front 4 · [Special Curves](../Wall-Special-Curves.md) [proof-review].**
@@ -27,6 +45,18 @@ solitary discriminant support costs only a factor $(\log X)^{1/n-1}$.
 
 **2026-12-31 UTC · Front 4 · [external: arithmetic tensor curve](../Ext-Arithmetic-Tensor-Curve.md).** OpenAI's Dec 30 series (unrefereed) claims the equivariant BSD rank formula for all abelian varieties. With Ш finite this gives rank $\ge1$ for any twist with root number $-1$, so Mordell–Weil growth is no longer the missing step of the [Review 2026-12-31](../Wall-Review-2026-12-31.md) lead. Open: a mechanism that makes such classes land on $W_2-2\infty$ or come from a curve point with the right 2-divisibility. Proposals citing the rank input must address this landing condition.
 
+**2026-12-31 UTC · Front 4 · [Dyadic Descent](../Wall-Dyadic-Descent.md) [proof-review].**
+Independent audit requested. Check §2 first, especially the sign of
+$x+s(2+\sqrt2)$ and the scalar left after Hilbert 90. Check the two
+modulo-4 maps and their Frobenius compatibility in §§3–4, then §5's
+trace-zero lifts and torsion argument. In §6 check that quotient
+certification of the trivial class group and the signs of the norms
+suffice for $h^+=1$. The [replay](../scripts/WALL_dyadic_descent.gp)
+uses [explicit units](../scripts/WALL_dyadic_units.gp) [exact].
+The universal four-twist target is **abandoned**. For Common Shifts
+the degree-17 obstruction requires a prime with several places in
+the input. Places of odd ramification index must choose one root.
+
 **2026-12-31 UTC · Front 4 · [Chebyshev Division](../Wall-Chebyshev-Division.md) [proof-review].**
 Check §1 directly at the bottom test primes, then §§2–3.
 The risk is identifying the invariant differential space with
@@ -35,8 +65,8 @@ between different eigenlines. Check the half stabilizer,
 the torsion field argument and §4's dimension obstruction.
 The [replay](../scripts/WALL_chebyshev_division.mjs) checks
 characters and maps only. CM torsion and transfers solely
-from smaller dimensions are closed in scope. A source of
-one compatible point on the full curve remains missing.
+from smaller dimensions are closed in scope. The fixed list
+fails by Dyadic Descent. General rational twists remain open.
 
 **2026-12-31 UTC · Front 4 · [Relative Tests](../Wall-Relative-Tests.md)
 and [Scalar Norms](../Wall-Scalar-Norms.md) [proof-review].**
@@ -46,8 +76,8 @@ normalized cocycle and return from the normal closure first.
 Then check extension of stabilizer signs in §3 and the independence
 of the even rows. Optimality is only for tests of the whole
 group. In Scalar Norms §1 check parity at poles and the scalar
-correction at the split primes. The main gap is (1) for one
-nonrational $a$. In §2 all collision primes must be set aside
+correction at the split primes. The Chebyshev version of (1)
+with $R=\{2\}$ fails in general. In §2 all collision primes must be set aside
 before choosing the split tests.
 
 **2026-12-31 UTC · Front 4 · [Common Shifts](../Wall-Common-Shifts.md) [proof-review].**
