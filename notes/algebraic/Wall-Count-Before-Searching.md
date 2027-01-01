@@ -251,7 +251,12 @@ Riemann–Hurwitz over the $m$ points of $Z$ gives $\sum_z(d-o_z)\le4d-4$, so
 $|O|\ge(m-4)d+4$. Thus $\varphi$ and its $n$ conjugates share a preimage set of size
 $\ge(m-4)d+4$ inside $Z$. This is the shape that rational-function rigidity results on shared
 preimages (Pakovich) address. Direction 3 (non-covering curves) works on exactly this node.
-We did not decide (SC) here.
+We did not decide (SC) here. Direction 3 ([PR #36](https://github.com/jayyswan/ppt-lean/pull/36),
+`Wall-Special-Curves.md`) has the same bound for any genus (its Lemma 2.1, $|B|\ge(m-4)d+4-4\,{\rm genus}$)
+and sharpens it (its Theorem E): for $m\ge8$ and genus $\le1$ the shared branch points generate the
+Galois closure of $K$, so a fixed curve over $\mathbb Q$ serves only finitely many $K$. Caveat recorded
+there: for $g=C_m$ there are non-diagonal rational curves on $H_m^{2m}/\iota$ (the Chebyshev exception to
+Pakovich). They lie in no $W_{K,g}$, so any exclusion of (SC) has to use the $S_n$ structure.
 
 ## 9. Decision
 
