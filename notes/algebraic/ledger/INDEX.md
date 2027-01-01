@@ -24,9 +24,12 @@ and identity versions of (9) all land on one node, the $r_0=0$ quotient of the
 admissible $a$ is the rational points of $(R_{K/\mathbb Q}H_m)/\iota$, of general type
 for $m\ge8$ [proof-review]. So **family constructions of the shifts are paused**.
 [Count Before Searching](../Wall-Count-Before-Searching.md) [heuristic, calibrated]: sporadic points
-are **not expected** either, even with the helper chosen after $K$ (density-zero set of fields).
-The node can hold for every $K$ only via **special curves**, (SC) there §8 [proof-review]; work on
-this node must target (SC). Family node left: (R0-C2).
+are **not expected** either, even with the helper chosen after $K$
+([Helper After Field](../Wall-Helper-After-Field.md); density-zero set of fields).
+The node can hold for every $K$ only via **special curves**, (SC) in the count note §8 [proof-review];
+work on this node must target (SC). [Special Curves](../Wall-Special-Curves.md) [proof-review]: of
+single curves only $x$-determined ones of gonality $\le10$ branched at the input roots (SC-A).
+Family node left: (R0-C2).
 [Cyclic Rank](../Wall-Cyclic-Rank.md) and [Moving Rectangles](../Wall-Moving-Rectangles.md) [proof-review]
 limit bounded rational formulas and moving families over fixed fields.
 
@@ -36,11 +39,9 @@ limit bounded rational formulas and moving families over fixed fields.
 
 **All three real-closedness questions are open.** The unrestricted degree
 bound for the full PowerPoint model is **ten** [Lean]. The main obstacle
-is to construct a root of an arbitrary prescribed input. Many mechanisms
-already produce special families of unbounded degree.
+is a root of an arbitrary prescribed input.
 
 $L=\mathbb R\cap\mathbb Q^{\rm solv}\subseteq M\subseteq M_8\subseteq P_{\rm Alg}=P\cap\overline{\mathbb Q}\subseteq\mathbb R_{\rm alg}$.
-Use [the field definitions](../../../AGENTS.md) for the exact operations.
 Here $P$ includes transcendentals. Before 2026-12-22 the notes used
 $P$ for $P_{\rm Alg}$ and $P_{\rm all}$ for $P$.
 
