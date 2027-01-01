@@ -24,7 +24,8 @@ and identity versions of (9) all land on one node, the $r_0=0$ quotient of the
 admissible $a$ is the rational points of $(R_{K/\mathbb Q}H_m)/\iota$, of general type
 for $m\ge8$ [proof-review]. So **family constructions of the shifts are paused**: what is
 needed is one sporadic point per field. A proposal is on-topic only if it names an
-arithmetic source of points (Mordell–Weil growth, CM or Heegner-type). The uniform family
+arithmetic source of points (Mordell–Weil growth, CM or Heegner-type). Choosing the helper after the field
+is free of test cost but does not escape this for $n\ge7$ ([Helper After Field](../Wall-Helper-After-Field.md)). The uniform family
 node left is (R0-C2). [Cyclic Rank](../Wall-Cyclic-Rank.md) and
 [Moving Rectangles](../Wall-Moving-Rectangles.md) [proof-review] limit bounded rational
 formulas and moving families over fixed fields.
@@ -35,8 +36,7 @@ formulas and moving families over fixed fields.
 
 **All three real-closedness questions are open.** The unrestricted degree
 bound for the full PowerPoint model is **ten** [Lean]. The main obstacle
-is to construct a root of an arbitrary prescribed input. Many mechanisms
-already produce special families of unbounded degree.
+is a root of an arbitrary prescribed input.
 
 $L=\mathbb R\cap\mathbb Q^{\rm solv}\subseteq M\subseteq M_8\subseteq P_{\rm Alg}=P\cap\overline{\mathbb Q}\subseteq\mathbb R_{\rm alg}$.
 Use [the field definitions](../../../AGENTS.md) for the exact operations.

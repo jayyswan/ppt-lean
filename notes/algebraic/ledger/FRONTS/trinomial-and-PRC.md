@@ -158,6 +158,11 @@ column diagonals, and a proof needs one of order $\ge2$ there.
 **paused** as wall routes (all land on this node); the Scalar Norms target is the rational points
 of $(R_{K/\mathbb Q}H_m)/\iota$, of general type for $m\ge8$ [proof-review]. What is needed is an
 arithmetic source of sporadic points.
+[Helper After Field](../../Wall-Helper-After-Field.md) (2027-01-01): choosing the helper after the
+field or the generator is legitimate at no test cost when its discriminant lies on solitary primes
+(Lemma 1, Corollary 2) [proof-review], but for $n\ge7$ the 2-group helpers in each degree $m$ form a
+variety of general type (Theorem 3 for a fixed generator [proof-review]; total space [heuristic]).
+It merges with the expected count over all $m$ (directions note §1).
 
 [Six Sections](../../Wall-Six-Sections.md) [proof-review,
 external logarithmic Miyaoka–Yau], [controls](../../scripts/WALL_six_sections.mjs)
