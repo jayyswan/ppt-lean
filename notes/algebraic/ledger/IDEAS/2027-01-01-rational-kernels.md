@@ -40,9 +40,18 @@ assignment's square-identity problem, with the generator free.
 
 *Update 2027-01-01, after the user's review ([Partners §8](../../Wall-Rational-Kernels-Partners.md)). Kept separate, not merged into the main assignment.*
 Arya's $n=4$ projective construction checked [exact]: settings lie in $\mathbb Q(\sqrt{f(q)})$, so a degree-4 test would say nothing.
-[proof-review] Within the offset class (Double Offsets Thm 7) square witnesses are forced term by term, but in the
-*crossing field*, where $Z$'s classes come free. The only geometric escape left is arc length, governed by Toolkit Escape
-`[conditional]`. The degree-5 slice gives a new $S_5$ quintic [exact, one instance].
+[proof-review] Within the offset class (narrowed below to symmetric offset sums at smooth crossings) square witnesses are forced term by term, but in the
+*crossing field*, where $Z$'s classes come free. The only geometric escape left is arc length, which is open beyond the one-step
+Huber–Wüstholz scope (corrected below; the earlier wording "governed by Toolkit Escape `[conditional]`" was wrong). The degree-5 slice gives a new $S_5$ quintic [exact, one instance].
 **Sharpest open step:** exploit the free $Z$-classes of the crossing field (twists by $\prod_S(X+b_i)$, projective multipliers)
 in a way the input-field formulation cannot, or find a primitive outside Thm 7 that accumulates without witnesses.
 A failed search would deprioritise this direction, not rule it out.
+
+*Update 2027-01-01, after Arya's review of §8 ([Partners §8.2, §9](../../Wall-Rational-Kernels-Partners.md)).*
+Corrections: Proposition 3 narrowed to symmetric offset sums at smooth crossings (Arya's $y=x^4$ counterexample; [retraction](../CLAIMS/retractions/2027-01-01-rational-kernels-witness-forcing-scope.md)).
+The arc-length line of the previous update was wrong: Toolkit Escape Thm A rests on *published* Huber–Wüstholz theorems (one step);
+only the chain obstruction (C) is conditional (André, Schanuel). Arc-length accumulation over chains is **open**, not governed by a no-go.
+[proof-review] Arya's ellipse decomposition holds for every crossing with $s_*^2\in K(X_*)$ and independent classes (non-constant $c$ included):
+one sub-chain against one ellipse, checked numerically for $n=2,3$ and non-constant $c$. So the multi-term two-slope advantage disappears in that range.
+**Sharpest open step:** crossings with $s_*^2\notin K(X_*)$ (Prop 9.3, the §6 main component), where no split is known. Find one whose class
+components are not fixed-curve crossings, or extend the decomposition via the Galois orbit of $s_*$. Also open: arc-length accumulation.
