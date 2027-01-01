@@ -2,4 +2,5 @@
 
 - Arya's offset-sine question: the readout via circle walk-back and bounding-box cusps was already in [Cusp Engines §§1–2](../../Wall-Cusp-Engines.md) and [sheared-sine §3](../../../warp/sheared-sine-intersections.md). I had first answered without checking them. The open remnant (nested affine offsets) is in [IDEAS](../IDEAS/2027-01-01-offset-sine-horizontal-readout.md).
 - Mechanisms tried on paper: the one-root-complement family (parametricity), a rational settings curve with a low-degree component, and transcendental settings. Each reduces to node (SC), to PRC or to resolvent degree. Two exclusion attempts are withdrawn in the note, not claimed.
-- Outcome: no new claim. The sine line is **paused** ([Way Around §7](../../Wall-Sine-Way-Around.md)). Wall unchanged.
+- Outcome: no new claim. A pause was recorded and then withdrawn at Arya's challenge: the three attempts ignored the route's specific advantages (fixed dimension 4, no local obstruction on squarefree targets, rational unordered family). See [Way Around §7](../../Wall-Sine-Way-Around.md).
+- Step 2 data [exact], scripts/WALL_sine_generators_squarefree.gp: Codex's Sine Generators §4 family never has squarefree discriminant (2 and n are always wildly ramified, by construction). Wall unchanged.

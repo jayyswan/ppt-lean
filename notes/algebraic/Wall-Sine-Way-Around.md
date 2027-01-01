@@ -238,9 +238,31 @@ Three further attempts all land on the node of §6. None is a result.
    $\mathbb Q(t_1,\dots,t_4)$. That is the resolvent-degree question (PLAN-wall;
    AGENTS rule 7), so it is not new.
 
-**Decision (AGENTS §3.1).** The sine line's last three steps all restate one gap:
-curves in $Y^f$ with dense $P$-points and a constant factor, which is node (SC).
-This line is **paused** until there is a mechanism that builds such a curve. What
-became easier: the twisted settings variety is pinned down ($K$, Prop A, Theorem C).
-What still blocks: the same point or curve problem as the
-[current assignment](ledger/INDEX/10-assignment.md).
+**Decision, corrected the same evening (Arya).** The pause was wrong.
+These are gaps of the same *type* as node (SC), but the gap is not the same.
+The sine route was proposed for three specific reasons
+([IDEAS entry](ledger/IDEAS/2027-01-01-sine-settings-variety.md); project file analyses/sine-line-next-step-2027-01-01.md §3):
+$Y^f$ is 4-dimensional for every $N$, local obstructions are void over $L$
+for the squarefree-discriminant target, and $W_N/S_N$ is rational (Prop A).
+None of the three attempts above uses any of these. The planned Step 2 (special
+subvarieties carrying primitive squarefree twists) had not been run. The line
+stays **open**.
+
+## 8. Step 2, first data: Codex's odd-degree family
+
+Rule 2(c), family = [Sine Generators §4](Wall-Sine-Generators.md) (5)–(6). The
+question is whether this special surface in the settings meets the target
+class. [exact] ([script](scripts/WALL_sine_generators_squarefree.gp), PARI
+`nfdisc`): 80 specialisations, $n=5,7,9$, $s=1/m$ with $m$ prime in
+$(2n,2n+40)$, $\lambda=1,3,5$. All are irreducible with full group $S_n$.
+**None** has squarefree field discriminant. Factorisations
+($n=5,7,9,11$) always contain $2^{\ge8}$ and $n^{n}$; the prime $m$ appears
+to the first power. The cause is built in. $i\sqrt2$ in $U,V$ ramifies 2, and
+$B,C\equiv0\pmod n$ make the numerator $\equiv{\rm Re}\,U^n(U+V)\pmod n$, so
+$n$ is wildly ramified. So this family lies in Codex's large-inertia class,
+not in the wall's target, as Sine Generators §7 suspected.
+
+**Next.** Look for special subvarieties of $W_N/S_N$ (rational, Prop A) where the
+settings are recoverable by low-degree equations, as in §4's quartic, and the
+generic specialisation has squarefree discriminant. Use random integral $S$ as
+the control.
