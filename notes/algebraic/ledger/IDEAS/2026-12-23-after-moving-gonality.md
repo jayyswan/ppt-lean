@@ -1,0 +1,5 @@
+# 2026-12-23 · After Moving Gonality
+
+**2026-12-23 · After Moving Gonality (Claude Code; [note](../../Wall-Moving-Gonality.md)).** The scheduled lemma (Offset Gonality for moving configurations) is **false for $b\le4$** (Theorem N). Do not schedule it again in that form. The family node of Arena B is now **(MOG$_3$; $F$)** (§4.2 there): three honest forms on a curve of gonality $<F(n)$ are Möbius-constant. Two ways forward: (a) counterexample search in the Elliptic Shifts shape: rational genus-one $E':w_j^2=Z+t_j$ with a point $P$ of infinite order, count multiples $kP$ with $Z(kP)$ a square (time box one hour, outcomes first: many ⇒ (MOG$_3$) false at $\gamma=1$ and the node is arithmetic; none ⇒ evidence only); (b) proof attempt of (MOG$_3^s$) using that the Jacobian of the genus-5 curve of forms is isogenous to $E_{12}\times E_{13}\times E_{23}\times J(y^2=Q_1Q_2Q_3)$. Audit request: Theorem N's proofs (§2) and the repair of Helper Gonality Thm A (§3). Audit queue from the eight-track session unchanged.
+
+<!-- migrated from IDEAS.md line 208 -->

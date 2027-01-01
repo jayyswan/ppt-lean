@@ -1,0 +1,7 @@
+# Lead B — One Totally Real $A_9$ or $S_9$ Splitting Field in $M_8$ Alone (Falsifiable Benchmark) — **TRIAGED 2026-12-15: the wall, not a benchmark**
+
+- **Outcome (`notes/algebraic/LeadB-M8-benchmark.md`):** Specialising `decisive-curves.md` (3) to $m=9$, every decisive step is an $M_8$-point on $X_n/B$ with $n\ge18$. The cheapest such curve, $(n,q,r)=(18,9,2)$, has geometric gonality $\ge 56{,}307$ and genus $6{,}136{,}613$; for comparison, quintics in $M$ have gonality $\ge 6$. At $n=18$ this is a trinomial root algebra with a fixed-point-free involution. Over $\mathbb Q$ the heuristic point count is $H^{-109}$, and a PARI sieve of 13,850 rational $t$ found no survivors (controls pass) `[exact]`. Either direction is `(MS-C)` for $M_8$ itself. **Do not pursue as a work item.**
+- **Front:** `FRONTS/trinomial-and-PRC.md` & `FRONTS/totally-real-nonics.md`
+- **Idea:** In full $P$, we now have 7 explicit totally real $S_9/A_9$ fields (6 Voight + 1 `9T33` $A_9$) plus an infinite offset family and Engine S. In **$M_8$ alone** (trinomials + degree $\le 8$, no rational quintic graphs / Béziers / Engine S), we have **zero** totally real $A_9$ or $S_9$ fields! Finding even *one* special imprimitive trinomial over reachable $M_8$ coefficients giving a totally real $A_9/S_9$ subfield — or proving a structural obstruction to $M_8$ — would cleanly separate $M_8$ from $P$ or unlock $M_8$.
+
+<!-- migrated from IDEAS.md line 403 -->

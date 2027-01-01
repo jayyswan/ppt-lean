@@ -1,0 +1,18 @@
+# Lead I — Four real embeddings force a decisive step (2026-12-18, Claude Code, Opus 5.5) — **OPEN**
+
+`notes/algebraic/Wall-Isaacs.md`.
+- **Settled `[proof-review]` + `[exact]`:**
+  - Theorem I: if every nonsolvable real subfield of the target's Galois closure has $\ge4$ real embeddings ($m\ge4$), every $\mathcal T_M$-tower over any real base passes through a labelled-block (decisive) trinomial step.
+  - $\mathrm{CRT}_5$ has $m=5$, $q\ge25$, degree $\ge50$. So Lead Z(a)'s premise ("Isaacs has nothing to grip") is false. CRT$_5$ and the totally real quintic share the N1-key break point.
+- ~~**Next:** N1-key. Find a base-specific property of reachable real fields that forbids sign-admissible points on labelled-block curves with $\ge4$ stable blocks.~~ **Restated 2026-12-18** (`notes/algebraic/Wall-Twist.md`, `[proof-review]`):
+  - The decisive family is isotrivial: decisive curves are twists of fixed curves $W_\Pi$ over $\mathbb Q$ (Thm T). Mordell over function fields is the wrong tool (correcting `Wall-Arith.md` §5).
+  - The property is now target-free (Thm Y): (Y-av)$_E$, meaning no intermediate field has a decisive point on any fixed dessin curve $Y_\Pi=X_n/N_\Pi$. It is equivalent to $\mathcal T_M(E)$ being 4-real-free. Over $\mathbb Q$ it would refute the wall; over $R(t)$ it gives N1 for every target.
+  - It **fails** over $k(Y_\Pi)$ (Cor. Y2, unconditional). So it is not an intrinsic property of function fields of real curves: it is reachability from $R(t)$. Local and fixed-point invariants are excluded too.
+  - **New next:** can a real tower over $R(u)$ reach the real quadratic factorisation of $Z^{2q}-uZ+u$? For $q=5$ this is equivalent to reaching the real parts of all its nonreal roots, which are silent targets ($m=2$). A mechanism must separate $R(u)$ from $R(Y_\Pi)$.
+  - **Outreach (optional):** MO draft written 2026-12-18 at the user's request: `notes/algebraic/MO-draft-real-quadratic-factors.md` (over $\mathbb R(u)$, $x^{10}-ux+u$; elementary claims only; it has a checklist). Post it after the 214693 answer and the 518307 revision (`Outreach-and-next-steps.md` §3).
+  - **2026-12-19** (`notes/algebraic/Wall-BaseChange.md`, `[proof-review]`, Thm B `[exact]` for $k\le6$): the real parts are **not** silent. Adjoining the two real roots gives $(S_8,\text{fpf})$, which is 4-real ($m=4$, $q\ge15$). So one $\operatorname{Re}z_k\in\mathcal T_M(R(u))$ already refutes (Y-av)$_{R(u)}$, and real-data CRT for trinomials with $\ge8$ nonreal roots is decisive-hard. The MO question is Isaacs-structured.
+  - **Open uniform question (not a work item):** is the silent core ($m^*\le3$ over every reachable base) exactly the set of elements reachable without a decisive step? A yes would mean all non-RD difficulty is (Y-av). Do not answer it by computing $m^*$ for more groups.
+- **2026-12-19 review (`notes/algebraic/Wall-Review-2026-12-19.md`):** Theorem I, Theorem B ($k\ge7$) and Cor. Y2 were audited and are sound. The map is **frozen** (PLAN-wall §0.1): no more restatements of (Y-av). If Lead I is picked up, attack (Y-av)$_{R(u)}$ from the **constructive** side (R4): build a label-generic map from a real tower curve to some $Y_\Pi$ at a $\Lambda$-point through silent steps. Budget: 2 sessions with a pre-registered stop. **Revised:** outreach is withdrawn (Jason: it hands the work away). (Y-av)$_{R(u)}$ is a methods node that cannot decide the wall over $\mathbb Q$. The main line is R5, a decreasing measure around the W3 loop at (B-ar).
+- **Do not:** enumerate block curves for particular $(q,r,n)$ or search them for points.
+
+<!-- migrated from IDEAS.md line 339 -->

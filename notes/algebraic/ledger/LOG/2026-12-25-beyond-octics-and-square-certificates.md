@@ -1,0 +1,10 @@
+# 2026-12-25 UTC · Codex (GPT-6) · Beyond octics and square certificates
+
+- [Sextic interactions §§3–5](../../../beyond-octics/Sextic-interactions.md) [proof-review]. Completed the moving-pole calculation, graph offset degree and inverse lengths. [Existing replay](../../../beyond-octics/scripts/sextic_interactions.py) [exact, exact mod p] passed, including the $S_{2724}$ preparation obstruction.
+- [Plane check](../../../beyond-octics/scripts/sextic_plane_inverse.py) [exact]. Directional resultants and moments recover the graph and offsets from plane equations modulo 2003. Corrected the fixed-template parameter bound and parabola degree formula in Front 5.
+- [Offset inverse §§1–5](../../../beyond-octics/Sextic-offset-inverse.md) [proof-review, exact]. Two rank inductions and a tangent filter recover a hidden slope and signed relation. [Ranks](../../../beyond-octics/scripts/sextic_offset_inverse.py) and [slope replay](../../../beyond-octics/scripts/sextic_slope_certificate.py) passed. Only the slope replay starts from the polynomial and forms without a tangent or witnesses.
+- §6 [proof-review, exact]. A single factor of a general norm of degree at least $(3m+2)k+1$ suffices. [Factor checks](../../../beyond-octics/scripts/sextic_factor_inverse.py) include 86 of 832 slots and the three cases of the projection Jacobian in §7.
+- §§7–8 [proof-review]. For every degree $n\ge11$ and signature with a real slot, (14) has an isolated positive real preparation with $\lceil(n-1)/3\rceil$ projective square witnesses and an extra crossing relation. Over number fields the auxiliary coefficients can preserve the target Galois group through the centre recursion by Hilbert irreducibility.
+- Acquisition of the auxiliary field in $P$ is open. No normal-closure disjointness claim, no general replacement of the $n-3$ rule, no degree closure or wall change. Updated CLAIMS, INDEX, fronts 4 and 5 and the beyond-octics README. No Lean edits. Independent audit pending.
+
+<!-- migrated from LOG/2026-12.md line 1059 -->
