@@ -6,4 +6,4 @@
 
 Hidden pole unique for $T_n+R_q$ with tail degree $\le q$ and $n\ge2q+15$. Recover the polynomial chain even after a final projective change for the full tree families.
 
-<!-- migrated from CLAIMS.md line 201 -->
+<!-- migrated from CLAIMS.md line 206 -->

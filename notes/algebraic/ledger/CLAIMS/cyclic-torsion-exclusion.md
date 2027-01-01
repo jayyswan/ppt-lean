@@ -6,4 +6,4 @@
 
 For (9) with $a=-1/t^2$ and a helper $H$, a compositum of real cyclic 2-power fields inside $\mathbb Q(\zeta_p)$ for primes $p$ inert in $K$: a torsion point has rational $x$ ($n\ge5$), and no multiple of $[P-O]$ for primitive $P\in C(H)$ is defined over a proper subfield when $H$ is cyclic of degree $\ge4$ ($n\ge7$). With 3 inert, at most 3 coordinates and 18 quadratics in $\mathbb Q_3$ carry torsion lifts ($n\ge7$, $n\ge13$).
 
-<!-- migrated from CLAIMS.md line 119 -->
+<!-- migrated from CLAIMS.md line 124 -->

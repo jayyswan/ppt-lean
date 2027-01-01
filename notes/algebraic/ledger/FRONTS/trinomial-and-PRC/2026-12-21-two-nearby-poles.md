@@ -4,4 +4,4 @@
 * §6 [proof-review]. Higher covers proposed in Double Offsets are excluded at every degree for a single offset source with rational base of slope degree $\le5$ or monomial slope up to projective changes, while any root of the totally real input is missing. The four-subset character spaces detect the root action. No $A_D$ hypothesis.
 * §§4, 7 [proof-review]. The first square is available from the given algebra. Producing $n-4$ others at that same generator remains open. Isolated choices or a nonlinear form curve in (RD$_f$) escape §6. With just $n-4$ total forms, matching both pairs of projected lines as in §7 would suffice.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 844 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 935 -->

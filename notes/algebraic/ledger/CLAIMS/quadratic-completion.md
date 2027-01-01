@@ -6,4 +6,4 @@
 
 Build the shifts from the generator: for $g=Q^2-FR^2/c$ ($F$ the minimal polynomial of $a$, $c$ supported on $B$) the numerator test of Relative Offsets §2 holds at every root of $g$ [exact identity]. Over the first layer $\mathbb Q(\sqrt e)$, $m=n+1$, $R=1$ corresponds to rational Mumford pairs on twists $c'y^2=F$ (genus $(n-1)/2$); $m=2n+2$ makes layer 1 free and the class $G(a)$ stays a square. No late repair: $b(z)$ square in $KJ'$ for a larger admissible tower implies square in $KJ$.
 
-<!-- migrated from CLAIMS.md line 106 -->
+<!-- migrated from CLAIMS.md line 110 -->

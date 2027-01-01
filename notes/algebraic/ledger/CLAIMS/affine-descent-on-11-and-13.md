@@ -6,4 +6,4 @@
 
 At fixed preparation except the multiplier, only $O(\sqrt X)$ admissible multipliers up to $X$ give affine points over a fixed finite list of totally real fields. Each finite list of torsors still admits simultaneous affine adelic lifts after twisting.
 
-<!-- migrated from CLAIMS.md line 137 -->
+<!-- migrated from CLAIMS.md line 142 -->

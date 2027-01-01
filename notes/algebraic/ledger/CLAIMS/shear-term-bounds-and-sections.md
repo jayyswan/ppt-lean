@@ -6,4 +6,4 @@
 
 At 23 and 24 a vanishing sum of distinct rational powers of a critical square or its double-angle exponential requires at least 12 terms over any base keeping the square irreducible. The circle bound is 23 over a Galois base. Six specific sections have group $S_{105}$ and at least seven real points each.
 
-<!-- migrated from CLAIMS.md line 179 -->
+<!-- migrated from CLAIMS.md line 184 -->

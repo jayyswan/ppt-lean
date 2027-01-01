@@ -4,4 +4,4 @@
 * §§4–5 [proof-review]. For arbitrary translated totally real $f$ of degree $D$, $k=2^{D-1}$ matches the same fixed shifts and degrees with a hyperplane on the cover adding $v(T)^2=x-T\bmod f$. Its $S_N$ field can be disjoint from the input splitting field. Obtaining $D$ distinct $x$ in $P$ supplies the final signed reciprocal drawing. One can force a term using every radical in the unique relation, excluding the conic representation with these poles. The construction of the polynomials alone leaves those roots unavailable by this argument.
 * The positive target of §9 on unbounded products is answered in Double Offsets above. Acquiring the specific auxiliary roots is still open.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 856 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 947 -->

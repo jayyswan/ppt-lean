@@ -6,4 +6,4 @@
 
 For every separable rational input with a real root, (11) gives an even polynomial of degree $2nk$ for the least even $k>n$. At each finite rational argument one square is equivalent to all the stated square ratios. Any affine rational point gives the drawing.
 
-<!-- migrated from CLAIMS.md line 138 -->
+<!-- migrated from CLAIMS.md line 143 -->

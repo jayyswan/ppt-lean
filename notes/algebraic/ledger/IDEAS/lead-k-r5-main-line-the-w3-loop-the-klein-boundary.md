@@ -20,4 +20,4 @@
 - **Break point (GP$_D$):** a $k''$-rational ($k''\subset kL$) **non-stable** solvable pencil on $T_f$ (resp. $C_K$) with a real arc. A yes for all $D$ gives the silent half of (MS-2) in one step.
 - **Next:** (1) the (GP$_6$) GAP test, `Wall-Loop.md` §6.1 (one session, pre-registered stop, no $D=7$); (2) the uniform attempt on primitive solvable pencils: Riemann–Hurwitz for $\Phi$ against the affine structure of the primitive factors (§6.2). Do not run sporadic-point searches: that is per-instance drift (§5).
 
-<!-- migrated from IDEAS.md line 307 -->
+<!-- migrated from IDEAS.md line 352 -->

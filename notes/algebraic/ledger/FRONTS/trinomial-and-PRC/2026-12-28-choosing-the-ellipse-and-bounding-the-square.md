@@ -25,4 +25,4 @@ Neither result controls the union over available fields. The
 general three-shift question and a supply of simultaneous squares
 remain open. No wall, $M$ or $M_8$ conclusion.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 605 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 696 -->

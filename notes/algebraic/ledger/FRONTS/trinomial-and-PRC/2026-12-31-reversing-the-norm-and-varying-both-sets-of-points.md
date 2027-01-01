@@ -21,9 +21,10 @@ the split tests. The ratios obtained by descent feed
 [Nearby Poles Theorem 1](../../../Wall-Nearby-Poles.md)
 [proof-audited]. The cyclic quotient step on the rational
 pencil (2) is **completed** outside an enlarged fixed $R$.
-The parity at all remaining primes is **open** even allowing
-the full choice of $a$. The old simultaneous variation remains
-available if the fixed polynomial is too restrictive.
+The universal parity target for $C_{2^r}$ with $R=\{2\}$ and
+the split poles **fails** by [Dyadic Descent](../../../Wall-Dyadic-Descent.md).
+Other polynomials, larger exceptional sets and simultaneous
+variation remain available.
 
 [Common Shifts §§1–3](../../../Wall-Common-Shifts.md) [proof-review]
 relaxes this condition. Odd valuation of $g(a)$ at a new prime $p$ is
@@ -32,6 +33,28 @@ every odd-index place over $p$; at unramified $p$ this is a gcd test,
 and the multiplier may then carry arbitrarily many new primes. For
 $g=C_m$ the conic family (3) is sufficient. Still missing: a
 nonrational solution of (3), or any admissible $a$.
+[Local controls](../../../scripts/WALL_common_shifts.mjs) [exact]
+compare norm correction with 584,472 weighted arrays. Over
+$\mathbb Z_5^5$ two valuation lists of five ones have opposite
+verdicts when the residues change from common to mixed. The
+ramified factor can meet a different shift to even order.
+
+[Chebyshev Division](../../../Wall-Chebyshev-Division.md)
+[proof-review, [exact controls](../../../scripts/WALL_chebyshev_division.mjs)]
+**excludes** torsion, division of classes over solvable fields and
+homomorphic transfers from products of abelian varieties each of
+dimension below $m/4$, even in combination. On the original
+$R=\{2\}$ test, norm and the bottom tests force just four rational
+twists $\delta=\pm1,\pm2$. Conversely a nonrational argument on
+one of them with the poles would suffice. Universal existence
+is disproved above. With a further split
+test $3\bmod4$, only the positive twists remain. The enlarged
+common-shift rule still forces a rational twist, with no fixed
+list. Every layer $d=4,8,\ldots,m$ on that twist has to gain
+rank over $K$ on the simple Jacobian of
+$\delta v^2=u C_{d/2}(u-2)$. Independent rank growth does
+not produce compatible point coordinates as in §2 (4).
+The curve of Global Factors (9) is different.
 
 [Quadratic Completion](../../../Wall-Quadratic-Completion.md) [exact §1,
 proof-review §§2–3] reverses the order: build $g=Q^2-FR^2/c$ from the
@@ -45,15 +68,24 @@ heuristically thin, and a degree-7 search found no valid octic
 [numerical]. Follow-up §6: the free layer is only a base change, and
 successful outputs are points of the $r_0=0$ quotient
 $X_{n,n-2}/(N_h\rtimes G)$ of the Joint Variety, so QC-tower **merges**
-with that open quotient question (not a separate route).
-[No Rational Columns](../../../Wall-Joint-No-Rational-Columns.md) [proof-review §1, exact mod p §2]:
-that $r_0=0$ quotient is of general type for $6\le n\le20$; it dominates every $r_0\ge1$ variant, so
-(RU) at $r_0=1,2$ now holds to $n=20$. All-$n$ break point (R0-C2): every alternating form vanishes on
-column diagonals, and a proof needs one of order $\ge2$ there.
-[Review 2026-12-31](../../../Wall-Review-2026-12-31.md): family constructions of the shifts are
-**paused** as wall routes (all land on this node); the Scalar Norms target is the rational points
-of $(R_{K/\mathbb Q}H_m)/\iota$, of general type for $m\ge8$ [proof-review]. What is needed is an
-arithmetic source of sporadic points.
+with the joint variety approach. Check the number of columns and
+any common row factors before transferring a quotient result.
+
+[Sign Rank](../../../Wall-Sign-Rank.md) [proof-review] **completes**
+(R0-C2) and (RU-C2) for $n\ge6$ and exactly $m=n-2$ columns.
+The determinant differential at signs separates the degrees
+of a movable hub and the cofactor weights of the one column
+of degree six. Top forms extend by an independent integration
+argument. [Direct expansion](../../../scripts/WALL_sign_rank.mjs)
+[exact mod p] handles $n=6,7,8$ at two primes. This supersedes the
+diagonal-order proposal of [No Rational Columns](../../../Wall-Joint-No-Rational-Columns.md).
+The full helper quotient and every subgroup quotient are of
+general type. [Review §3](../../../Wall-Review-2026-12-31.md) needs
+a scope qualification. This rules out **covering** families
+of rational or elliptic curves. Proper subvarieties and points
+remain possible. The review's pause on family constructions
+stands. An arithmetic source of a point is missing.
+
 [Special Curves](../../../Wall-Special-Curves.md) [proof-review; exact checks] (2027-01-01): single non-covering
 curves in $(R_{K/F_0}H_m)/\iota$ (direction 3 of the 12-31 directions note). Rational curves beyond the diagonal
 exist on $H_m^{2m}/\iota$ for $g=C_m$ (Chebyshev exception to Pakovich) but lie in no $W_K$. Theorem E: a curve of
@@ -81,4 +113,4 @@ The field of all specialized witnesses after cancellation must
 be fixed. This is a restriction on families, leaving isolated
 arithmetic choices and the unrestricted moving-form bound open.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 105 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 164 -->

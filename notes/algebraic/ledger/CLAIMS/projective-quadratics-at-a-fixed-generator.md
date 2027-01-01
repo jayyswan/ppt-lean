@@ -6,4 +6,4 @@
 
 For fixed number field $F$ and generator $t$ of degree $n\ge11$, all projective squarefree quadratic forms over $F$ with $q(t)\in F^\times F(t)^{\times2}$ are effectively listable.
 
-<!-- migrated from CLAIMS.md line 166 -->
+<!-- migrated from CLAIMS.md line 171 -->

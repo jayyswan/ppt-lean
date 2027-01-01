@@ -11,4 +11,4 @@ the general fixed line in the previous handoff. The moving
 degree is at least $n!$ on the matched curve. The proof leaves
 individual special choices open. No arbitrary-input scalar acquired.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 476 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 567 -->

@@ -25,4 +25,4 @@ at the tests. Try to produce an affine rational point in
 in an eligible real cyclic field. Points at infinity and
 mere local solutions are insufficient.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 398 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 489 -->

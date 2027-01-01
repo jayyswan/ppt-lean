@@ -6,4 +6,4 @@
 
 `(SR)` / weak trinomial-lift hypotheses $\implies \mathbb{R}_{\mathrm{alg}} \subseteq P$
 
-<!-- migrated from CLAIMS.md line 217 -->
+<!-- migrated from CLAIMS.md line 222 -->

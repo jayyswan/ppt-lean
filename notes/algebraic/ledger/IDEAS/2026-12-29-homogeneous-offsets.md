@@ -10,4 +10,4 @@ uses a dictionary instead. Neither computes the general implicit
 ideal. The all-degree problem is still to reach such settings
 from an arbitrary input. The previous length probe remains open.
 
-<!-- migrated from IDEAS.md line 174 -->
+<!-- migrated from IDEAS.md line 219 -->

@@ -7,4 +7,4 @@
 * **Audit (2026-12-30, [Helper E0 Audit](../../../Wall-Helper-E0-Audit.md)).** Lemma E and the OG-Σ genus bound (incl. branch count) verified [proof-audited]; Lemma E's content was already in GF §1 / Joint Families E2 / Moving Gonality D3. The §2 'Consequence' (Thm A on Σ verbatim) is false as stated and fixed there (§2.3). Prop T [proof-review]: in the arithmetic non-CM case every family is a translation family, so (OG-τ)/(T-E$_0$) is the whole remaining case.
 * Also: Moving Gonality §4.3 cites Caporaso as $N(g,q'',s)$. The theorem is $N(q,g,d)$ in the modular degree, independent of $s$ (IDEAS 2026-12-30).
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 704 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 795 -->

@@ -6,4 +6,4 @@
 
 Two guarded offsets yield totally positive $S_N$ inputs, $N=k2^k e$, $3\le k\le e=m2^m<k2^k$. All $k+1$ visible radicals are needed together in the unique relation in $L(eE)$. Recover both drawings from coefficients and fixed first shifts on an open set.
 
-<!-- migrated from CLAIMS.md line 296 -->
+<!-- migrated from CLAIMS.md line 301 -->

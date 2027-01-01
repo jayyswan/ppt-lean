@@ -6,4 +6,4 @@
 
 For $W^2=\gamma(z-a)$ with $\gamma\in J^\times$, generators $a,z$, $n$ odd, $q>2m$ inert unramified in $K$ and totally ramified in $J$, every square minor of the embedding arrays for $W,1/W$ is nonzero. A quotient of ranks $r\ge s$ in either order requires $\min(n,m)\le s^2(r+(s-1)/2)$.
 
-<!-- migrated from CLAIMS.md line 116 -->
+<!-- migrated from CLAIMS.md line 121 -->

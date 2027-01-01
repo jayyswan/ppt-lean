@@ -6,4 +6,4 @@
 * **Prop. D and the remaining statement.** For honest forms the dividing line is the genus of the curve of forms: $J\le2$ forms allow any $n$; $J\ge3$ non-Möbius-constant forms allow finitely many slots per family (Manin–Grauert); constant forms force $\operatorname{gon}\ge2^{J-3}$. The family node of Arena B now reads **(MOG$_3$; $F$)**: three honest forms on a curve of gonality $<F(n)$ are constant up to Möbius. $F\to\infty$ settles coupled slots (Lemma C) and (GC$^{\rm hw}$); $F(n)>(n-5)\operatorname{gon}\Gamma$ settles every ES helper family with both constant forms, whatever its weight. Break point (MOG$_3^s$): a bound on sections of non-isotrivial genus-5 families $c_jw_j^2=Q_j$ uniform in the number of singular fibres. This is (MOG$_3$) restated; recorded as the target.
 * **Update 2026-12-30.** The time-boxed search above is complete. For three moving forms the split-Jacobian idea remains untested.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 719 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 810 -->

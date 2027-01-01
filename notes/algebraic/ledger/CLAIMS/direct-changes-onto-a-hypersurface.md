@@ -6,4 +6,4 @@
 
 For affine-invariant ordered families of dimension $r$ and $n\ge4r-3$, degree $n-r$ polynomial changes give a hypersurface with generically unique normalized change. One degree higher dominates. Applies to the full offset factor families for $n\ge118$ and the affine pencil for $n\ge11$.
 
-<!-- migrated from CLAIMS.md line 150 -->
+<!-- migrated from CLAIMS.md line 155 -->

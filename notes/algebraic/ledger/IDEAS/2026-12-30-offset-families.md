@@ -12,4 +12,4 @@ proposed entry point for the split-Jacobian proof attempt.
 starting from Choudhry's parametric $4\times4$ families (arXiv 2508.07806). Audit request: Lemma A
 and (H3); check the CHM/Abramovich–Voloch conditional step of §5 against the sources.
 
-<!-- migrated from IDEAS.md line 89 -->
+<!-- migrated from IDEAS.md line 134 -->

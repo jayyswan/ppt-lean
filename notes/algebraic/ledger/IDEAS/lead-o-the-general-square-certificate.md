@@ -10,4 +10,4 @@
 - **Handoff (2026-12-19, Claude Code, `../../Wall-Offset-Kummer.md`).** The Reider "very general" next step above is withdrawn (scope, §1). The form surface is $\mathrm{Sym}^2(C_f)/V$. The lines span NS for group $\supseteq A_D$. Theorem W gives $A_D$-stable curves exponential degree. **Next:** low-$\Gamma^2$ regime of (CI$^{\flat\flat}$) (§7.1); Reider in the explicit lattice (§7.2); 2-descent reading of twists (§7.3), uniform in $f$ only.
 - **Rules.** [`../../PLAN-wall.md`](../../PLAN-wall.md) §0.3. Work uniformly in $f$; do not return to the Chebyshev test families.
 
-<!-- migrated from IDEAS.md line 279 -->
+<!-- migrated from IDEAS.md line 324 -->

@@ -6,4 +6,4 @@
 
 After the real roots in Generators §6, with $d=2m\ge8$ residual rows, reaching one positive sum in a real algebraic tower has minimum largest step 15 for $d=8$ and $\binom d2$ otherwise. At first decrease the step contains a subfield with at least $m$ real embeddings, sharp on pairs. Drawing all real embeddings of a maximal-subgroup subfield there suffices to split the rows.
 
-<!-- migrated from CLAIMS.md line 206 -->
+<!-- migrated from CLAIMS.md line 211 -->

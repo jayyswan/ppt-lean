@@ -6,4 +6,4 @@
 * [§4](../../../Wall-Odd-Towers-General.md) [proof-review]. **Lemma F:** a fixed Galois-stable shift set of size $m$ is honest only on $\Gamma_T(K)$, genus $1+2^{m-1}(m-2)$ (0, 1, 5, 17, …). Fixed shifts supply at most 2 forms on infinitely many generators. Checks [exact] `scripts/WALL_odd_towers_general.py`.
 * [§5](../../../Wall-Odd-Towers-General.md) **Remark H** [heuristic, labelled]: the random model predicts $\asymp\Delta^{2/n-1}\to0$ solutions to the problem ES Thm 1 solves for every $K$. Heuristic-finiteness verdicts in this line are not evidence of nonexistence.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 758 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 849 -->

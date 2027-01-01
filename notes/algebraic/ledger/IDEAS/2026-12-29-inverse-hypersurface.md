@@ -7,4 +7,4 @@ separation of the weight plane. The residual-pencil suggestion
 below has been tested in §6. The fixed-line gonality bound
 does not imply a bound on isolated factors.
 
-<!-- migrated from IDEAS.md line 158 -->
+<!-- migrated from IDEAS.md line 203 -->

@@ -4,4 +4,4 @@
 * §§4–5 [proof-review]. Translating the hidden roots left of all shifts makes the ordinary norm incompatible with every partner of the matching degree for those lifts. Moving the certificate to $V$ gives the plane equation (8) for all $f$, with totally real sections. All its points at infinity are real, excluding offsets from rational bases in this embedding.
 * §§6, 8 [proof-review]. With even one branch orbit of size at least nine, rational-base offsets cannot draw any birational model of either (8) or $C_f$. The image field calculation forces a rational quotient by an elementary abelian 2-group defined elementwise over the available constants. For a higher cover, look for two distinct target subfields related by a deck transformation. This leaves (RD$_f$), other curves on $S_f$ and individual arithmetic hits open.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 850 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 941 -->

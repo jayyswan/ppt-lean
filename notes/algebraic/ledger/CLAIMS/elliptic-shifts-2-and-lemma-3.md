@@ -6,4 +6,4 @@
 
 For any totally real field input and the range (5), prepare independent totally real $S_k$ shifts with $t^{n\bmod2}(Y+t)$ defining an everywhere unramified character on (9), split at any prescribed finite set. Two independent orbits of degree at most $\lceil n/2\rceil+1$ suffice if their characters agree after pullback and the shifts are drawn.
 
-<!-- migrated from CLAIMS.md line 308 -->
+<!-- migrated from CLAIMS.md line 313 -->

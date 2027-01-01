@@ -8,4 +8,4 @@
   3. Re-target to all-degree unrestricted trinomials (aligning with Jason's Dec 12 budget guidance in Codex turn [171]).
   4. **(c) TAKEN 2026-12-17: re-target to totally real decics** (`notes/algebraic/Decic-B5-search.md`). The original Session-124 wording of (c) was "$A_9/S_9$, or decics"; item 3's trinomial reading was not chosen, since every route there is the PRC wall (`FRONTS/trinomial-and-PRC.md` §1). Row B5 for decics ($W_K=\{p_1=p_3=p_5=0\}$) gives explicit points for 14 of the 18 totally real $S_{10}$ LMFDB fields with $\mathrm{rd}\le16$ `[exact]`. **Assessment (2026-12-17, with the user):** this is a per-field benchmark (cost $\propto\mathrm{disc}^4$) with no uniform consequence. Lead D is closed; P8 is paused.
 
-<!-- migrated from IDEAS.md line 415 -->
+<!-- migrated from IDEAS.md line 460 -->

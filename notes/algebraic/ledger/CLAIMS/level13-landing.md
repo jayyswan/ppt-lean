@@ -6,4 +6,4 @@
 
 (i) For a holomorphic form of even weight $w$ and trivial character on $\Gamma_0(\ell)$, $\ell$ prime, the valence criterion forces $e_k=0$ for the translates' symmetric functions only if $12\nmid kw$; so $e_6$ is never forced, and Atkin's free route to $X^{\ell+1}=$ sextic ends at $\ell=11$. At level 13 the criterion forces at most $\{1,2,3,5\}$ among $e_1..e_7$ for $w\le72$. The criterion is sufficient, not sharp (two exact extra cases). (ii) No nonzero $g\in M_4(\Gamma_0(13))$ or $M_6(\Gamma_0(13))$ over $\mathbb C$ has $e_1=\dots=e_7=0$. (iii) Level 13 is degree 14 in signature (2 real, 6 pairs).
 
-<!-- migrated from CLAIMS.md line 189 -->
+<!-- migrated from CLAIMS.md line 194 -->

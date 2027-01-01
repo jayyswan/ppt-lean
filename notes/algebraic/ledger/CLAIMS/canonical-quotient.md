@@ -6,4 +6,4 @@
 
 (A) For $G\subseteq N_h\rtimes S_k$ and any resolution $Z$ of $\widetilde X_{n,m}/G$, $H^0(K_Z)$ = $G$-invariant top forms on $\widetilde X$ holomorphic in codimension 1 (quotient singularities are rational; Kempf). (B) $\widetilde X_{n,m}/G$ has canonical singularities (Joint Variety Lemma 4.1), including over the exceptional locus: untwisted points by permutation spectra; twisted points by row-difference eigenvalues and the column-uniform signs of $G$, which exclude fixed points where the plain age count would be $3/4$.
 
-<!-- migrated from CLAIMS.md line 125 -->
+<!-- migrated from CLAIMS.md line 130 -->

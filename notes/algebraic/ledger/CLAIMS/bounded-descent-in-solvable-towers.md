@@ -6,4 +6,4 @@
 
 For any smooth geometrically integral curve over a number field in $F$ with a point at the chosen real place, each bound on finite étale torsor order admits one finite stage inside $F$ with an adelic point passing every test up to that bound. Even for a fixed tuple on a pointed positive-genus curve, passing the $p^m$ Jacobian test can require $v_p([K:k])\ge m-C$.
 
-<!-- migrated from CLAIMS.md line 134 -->
+<!-- migrated from CLAIMS.md line 139 -->

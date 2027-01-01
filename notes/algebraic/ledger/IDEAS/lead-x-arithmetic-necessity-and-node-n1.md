@@ -6,4 +6,4 @@
 - **Alternative:** the L2-arithmetic inventory (`Wall-Arith.md` §6 item 2). It asks which property of the base Pop / Moret-Bailly consume, checked against Thm 3.
 - **Do not:** search for towers of particular quintics, or test RD lower bounds numerically.
 
-<!-- migrated from IDEAS.md line 368 -->
+<!-- migrated from IDEAS.md line 413 -->

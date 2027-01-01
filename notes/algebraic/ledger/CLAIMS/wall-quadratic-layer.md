@@ -6,4 +6,4 @@
 
 (Q1) $K=\mathbb Q(s)$ without quadratic subfield, $\rho=x^2+px+r\in\mathbb Q[x]$, $\Delta=p^2-4r\ne0$: both roots $t$ of $\rho$ give $s^2+t\in K(t)^{\times2}$ iff $(2ws)^2=\Delta w^4+2pw^2+1$ for some $w\in K^\times$ (one quartic for ES Thm 1, $\Delta$ square, and Odd Towers Prop. E, $\Delta$ non-square). R-c: quadratic layer finite per generator (Audit-RL-4 Prop. B), family-free at ES generators (Joint Families U, E via a finite map); no uniform bound provable with known tools, no many-pairs mechanism; line stopped
 
-<!-- migrated from CLAIMS.md line 329 -->
+<!-- migrated from CLAIMS.md line 334 -->

@@ -6,4 +6,4 @@
 
 For the fixed general line of Offset hypersurface §4 with $N\ge5n$, $n\ge11$, gonality is at least $n!$ even after twisting. Only finitely many matched points of degree $<n!/2$ for each number field and input.
 
-<!-- migrated from CLAIMS.md line 149 -->
+<!-- migrated from CLAIMS.md line 154 -->

@@ -7,4 +7,4 @@
 - Follow-up (Arya asked for all routes): §4 table checks every route; only genus-one rank sub-steps and per-instance GRH checks are affected. Uniform reason: remaining demands are points on subvarieties without abelian translates, finite per field by Faltings whatever the rank.
 - Wall unchanged. Note notes/algebraic/Ext-Arithmetic-Tensor-Curve.md.
 
-<!-- migrated from LOG/2026-12.md line 1514 -->
+<!-- migrated from LOG/2026-12.md line 1530 -->

@@ -6,4 +6,4 @@
 
 ES (10) separates into two projective tests for odd $k$. For even $k$ the classes must come from the same twist in $K$. The ES even valuations confine twists to a computable finite list. Only finitely many pairs can work at fixed $Y$. Extra allowed local choices exclude nontrivial twists.
 
-<!-- migrated from CLAIMS.md line 159 -->
+<!-- migrated from CLAIMS.md line 164 -->

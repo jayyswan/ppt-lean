@@ -6,4 +6,4 @@
 
 Power-class transfer: if $\Phi\in F(t)[u_1..u_k]$, $u_j^{e_j}=Q_j$ ($F$ = data field of the step), vanishes at real $t_*$ (positive real radicals), it vanishes class by class for the Kummer classes over $F(t_*)(\mu_e)$. Radicals contribute only power-class coincidences of the values $Q_j(t_*)$.
 
-<!-- migrated from CLAIMS.md line 310 -->
+<!-- migrated from CLAIMS.md line 315 -->

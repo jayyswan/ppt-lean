@@ -6,4 +6,4 @@
 
 Centered forms $X^2+T_j$: the curve of three forms is the Humbert curve of $\{0,\infty,-T_j\}$, $\operatorname{Jac}\sim\prod_{p}E_{(p)}$ (standard). (H3) a slot is $\Theta\in C_{123}(K)$ with $\pi'(\Theta)\in2E'(K)$, equivalently $\pi''(\Theta)\in2E''(K)$. (A) over a rational base, Möbius-constant forms force the whole $4\times N$ array to be constant up to scaling. Prior work: parametric $4\times4$ arrays $a_j+b_i=\square$ (J. Lagrange in Guy D14; Choudhry 2025) give 8 honest slots at gonality 1, so $F(8)\le1$. Uniform Mordell–Lang (Gao–Ge–Kühne) and Shioda–Tate give $n\le c^{O(\deg T)}$ only.
 
-<!-- migrated from CLAIMS.md line 122 -->
+<!-- migrated from CLAIMS.md line 127 -->

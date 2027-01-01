@@ -13,4 +13,4 @@ of §3 [exact, numerical] therefore validate the geometry only.
 Ratio $1:3$ passes this first degree threshold. The new
 correction argument above excludes it.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 590 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 681 -->

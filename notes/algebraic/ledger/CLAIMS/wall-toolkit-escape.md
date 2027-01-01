@@ -6,4 +6,4 @@
 
 (D) For an arc-length differential to descend along multiplication by $\ell$, its exact part $f$ must have $\deg f\ge\ell^2-1$; the only exception is a pure first-kind differential. (B) If the speed cover is an elliptic curve $E/F_0$, the walk of length $(k/\ell)\mathrm{Per}+\alpha_0$ from $R\in E(F_0)$ lands on $R+t_k$ iff $\alpha_0=h(t_k)$ for an explicit $h\in F_0(E)$; if the mod-$\ell$ image contains $\mathrm{SL}_2(\mathbb F_\ell)$ and $\deg f<(\ell^2-4)/2$, then $\alpha_0$ already carries a $\mathrm{PSL}(2,\ell)$ factor: arc length transfers torsion data and never creates it. (A) One arc step on a drawable algebraic curve with algebraic data and algebraic output is a disguised algebraic step. (C) Chains on fixed curves over a number field add no algebraic numbers beyond the algebraic engines and real radicals, unless some curve has an arc-length differential of $\ell$-descent type. (Part B) Box extrema and intersections of sine and $2^x$ curves, their offsets and affine images are algebraic equations in $(\cos t,\sin t)$ or $2^x$
 
-<!-- migrated from CLAIMS.md line 338 -->
+<!-- migrated from CLAIMS.md line 343 -->

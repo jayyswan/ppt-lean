@@ -6,4 +6,4 @@
 
 (A) $n\ge5$, $G\in\{A_n,S_n\}$, $E/F$ algebraic with $N\not\subseteq\hat E$: if $x\in K=F(s)$ and $\sqrt x\in\hat EN$ then $x\in c\{1,d\}K^{\times2}$, $c\in F^\times$ (all conjugate classes coincide in $N^\times/N^{\times2}$; descent by $H^2(G,\mathbb F_2)\hookrightarrow H^2(G_1,\mathbb F_2)$). (2.3) Generic $t$: $J_t=F(\sum_j\sqrt{s_j^2+t})$ has degree $2^n$, $J_t\cap N=F$, $f$ irreducible over $J_t$, $\sqrt{s^2+t}\in J_tK$. (C) In any tower, at the first step $E_{j+1}=E_j(\beta_j)$ with $N\subseteq\tilde E_{j+1}$, the carrying $\hat B(\sqrt d)$-constituent has degree $m\ge n$ and an $A_n$ quotient; $m=n$, $n\ne6$ $\Rightarrow$ $E_{j+1}$ contains a root of $f$. (3.2) $n\ge9$ or $n=7$: transitive groups with an $A_n$ quotient have degree $n$ or $\ge2n$; so root-free entries have $m\ge2n$.
 
-<!-- migrated from CLAIMS.md line 276 -->
+<!-- migrated from CLAIMS.md line 281 -->

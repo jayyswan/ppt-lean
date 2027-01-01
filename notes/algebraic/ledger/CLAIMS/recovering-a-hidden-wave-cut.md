@@ -6,4 +6,4 @@
 
 Noncentered degree-twelve presentations by one sextic and square roots. Generically rational recovery of the center in both degrees and the spare in degree eleven. Eight-dimensional families with totally real $S_{11},S_{12}$ examples.
 
-<!-- migrated from CLAIMS.md line 171 -->
+<!-- migrated from CLAIMS.md line 176 -->

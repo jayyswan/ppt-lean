@@ -6,4 +6,4 @@
 
 Each totally real $S_n$ input of degree $n\ge9$ admits fixed distinct rational $A,B>0$ and a primitive $Y=s^2$ with $Y+A,Y+B$ both squares in the input field. The conjugates of $Y$ are dense in the positive orthant as the point varies.
 
-<!-- migrated from CLAIMS.md line 307 -->
+<!-- migrated from CLAIMS.md line 312 -->

@@ -31,4 +31,4 @@ uses pinned GitHub trees and selective in-memory reads. No clone
 or Lean build. The ten-file seed is 32,654 source bytes [exact].
 No change to the mathematical status below.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 307 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 398 -->

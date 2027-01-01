@@ -6,4 +6,4 @@
 
 For every fixed depth, all sufficiently large $k$ admit degree $k2^{k-1}$ totally real rational $S_n$ inputs with a transverse rational solution of (8). A fixed special plane through order-eleven contact can escape any finite list as above.
 
-<!-- migrated from CLAIMS.md line 145 -->
+<!-- migrated from CLAIMS.md line 150 -->

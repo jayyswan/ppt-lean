@@ -17,4 +17,4 @@ the proposed $k=n-5$. It leaves isolated solutions, translations
 within surviving classes at larger $k$, varying the initial
 elliptic curve, and the two-orbit comparison open.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 670 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 761 -->

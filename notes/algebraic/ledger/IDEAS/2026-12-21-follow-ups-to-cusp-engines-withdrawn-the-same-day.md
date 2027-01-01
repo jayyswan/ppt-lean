@@ -7,4 +7,4 @@
 - Idea (4) at $m=3$ is Row $D_K$.
 Do not re-propose these. Theorem T itself generalises the radical-flipping argument already used in Ampleness §1, Moving Line §2 and Nearby Poles §4.
 
-<!-- migrated from IDEAS.md line 249 -->
+<!-- migrated from IDEAS.md line 294 -->

@@ -6,4 +6,4 @@
 
 For odd $[K:\mathbb Q]$, relative kernel classes of even valuation outside a finite $R$ containing 2 are detected throughout quadratic towers split at the tests and ramified outside $R$ only above inert unramified primes. For $S_n,A_n$ input of odd degree $n\ge5$ the optimal number of rational primes outside $R$ is $\lceil r/(n-1)\rceil$ for bottom dimension $r$.
 
-<!-- migrated from CLAIMS.md line 103 -->
+<!-- migrated from CLAIMS.md line 105 -->

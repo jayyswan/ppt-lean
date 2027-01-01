@@ -6,4 +6,4 @@
 
 A nonconstant map over available constants from a single offset normalization onto either square curve of a totally real rational input of degree $\ge5$ forces every root into $P$. No bound on map degree or retained alternating group.
 
-<!-- migrated from CLAIMS.md line 300 -->
+<!-- migrated from CLAIMS.md line 305 -->

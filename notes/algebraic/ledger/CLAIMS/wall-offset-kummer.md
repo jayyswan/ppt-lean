@@ -6,4 +6,4 @@
 
 (K) $S_f\cong\mathrm{Sym}^2(C_f)/V$ via $(u,u')\mapsto uu'$; $S_f$-points are $\mathrm{Sym}^2$-points of twists $C_f^\tau$. (3.1) $H^2(S_f,\mathbb Q)=\mathbb Q\oplus\bigoplus_{|I|\ge4\ \text{even}}\Lambda^2H^1(H_I)$, $V$ acting by $\chi_I$. (3.2) For every curve, $\sum_\varepsilon\chi_{ij}(\varepsilon)\,\Gamma\cdot\varepsilon\ell_0=0$. (3.3) Line Gram eigenvalues $4-2|I|$, rank $2^{D-1}-\binom D2$. (3.4) For group $\supseteq A_D$: NS spanned by lines, $\rho=2^{D-1}-\binom D2$, exact $\Gamma^2$ from the line profile. (W) $A_D$-stable divisors without lines: $d\ge\frac14\min_{|D-2w|\le\sqrt D}N_w$ (21, 35, 84 at $D=9,10,11$)
 
-<!-- migrated from CLAIMS.md line 278 -->
+<!-- migrated from CLAIMS.md line 283 -->

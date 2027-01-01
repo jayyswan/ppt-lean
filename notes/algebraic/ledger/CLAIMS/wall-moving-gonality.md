@@ -6,4 +6,4 @@
 
 (N) The relative version of Offset Gonality Thm 1 over a moving configuration is false for $b\le4$: over $\mathbb P^1$, for every $n$, non-isotrivial configurations with (N1) one constant honest form ($s=(u-u^{-1})/2$), (N2) two honest positive definite forms $X^2+1$, $X^2+\lambda(\mu)$, one moving (Mordell–Weil multiples on an elliptic curve over $\mathbb Q(\mu)$); (N3) over $\mathbb Q(\lambda)$, square slots $Y=s^2$ with (T1) honest for the degree-2 helper $t=a+\sqrt\lambda$, so the Helper Gonality §6 bound fails at $k_t=2$ for every $n$. (D) Honest forms: $J\le2$ no bound on $n$; $J\ge3$ and forms not Möbius-constant: finitely many slots per family (Manin–Grauert); forms constant up to $\mu$, configuration not Möbius-constant: $\operatorname{gon}C\ge2^{J-3}$. (C) Coupled slots through $\tau$ freeze to slots pulled back from the $\tau$-curve.
 
-<!-- migrated from CLAIMS.md line 332 -->
+<!-- migrated from CLAIMS.md line 337 -->

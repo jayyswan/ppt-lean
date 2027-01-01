@@ -26,4 +26,4 @@ change giving simultaneous simple local factors at a
 specified finite set of large primes and at infinity.
 No local-to-global implication is claimed.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 425 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 516 -->

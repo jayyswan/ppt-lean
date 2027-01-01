@@ -6,4 +6,4 @@
 
 For any unbounded degree set & signatures, 1 disjoint $S_n$ auxiliary per degree gives a PRC field $U$ with $U \cap \mathbb{Q}^{\mathrm{tr}} = L \cap \mathbb{Q}^{\mathrm{tr}}$, and 1 trinomial $X^{2p}-uX+u$ closes $\mathbb{R}_{\mathrm{alg}}$
 
-<!-- migrated from CLAIMS.md line 247 -->
+<!-- migrated from CLAIMS.md line 252 -->

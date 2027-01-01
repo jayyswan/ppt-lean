@@ -12,4 +12,4 @@ the classical section conjecture] Fixed compact local bounds away
 from infinity allow a finite obstruction when no point meets them.
 Nothing here supplies an affine point or settles (MS-C).
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 384 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 475 -->

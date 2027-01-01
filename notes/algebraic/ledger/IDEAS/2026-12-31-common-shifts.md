@@ -6,4 +6,4 @@ decomposition-group argument forcing one common root in $\mathbb F_p$.
 Then §2's gcd at unramified primes. §3 is a sufficient subfamily; the
 missing step is a nonrational solution of (3).
 
-<!-- migrated from IDEAS.md line 42 -->
+<!-- migrated from IDEAS.md line 83 -->

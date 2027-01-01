@@ -6,4 +6,4 @@
 
 For any fixed nonconstant rational function, the monic image of the full offset product generically recovers one missing squared weight given the remaining settings.
 
-<!-- migrated from CLAIMS.md line 152 -->
+<!-- migrated from CLAIMS.md line 157 -->

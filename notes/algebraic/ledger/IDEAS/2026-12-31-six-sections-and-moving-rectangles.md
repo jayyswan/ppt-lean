@@ -10,4 +10,4 @@ representatives in §4 where a parameter may have many pairs
 representing the same map. The result concerns infinitely many
 successes in a single family over fixed fields.
 
-<!-- migrated from IDEAS.md line 64 -->
+<!-- migrated from IDEAS.md line 109 -->

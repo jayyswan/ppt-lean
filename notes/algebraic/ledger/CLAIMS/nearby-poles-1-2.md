@@ -6,4 +6,4 @@
 
 For $F\subseteq P$ and $[F(s):F]=n\ge5$ with $s$ real algebraic, $n-3$ distinct monic positive definite quadratics over $F$ square at $s$ in $F(s)$ suffice for $s\in P$. One quadratic supplies the placement of two offset curves after linear algebra. The mixed solvable-shift threshold becomes $3D-10$ finite conjugates.
 
-<!-- migrated from CLAIMS.md line 299 -->
+<!-- migrated from CLAIMS.md line 304 -->

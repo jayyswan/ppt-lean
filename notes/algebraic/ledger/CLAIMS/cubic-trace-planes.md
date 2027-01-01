@@ -6,4 +6,4 @@
 
 All separable inputs of degree 11 or 12 with real roots reduce by real steps bounded by $3,6,4,4,3$ to a squarefree degree-35 equation with just one real root, then one cubic Bézier against a sextic. Over number fields the auxiliary can have group $S_{35}$ and retain $A_{35}$ after any preassigned finite extension.
 
-<!-- migrated from CLAIMS.md line 177 -->
+<!-- migrated from CLAIMS.md line 182 -->

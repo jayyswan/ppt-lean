@@ -15,4 +15,4 @@ on 29–30 December is **superseded as the default** by the
 [broader arithmetic target](../INDEX.md). The earlier test remains
 sufficient. Avoid bounded rational formulas for large orbits.
 
-<!-- migrated from IDEAS.md line 74 -->
+<!-- migrated from IDEAS.md line 119 -->

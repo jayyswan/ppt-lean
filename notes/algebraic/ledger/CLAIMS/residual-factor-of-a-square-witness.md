@@ -6,4 +6,4 @@
 
 For $W^2-cQ(T,s)=GL$ under (2), degree bound (4) counts conjugates using a coefficient gap at infinity. With $d\ge2(h+\ell+1)$ one needs $n\le(8\mathrm e)^\ell$ and $\ell>0$.
 
-<!-- migrated from CLAIMS.md line 156 -->
+<!-- migrated from CLAIMS.md line 161 -->

@@ -6,4 +6,4 @@
 
 Every monic degree-eleven input has a real sextic inverse pair modulo the input on a branch with an explicit one-real-root reduction of degree at most 45653. For the two shear inputs rational sextics give simultaneous arbitrarily close approximants from $S_{36}$ abscissae.
 
-<!-- migrated from CLAIMS.md line 180 -->
+<!-- migrated from CLAIMS.md line 185 -->

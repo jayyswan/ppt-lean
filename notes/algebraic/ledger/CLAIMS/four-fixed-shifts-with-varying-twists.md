@@ -6,4 +6,4 @@
 
 Finitely many $s\in K$ with at least seven conjugates of $s^2$ over $F$ and $s^2+t_j\in F^\times K^{\times2}$ for four fixed distinct nonzero $t_j\in F$. Resolves the question after Infinite Bases Prop. 4.1(e) in this range.
 
-<!-- migrated from CLAIMS.md line 167 -->
+<!-- migrated from CLAIMS.md line 172 -->

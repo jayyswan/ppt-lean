@@ -6,4 +6,4 @@
 
 A: for every $n\ge9$ a degree-$n$ family over $\mathbb Q(t)$ whose roots are all real and drawable by one square root used as a coefficient in a Chebyshev crossing. Any fixed first-round menu (degree $<n$, Chebyshev and two-frequency sine equations of bounded width, few-real-root equations, low-ramification covers), even with all complex roots adjoined, leaves the group containing $A_n$ outside a finite set. B: degree-$n^h$ families need exactly $h+1$ rounds against a fixed first menu, and at least $h$ rounds for degree-$<n^2$ adjunctions unconditionally.
 
-<!-- migrated from CLAIMS.md line 205 -->
+<!-- migrated from CLAIMS.md line 210 -->

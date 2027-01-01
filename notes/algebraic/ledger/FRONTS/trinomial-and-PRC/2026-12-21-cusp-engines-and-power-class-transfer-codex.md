@@ -4,4 +4,4 @@
 * §2 [proof-review]. Theorem T: a step polynomial in real radicals of $F(t)$-rational functions ($F$ its data field) splits by Kummer class at its output. Its only arithmetic input is power-class coincidences of the radicand values. **Cusp and transcendental bases do not weaken the simultaneous-square demand.** Scope: single isolated points; not towers or two-parameter crossings.
 * §§3–5 [proof-review]. Multiplicative dependence is 8-dial (B-ar); valuations apply over the data field, but only per $(m,n)$ and generator. $P_4$ common-kernel case proved (Lemmas Q4, K), bottom rung only. Gonality $\ge2^{k-1}$ (Lazarsfeld) blocks octic fibrations for $k\ge5$ under any presentation or cover. Do not schedule these lines further in their current form.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 820 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 911 -->

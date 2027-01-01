@@ -6,4 +6,4 @@
 
 For a fixed number-field sweep, five distinct regular cut values each with odd contact at a target branch suffice for finiteness of cuts with a lift over the selected point field, even for reducible fibres. Applies to generic parallel cuts on the specified offset towers with arbitrary fixed rational readout when a target root lies outside the solvable closure. Also a separate result for polynomial cuts of degree $\ge7$ with simple distinct critical values and at least five distinct target images. No exclusion of a single cut.
 
-<!-- migrated from CLAIMS.md line 214 -->
+<!-- migrated from CLAIMS.md line 219 -->

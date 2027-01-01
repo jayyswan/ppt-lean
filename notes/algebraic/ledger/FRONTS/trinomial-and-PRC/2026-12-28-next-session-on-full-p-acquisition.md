@@ -6,4 +6,4 @@ The remaining all-degree problem requires a source of settings
 from the given input. Neither a larger weight nor an unbounded
 number of unrelated signs suffices in the class below.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 523 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 614 -->

@@ -6,4 +6,4 @@
 
 A $4\times4$ array with sixteen nonzero square sums and nonconstant $T_2/T_1$ gives $F(8)\le1$ in (MOG$_3$).
 
-<!-- migrated from CLAIMS.md line 127 -->
+<!-- migrated from CLAIMS.md line 132 -->

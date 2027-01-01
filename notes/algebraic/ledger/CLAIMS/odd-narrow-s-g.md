@@ -5,4 +5,4 @@
 
 (S) $F$ totally real, $h^+(F)$ odd: totally positive elements with even valuations are squares. (G) $h^+(K)$ odd, $J$ real cyclic of degree $2^r$ ramified only at $q$, unique prime of $K$ over $q$ with odd ramification $\Rightarrow h^+(KJ)$ odd.
 
-<!-- migrated from CLAIMS.md line 325 -->
+<!-- migrated from CLAIMS.md line 330 -->

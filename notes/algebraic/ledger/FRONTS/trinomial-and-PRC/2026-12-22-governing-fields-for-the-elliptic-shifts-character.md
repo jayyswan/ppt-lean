@@ -5,4 +5,4 @@
 * [§4](../../../Wall-Governing-Field.md), attempt. Families with generic vanishing have moving-generator dimension $1\le r\le4+\lfloor\log_2k\rfloor$ (Joint Witness Thm 1, $r_0\ge2$). **Prop. F:** over $\bar{\mathbb Q}(\Gamma)$, with $u$ given deep poles at bad places, $d$ has even divisor on the helper curve $\Gamma'$, so the obstruction is a class in ${\rm Pic}^0(\Gamma')[2]$. If $\Gamma'$ is rational, only a constant $c\in K^\times/K^{\times2}$ remains. Lemma R: the class is locally constant in smooth families. Lemma Col: moving generators over genus $\le1$ bases always have row collisions.
 * **Break point (strictly smaller):** is there a genus-$\le1$ base $\Gamma$, a moving square generator and $u$ as in Prop. F with $c_i=0$ (T1) or $c_i-c_1=0$ (T2) in ${\rm Pic}^0(\Gamma')[2]$? Not computed. The genus-0 question for $\Gamma'$ is open. Wall status unchanged; no root acquired.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 794 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 885 -->

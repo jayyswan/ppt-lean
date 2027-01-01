@@ -5,4 +5,4 @@
 * §6 [proof-review]. On a nonempty Zariski open of the $2k$-dimensional family (4) with $c=1$ and $k\ge5$, recover the shifts and squared weights up to permutation by arithmetic from the polynomial alone. A Wronskian argument makes the shifts real for totally real simple input, so the remaining equation has degree $k$ and is solvable in $P$ through $k=8$. [Rank and inverse checks](../../../scripts/WALL_reciprocal_inverse.py) [exact] include the induction base. General implicit elimination is on paper.
 * §6.4 [exact]. The [coefficient-only test](../../../scripts/WALL_reciprocal_input.py) on [this input](../../../scripts/WALL_reciprocal_input.json) uses the fixed family rule to recover an irreducible quintic, verifies the entire norm by rational traces and reaches all 80 real roots with full $S_{80}$. This construction supplies the shifts without adjoining any target root. Producing a presentation for an arbitrary input remains open.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 869 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 960 -->

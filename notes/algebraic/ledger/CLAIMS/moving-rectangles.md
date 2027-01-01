@@ -6,4 +6,4 @@
 
 For genus zero or one over a fixed number field, infinitely many simultaneous square specializations of all rectangle ratios force projective constancy when 864 rows have degree at most $d$ and the column count exceeds (2). Seven bounded rows suffice with the stronger individual ratio condition and its bound.
 
-<!-- migrated from CLAIMS.md line 113 -->
+<!-- migrated from CLAIMS.md line 118 -->

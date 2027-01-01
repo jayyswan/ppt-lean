@@ -16,4 +16,4 @@ moving shifts. Thus $F(8)\le1$. The general (MOG$_3$) remains open.
 See [INDEX](../../INDEX.md) for recommendations. Older “next” lines below
 describe the state at their dates.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 289 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 380 -->

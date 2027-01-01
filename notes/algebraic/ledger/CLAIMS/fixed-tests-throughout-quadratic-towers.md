@@ -6,4 +6,4 @@
 
 For every number field a finite set of tests kills finitely unramified quadratic characters split there throughout quadratic towers with one finite ramified prime per step and all tests split. For odd degree with an $n$-cycle, (13) gives a genus-$n$ target over infinitely many allowed cyclic fields at each sufficiently large 2-power degree.
 
-<!-- migrated from CLAIMS.md line 139 -->
+<!-- migrated from CLAIMS.md line 144 -->

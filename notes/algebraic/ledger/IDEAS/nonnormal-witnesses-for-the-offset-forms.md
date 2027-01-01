@@ -8,4 +8,4 @@
 * [Wall-Offset-Pairs](../../Wall-Offset-Pairs.md) `[proof-review]`. An independent check should focus on the filtration in §1.2 when the target splits partially, descent inside an imprimitive real step in §1.5, and the exceptional fibre $c=1/2$ in §2.3.
 * For a constructive test keeping $A_n$, try realizing the projective coefficient field in §1.3 for **one** $Q_z$. Its degree is $2^d$ with $d=n-1$ odd $n$, $n-2$ even $n$. For the families in §2 it has exactly $2^{d/2}$ real embeddings. A primitive adjunction with a different signature cannot supply it. A single imprimitive adjunction with fewer real roots needs degree at least $2^{d+1}$. These constraints are for fixed forms already over the starting field. New shifts can avoid them.
 
-<!-- migrated from IDEAS.md line 291 -->
+<!-- migrated from IDEAS.md line 336 -->

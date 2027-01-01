@@ -6,4 +6,4 @@
 
 Every smooth geometrically integral projective rationally pointed curve over $\mathbb Q$ has closed points of all sufficiently large degrees in a chosen real arc of the base component, totally real, split at any finite prime list and with odd squarefree field discriminant. Applied to (2), one embedding into $P_{\rm Alg}$ for every such field in any unbounded degree set suffices for real closedness.
 
-<!-- migrated from CLAIMS.md line 141 -->
+<!-- migrated from CLAIMS.md line 146 -->

@@ -6,4 +6,4 @@
 
 For $D\ge6$ and $f\in\mathbb Q[X]$ with group $\supseteq A_D$, the certificate curve $C_f$ is not dominated over $\bar{\mathbb Q}$ by any modular curve $X(\Gamma)$, quaternionic Shimura curve, or Fermat curve; more generally by no curve whose Jacobian is a product of $A_i$ with a field of degree $\ge\dim A_i$ in $\mathrm{End}^0$.
 
-<!-- migrated from CLAIMS.md line 318 -->
+<!-- migrated from CLAIMS.md line 323 -->

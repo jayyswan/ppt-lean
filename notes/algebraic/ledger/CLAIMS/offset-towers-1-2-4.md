@@ -6,4 +6,4 @@
 
 For $D\ge7$ with group containing $A_D$, any nonbirational map from the linear-shift curve to a curve over the base has degree $\ge2^{D-3}$, including fixed twists and all form lines. For $D\ge9$ a nonbirational generically finite map from the quadratic surface costs at least $2+(D-6)\max(3,\lfloor D/4\rfloor)$. Formulas (2), (3) and (8) also bound towers with auxiliary data, permitting Galois steps over the base of arbitrary degrees.
 
-<!-- migrated from CLAIMS.md line 286 -->
+<!-- migrated from CLAIMS.md line 291 -->

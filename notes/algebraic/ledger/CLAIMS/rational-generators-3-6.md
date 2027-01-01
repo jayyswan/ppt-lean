@@ -6,4 +6,4 @@
 
 If $d\ge2,\ n\ge3d+5$ the relative generic projective generator descends by uniqueness in each orientation. Finite candidate sets admit an exact subgroup criterion for construction by interleaved solvable and octic steps. Full-rank lift failure on all normalized residue seeds excludes degree-one residue places under Lemma 6.
 
-<!-- migrated from CLAIMS.md line 281 -->
+<!-- migrated from CLAIMS.md line 286 -->

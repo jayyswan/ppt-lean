@@ -6,4 +6,4 @@
 
 For an algebraic differential with higher poles of orders $m_j$, put $p=\sum(m_j-1)$ and $D=2g-2+\sum m_j$. Degree over the data is at most $p+3D+4D^2$. Includes simple poles alongside the higher poles.
 
-<!-- migrated from CLAIMS.md line 157 -->
+<!-- migrated from CLAIMS.md line 162 -->

@@ -6,4 +6,4 @@
 
 For unequal primitive magnitudes $a,b$ the fixed-sum length error has degree at most $a^2+b^2$. Recovering the slope takes at most that degree and a quadratic after division. Towers of $1:3$ and the smaller steps introduce no $A_n$ section for $n\ge11$.
 
-<!-- migrated from CLAIMS.md line 160 -->
+<!-- migrated from CLAIMS.md line 165 -->

@@ -6,4 +6,4 @@
 
 For every $n\ge5$ infinitely many $S_n$ targets have a complete constructible orbit of $4n$ shifts with only the full product square at a target root over the solvable closure of the auxiliary splitting field. Every nonempty proper subproduct fails on every target pair even over the enlarged target splitting field. The $2n$ positive offset forms have rank $2n-1$.
 
-<!-- migrated from CLAIMS.md line 211 -->
+<!-- migrated from CLAIMS.md line 216 -->

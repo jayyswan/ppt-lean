@@ -6,4 +6,4 @@
 
 For the same inputs, $X+\lambda X^2$ alone reaches a transverse recoverable presentation with $4n+4$ fixed metrics, an input-dependent rational weight line or plane, and a simple real scalar in any open interval. The scalar field can avoid any prescribed finite Galois extension over a number field.
 
-<!-- migrated from CLAIMS.md line 147 -->
+<!-- migrated from CLAIMS.md line 152 -->

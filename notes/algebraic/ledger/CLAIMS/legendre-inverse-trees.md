@@ -6,4 +6,4 @@
 
 For each odd $d\ge5$, fixed rational settings on a single power graph give widths of degree $d^k$ at every depth. Independent $A_d$ groups in every kernel. The original degree-920 width has group $(S_{46}\times C_2)^{10}\rtimes S_{10}$ and extends to degree $20\cdot46^k$.
 
-<!-- migrated from CLAIMS.md line 181 -->
+<!-- migrated from CLAIMS.md line 186 -->

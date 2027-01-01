@@ -6,4 +6,4 @@
 
 For polynomial $R$ of degree $d$ over a number field with $R(0)\ne0$, a primitive of $\sqrt R$ is algebraic iff the coefficients at $jp-1$ in $R^{(p+1)/2}$ vanish mod $p$ for $1\le j\le\lfloor d/2\rfloor$ at every sufficiently large prime.
 
-<!-- migrated from CLAIMS.md line 136 -->
+<!-- migrated from CLAIMS.md line 141 -->

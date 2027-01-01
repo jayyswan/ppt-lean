@@ -13,4 +13,4 @@ be known in $P$. Disjointness is not claimed for its normal closure.
 Nearby Poles still gives the $n-3$ rule for arbitrary supplied forms.
 No change to the wall status or the assertions for $M$ and $M_8$.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 689 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 780 -->

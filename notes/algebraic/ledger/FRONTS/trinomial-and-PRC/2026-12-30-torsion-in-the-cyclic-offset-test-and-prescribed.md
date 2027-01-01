@@ -15,4 +15,4 @@ target for $P_{\rm Alg}$ carry any unramified local types at finitely many
 primes chosen after the degree, for example 3 inert. Its §§2.1 and 4 are
 audited in full after a second pass.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 246 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 337 -->

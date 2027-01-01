@@ -5,4 +5,4 @@
 * [§4](../../../Wall-Entry-Steps.md) **Cor. 4.1–4.3:** offset-line auxiliary freedom = root-free entry steps; Loop3 gap splits into (R5-dir) direct entries over non-$\mathfrak S_D$ bases and (R5-rf) root-free entries of degree $\ge2n$; engines of degree $<2n$ ($n\ge9$) never enter $N$ except by adjoining a root.
 * **Break point (NE):** root-free entry steps, engine equation of degree $\ge2n$ with a non-generic group having an $A_n$ quotient. Question (DE): disjoint entries of degree $\ge2^{n-2}$?
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 751 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 842 -->

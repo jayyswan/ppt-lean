@@ -11,4 +11,4 @@ same Mumford-pair problem over $J_1$. Open lead now: Mordell–Weil growth of
 ${\rm Jac}(c\,y^2=F)$ along admissible 2-towers landing on $W_2-2\infty$
 (§6.1). Also recheck the §6.3 LP in exact rational arithmetic.
 
-<!-- migrated from IDEAS.md line 48 -->
+<!-- migrated from IDEAS.md line 89 -->

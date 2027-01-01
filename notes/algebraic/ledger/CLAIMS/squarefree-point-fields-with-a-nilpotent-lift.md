@@ -6,4 +6,4 @@
 
 Every smooth geometrically integral positive-dimensional rationally defined variety with a real patch has points there from each real embedding of one such degree-$d$ field for every sufficiently large $d$, after a fixed field inside $L$ and a real Galois extension of the helper with group inside a fixed nilpotent group.
 
-<!-- migrated from CLAIMS.md line 118 -->
+<!-- migrated from CLAIMS.md line 123 -->

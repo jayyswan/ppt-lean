@@ -6,4 +6,4 @@
 
 One real root of Atkin's degree-twelve equation, drawn from the input curve by a sextic crossing, suffices for all $11^r$-division by radicals. The normalized quotient discriminant has fibres of size at most three. The new generator passes the four odd traces and generically generates the usual level-11 field. Extends the earlier Level11-Sextic-Families result beyond its tested generators.
 
-<!-- migrated from CLAIMS.md line 187 -->
+<!-- migrated from CLAIMS.md line 192 -->

@@ -6,4 +6,4 @@
 
 Under (7) and disjoint odd $S_k$, (8) and (9) agree for every transitive target. A single pair test suffices for a primitive target. For Theorem 4 degrees, at each fixed generator only finitely many monic helpers with these hypotheses pass even one pair test in $NB$.
 
-<!-- migrated from CLAIMS.md line 305 -->
+<!-- migrated from CLAIMS.md line 310 -->

@@ -21,4 +21,4 @@ number fields. [Replay](../../../scripts/WALL_quadratic_preliminary.py)
 [exact, interval] tests a rounded rational line. Neither
 argument proves an available scalar or real closedness.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 453 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 544 -->

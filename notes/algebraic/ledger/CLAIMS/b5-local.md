@@ -6,4 +6,4 @@
 
 $V_A = \{p_1=p_3=p_5=0\} \subset \mathbb{P}(K\times\mathbb{Q})$ has smooth $\mathbb{Q}_v$-points at every place for every deg-9 $K$ (6,302 certs)
 
-<!-- migrated from CLAIMS.md line 238 -->
+<!-- migrated from CLAIMS.md line 243 -->

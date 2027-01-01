@@ -15,4 +15,4 @@
 - **2026-12-19 review (`notes/algebraic/Wall-Review-2026-12-19.md`):** Theorem I, Theorem B ($k\ge7$) and Cor. Y2 were audited and are sound. The map is **frozen** (PLAN-wall §0.1): no more restatements of (Y-av). If Lead I is picked up, attack (Y-av)$_{R(u)}$ from the **constructive** side (R4): build a label-generic map from a real tower curve to some $Y_\Pi$ at a $\Lambda$-point through silent steps. Budget: 2 sessions with a pre-registered stop. **Revised:** outreach is withdrawn (Jason: it hands the work away). (Y-av)$_{R(u)}$ is a methods node that cannot decide the wall over $\mathbb Q$. The main line is R5, a decreasing measure around the W3 loop at (B-ar).
 - **Do not:** enumerate block curves for particular $(q,r,n)$ or search them for points.
 
-<!-- migrated from IDEAS.md line 339 -->
+<!-- migrated from IDEAS.md line 384 -->

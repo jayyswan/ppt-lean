@@ -6,4 +6,4 @@
 
 With $r_0\ge3$ honest rational columns and the helper field varying, $X_{n,r_0+k}/(N_h\rtimes S_k)$ is uniruled **iff** $k\ge g(D_Y)+1$, and $X_{n,r_0+k}/S_k$ iff $k\ge g(C_Y)+1$ ($n\ge4$). In particular the Elliptic Shifts open step ($r_0=3$, $k=n-5$, projective) has no rational family of solutions.
 
-<!-- migrated from CLAIMS.md line 314 -->
+<!-- migrated from CLAIMS.md line 319 -->

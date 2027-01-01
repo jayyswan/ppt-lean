@@ -6,4 +6,4 @@
 
 (E) With the two Elliptic Shifts squares honest (constant $A\ne B$, witnesses over the base, i.e. the GF §1 space $\mathcal P_K$), every slot is a morphism $\Gamma\to E_0$; rational bases and genus-one bases not isogenous to $E_0$ carry no moving generator, at any weight; isogenous bases give $y_i+\alpha_i$. (OG-Σ) OG Thm 1 holds for slots on any smooth curve and sections of a **fixed** line bundle of degree $b$, same bound. (T, audit) Over $\mathbb Q$ with geometrically irreducible genus-one base and ${\rm End}\,E_0=\mathbb Z$, every family is a translation family $Y_i=g(y'_i+u)$.
 
-<!-- migrated from CLAIMS.md line 334 -->
+<!-- migrated from CLAIMS.md line 339 -->

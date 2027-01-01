@@ -6,4 +6,4 @@
 
 Centered quartics and padded degree-eleven cubics can have group $S_{105}$ on totally real rational inputs. Towers with step degrees at most 104 and solvable steps cannot prepare those specific changes there. Unpadded quadratic quotients have generic orbit sizes 2115 and 2790 over labelled slots, excluding generic degree-ten towers.
 
-<!-- migrated from CLAIMS.md line 196 -->
+<!-- migrated from CLAIMS.md line 201 -->

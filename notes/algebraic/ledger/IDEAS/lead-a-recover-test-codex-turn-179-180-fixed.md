@@ -6,4 +6,4 @@
 - **Idea:** Instead of choosing a fresh auxiliary polynomial per degree (`sparse-degrees.md`), use a **fixed-coefficient** sparse bivariate family $F(t, t^N)$ as the exponent $N$ grows, forcing $\mathrm{Gal} = S_n$ unconditionally via three primes (one prime giving a cycle covering nearly all roots, a second ruling out small factors, a third giving a transposition) while keeping the original target alive into the final trinomial step.
 - **First falsifiable test:** Re-derive the 3-prime local conditions on $F(t, t^N)$, test one explicit small $N$ in PARI/SymPy, and check whether the resulting auxiliary roots are actually obtainable in $M$, $M_8$, or $P$ (remember turn [142]'s relevance test: does it acquire an actual missing root using permitted operations?).
 
-<!-- migrated from IDEAS.md line 396 -->
+<!-- migrated from IDEAS.md line 441 -->

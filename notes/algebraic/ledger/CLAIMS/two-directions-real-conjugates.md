@@ -6,4 +6,4 @@
 
 At most ten real conjugates of a degree-$n$ target with group containing $A_n$, $n\ge11$, for any weights in the stated two-direction mark. No direct new real generator in the totally real splitting compositum. Towers with $a^2+b^2<2n$ preserve its alternating action.
 
-<!-- migrated from CLAIMS.md line 161 -->
+<!-- migrated from CLAIMS.md line 166 -->

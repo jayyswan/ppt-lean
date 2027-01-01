@@ -6,4 +6,4 @@
 
 The target of the T-D_K reduction (row above) is **false at $r=9$** by S122.3 (archive result missed by sessions 1–2), and false at $r=7$ if (C7) holds. It is open only at $r=5$. The row above's \"real lines exist for every $r$\" stays true but does not imply Zariski-dense real lines: real dimension 2 ($r=9$), 4 ($r=7$), 7 ($r=5$)
 
-<!-- migrated from CLAIMS.md line 224 -->
+<!-- migrated from CLAIMS.md line 229 -->

@@ -2,4 +2,4 @@
 
 **2026-12-22 · R5 line, [Engine S Conductor](../../Wall-Engine-S-Conductor.md) [proof-review].** For audit: (i) Lemma D's identity (checked `[exact]`, $p\le24$) and the step "$g$ prime to $z$ when $b_4\ne0$"; (ii) Theorem 1's rank count at a zero root of multiplicity $p-1,p,p+1$; (iii) Lemma C: standard-basis argument (initial forms $e_1,\dots,e_{p-2}$), $\delta=\sum(N-H(k))$ for an ordinary point with reduced tangent cone, Gorenstein $\Rightarrow$ equal conductor exponents $2\delta/N$; (iv) the chart computations in Props 4.1(b) and 4.2(b) (most in need of checking), including that no further exceptional divisors appear over $P_*$; (v) Prop. O: the identification of the cokernel functional with $\varphi_q$ and of its $\alpha_{\xi,2}$-coefficient with $q(\xi)\cdot$unit. **Next on this line:** (ES-s), $A_n$-stable surfaces of $W_p$ (symmetric ones are preimages of curves in $\mathbb P(p-1,p,p+1,2p)$), with the Adjoint Theorem D method.
 
-<!-- migrated from IDEAS.md line 224 -->
+<!-- migrated from IDEAS.md line 269 -->

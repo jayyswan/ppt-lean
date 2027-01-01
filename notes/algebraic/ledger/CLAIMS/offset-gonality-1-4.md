@@ -6,4 +6,4 @@
 
 Every integral curve of square witnesses for binary degree $b$ forms at $D$ distinct slots meeting the simple-root open set has geometric gonality at least $m(m+1)+2$ for $m=\lfloor D/(2b)\rfloor-2\ge1$. In particular $(\mathrm{CI}^{\flat\flat})$ fails for all $D\ge28$. For $D\ge48$ each fixed curve off the sign lines on $S_f$ has only finitely many points of degree $<D$ over a fixed number field.
 
-<!-- migrated from CLAIMS.md line 283 -->
+<!-- migrated from CLAIMS.md line 288 -->

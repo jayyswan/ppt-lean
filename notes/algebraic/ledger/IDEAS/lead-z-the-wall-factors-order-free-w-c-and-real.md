@@ -5,4 +5,4 @@
 - **Next:** (a) $\mathrm{CRT}_5$ over a generic real closed base. Is $\operatorname{Re}z$, for $z$ a root of $x^5+\alpha x+\beta$ with generic $\alpha,\beta\in R(i)$, in the real trinomial closure of $\mathbb Q(\operatorname{Re}\alpha,\dots)$? A proof is the first instance of dichotomy branch (a); an obstruction is N1$_5$ unconditionally. ~~At the first step the Isaacs reduction has nothing to grip (`Wall-Complex.md` Remark 4.2).~~ **Corrected 2026-12-18 (Lead I, `Wall-Isaacs.md`):** it does. The first nonsolvable step is decisive, with $q\ge25$. (b) **Question for Jason:** post the order-free half to experts? "Is the smallest subfield of $\mathbb C$ closed under all roots of all trinomials over it equal to $\overline{\mathbb Q}$ (equivalently, PAC)?" It is the iterated version of MO 214693 and is implied by $\mathbb Q^{\rm solv}$ PAC.
 - **Do not:** test sextics or quintics numerically; search for towers of particular fields.
 
-<!-- migrated from IDEAS.md line 355 -->
+<!-- migrated from IDEAS.md line 400 -->

@@ -6,4 +6,4 @@
 
 For odd $n\ge37$ or even $n\ge72$ a fixed general rational weight line or plane and an unknown rational function of degree $(n-q-2)/2$ give a hypersurface with generically unique recovery of settings, function and matched slopes. At $n=k2^{k-1}$ the parametrization is birational with dense rational totally real $S_n$ examples.
 
-<!-- migrated from CLAIMS.md line 148 -->
+<!-- migrated from CLAIMS.md line 153 -->

@@ -6,4 +6,4 @@
 
 For the odd inverse trees the sharp equation degree in $r$ rounds is $d^{\lceil k/r\rceil}$. For the 920 width it is 460 in one round and 46 in two. A real root of any irreducible degree $e\ge5$ with natural group containing $A_e$ needs exactly its own number of nonreal pairs as the maximum pair count in a real tower.
 
-<!-- migrated from CLAIMS.md line 182 -->
+<!-- migrated from CLAIMS.md line 187 -->

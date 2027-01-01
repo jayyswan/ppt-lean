@@ -5,4 +5,4 @@
 
 (C′) $h^+(K)$ odd, $J$ one-step odd-tower field, $t\in\mathcal O_J$, $t\gg0$: $(-1)^nD(-t)$ even valuations off ${\rm disc}D$ + local conditions at ${\rm disc}D$ $\Rightarrow Y+t^\sigma\in(KJ)^{\times2}$; $\ge n-3$ such conjugates $\Rightarrow s\in P$. Contains Odd Narrow C. (E) conjugate quadratic pair honest at $s$ iff $s$ from $E_t(K)$, $E_t$ elliptic over $\mathbb Q$. (F) fixed Galois-stable shift set of size $m$: honest generators $=\Gamma_T(K)$, genus $1+2^{m-1}(m-2)$, finite for $m\ge3$.
 
-<!-- migrated from CLAIMS.md line 328 -->
+<!-- migrated from CLAIMS.md line 333 -->

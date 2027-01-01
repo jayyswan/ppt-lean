@@ -19,4 +19,4 @@ For length marks, one separated elliptic class suffices (§7).
 The result leaves nonlinear uses of transcendental data open.
 No change to the wall, $M$ or $M_8$.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 632 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 723 -->

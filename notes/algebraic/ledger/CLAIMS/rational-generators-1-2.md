@@ -6,4 +6,4 @@
 
 For the scaled $T_n+aY+b$ endpoint, degree $\le d$ rational changes in either direction dominate iff $2d+3\ge n$. At $n=2d+3$, generic projective counts $(n-2)!/2$ times $\binom{d+2}{2}$ (direct) or $[d^2(d+1)^2+d(d+1)(2d+1)/3]/2$ (inverse). Each remains transitive over the ordered input. Hilbert specialization gives dense totally real $S_n$ inputs excluding arbitrary octic towers preparing either representation for odd $n\ge13$ over any fixed earlier number field.
 
-<!-- migrated from CLAIMS.md line 280 -->
+<!-- migrated from CLAIMS.md line 285 -->

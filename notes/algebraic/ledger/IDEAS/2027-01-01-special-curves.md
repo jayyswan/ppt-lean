@@ -8,4 +8,4 @@ odd branch set contains the input roots, with $a_j(t_i)\in Z$ depending only on 
 for an $S_7$/$S_9$ field. Engine-dominated curves (trinomials of unbounded degree) are untreated by the
 gonality bounds.
 
-<!-- migrated from IDEAS.md line 13 -->
+<!-- migrated from IDEAS.md line 31 -->

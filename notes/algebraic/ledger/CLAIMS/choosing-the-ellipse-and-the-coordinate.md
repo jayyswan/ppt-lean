@@ -6,4 +6,4 @@
 
 For a prescribed real root with group containing $A_n$, $n\ge11$, existence of the mark (1) is decidable. Free axis ratio in $F$, doubled rotations in $F(i)$ and target change in $\mathrm{PGL}_2(F)$. Weights and reference angles as in §1 over the real solvable closure. Also a separate fixed-phase rule with finite recipes in roots of unity of arbitrary orders.
 
-<!-- migrated from CLAIMS.md line 165 -->
+<!-- migrated from CLAIMS.md line 170 -->

@@ -6,4 +6,4 @@
 
 Two or three noncircular metrics give degree at most 1,668 or 16,600 over the data. Every active square class separately gives the bound for its size, halved for a nontrivial class on the slope. Bounded smallest class at every step excludes arbitrarily large alternating sections, even at unbounded depth and total metric count.
 
-<!-- migrated from CLAIMS.md line 158 -->
+<!-- migrated from CLAIMS.md line 163 -->

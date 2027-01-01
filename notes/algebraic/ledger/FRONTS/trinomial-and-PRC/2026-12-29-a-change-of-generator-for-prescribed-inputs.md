@@ -15,4 +15,4 @@ the missing weight after squaring all 192 slopes. That shortcut
 requires the special forward presentation. See the
 [handoff](../../../../generalization/PLAN-algebraic-acquisition.md).
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 489 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 580 -->

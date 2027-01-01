@@ -11,4 +11,4 @@ Moving $s$ or entangling the helper orbits does not evade
 this bound. Unrestricted Chinese remainder witnesses may
 fall outside the coefficient range. [Jet checks](../../../scripts/WALL_residual_helpers.py).
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 559 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 650 -->

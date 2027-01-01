@@ -6,4 +6,4 @@
 
 At every $n\ge11$ infinitely many totally real rational $S_n$ inputs admit no recoverable match after any tower from $\mathbb Q$ of steps through degree ten and full sections on a fixed finite list of general rational offset lines and planes. Local indices at good primes have no factor 11.
 
-<!-- migrated from CLAIMS.md line 144 -->
+<!-- migrated from CLAIMS.md line 149 -->

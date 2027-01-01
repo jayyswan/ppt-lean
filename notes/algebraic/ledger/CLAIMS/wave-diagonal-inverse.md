@@ -6,4 +6,4 @@
 
 Vertical cuts in the initial frame recover all interior solutions through any finite affine offset sequence. A simple irreducible factor of degree above two with a real root carries the signed radicals in its own quotient field.
 
-<!-- migrated from CLAIMS.md line 170 -->
+<!-- migrated from CLAIMS.md line 175 -->

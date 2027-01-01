@@ -6,4 +6,4 @@
 - **Idea:** Any totally real nonic reduces to a single crossing of a cubic Bézier with $d y^2 = x^3 + x^2 + \epsilon$ ($d > 0$, arbitrarily small $\epsilon$ of either sign, all parameters in one totally real solvable octic $\mathbb{Q}(\epsilon)$ with conjugate $-4/27 - \epsilon$). At $\epsilon = 0$ the curve is a legal Bézier $(m^2 - 1, m(m^2 - 1))$. Can an **ellipse offset** (which IS drawable and has genus 1!) or a warped/offset curve realize $d y^2 = x^3 + x^2 + \epsilon$ for some small $\epsilon$?
 - **Falsifiable test:** Compute the $j$-invariant and real form of $d y^2 = x^3 + x^2 + \epsilon$ as $\epsilon \to 0$ (nodal limit, $j \to \infty$ with 2 real components when $\epsilon < 0$ or 1 when $\epsilon > 0$) vs the $j$-invariants of drawable genus-1 curves (ellipse offset, parabola offset — note `D3.md` already computed $j(D_b) \in [1728, \infty)$ for two-component parabola/conic offsets!). Check whether the **embedding** (not just abstract $j$-isomorphism!) gives a crossing polynomial of degree 9 against a cubic Bézier or conic.
 
-<!-- migrated from IDEAS.md line 408 -->
+<!-- migrated from IDEAS.md line 453 -->

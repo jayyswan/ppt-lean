@@ -5,4 +5,4 @@
 - **Front:** `FRONTS/trinomial-and-PRC.md`
 - **Idea:** For totally real quintic $K = M(\theta)$ and $u \in K^\times$, on an interval where $u(s - \theta)$ has uniform nonzero sign at all 5 embeddings, is there $s \in M$ with $u(s - \theta) \in M^\times K^{\times 2}$? A single negative instance with a nonempty real interval would **disprove** $M = \mathbb{R}_{\mathrm{alg}}$! Conversely, closing this exception completes real-point density over $M$ for *all* curves of genus $\le 5$.
 
-<!-- migrated from IDEAS.md line 436 -->
+<!-- migrated from IDEAS.md line 481 -->

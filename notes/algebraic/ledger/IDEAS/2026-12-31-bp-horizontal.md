@@ -5,4 +5,4 @@ Audit Theorem K: the canonical sections of Lemma 1 on $X_{n,3}/\langle c_3\rangl
 generality of all gonal-fibre points. Open lead: canonical forms on $X_{n,4}/N_h$ separating points over distinct column
 moduli (Humbert base twist on $\overline M_{0,5}$); first a degree count to see whether gonality of order $n^2$ is even possible.
 
-<!-- migrated from IDEAS.md line 488 -->
+<!-- migrated from IDEAS.md line 533 -->

@@ -6,4 +6,4 @@
 
 (a) $\kappa(X_{n,3+k}/(N_h\rtimes S_k))\ge k+1$ for $k\le g(D_Y)-1$. (b) $\ge\dim-4$ under $C^+_{n,m}$ for general-type fibres.
 
-<!-- migrated from CLAIMS.md line 317 -->
+<!-- migrated from CLAIMS.md line 322 -->

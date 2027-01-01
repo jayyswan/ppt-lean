@@ -6,4 +6,4 @@
 
 Mismatched Wave or ellipse phases in the stated towers cannot introduce $A_n$ for $n\ge11$. Mixed length classes match for every rational multiplier $h>1$. Explicit $3/4,1/9$ match, degree-ten bound after division fields at matched weights without offsets.
 
-<!-- migrated from CLAIMS.md line 169 -->
+<!-- migrated from CLAIMS.md line 174 -->

@@ -5,4 +5,4 @@
 * [§§1–3](../../../Wall-Reciprocal-Lift.md) [proof-review]. Smooth (RD$_f$) is excluded for $n\ge26$ when the target group is not a 2-group. The square equations extend to the split ambient surface, contradicting its Galois action. Branch separation on a normalization requires (4), with different bounds for ample components. Full $P$ only.
 * **Audit 2026-12-21** ([Audit-Reciprocal-Lift-4](../../../Audit-Reciprocal-Lift-4.md)) [proof-review]. Theorem 4 checks out step by step. Relation (8) is a degree-$k$ point on $C_D$ for $D$ the norm polynomial of $s^2$. This is the PLAN §0.3 exceptional shift with a relaxed field, not a smaller break. By Frey, a fixed generator admits only finitely many successful $R(0)$, and in odd $n\ge11$ a fixed helper serves only finitely many inputs. Do not search $R(0)$ or §6 factorizations at fixed $u$.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 837 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 928 -->

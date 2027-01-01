@@ -6,4 +6,4 @@
 
 Over a complex curve of genus at most one, for six distinct maps of degree at most $d$, a seventh map has degree at most $45+1920d+36q$, with $q$ the degree of the odd part of the sum of its six coincidence divisors.
 
-<!-- migrated from CLAIMS.md line 112 -->
+<!-- migrated from CLAIMS.md line 117 -->

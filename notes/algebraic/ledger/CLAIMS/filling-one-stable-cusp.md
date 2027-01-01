@@ -6,4 +6,4 @@
 
 For a profinite arithmetic extension of type $(g,1)$ with stable cusp family, the cusp normalizer gives a section after filling. At any filled geometric quotient of order $n\ge3$ the peripheral lines in one relative mod-$\ell$ homology layer already give a section. For $\ell\nmid n$ a lower section suffices to build this finite marked layer.
 
-<!-- migrated from CLAIMS.md line 129 -->
+<!-- migrated from CLAIMS.md line 134 -->

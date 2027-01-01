@@ -6,4 +6,4 @@
 
 In any unbounded degree set with prescribed signatures having a real place and finite split and avoidance lists per degree, one can choose a sequence of $S_d$ fields with jointly linearly disjoint normal closures and odd squarefree absolute field discriminants. Any one real embedding of each, with $L$, positive square roots and two-real-root $X^{2p}-uX+u$ for odd primes $p$, generates all real algebraic numbers.
 
-<!-- migrated from CLAIMS.md line 117 -->
+<!-- migrated from CLAIMS.md line 122 -->

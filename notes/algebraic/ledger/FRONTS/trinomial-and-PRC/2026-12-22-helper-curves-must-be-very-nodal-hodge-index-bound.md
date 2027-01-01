@@ -5,4 +5,4 @@
 * §5, heuristic: the required nodal stratum has expected dimension $\lesssim n-(k^2-n-2)m<0$ in every degree. A solution must be a non-transverse point.
 * **Break point (strictly smaller):** a non-transverse family over genus $\le1$ with $\ge(1-2^{1-2g})k^2m$ helper nodes that kill the classes. Recommendation: no computer search; continue only with a named mechanism forcing the coincidences, otherwise treat the density route to (CV) as closed in practice *(amended: heuristic only, route open; see Helper Gonality above)*. Wall status unchanged; no root acquired.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 787 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 878 -->

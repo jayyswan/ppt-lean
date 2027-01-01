@@ -2,4 +2,4 @@
 
 **2026-12-21 · Front 4, [Joint Families](../../Wall-Joint-Families.md) [proof-review].** For audit, check: (i) Lemma 1, that the $t=1$ certificate makes $K$ effective, and that $\lambda$ is the Iitaka fibration of $X_{n,3}$; (ii) in Theorem E, step (E1) (covering genus-$\le1$ curves have $K\cdot\Gamma\le0$ on a resolution), the Picard–Lefschetz claim in (E3)–(E4) that a collision of two rows acts nontrivially on every block $V_S$ containing both, and the use of Hrushovski/Buium in (E5); (iii) the statement of $C^+_{n,m}$ used in Prop. K(b) (Viehweg 1983), which has not been checked against the source. **Do not continue the Kodaira-dimension line on the open step** (drift stop): the family side is closed apart from $\kappa=0$ families without elliptic curves. A session here must name an arithmetic mechanism for individual degree-$k$ points on $D_Y$ as $Y$ moves in the Mordell–Weil set of Elliptic Shifts §2. The $r_0\le2$ variants are the only open family questions, because their base is rational.
 
-<!-- migrated from IDEAS.md line 244 -->
+<!-- migrated from IDEAS.md line 289 -->

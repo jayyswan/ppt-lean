@@ -6,4 +6,4 @@
 
 Let $Y\in\bar{\mathbb Q}(\Gamma)^n$ (distinct coordinates) be interpolated as $Y_i=\psi(\alpha_i)$ at fixed distinct slots by $\psi=A/B$ of degree $a$ over $\bar{\mathbb Q}(\Gamma)$, of weight $b=a+\deg B_1\le2a$ ($B=B_1B_2^2$, $B_1$ squarefree), with $m=\lfloor n/2b\rfloor-2\ge1$. If $Y_i+t=c f_i^2$ over $\bar{\mathbb Q}(\Gamma)(t)$ for an algebraic $t$ of degree $k_t\ge2$ ((T2), implied by (T1)), then $m(m+1)+2\le\operatorname{gon}\Gamma_t\le k_t\operatorname{gon}\Gamma$. Hence at $k_t\le n-2$, generators of weight $\le2$ (fixed, Möbius, translates) fail for $n\ge28$ (rational base) and $n\ge44$ (genus one); in general the excluded weight is $\lesssim\frac12\sqrt{n/\gamma}$. Also over rational bases of any dimension (A2), and fixed generators with arbitrary helpers (A3).
 
-<!-- migrated from CLAIMS.md line 324 -->
+<!-- migrated from CLAIMS.md line 329 -->

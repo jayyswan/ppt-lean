@@ -6,4 +6,4 @@
 
 Common preparation in Available factors §9 can preserve all prescribed local open conditions with irreducible scalar equation of degree at least $n!$, even after prescribed finite extension.
 
-<!-- migrated from CLAIMS.md line 142 -->
+<!-- migrated from CLAIMS.md line 147 -->

@@ -15,4 +15,4 @@ These are statements for vertical cuts in the original frame.
 for a length primitive. Neither approach supplies the forms and
 relation of Wave §2.1 for arbitrary input. No change for $M,M_8$.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 653 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 744 -->

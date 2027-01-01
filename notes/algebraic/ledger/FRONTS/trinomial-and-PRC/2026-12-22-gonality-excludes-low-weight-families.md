@@ -11,4 +11,4 @@
   * sporadic preparations.
 * **Break point (strictly smaller):** high-weight or rigidly split families over genus $\le1$ that also have the nodes required by Helper Nodes H′. The density route is **not proven dead**. The earlier "closed in practice" wording is amended, since it rested on a heuristic. Named next mechanism: Offset Gonality Thm 1 for a *moving* slot configuration. Wall status unchanged; no root acquired.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 774 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 865 -->

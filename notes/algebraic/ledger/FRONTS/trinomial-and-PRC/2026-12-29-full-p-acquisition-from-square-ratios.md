@@ -15,4 +15,4 @@ The coefficient spaces have dimension $3k-1$. A way to reach
 them from an arbitrary target remains open, as does any
 implication from a period relation to a displacement dependence.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 506 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 597 -->

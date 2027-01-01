@@ -6,4 +6,4 @@
 
 The rational-base offset image field has an elementary abelian 2-group defined elementwise over the constants with rational quotient. A branch orbit of size $\ge9$ excludes such a quotient on either square-witness curve. Therefore no birational plane model of either is attainable by these chains while a root is missing.
 
-<!-- migrated from CLAIMS.md line 298 -->
+<!-- migrated from CLAIMS.md line 303 -->

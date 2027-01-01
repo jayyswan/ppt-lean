@@ -6,4 +6,4 @@
 
 For distinct constant translates on an elliptic curve, simultaneous nonzero squares of $t+x(v+b_i)$ force gonality at least $B=m(m+1)+2$, $m=\lfloor n/16\rfloor$, $n\ge16$. A common scalar costs a factor of at most two.
 
-<!-- migrated from CLAIMS.md line 126 -->
+<!-- migrated from CLAIMS.md line 131 -->

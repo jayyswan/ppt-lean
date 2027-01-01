@@ -27,4 +27,4 @@ finite list of places. Schinzel's quartic separates this from
 full section existence over $\mathbb Q$. No obstruction to other
 sections over $T$, to Taylor's question or to (MS-C).
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 340 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 431 -->

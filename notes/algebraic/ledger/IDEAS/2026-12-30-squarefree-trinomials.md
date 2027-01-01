@@ -16,4 +16,4 @@ specialization needed here. The stronger local shrinking assertion
 of Global Factors §4 remains on its own audit list. Actual field
 acquisition remains open even with one real place and prime degree.
 
-<!-- migrated from IDEAS.md line 101 -->
+<!-- migrated from IDEAS.md line 146 -->

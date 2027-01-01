@@ -6,4 +6,4 @@
 
 With $J\ge a$ positive forms at a rational substitution of degree $a$, the data are projectively constant on parameter curves below the preceding bound with $b=2a$. For a generic input a single simple degree-$b$ witness needs extension degree at least the bound with $D-1$ slots, excluding the trivial linear form at infinity. Thus a finite menu of algebraic recipes of total degree $<D$ cannot generally supply the second square after the Moving Line shift for $D\ge97$.
 
-<!-- migrated from CLAIMS.md line 284 -->
+<!-- migrated from CLAIMS.md line 289 -->

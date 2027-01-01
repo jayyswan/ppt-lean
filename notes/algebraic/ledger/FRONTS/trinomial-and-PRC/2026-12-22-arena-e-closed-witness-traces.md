@@ -4,4 +4,4 @@
 * **Outcome (F1), pre-registered:** Arena E is a restatement of the target (§0.1). It is retired as a certificate route, as Reciprocal Extensions Thm D retired drawing descent. The program has one arena: projective witnesses over shift fields $B\subseteq P$. (NE) survives only as the R5 tower question (not scheduled); the trinomial $m$-cycle lead is moot for certificates.
 * Side result, **Prop. 4.1:** a form is projective iff one signed sum of square roots has degree $\le2$. This gives a signed-distance ($n$-ellipse) model of honest forms. Checks: `scripts/WALL_witness_traces.gp` ([exact] degrees $[16,16]$ in the sum-zero case, $n=5$; [numerical] trace identities). Incidental [exact]: $(2s^4-8s^2-s+3)^2=s^2-2s+5$ for $s^5-5s^3+4s-1=0$.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 738 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 829 -->

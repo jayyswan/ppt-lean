@@ -6,4 +6,4 @@
 
 The level-11 modular equation (degree 12) lies identically on neither the egg hypersurface of Sextic interactions §2 (any pole, including infinity) nor the odd-trace hypersurface of Odd traces §1. Checked for $j$, nineteen other PARI `polmodular` invariants and Legendre $\lambda$; 63 specializations are each off both. Side facts: discriminant class $-11$, so the degree-11 resolvent is not real; two real roots over real moduli.
 
-<!-- migrated from CLAIMS.md line 340 -->
+<!-- migrated from CLAIMS.md line 345 -->

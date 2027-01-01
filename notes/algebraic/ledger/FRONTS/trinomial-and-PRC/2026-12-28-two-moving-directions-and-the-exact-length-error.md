@@ -16,4 +16,4 @@ even blocks of conjugates over the splitting field. These
 results concern algebraic phases and (2) only. No consequence
 for unrestricted $P$, $M$ or $M_8$.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 572 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 663 -->

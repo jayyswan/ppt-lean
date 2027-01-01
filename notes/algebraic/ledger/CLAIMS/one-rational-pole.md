@@ -6,4 +6,4 @@
 
 Every separable real input of degree $n\ge11$ with a real root admits (8) on a fixed pencil with $1+\lceil\log_2 n\rceil$ rational metrics. A simple real solution of (7) determines the entire change over its field. The auxiliary field can be disjoint from the input splitting field. With a general polynomial denominator even its normal closure can be disjoint.
 
-<!-- migrated from CLAIMS.md line 151 -->
+<!-- migrated from CLAIMS.md line 156 -->

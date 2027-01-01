@@ -5,4 +5,4 @@
 
 End-to-end run of ES Thm 1 → Nearby Poles → `Pptc/Defs.lean` drawing passes on 3 planted inputs × 5 embeddings. (F1) the guard readout is a multiplicity-2 tangency, legal under `inter_*`; (F2) the readout is optional, since the placement point generates $F'(s)$ over $F'=F(\lambda)$.
 
-<!-- migrated from CLAIMS.md line 327 -->
+<!-- migrated from CLAIMS.md line 332 -->

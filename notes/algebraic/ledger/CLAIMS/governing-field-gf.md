@@ -6,4 +6,4 @@
 
 For each of the three tests and every irreducible $Z\subseteq\mathcal P_K$ meeting the domain: either the test holds at the generic point of $Z$, or its successful rational points are thin in $Z(\mathbb Q)$ ($O(B^{m+1/2}\log B)$ for $Z$ rational of dimension $m$). Hence no governing field / Chebotarev / positive-density rule decides the character on $Z$ unless it vanishes identically there; none at a fixed generator.
 
-<!-- migrated from CLAIMS.md line 320 -->
+<!-- migrated from CLAIMS.md line 325 -->

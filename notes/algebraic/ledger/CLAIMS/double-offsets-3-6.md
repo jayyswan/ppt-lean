@@ -6,4 +6,4 @@
 
 For separated hidden roots, the ordinary norm (7) fails the leading coefficient test for every matching-degree partner when at least two earlier visible weights are nonzero. Moving to the ordinate gives (8) with the desired certificate. A positive-genus plane curve with only real points at infinity cannot come from a rational-base offset chain.
 
-<!-- migrated from CLAIMS.md line 297 -->
+<!-- migrated from CLAIMS.md line 302 -->

@@ -16,4 +16,4 @@ substitution. Success for odd totally real symmetric
 fields of odd squarefree discriminant in unbounded
 degrees would suffice by §6.
 
-<!-- migrated from IDEAS.md line 125 -->
+<!-- migrated from IDEAS.md line 170 -->

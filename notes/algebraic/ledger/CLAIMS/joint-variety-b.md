@@ -6,4 +6,4 @@
 
 The bi-square variety $X_{n,m}$: $w_{ij}^2=Y_i+z_j$ (Kummer cover of the $K_{n,m}$ arrangement) is of general type iff $\min(n,m)\ge4$. $X_{n,m}/N_h$ (helper columns up to scalar, projective witnesses) is of general type iff $n\ge5$ when $r_0+k\ge4$, $k\ge1$, $n\ge4$.
 
-<!-- migrated from CLAIMS.md line 312 -->
+<!-- migrated from CLAIMS.md line 317 -->

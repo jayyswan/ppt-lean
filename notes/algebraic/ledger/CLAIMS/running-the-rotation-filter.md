@@ -6,4 +6,4 @@
 
 Both Legendre critical-square inputs at 23 and 24 fail all four single and six paired tests. Independent local certificates at 101 and 191 respectively.
 
-<!-- migrated from CLAIMS.md line 164 -->
+<!-- migrated from CLAIMS.md line 169 -->

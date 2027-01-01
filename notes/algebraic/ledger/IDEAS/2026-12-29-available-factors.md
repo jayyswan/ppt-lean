@@ -8,4 +8,4 @@ from the excluded weight in §7. For the original fixed
 pencil the scalar may need ramification of order divisible
 by eleven. Degree-ten towers alone cannot always supply it.
 
-<!-- migrated from IDEAS.md line 141 -->
+<!-- migrated from IDEAS.md line 186 -->

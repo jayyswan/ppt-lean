@@ -6,4 +6,4 @@
 
 For each $n\ge9$ a square root followed by a Chebyshev crossing solves totally real $S_n$ families that any fixed first menu of §0 misses outside finitely many inputs. Height $h$ gives $h+1$ rounds with that first menu and later parallel degrees $<n^2$, or $h$ with the latter bound throughout.
 
-<!-- migrated from CLAIMS.md line 200 -->
+<!-- migrated from CLAIMS.md line 205 -->

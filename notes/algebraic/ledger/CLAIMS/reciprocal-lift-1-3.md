@@ -6,4 +6,4 @@
 
 For $n\ge26$ with target splitting group other than a 2-group, no smooth split reciprocal curve of RS §3 maps nonconstantly to $S_f$ meeting the simple-form open. A morphism on a whole geometrically integral singular section is also excluded.
 
-<!-- migrated from CLAIMS.md line 301 -->
+<!-- migrated from CLAIMS.md line 306 -->

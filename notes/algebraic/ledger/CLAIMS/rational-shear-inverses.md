@@ -6,4 +6,4 @@
 
 For $n\ge3$ iterate a vertical offset cut on exponent $1+1/n$ with slope one, or a horizontal cut on the preceding exponent. Fixed rational update data give degree $(2n+2)^j$ with $4^j$ or $6^j$ real conjugates respectively and independent alternating factors in the last kernel. Full wreath product over a variable target. Integer distances $2^{n+1}$ give $S_{48},S_{50}$ vertically at 23 and 24.
 
-<!-- migrated from CLAIMS.md line 175 -->
+<!-- migrated from CLAIMS.md line 180 -->

@@ -6,4 +6,4 @@
 
 For $n>1$ with $12\mid n$ or $n\equiv1\bmod336$, infinitely many $S_n$ targets and degree-$4n$ constructible shift orbits with the monic auxiliary polynomial square modulo the target. No shift has the projective square witness over the solvable closure of the auxiliary splitting field. Any normal quadratically closed extension containing the shift and witness already splits the target. No claim for other shifts or unrestricted $P(i)$.
 
-<!-- migrated from CLAIMS.md line 215 -->
+<!-- migrated from CLAIMS.md line 220 -->

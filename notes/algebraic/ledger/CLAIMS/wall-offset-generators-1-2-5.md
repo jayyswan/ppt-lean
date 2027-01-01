@@ -6,4 +6,4 @@
 
 In the Pairs families a power curve and hyperbola acquire all real target roots in every degree. For one quadratic a compatible sum of radicals (squared for even $n$) generates the projective field. Its real conjugates together recover the full splitting. All generators are drawable for at most six remaining nonreal roots. For $n\ge9$ after the real roots and solvable closure, a positive residual squared sum of degree $2^{d-2}$ suffices.
 
-<!-- migrated from CLAIMS.md line 208 -->
+<!-- migrated from CLAIMS.md line 213 -->

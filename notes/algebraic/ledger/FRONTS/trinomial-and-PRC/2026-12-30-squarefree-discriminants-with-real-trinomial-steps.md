@@ -24,4 +24,4 @@ of §7, using [Sparse Degrees §§2–5](../../../Audit-sparse-degrees.md)
 unconditional extra degree for any field. See [IDEAS](../../IDEAS.md)
 for the audit order.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 263 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 354 -->

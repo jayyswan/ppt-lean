@@ -5,4 +5,4 @@
 * §4 [proof-review]. Theorem D: descent to conjugate slots on $S_f$ is **equivalent** to the roots of $f$ lying in $P$. It is the wall target, not an intermediate step. Prop. K: the conjugate sum is not a tower function.
 * §5. Open node (RD$_f$): curves on $S_f$ over constants retaining $A_D$ dominated by split reciprocal curves of gonality $>D$.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 862 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 953 -->

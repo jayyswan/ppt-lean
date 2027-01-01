@@ -8,4 +8,4 @@ the same open set and the $S_n$ action on homomorphisms. Its §6
 [exact, proof-review] answers the four-column question. Avoid a larger
 search for a finite maximum. Older items below retain their original dates.
 
-<!-- migrated from IDEAS.md line 117 -->
+<!-- migrated from IDEAS.md line 162 -->

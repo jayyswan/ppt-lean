@@ -6,4 +6,4 @@
 
 $\{a\in K: C_m(a)\in\mathbb Q^\times K^{\times2}\}=x\big((R_{K/\mathbb Q}H_m/\iota_{\rm diag})(\mathbb Q)\big)$, $H_m:y^2=C_m(x)$; the quotient is of general type for $m\ge8$, $n\ge2$. Under Bombieri–Lang, finitely many nonrational $a$ per field off special subvarieties.
 
-<!-- migrated from CLAIMS.md line 109 -->
+<!-- migrated from CLAIMS.md line 114 -->

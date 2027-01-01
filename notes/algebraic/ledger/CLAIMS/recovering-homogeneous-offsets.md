@@ -6,4 +6,4 @@
 
 For $k\ge6$, $7\binom{k}{2}+2k+1\le n\le k2^{k-1}$, a general monic degree-$n$ factor in §6 recovers the unordered settings rationally. The image has dimension $3k-1$. The remaining equation for the centres has degree $k$.
 
-<!-- migrated from CLAIMS.md line 153 -->
+<!-- migrated from CLAIMS.md line 158 -->

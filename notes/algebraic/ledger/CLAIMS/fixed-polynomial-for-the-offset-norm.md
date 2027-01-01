@@ -6,4 +6,4 @@
 
 For totally real odd-degree $S_n$ input $K$, $n\ge5$, take any monic separable totally real $g$ of even degree $\ge n-1$ split by a 2-extension. Outside $R$ containing 2 and the discriminant primes of $g$, require $g(a)$ of even valuation in $K$ and impose the split tests on $a\in K\setminus\mathbb Q$. This suffices to draw the root.
 
-<!-- migrated from CLAIMS.md line 104 -->
+<!-- migrated from CLAIMS.md line 106 -->

@@ -33,4 +33,4 @@ excludes torsion for the stated primitive cyclic coordinates.
 [proof-audited] permits 3 inert in its pooling test
 ([audit](../../../Audit-Cyclic-Torsion-Frobenius.md)).
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 188 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 279 -->

@@ -8,8 +8,8 @@ normalized cocycle and return from the normal closure first.
 Then check extension of stabilizer signs in §3 and the independence
 of the even rows. Optimality is only for tests of the whole
 group. In Scalar Norms §1 check parity at poles and the scalar
-correction at the split primes. The main gap is (1) for one
-nonrational $a$. In §2 all collision primes must be set aside
+correction at the split primes. The Chebyshev version of (1)
+with $R=\{2\}$ fails in general. In §2 all collision primes must be set aside
 before choosing the split tests.
 
-<!-- migrated from IDEAS.md line 30 -->
+<!-- migrated from IDEAS.md line 71 -->

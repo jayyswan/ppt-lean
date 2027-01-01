@@ -4,4 +4,4 @@
 - **Front:** `FRONTS/trinomial-and-PRC.md` & `FRONTS/totally-real-nonics.md`
 - **Idea:** In full $P$, we now have 7 explicit totally real $S_9/A_9$ fields (6 Voight + 1 `9T33` $A_9$) plus an infinite offset family and Engine S. In **$M_8$ alone** (trinomials + degree $\le 8$, no rational quintic graphs / Béziers / Engine S), we have **zero** totally real $A_9$ or $S_9$ fields! Finding even *one* special imprimitive trinomial over reachable $M_8$ coefficients giving a totally real $A_9/S_9$ subfield — or proving a structural obstruction to $M_8$ — would cleanly separate $M_8$ from $P$ or unlock $M_8$.
 
-<!-- migrated from IDEAS.md line 403 -->
+<!-- migrated from IDEAS.md line 448 -->

@@ -6,4 +6,4 @@
 
 A Jacobi addition relation valid to first order in the elliptic parameter gives a real angle by a length mark and two boxes. For a prescribed algebraic target, all signed distances and levels of (8) over a given available number field are decidable.
 
-<!-- migrated from CLAIMS.md line 168 -->
+<!-- migrated from CLAIMS.md line 173 -->

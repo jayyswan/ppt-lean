@@ -6,4 +6,4 @@
 
 Over $\bar{\mathbb Q}(\Gamma)$, with $u$ having sufficiently deep poles at the bad places, every $d_i$ has even divisor on the helper curve $\Gamma'$; the honest (projective) test holds generically iff the classes $c_i$ (resp. $c_i-c_1$) vanish in ${\rm Pic}^0(\Gamma')[2]$. The classes are locally constant in smooth families (Lemma R). Moving square generators over genus-$\le1$ bases have row collisions (Lemma Col).
 
-<!-- migrated from CLAIMS.md line 321 -->
+<!-- migrated from CLAIMS.md line 326 -->

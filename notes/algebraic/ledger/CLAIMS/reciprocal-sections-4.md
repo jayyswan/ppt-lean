@@ -6,4 +6,4 @@
 
 A general monic input of shape (4) determines (9) rationally for $k\ge5$. Distinct real roots force all shifts real for any conjugation-stable presentation. This reduces the totally real input to degree $k$, sufficient through $k=8$.
 
-<!-- migrated from CLAIMS.md line 290 -->
+<!-- migrated from CLAIMS.md line 295 -->

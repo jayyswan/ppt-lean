@@ -5,4 +5,4 @@
 * §6.2 [proof-review]. The original finite linear-shift witness has exact minimum field degree $2^{D-4}$ over independent ordered slots. The lower bound applies to witnesses over the generic coefficients. The upper bound already uses the ordered roots.
 * The remaining construction problem includes isolated arithmetic choices and towers of large total degree. A lower bound on total degree does not bound the degree of each step. No acquisition or nonmembership follows.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 882 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 973 -->

@@ -6,4 +6,4 @@
 
 (3.1) $E_d$ (ES Thm 1), $E_t$ (Prop. E), the quartic $E_{p,\Delta}$ (Quadratic Layer), $\Gamma_T$ ($m\le2$) and $C^+_{s^2}$ (HJ) already have rational points and dense $L$-points, so solvable-point theorems add nothing on them; the certificate needs $K$-points with a prescribed coordinate. (3.2) An extension solvable over $K$ lies in $K\mathbb Q^{\rm solv}$ only if induced from ℚ. (3.3) A curve of genus $\le4$ with a real point and one solvable point has dense $L$-points. (3.7) $n\ge12$: solvable-point theorems act only through genus $\le4$ curves and give no forms for fixed shifts (Lemma W: genus $\ge1+2^{m-1}(m-2)$), a fixed generator (Offset Gonality Thm 1), or a moving generator of substitution degree $a\le n/12$ (Offset Gonality Thm 5). (2.3) Taylor's question for $S=\{\infty\}$ implies the wall via explicit general-type $V_K$
 
-<!-- migrated from CLAIMS.md line 335 -->
+<!-- migrated from CLAIMS.md line 340 -->

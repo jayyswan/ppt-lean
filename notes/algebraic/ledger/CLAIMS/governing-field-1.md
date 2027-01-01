@@ -6,4 +6,4 @@
 
 For the Elliptic Shifts helper family at a fixed generator $Y$ with (H1) $\deg E=k-1$ (and (H2) for $p=0$, (H3) for the comparison), the honest test $d\in F^{\times2}$, the projective test $Y+t\in J^\times F^{\times2}$ and the two-orbit comparison all fail at the generic point of the $u$-line, even over $\bar{\mathbb Q}$.
 
-<!-- migrated from CLAIMS.md line 319 -->
+<!-- migrated from CLAIMS.md line 324 -->

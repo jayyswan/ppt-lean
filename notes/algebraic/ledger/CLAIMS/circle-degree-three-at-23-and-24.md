@@ -6,4 +6,4 @@
 
 In the critical square coordinate, vanishing of the six Laurent moments at $\pm1,\pm3,\pm5$ is impossible for rational degree at most two. Real unit-circle maps of degree three work with all seven directions. A nine-dimensional family elsewhere has rational recovery at degree two.
 
-<!-- migrated from CLAIMS.md line 174 -->
+<!-- migrated from CLAIMS.md line 179 -->

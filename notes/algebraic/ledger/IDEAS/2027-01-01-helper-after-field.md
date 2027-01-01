@@ -7,4 +7,4 @@ a family of (generator, 2-group helper) pairs for every quintic field would be t
 Scalar Norms chain (degree five is already in $P$). For the count (directions note §1): $T$ is fixed by $K$, and
 solitary discriminant support costs only a factor $(\log X)^{1/n-1}$.
 
-<!-- migrated from IDEAS.md line 21 -->
+<!-- migrated from IDEAS.md line 39 -->

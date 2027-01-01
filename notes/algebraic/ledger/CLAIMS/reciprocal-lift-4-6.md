@@ -6,4 +6,4 @@
 
 Every totally real input of degree $n\ge9$ admits the first square and an odd orbit of $k=n-4$ or $n-3$ further definite forms with a witnessed whole product up to scalar and prescribed individual norms. One proper product (8) supplies all witnesses. For group containing $A_n$ this is tested by the split of $P_*(U^2)$ of degree $2nk$ or $kn(n-1)$.
 
-<!-- migrated from CLAIMS.md line 302 -->
+<!-- migrated from CLAIMS.md line 307 -->

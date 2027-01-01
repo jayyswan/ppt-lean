@@ -6,4 +6,4 @@
 
 An algebraic primitive forces all net offsets to vanish on the listed bases. General bound by square roots already in the field of the base differential.
 
-<!-- migrated from CLAIMS.md line 172 -->
+<!-- migrated from CLAIMS.md line 177 -->

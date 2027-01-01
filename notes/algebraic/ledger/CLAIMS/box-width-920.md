@@ -6,4 +6,4 @@
 
 A scaled shear of $x^{23/22}$, one prescribed length after degree-ten preparation, and a box give a width of degree 920 with an $S_{46}$ section. A second example has degree 56 with an $S_{14}$ section.
 
-<!-- migrated from CLAIMS.md line 184 -->
+<!-- migrated from CLAIMS.md line 189 -->

@@ -13,4 +13,4 @@ birational sections with no point interpretation and no descent to
 a number field. This tests a route to (MS-C) independent of offsets.
 Finding better sections over a single finite field extension stays open.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 369 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 460 -->

@@ -6,4 +6,4 @@
 
 Over $k\subset T$ a section through all $A_5$ layers above the tests of Proper sections B(1) with $m=5$ can agree with a point on those tests and at any prescribed finite set of places. Yet no lift through one further abelian kernel of exponent two over any number field in $T$ can agree with it even just over $T$. Full lifts over $T$ exist, all with unbounded orbits.
 
-<!-- migrated from CLAIMS.md line 130 -->
+<!-- migrated from CLAIMS.md line 135 -->

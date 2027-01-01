@@ -5,4 +5,4 @@
 - ~~(ii) Lean formalization~~ — **answered 2026-12-14: no formalization until there are real research results**,
 - **(iii) Nonic/P8 continuation** (B5 search for a small-discriminant $\mathrm{PSL}(2,8)$ field to hit M-P0; ellipse-offset test for $y = \sqrt{x^3+x^2+\epsilon}$).
 
-<!-- migrated from IDEAS.md line 478 -->
+<!-- migrated from IDEAS.md line 523 -->

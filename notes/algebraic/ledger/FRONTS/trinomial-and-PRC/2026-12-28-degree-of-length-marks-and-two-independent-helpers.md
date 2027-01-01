@@ -26,4 +26,4 @@ nontrivial matches, without forcing a trivial one. Varying
 the generator and entangled actions are outside that finiteness
 argument.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 531 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 622 -->

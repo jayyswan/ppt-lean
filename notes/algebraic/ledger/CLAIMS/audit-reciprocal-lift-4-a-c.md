@@ -6,4 +6,4 @@
 
 Theorem 4 steps verified (unramifiedness in the $S_k$ step not re-derived). (A) For group $\supseteq A_n$, (8) $\iff$ $C_D$ ($D$ = min. poly. of $s^2$) has a point of degree $k$ over the shift $t_1$; any such point gives (7) and all witnesses without (10). (B) For each fixed generator only finitely many $R(0)$ satisfy (8) ($n\ge7$). (C) Odd $n\ge11$: each helper serves finitely many $(K,s)$.
 
-<!-- migrated from CLAIMS.md line 303 -->
+<!-- migrated from CLAIMS.md line 308 -->

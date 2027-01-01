@@ -6,4 +6,4 @@
 * [§4](../../../Wall-Odd-Narrow.md) [proof-review]. **Theorem C:** odd $h^+(K)$ and an ES helper field in an odd tower $\Rightarrow$ $\chi_d=0$, no local square test at 2, $S_0$, and the helper is in $L$. Degrees: odd $n\ge11$, $n\ne2^m+1$. [§5] Lemma B: even $h^+(K)$ persists under base change disjoint from $H^+_K$.
 * **Break point (CYC$_k$):** rational $u$ with $G_{u^{2k}}$ having a root generating a cyclic $2^r$-field ramified at one prime inert in $K$. Heuristically finitely many (pre-registered failure). Not searched.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 766 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 857 -->

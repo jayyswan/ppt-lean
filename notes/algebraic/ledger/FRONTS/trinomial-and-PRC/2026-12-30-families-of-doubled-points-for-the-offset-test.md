@@ -21,4 +21,4 @@ $P_{\rm Alg}$ audited at every step.
 
 **Centered MOG$_3$ via the split Jacobian (2026-12-30)** — [Humbert Arrays](../../../Wall-Humbert-Arrays.md) [proof-review]. The family question is the $4\times N$ array problem $a_j+b_i=\square$ over a function field (Guy D14). $4\times4$ arrays exist parametrically (prior work), so at gonality one there are 8 honest slots with non-Möbius-constant forms (Lemma A makes non-isotriviality automatic). Through the five elliptic quotients, uniform Mordell–Lang bounds slots only by $c^{1+\text{rank}}$. **Break:** a rank-free count, i.e. (MOG$_3^s$) itself (not smaller). The adjunction heuristic fails at $3\times N$. Next: a $4\times5$ array over $\overline{\mathbb Q}(\mu)$, or route (BP).
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 223 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 314 -->

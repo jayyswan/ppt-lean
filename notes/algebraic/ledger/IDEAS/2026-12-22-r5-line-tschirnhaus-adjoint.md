@@ -2,4 +2,4 @@
 
 **2026-12-22 · R5 line, [Tschirnhaus Adjoint](../../Wall-Tschirnhaus-Adjoint.md) [proof-review].** For audit: (i) Lemma A's valuative proof (the $\partial_z$-coefficient of a lifted coordinate field is divisible by $z^{1-k_E}$; uses only $\dim\mu(E)\le n-2$); (ii) étale/smooth invariance of adjoint ideals as used in Theorem D off the diagonal (cone over $x$, $\mathbb C^*$-bundle); (iii) the open-set $(\mathrm{BVA})_p$ for $K_{S'}$ through sections $G_jH$ (same use of BDELU as TS Lemma 2); (iv) Prop. T's local model $\hat\pi=(s^2,y)$ at one coincidence; (v) the Lazarsfeld reference number for the adjoint adjunction sequence. Leads: (a) chiral surfaces (c$''$)(i): bound via the double curve $S^*\cap\sigma S^*$; (b) contact of weighted surfaces with the discriminant: can a surface tangent to Disc along a curve, or with a non-simple contact point, be covered by curves of gonality $<D$? (c) transfer: any $S_n$-stable variety whose quotient has global coordinates of negative weight (offset form varieties, TS §7 item 3).
 
-<!-- migrated from IDEAS.md line 228 -->
+<!-- migrated from IDEAS.md line 273 -->

@@ -19,4 +19,4 @@
 > - Leads D and I are closed or demoted, and degree-specific fronts are paused. New rules are in `AGENTS.md` §5 (relevance gate).
 > - Open question for Jason or experts, carried from S100.5(C) and still never asked: does closure of a field $F\subset\mathbb R_{\mathrm{alg}}$ under real roots of one special family force PRC? §1.2 of the plan sharpens it: the family is a single sequence of tree dessins.
 
-<!-- migrated from IDEAS.md line 375 -->
+<!-- migrated from IDEAS.md line 420 -->

@@ -6,4 +6,4 @@
 
 For rational $y_i$ with $y_i(y_i+1)$ square and transcendence degree $r\ge5$, a new shift and projective witness have joint degree at least $2^{r-4}$. For generic input and arbitrary rational $u$ of Reciprocal Lift this is at least $2^{\lceil n/2\rceil-4}$. For $n\ge15$ finite lists of generically finite algebraic rules returning $(u,G)$ over the input number field with helper degree $<n$ succeed only on a thin set.
 
-<!-- migrated from CLAIMS.md line 306 -->
+<!-- migrated from CLAIMS.md line 311 -->

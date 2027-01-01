@@ -10,4 +10,4 @@
 - **Question for Jason (outreach):** $\mathbb Q^{\rm tr}_{\rm symm}$ is PRC (GJR). Is $\mathbb Q^{\rm tr}\cap\mathbb Q^{\rm solv}$ PRC (Taylor's question, $S=\{\infty\}$)? The wall for $M$ sits between them: $L\subseteq M$, and the question is whether $M\supseteq\mathbb Q^{\rm tr}_{\rm symm}$.
 - **Do not:** enumerate $S_d$ fields or families, or test the first degrees. Cor S3 says no degree is first.
 
-<!-- migrated from IDEAS.md line 328 -->
+<!-- migrated from IDEAS.md line 373 -->

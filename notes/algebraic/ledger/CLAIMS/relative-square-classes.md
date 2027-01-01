@@ -6,4 +6,4 @@
 
 For odd $[K:\mathbb Q]$ a fixed finite list of split tests kills all finitely unramified classes of square relative norm in $KJ/J$ along quadratic towers over $\mathbb Q$ ramified only above primes inert and unramified in $K$.
 
-<!-- migrated from CLAIMS.md line 114 -->
+<!-- migrated from CLAIMS.md line 119 -->

@@ -13,4 +13,4 @@ Prioritized across both Claude and Codex proofs:
 | **7** | **Codex `quartic-descent.md` §1 & `real-octics.md` §§1–3** | Complex approximation lemma, isotropic 3-space & real ellipse deformation, tangent deformation for $\{1,P,Y,P^2,PY,Y^2\}$ | `.../outputs/{quartic-descent.md,real-octics.md}` |
 | **8** | **Claude items 18–35** (`S106`–`S123`, incl. `S108` superrigidity, `S109` trinomial incidence, `S116` Macbeath rigid nonic, `S119` $R(S)$, `S122` $Z_{2/3}$ & $Q_4$-lines, `S123` line census) | See full checklists in `notes/imports/RealAlgebraicsProject/claude/Claims ledger.md` | `notes/imports/RealAlgebraicsProject/scripts/` |
 
-<!-- migrated from IDEAS.md line 457 -->
+<!-- migrated from IDEAS.md line 502 -->

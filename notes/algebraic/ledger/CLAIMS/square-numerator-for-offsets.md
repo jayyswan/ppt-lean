@@ -6,4 +6,4 @@
 
 In those totally real helpers, for any integral generator $a$ of $K$ with minimal polynomial $f$, prescribed poles at the bad primes and tests make a square numerator ideal of $f(z)$ equivalent to $(z-a)/f(z)$ square in $KJ$. Other poles have unrestricted parity.
 
-<!-- migrated from CLAIMS.md line 115 -->
+<!-- migrated from CLAIMS.md line 120 -->

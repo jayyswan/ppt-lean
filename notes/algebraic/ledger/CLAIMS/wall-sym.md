@@ -6,4 +6,4 @@
 
 (S) Every field between $\mathbb Q^{\rm tr}_{\rm symm}$ (compositum of totally real $S_d$-Galois extensions of $\mathbb Q$) and $\mathbb Q^{\rm tr}$ is PRC. (P) Algebraic extensions of PRC fields are PRC. (S′) For $F\subseteq\mathbb R_{\rm alg}$ closed under real trinomial roots: $F$ real closed $\iff$ every totally real $S_d$-polynomial over $\mathbb Q$ has a root in $F$ $\iff$ every $S_d$-family over $\mathbb Q(T)$ with a totally real fibre has infinitely many rational members with a root in $F$. (S2) $W_\mathbb C\iff$ every $S_d$-polynomial over $\mathbb Q$ has a root in $T_\mathbb C(\mathbb Q)$. (S3) any degree threshold $d\ge m$ suffices (no first open degree)
 
-<!-- migrated from CLAIMS.md line 264 -->
+<!-- migrated from CLAIMS.md line 269 -->

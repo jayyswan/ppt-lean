@@ -6,4 +6,4 @@
 
 (T) Any char-0 fields $B\subseteq E$, $x\in B(s)^\times$, $O$ = $E$-conjugates of $s$: $x\in E(s)^{\times2}$ iff $\tau_k=\sum_{i\in O}s_i^ky_i\in E$ ($k<|O|$) for coherent square roots $y_i$ of $x_i$; then $y_1=\sum\tau_k\delta_k$ (trace-dual basis) and the trace field $L=B(f_E,\tau_k)\subseteq E$ is a witness field. (T2) $f$ totally real, $B\subseteq P$ real, $\ge|O|-3$ distinct positive definite forms over $B$: $L\subseteq P\iff\{s_i\}_{i\in O}\subseteq P$ ($\iff N\subseteq P$ if $f$ irreducible over $E$). (T3) group $\supseteq A_n$ over non-entangled $B$, $f$ irreducible over $E$: each form is projective (honest over $B(\sqrt c)$ or $B(\sqrt{cd})\subseteq P$) or $N_B\subseteq\hat L$ and $[L:B]\ge2^{\dim W_x}\ge2^{n-1}$. (T4) Arena E (entangled auxiliary witness fields) is target-equivalent: retired as a certificate route. (4.1) projective iff one signed sum $\sum\varepsilon_i\sqrt{x_i}$ has degree $\le2$ over $F$.
 
-<!-- migrated from CLAIMS.md line 330 -->
+<!-- migrated from CLAIMS.md line 335 -->

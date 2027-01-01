@@ -6,4 +6,4 @@
 
 The direct pencil times a linear factor cannot equal quintic of cubic minus quadratic. A fixed monic quartic spare fails for a sextic outer graph at two distinct levels. The analogous Weber quintic fails generically.
 
-<!-- migrated from CLAIMS.md line 155 -->
+<!-- migrated from CLAIMS.md line 160 -->

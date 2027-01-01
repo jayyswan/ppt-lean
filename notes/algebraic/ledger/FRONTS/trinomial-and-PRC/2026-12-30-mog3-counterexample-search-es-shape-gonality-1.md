@@ -6,4 +6,4 @@
 * **Decided** [exact]. Six honest slots over $\mathbb P^1$ with non-Möbius-constant forms (a $4\times3$ array), so any $F$ has $F(6)\le1$. [Translation Gonality §6](../../../Wall-Translation-Gonality.md) gives eight [exact].
 * **Update.** The suggested $N\le3$ cutoff is false. The remaining question is uniformity in the family, and the search is complete.
 
-<!-- migrated from FRONTS/trinomial-and-PRC.md line 712 -->
+<!-- migrated from FRONTS/trinomial-and-PRC.md line 803 -->

@@ -6,4 +6,4 @@
 
 Draw every isolated real zero of a sum of reciprocals of square roots of positive affine functions, with arbitrary available weights. Every real root of (4) is available. Prescribed rational shifts occur as simultaneous squares for primitive inputs with full symmetric group in degree $k2^{k-1}$.
 
-<!-- migrated from CLAIMS.md line 288 -->
+<!-- migrated from CLAIMS.md line 293 -->

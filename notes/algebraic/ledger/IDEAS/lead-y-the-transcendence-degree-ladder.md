@@ -6,4 +6,4 @@
 - **Next:** (a) an unconditional failure of one rung (a real casus irreducibilis for trinomials over $R(t)$, $R$ real closed) would make arithmetic necessity unconditional; N1 for quintics already lives at rungs $j\le2$ or a pencil over $R_2$. (b) Arithmetic inventory, first target: how Belyi could prove the bottom rung $A_\mathbb C(\overline{\mathbb Q})$ while failing for $\overline{\mathbb Q(c)}$.
 - **Do not:** treat A2, A3 or **H** over $\mathbb R$ or $\mathbb C$ as geometric routes; the Belyi-compatible test now tests only the bottom rung.
 
-<!-- migrated from IDEAS.md line 361 -->
+<!-- migrated from IDEAS.md line 406 -->

@@ -6,4 +6,4 @@
 
 Every totally real separable input of degree $d\ge5$ reduces to $d-2$ parallel equations over the input field of odd degree at most $2^{d-2}-1$, each with one real root, then offsets. At 23 and 24 the eighteen specified equations have group $S_{511}$ with independent alternating subgroups.
 
-<!-- migrated from CLAIMS.md line 178 -->
+<!-- migrated from CLAIMS.md line 183 -->

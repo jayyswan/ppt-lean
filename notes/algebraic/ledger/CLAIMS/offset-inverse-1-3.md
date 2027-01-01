@@ -6,4 +6,4 @@
 
 Recover the hidden slope, forms and squared weights from a general norm, even one factor of size at least $(3m+2)k+1$ for $2\le m\le5$, $k\ge2$. The slope-coordinate test reconstructs the relation when the forms are given.
 
-<!-- migrated from CLAIMS.md line 191 -->
+<!-- migrated from CLAIMS.md line 196 -->

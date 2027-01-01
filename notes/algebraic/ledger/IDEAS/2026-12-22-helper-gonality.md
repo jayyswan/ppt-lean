@@ -8,4 +8,4 @@
 
 Lead for front 4: the remaining density stratum is high interpolation weight. The natural tool is a version of Offset Gonality Thm 1 over a moving configuration of slots, curves in $\mathcal X_b\to M_{0,n}$. Its pre-registered failure is low-gonality curves at the collisions that GF Lemma Col forces. Alternatively, decide the rigidly split stratum (GF helper with a degree-one geometric component). Do not tabulate more thresholds.
 
-<!-- migrated from IDEAS.md line 234 -->
+<!-- migrated from IDEAS.md line 279 -->

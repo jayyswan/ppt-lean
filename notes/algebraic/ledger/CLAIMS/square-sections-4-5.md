@@ -6,4 +6,4 @@
 
 From any translated totally real separable $f$ of degree $D\ge3$ one can produce totally positive $S_N$ polynomials with the same prescribed squares, $k=2^{D-1}$, $N=k2^k$, and $v(T)^2=x-T\bmod f$ in their root fields. They can have every index in one term of the unique relation. Acquiring $D$ distinct such $x$ draws $f$.
 
-<!-- migrated from CLAIMS.md line 295 -->
+<!-- migrated from CLAIMS.md line 300 -->

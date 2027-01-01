@@ -6,4 +6,4 @@
 
 (K) For $n\ge6$, $a=\lfloor(n-4)/2\rfloor$: a covering family of $\lambda$-horizontal curves on $X_{n,3}$ (or $/\langle c_3\rangle$) whose general gonal fibre has a point with an unshared $\lambda$-value has gonality $\ge a+2$. Uses $K\supseteq\omega_0\lambda^*|\mathcal O(a)|$ (Joint Families Lemma 1) and Cayley–Bacharach (BDELU Thm 1.10). (BP$_{1/2}$) At $r_0=2$, covering rational families with helper curves of gonality $\le\lfloor n/2\rfloor$ (fibre condition) are excluded. Horizontal (BP) follows from centered (MOG$_3$; $F>2k(k-1)$).
 
-<!-- migrated from CLAIMS.md line 123 -->
+<!-- migrated from CLAIMS.md line 128 -->
