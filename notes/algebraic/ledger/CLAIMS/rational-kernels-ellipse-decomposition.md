@@ -1,6 +1,6 @@
 # Rational Kernels: ellipse decomposition of crossings with $s_*^2\in K(X_*)$ (2027-01-01)
 
-- **Field / scope:** Full $P$. Crossings $W(s_*)=Z(t_*)$ of symmetric offset sums with settings in $K$, partner radicals in $L_*=K_0(t_*,\rho_i)$, $K_0=K(X_*)$, **$s_*^2\in K_0$** (includes $s=ct$ with $c\in K_0$ constant or not) and independent classes $X,X+b_i$ in $K_0^\times/K_0^{\times2}$. Not covered: $s_*^2\notin K_0$ (no split known, Prop 9.3), which is where the §6 main component lies.
+- **Field / scope:** Full $P$. Crossings $W(s_*)=Z(t_*)$ of symmetric offset sums with settings in $K$, partner radicals in $L_*=K_0(t_*,\rho_i)$, $K_0=K(X_*)$, **$s_*^2\in K_0$** (includes $s=ct$ with $c\in K_0$ constant or not) and independent classes $X,X+b_i$ in $K_0^\times/K_0^{\times2}$. Not covered here: $s_*^2\notin K_0$; see the [twisted decomposition](rational-kernels-twisted-decomposition.md) (Partners §10).
 - **Tag:** [proof-review]; numerical checks [exact settings, numerical 40–50 digits] `notes/algebraic/scripts/WALL_rk_decomposition.py`, `notes/algebraic/scripts/WALL_rk_ellipse_groups.py`. Observation due to Arya; proof, isolation analysis and checks by Claude.
 - **Source:** [Rational Kernels Partners §9](../../Wall-Rational-Kernels-Partners.md)
 

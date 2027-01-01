@@ -55,3 +55,12 @@ only the chain obstruction (C) is conditional (André, Schanuel). Arc-length acc
 one sub-chain against one ellipse, checked numerically for $n=2,3$ and non-constant $c$. So the multi-term two-slope advantage disappears in that range.
 **Sharpest open step:** crossings with $s_*^2\notin K(X_*)$ (Prop 9.3, the §6 main component), where no split is known. Find one whose class
 components are not fixed-curve crossings, or extend the decomposition via the Galois orbit of $s_*$. Also open: arc-length accumulation.
+
+*Update 2027-01-01 ([Partners §10](../../Wall-Rational-Kernels-Partners.md), at Arya's request).* [proof-review] Crossings with $s_*^2\notin K(X_*)$
+split over $K_1=K(X_*,s_*^2)$ ([claim](../CLAIMS/rational-kernels-twisted-decomposition.md)). A component pairs a $W$-group with the $Z$-terms that
+$K_1$ merges, i.e. those with $\sqrt{(X_*+b_i)(X_*+b_k)}\in K_1$. Per-term witnesses are needed in $K_1$. The $n=2$ main component is the genuine
+two-term case, checked at 2500 digits. Its $\beta=(5,7)$ settings have no algebraic relation of degree $\le48$. So within symmetric smooth crossings
+nothing accumulates across classes that are independent over $K_1$.
+**Sharpest open step for the front:** the cases outside that scope: singular crossings (branch fields differ), non-symmetric placements
+($K_1$ may contain $t$-classes), and arc length over chains. Also open: a main-component partner with settings in a known subfield of $P$
+(it needs 6 points on one genus-5 curve for fixed $s$).

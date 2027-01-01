@@ -1,0 +1,7 @@
+# Rational Kernels: twisted decomposition of crossings with $s_*^2\notin K(X_*)$ (2027-01-01)
+
+- **Field / scope:** Full $P$. Klein-symmetric partners $W=\operatorname{diag}(a,e)\sum_jk_jV_{\beta_j}$ against $Z=\sum_ih_iV_{b_i}$, settings in $K\subseteq P$. Crossing smooth on both curves with regular birational inverses (Partner Lemma). Classes $X,X+b_i$ independent over $K_0=K(X_*)$. Not covered: singular crossings, non-symmetric placements, towers, arc length.
+- **Tag:** [proof-review]. $n=2$ check [numerical, 2500 digits] `notes/algebraic/scripts/WALL_rk_main_component.py`. Question raised by Arya; statement and proof by Claude.
+- **Source:** [Rational Kernels Partners §10](../../Wall-Rational-Kernels-Partners.md)
+
+With $K_1=K_0(s_*^2)$: each $\gamma_j\in K_1^\times m_j$ for a monomial $m_j$, so each term needs an individual witness $s_*^2+\beta_j\in K_1^\times m_j^2$. The crossing splits over $K_1$ into components $W_{J_{[i]}}(s_*)=\sum_{k\sim i}h_kV_{b_k}(t_*)$, where $i\sim k$ iff $\sqrt{(X_*+b_i)(X_*+b_k)}\in K_1$. If $\sim$ is trivial, every component is a one-chain, one-ellipse crossing. Otherwise the multi-term $Z$-part is a single class over $K_1$ with $K_1$-weights. For $n=2$ every nontrivial crossing is of the second kind (one component). Consequence: independent classes of $Z$ never accumulate. Multi-class crossings are single-class crossings over the field of the partner's slope square.
