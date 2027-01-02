@@ -28,3 +28,5 @@ inputs required by [Squarefree Trinomials](../../Wall-Squarefree-Trinomials.md).
 **Follow-up completed in scope.** [Paired Readouts](../../Wall-Paired-Readouts.md)
 excludes a universal full quadratic readout even after a free
 choice of generator of the rational field. See [new review](2027-01-02-paired-readouts-audit.md).
+
+**Partial check 2027-01-02 (Claude).** §2 scaling argument audited; §5 theorem confirmed on 407 cases and (6) stress-tested. §2.1 pole order, §3 and §7 still need review. [Log](../LOG/2027-01-02-codex-sine-push-check.md).
