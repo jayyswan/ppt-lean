@@ -544,6 +544,14 @@ which carries the radical construction, and open at excess strata.
 Under (Can5) no covering rational or elliptic family of settings
 exists. Next: special subvarieties. [Claim](../CLAIMS/sine-settings-variety.md).
 
+*Update 2027-01-02.* [Way Around](../../Wall-Sine-Way-Around.md)
+§§5–9 [proof-review, exact data]. It covers low-genus rigidity (Theorem C) and
+the rational unordered family (Prop A). Codex's odd-degree family never has
+squarefree discriminant (§8). The readout $t=\tan(\theta/2)$ makes $F(t)/F$
+almost always ramified above 2 unless $F_{\mathfrak p}(i)/F_{\mathfrak p}$ is
+unramified (§9, conjectural pattern). An odd squarefree $S_6$ example exists
+over $\mathbb Q$, so adjoin $\sqrt3$ before the final crossing. The line is open.
+
 ---
 
 ## 2. Explicitly NOT Allowed / Unavailable (Hard Toolkit Limits)
