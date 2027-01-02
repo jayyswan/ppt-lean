@@ -63,11 +63,11 @@ show(L,maxlines=40)={
     printf("   first root x = %.25g   theta = %.25g\n", F[8][1], acos(F[8][1]/2)))};
 
 csv(L,file)={
-  write(file,"n,a,b,group,real_roots,roots_in_(-2,2),first_root_x,theta,crossing_equation");
+  write(file,"degree_n,setting_a,setting_b,galois_group,number_of_real_roots,roots_in_(-2;2),root_x,angle_theta,sine_crossing_equation,integer_polynomial");
   for(k=1,#L, my(F=L[k], x0=F[8][1]);
     write(file, Str(F[1],",",F[2],",",F[3],",",F[4],",",F[5],",",#F[8],",",
       strprintf("%.30g",x0),",",strprintf("%.30g",acos(x0/2)),",",
-      "cos(",F[1],"t) + (",F[2],")cos(",F[1]-1,"t) + (",F[3],")/2 = 0")))};
+      "cos(",F[1],"t) + (",F[2],")cos(",F[1]-1,"t) + (",F[3],")/2 = 0",",",F[7])))};
 
 \\ Self-test of the target mode: a Tschirnhaus disguise of a found field must be detected.
 selftest()={
