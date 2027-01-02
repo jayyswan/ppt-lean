@@ -530,6 +530,28 @@ and [audit request](../IDEAS/2027-01-01-radical-sine-audit.md).
 No bound here for starting with all of $L$, unboundedly many
 rounds or arbitrary $P$ primitives.
 
+### 1.24. The settings variety of one sine crossing (2027-01-01 UTC)
+
+[Sine Settings Variety](../../Wall-Sine-Settings-Variety.md) [proof-review].
+One final primitive Engine S crossing reads a prescribed root iff a
+twist of $W_N(p,q)$ has a point over the settings field. $W_N(p,q)$ is
+the variety of five-term equations with $N$ marked roots, dimension 4
+for all $N$. Its canonical class is computed exactly ([exact]
+Riemann–Hurwitz check) and is big for $p\ge4$. Every $W_N$, $N\ge5$,
+is of general type **if** the normalized $W_5$ has canonical
+singularities (Can5). This is proved on the binomial-square curve,
+which carries the radical construction, and open at excess strata.
+Under (Can5) no covering rational or elliptic family of settings
+exists. Next: special subvarieties. [Claim](../CLAIMS/sine-settings-variety.md).
+
+*Update 2027-01-02.* [Way Around](../../Wall-Sine-Way-Around.md)
+§§5–9 [proof-review, exact data]. It covers low-genus rigidity (Theorem C) and
+the rational unordered family (Prop A). Codex's odd-degree family never has
+squarefree discriminant (§8). The readout $t=\tan(\theta/2)$ makes $F(t)/F$
+almost always ramified above 2 unless $F_{\mathfrak p}(i)/F_{\mathfrak p}$ is
+unramified (§9, conjectural pattern). An odd squarefree $S_6$ example exists
+over $\mathbb Q$, so adjoin $\sqrt3$ before the final crossing. The line is open.
+
 ---
 
 ## 2. Explicitly NOT Allowed / Unavailable (Hard Toolkit Limits)
