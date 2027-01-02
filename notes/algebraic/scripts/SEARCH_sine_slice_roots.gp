@@ -62,7 +62,7 @@ show(L,maxlines=40)={
       n,F[2],F[3],F[4],F[6][1],F[6][2],F[5],#F[8]);
     printf("   first root x = %.25g   theta = %.25g\n", F[8][1], acos(F[8][1]/2)))};
 
-csv(L,file)={
+csv(L,file)={ system(Str("rm -f ",file));
   write(file,"degree_n,setting_a,setting_b,galois_group,number_of_real_roots,roots_in_(-2;2),root_x,angle_theta,sine_crossing_equation,integer_polynomial");
   for(k=1,#L, my(F=L[k], x0=F[8][1]);
     write(file, Str(F[1],",",F[2],",",F[3],",",F[4],",",F[5],",",#F[8],",",
