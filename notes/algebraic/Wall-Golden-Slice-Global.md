@@ -251,7 +251,7 @@ which contains every twist $V_K$ over $\overline{\mathbb Q}$.
   $x_1=s$, $x_i=u_i+sv_i$. The Gröbner basis of the 12 coefficient equations is
   $\{1\}$. **$Y_5$ contains no lines**, so no $V_K$ does.
 * **Polynomial conics.** [CHECK_slice_conics_n5.sing](scripts/CHECK_slice_conics_n5.sing):
-  see the result line below.
+  did not finish in about 20 minutes over $\mathbb Q$ or modulo 32003. Open.
 
 An earlier run of the line test dropped the $k=4$ equations through a
 loop-index bug and reported a one-dimensional family. Checking a numerical
