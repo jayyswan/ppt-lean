@@ -105,7 +105,42 @@ expected yield, in line with [Count Before Searching](Wall-Count-Before-Searchin
 A hit would be a rigorous construction, since Proposition 1 gives an exact test
 for any proposed $x$. A miss is not evidence.
 
-## 5. Next step
+## 5. The degree-5 validation [proof-review]
+
+This test was the "first concrete step" of Way Around §4 (commit 7685f05). The
+sine thread then turned to low-genus rigidity (§5 there) and the Step 2 data, and
+never returned to it. Here is the result.
+
+**Result: the test passes, but for a trivial reason.** Fix rational $a$ with
+$G_a=C_5+aC_4$ totally real on an interval $I$ of values $t$, and let $K$ be a
+totally real $S_5$ quintic field. The fibre of $V_K$ over $a$ is the twist $Y_a^K$
+of the Galois closure curve $Y_a$ of $G_a(X)=t$ (genus 49 when there are four
+simple finite critical values, by Riemann–Hurwitz). Over $\mathbb Q(t)$ its
+Galois closure has group $S_5\times S_5$ (geometric times constant), and
+$Y_a^K$ is the fixed field of a twisted diagonal. After adjoining one root
+$\alpha_1$ of the input, the chain
+$$
+S_5\times S_4\supset S_4\times S_4\supset S_4\times S_3\supset S_3\times S_3\supset\cdots\supset1
+$$
+has steps of index at most 5. Its top field is the full Galois closure, which
+dominates $Y_a^K$. Each step
+adjoins a root of $G_a-t$ or of $f$ over the previous field. For $t\in I$ all
+these roots are real, so every step is a real root of degree at most 5 over a
+field in $P$. Hence $Y_a^K$ has dense $P$-points, and non-isotrivial settings
+curves reaching $K$ exist.
+
+**Why this does not test the mechanism.** Every step above is a root of a
+quintic, which is already in $P$. So at $n=5$ the test cannot separate engine
+curves from any other curves: every twisted settings curve passes. The same
+chain works for every $n\le10$ by the [Lean] decic theorem. The first
+informative degree is $n=11$. There the chain needs steps of degree 11, and
+finding an engine curve that supplies them is the open problem itself. So the
+validation adds no evidence either way. It does confirm Proposition 2's
+dichotomy in a case where the $A_n$-curves exist and have $P$-points.
+
+## 6. Next step
+
+*Superseded by §5 for $n=5$:*
 
 The validation case of Way Around §4 at $n=5$ uses this slice: find an engine
 curve $D$ over $\mathbb Q$ and a non-isotrivial $x\in K\otimes\mathbb Q(D)$
@@ -116,3 +151,32 @@ First decide whether $V_K$ is rational or a conic bundle over $\mathbb Q$ for
 $n=5$. A conic bundle would supply non-isotrivial rational curves directly and
 test the chain. This is a validation (rule 2(b)), not progress on quintics,
 which are already in $P$.
+
+## 7. A checker for small settings [exact certificates]
+
+[SEARCH_sine_slice_roots.gp](scripts/SEARCH_sine_slice_roots.gp) tries every
+rational $a>0$ and $b$ of height at most a bound $h$, with $a$ and $b$ both
+numerator/denominator at most $h$ (the sign $a<0$ is the same field by $x\mapsto-x$).
+It keeps $H=C_n+aC_{n-1}+b$ when:
+
+* $H$ is irreducible over $\mathbb Q$;
+* its group contains $A_n$. The certificate is a prime $q$ where $H$ mod $q$ has a
+  factor of prime degree $p$ with $n/2<p<n-2$ and no other factor degree divisible
+  by $p$. By Dedekind this gives a $p$-cycle, which makes the group primitive. Then
+  Jordan's theorem applies. $S_n$ versus $A_n$ is decided by the discriminant.
+* some root lies in $(-2,2)$.
+
+For each kept polynomial it records the roots in $(-2,2)$, $\theta=\arccos(x/2)$, and
+the crossing $\cos n\theta+a\cos((n-1)\theta)+b/2=0$. Isolating the chosen root by
+cropping $\theta$ reads it (Audit §5.4). With a target polynomial it tests field
+isomorphism (`nfisisom`) against every kept polynomial.
+
+**Run 2027-01-02** ($11\le n\le20$, $h=4$): 2,530 settings tried and 2,025
+polynomials kept, all certified $S_n$ or $A_n$. Every crossing residual is
+below $10^{-20}$. Target self-test: a shifted and reduced copy of one kept degree-11
+field is found (hit at $a=1/2$, $b=0$). Every kept root is a real number of degree
+$11$–$20$ with nonsolvable group, reached by one sine crossing. Different
+settings can give the same field; no deduplication beyond $x\mapsto-x$.
+
+**Scope.** This lists the roots that small settings reach. It does not reach a
+field chosen in advance, except by luck, and a miss says nothing (§4).
