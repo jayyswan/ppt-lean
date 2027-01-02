@@ -38,7 +38,12 @@ test(n,a,b)={
   R=select(r->abs(imag(r))<1e-20 && abs(real(r))<2, polroots(P));
   inside=vector(#R,k,real(R[k]));
   if(#inside==0, return(0));
-  listput(found,[n,a,b,grp,nr,J,P,inside]); 1};
+  \\ crop interval for the first root: rational theta-interval containing no other crossing angle
+  my(T=vecsort(vector(#inside,k,acos(inside[k]/2))), t0=acos(inside[1]/2), k0=0, lo, hi);
+  for(k=1,#T, if(abs(T[k]-t0)<1e-30, k0=k));
+  lo=if(k0>1, (T[k0-1]+t0)/2, t0/2); hi=if(k0<#T, (T[k0+1]+t0)/2, (t0+Pi)/2);
+  lo=bestappr(lo,10^4); hi=bestappr(hi,10^4);
+  listput(found,[n,a,b,grp,nr,J,P,inside,[lo,hi]]); 1};
 
 run(nmin,nmax,ht,target=0)={
   my(Q=smallq(ht), cnt=0, tried=0);
@@ -63,10 +68,10 @@ show(L,maxlines=40)={
     printf("   first root x = %.25g   theta = %.25g\n", F[8][1], acos(F[8][1]/2)))};
 
 csv(L,file)={ system(Str("rm -f ",file));
-  write(file,"degree_n,setting_a,setting_b,galois_group,number_of_real_roots,roots_in_(-2;2),root_x,angle_theta,sine_crossing_equation,integer_polynomial");
+  write(file,"degree_n,setting_a,setting_b,galois_group,number_of_real_roots,roots_in_(-2;2),root_x,angle_theta,crop_theta_from,crop_theta_to,sine_crossing_equation,integer_polynomial");
   for(k=1,#L, my(F=L[k], x0=F[8][1]);
     write(file, Str(F[1],",",F[2],",",F[3],",",F[4],",",F[5],",",#F[8],",",
-      strprintf("%.30g",x0),",",strprintf("%.30g",acos(x0/2)),",",
+      strprintf("%.30g",x0),",",strprintf("%.30g",acos(x0/2)),",",F[9][1],",",F[9][2],",",
       "cos(",F[1],"t) + (",F[2],")cos(",F[1]-1,"t) + (",F[3],")/2 = 0",",",F[7])))};
 
 \\ Self-test of the target mode: a Tschirnhaus disguise of a found field must be detected.
