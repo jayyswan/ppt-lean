@@ -266,3 +266,41 @@ not in the wall's target, as Sine Generators §7 suspected.
 settings are recoverable by low-degree equations, as in §4's quartic, and the
 generic specialisation has squarefree discriminant. Use random integral $S$ as
 the control.
+
+## 9. The readout coordinate and the prime 2
+
+Rule 2(c). The family is all single sine crossings over a real base field $F$. The
+question is which base fields let $F(t)/F$, $t=\tan(\theta/2)$, be unramified above 2. The wall's
+target class (odd squarefree discriminant) requires this. This corrects §8's "random
+$S$" control and my first write-up's claim that the live question is "purely global".
+
+**Identity [exact, by hand].** $(1+t^2)^p\cos k\theta={\rm Re}(1+it)^{p+k}(1-it)^{p-k}
+\equiv(1+t)^{2p}$ and the sine terms are $\equiv0\pmod 2$. So for 2-integral settings,
+$T_S(t)\equiv(A+C+E)(1+t)^{2p}\pmod 2$: all roots fall into one residue class, and
+separating them costs congruences on $S$.
+
+**Data [exact]** ([Q script](scripts/WALL_sine_two_adic_Q.gp),
+[base-field script](scripts/WALL_sine_two_adic.gp); PARI 2-maximal orders).
+- Over $\mathbb Q$, random $S\in[-64,64]^5$. Unramified at 2 in 17/1447 cases for $(2,1)$,
+  1/1455 for $(3,1)$, 0/1464 for $(3,2)$ and 0/787 for $(4,1)$. For $p=1$ it is 125/272.
+  The 2-adic volume of good settings drops steeply with $p$.
+- The one $(3,1)$ hit, $S=(23,2,-7,-38,-32)$, gives an $S_6$ field with 2 real roots and
+  discriminant $13\cdot29\cdot41\cdot59\cdot384187$, odd and squarefree. So single
+  crossings over $\mathbb Q$ do reach the target class. Degree 6 is already in $P$; this
+  only shows there is no local block.
+- Over $F=\mathbb Q(\sqrt d)$ with $(p,q)=(3,2)$, about 40 samples each: unramified in
+  $d=3$ (3/11), $7$, $11$ (7/40) and $19$ (5/38). Unramified in none for $d=1$ ($F=\mathbb Q$),
+  $2,5,6,10,17$ or $F=\mathbb Q(2^{1/4})$. It also occurs for $(4,1)$ and $(4,3)$ over $\mathbb Q(\sqrt3)$ and $\mathbb Q(\sqrt7)$.
+
+**Pattern (conjectural, matches every field tested).** Good settings are common exactly
+when $F_{\mathfrak p}(i)/F_{\mathfrak p}$ is unramified (or split) at every
+$\mathfrak p\mid2$. That is the case $d\equiv3\pmod 4$ here: $\sqrt{-d}$ or $i$ becomes
+unramified. *Heuristic:* otherwise complex conjugation lies in inertia of
+$F_{\mathfrak p}(t,i)/F_{\mathfrak p}(t)$, so $c(z)=1/z\equiv z$ forces every root
+$z=(1+it)/(1-it)\equiv1$. The $2p$ roots must then separate at depth, which costs about
+$2p$ congruences on four parameters. Proof open.
+
+**Design rule.** For odd-discriminant targets, draw the final crossing over a base field
+where $i$ is locally unramified above 2, for example by adjoining $\sqrt3$ (one square root,
+free in $P$). This is a local cost, void over $L$, consistent with S98.1. It is not an
+obstruction. Wall unchanged.
