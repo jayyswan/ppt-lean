@@ -10,11 +10,11 @@ and [BP Horizontal](../../Wall-BP-Horizontal.md), open in $(n/2,n-4]$ at $r_0=2$
 
 **Rational Kernels** [proof-review]. [Matched Pair](../../Wall-Partner-Matched-Pair.md)
 limits unmatched diagonal ellipse towers to solvable extensions.
-[Radical Sine](../../Wall-Radical-Sine.md) recovers hidden phases.
 [Wild Sine](../../Wall-Wild-Sine.md) excludes fixed radical and
 two-sine rounds from $\mathbb Q$ with bounded-degree steps.
 [Sine audit](../../Audit-Sine-Settings.md) disproves (Can5).
 Inverse pairs reach odd squarefree $S_n$ families for $n\ge5$.
-[Paired Auxiliaries](../../Wall-Paired-Auxiliaries.md) forces
-linear degree for quadratic pairs on split-at-2 inputs at
-any frequencies. Dense pairs open. [Front 5](../FRONTS/engines-and-ppt-primitives.md) §§1.18–27.
+[Disjoint Entry](../../Wall-Disjoint-Entry.md) settles (DE) for $n\ge9$.
+[Golden review](../../Audit-Golden-Slice.md) excludes polynomial
+conics. [Real Fibre](../../Wall-Real-Fibre.md) draws a given moving
+formula. Existence open. [Front 5](../FRONTS/engines-and-ppt-primitives.md) §§1.18–29.

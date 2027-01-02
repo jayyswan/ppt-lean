@@ -10,4 +10,8 @@ degree $\binom n2$. An entry disjoint from the input's splitting
 field needs degree at least $2^{n-2}$ ($n$ even) or $2^{n-1}$
 ($n$ odd), also sharp. For $n\ge128$ and degree below
 $\binom n{11}$, a totally real entry yields a root by a
-degree-at-most-ten operation.
+degree-at-most-ten operation. Here the input must be totally
+real and the step must be available in $P$. The degree $m$
+counts the factor over the preceding normal closure with
+the discriminant square root. [Additional checks](../../scripts/WALL_disjoint_height_checks.py)
+[exact] test signs, block examples and index bounds.

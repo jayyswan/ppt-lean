@@ -10,4 +10,6 @@ $h(P)+\tfrac12\log5\ge n\log2/(3\cdot2^{d+1})$ for the
 coefficient height $h(P)$. So a paired crossing ($d\le2$) with
 cyclotomic settings needs coefficient height at least linear
 in $n$. For bounded height some equation in a batch must have
-degree at least $n(\log_2n-O(1))$.
+degree at least $n(\log_2n-O(1))$. See also the
+[exact checks](../../scripts/WALL_disjoint_height_checks.py)
+of the power and conductor inequalities.

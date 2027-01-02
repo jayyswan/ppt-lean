@@ -606,6 +606,50 @@ preparation can miss the global input. Dense quadratic
 factors with the prescribed global action remain open.
 [Audit request](../IDEAS/2027-01-02-paired-auxiliaries-audit.md).
 
+### 1.28. First entry and the second crossing (2027-01-02 UTC)
+
+[Disjoint Entry](../CLAIMS/disjoint-entry-degrees.md) [proof-review]
+forces an actual input root at a first entry of degree
+below $\binom n2$ for $n\ge9$. At degree $2n$ factorization
+over the formal input algebra tests for the pair without
+a bound on readout degree. [Paired Heights](../CLAIMS/paired-height-gap.md)
+[proof-review] imposes linear logarithmic height on
+cyclotomic settings at bounded relative degree for split-at-2
+inputs. Unbounded height remains available.
+
+[Review of PR 43](../../Audit-Golden-Slice.md). The trace
+form holds [proof-audited]. See [scope corrections](../CLAIMS/retractions/2027-01-02-golden-slice-scope.md)
+and [independent replay](../../scripts/CHECK_golden_certificates.py)
+[exact, interval]. [Specialization](../CLAIMS/golden-specialization.md)
+[proof-review] on the first ordered cover excludes direct
+half-angles in the indicated dyadic case. A paired slice
+must already specialize to a cosine generator or a reciprocal
+trinomial over cyclotomic constants, possibly nonreal.
+[Polynomial conics](../CLAIMS/golden-polynomial-conics.md)
+are excluded [proof-review]. The general real paired
+construction remains open. [Audit request](../IDEAS/2027-01-02-golden-review-audit.md).
+
+### 1.29. Reading a prescribed root with real settings (2027-01-02 UTC)
+
+[Real Fibre](../CLAIMS/real-fibre.md) [proof-review] gives a
+specified real level for every real first coefficient of
+the adjacent cosine slice. Two roots are known and the
+remaining degree is $l-2$. A supplied moving generator
+specializes there, including at collisions, and gives
+every label of the totally real input.
+
+With only a complex value over solvable constants,
+[small rational degree](../CLAIMS/real-fibre-degree.md)
+forces real cosine settings for $n>80d$. Independently,
+[power readouts](../CLAIMS/chebyshev-power-readout.md)
+descend for all exponents [proof-review].
+The [recognizer](../../scripts/RECOGNIZE_real_fibre.py)
+recovers settings and crops from input coefficients
+in that class. [Replay](../../scripts/WALL_real_fibre.py)
+[exact, interval]. Arbitrary complex generators and
+the existence of a moving formula remain open.
+[Audit request](../IDEAS/2027-01-02-real-fibre-audit.md).
+
 ---
 
 ## 2. Explicitly NOT Allowed / Unavailable (Hard Toolkit Limits)
