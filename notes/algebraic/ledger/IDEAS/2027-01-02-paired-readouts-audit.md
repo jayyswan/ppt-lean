@@ -24,4 +24,8 @@ rational generator is closed in scope. A generator chosen
 only over a larger available field can have a long arithmetic
 readout back to the target. Neither the small local degree
 nor the rational chart descent automatically holds for that
-choice. The unbounded version remains open.
+choice. [Paired Auxiliaries](2027-01-02-paired-auxiliaries-audit.md)
+now covers arbitrary frequencies for the bounded readout,
+and arbitrary recovery for pairs of bounded coefficient
+span or sublinear degree in any rational input generator.
+The dense case remains open.

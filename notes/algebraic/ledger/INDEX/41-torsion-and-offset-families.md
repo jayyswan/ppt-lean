@@ -15,6 +15,6 @@ limits unmatched diagonal ellipse towers to solvable extensions.
 two-sine rounds from $\mathbb Q$ with bounded-degree steps.
 [Sine audit](../../Audit-Sine-Settings.md) disproves (Can5).
 Inverse pairs reach odd squarefree $S_n$ families for $n\ge5$.
-[Paired Readouts](../../Wall-Paired-Readouts.md) excludes full
-quadratic readouts for split-at-2 targets above degree 63.
-Unbounded readouts remain open. [Front 5](../FRONTS/engines-and-ppt-primitives.md) §§1.18–26.
+[Paired Auxiliaries](../../Wall-Paired-Auxiliaries.md) forces
+linear degree for quadratic pairs on split-at-2 inputs at
+any frequencies. Dense pairs open. [Front 5](../FRONTS/engines-and-ppt-primitives.md) §§1.18–27.

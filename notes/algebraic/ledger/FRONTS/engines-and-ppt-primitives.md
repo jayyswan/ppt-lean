@@ -580,6 +580,32 @@ readout back to the original field remains open. §7 excludes
 bounded-gonality motion asymptotically on the stated alternating
 twists even with unordered pairs. [Audit request](../IDEAS/2027-01-02-paired-readouts-audit.md).
 
+### 1.27. Paired auxiliaries and arbitrary frequencies (2027-01-02 UTC)
+
+[Paired Auxiliaries](../../Wall-Paired-Auxiliaries.md) [proof-review],
+[checks](../../scripts/WALL_paired_auxiliaries.py) [exact].
+For a degree-$n$ field split at 2, a degree-$r$ rational
+readout on a rational generator needs
+$n\le128r(1+\lceil\log_2(2r)\rceil)$ at **any** frequencies.
+This supersedes the growth restriction of §1.26 on these
+fields. In a quadratic extension of the input over settings
+preserving its degree, consider the quadratic for the two lifts.
+If its coefficients are polynomials of degree $m\ge1$
+in any rational generator up to common scaling, then
+$n\le96(12m-2)$ even with arbitrary arithmetic recovery.
+See [coefficient spaces](../CLAIMS/paired-coefficient-spaces.md).
+
+[Radical order](../CLAIMS/paired-auxiliaries.md) rules out
+odd radical towers for sufficiently large split inputs.
+With one further parallel round of unrestricted radicals,
+full use still fails in infinitely many degrees.
+Reversing the order can pass the dyadic test. Even
+[genuine crossings](../CLAIMS/paired-local-matching.md)
+matching any finite list of places over a solvable
+preparation can miss the global input. Dense quadratic
+factors with the prescribed global action remain open.
+[Audit request](../IDEAS/2027-01-02-paired-auxiliaries-audit.md).
+
 ---
 
 ## 2. Explicitly NOT Allowed / Unavailable (Hard Toolkit Limits)

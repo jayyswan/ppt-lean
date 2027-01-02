@@ -10,6 +10,9 @@ readout on all conjugates of a generator of the rational
 field from one equation of top frequency $p\le Cn$.
 One lift per slot suffices for the exclusion. Frequencies
 may have a common factor and coefficients may be complex.
+The frequency restriction for this split-field conclusion
+is **superseded** by [Paired coefficient spaces](paired-coefficient-spaces.md)
+[proof-review], independent of the common-zero estimate.
 
 Independently, on a curve of gonality $e$ carrying at least
 nine disjoint pairs on the indicated nondegenerate coprime
