@@ -10,3 +10,5 @@ are the $B$-points of a twisted surface $V_K$. Any non-constant curve of setting
 reaching $K$ is isotrivial ($M=1$) or has geometric monodromy $M\supseteq A_n$. In the
 second case Special Curves Theorem G bounds its gonality from below. Only engine-dominated
 curves remain, which is the Way Around §4 positive test. Wall unchanged.
+
+**Update 2027-01-02.** Engine-curve case reformulated as (NF): a norm-form factor from $K$ in a crossing polynomial over the base curve. Bounded-gonality bases are excluded for $n>449344$ (via Codex's bound). Open break point (NF$_2$) over the Galois closure curve of one crossing. The degree-5 slice surface has no lines [exact]. See [§8](../../Wall-Golden-Slice-Global.md).

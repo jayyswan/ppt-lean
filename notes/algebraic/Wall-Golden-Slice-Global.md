@@ -180,3 +180,79 @@ settings can give the same field; no deduplication beyond $x\mapsto-x$.
 
 **Scope.** This lists the roots that small settings reach. It does not reach a
 field chosen in advance, except by luck, and a miss says nothing (§4).
+
+## 8. Attacking the engine-curve case
+
+This section is a written attempt, with its break point. Tags are per statement.
+
+### 8.1. What an engine curve must do [proof-review]
+
+Let $D$ be a curve over a field $B\subset P$ with dense $P$-points. An engine
+curve is the typical example. A non-constant map $D\to V_K$ over $B$ is an
+element $x\in K\otimes B(D)$ whose characteristic polynomial over $B(D)$ lies in
+the slice. Equivalently, the crossing polynomial $H_{a,b}$, with $a,b\in B(D)$,
+has over $B(D)$ an irreducible factor of the form
+$$
+N_{K(D)/B(D)}\bigl(y-g(\alpha)\bigr),\qquad g\in B(D)[\alpha],                          \tag{NF}
+$$
+a **norm-form factor from the constant field $K$**. Then specializing at any
+$P$-point $d$ of $D$ gives settings in $P$ and $\alpha=R_d(x_d)$. This is just
+the definition unwound, and it works the same for the full Engine S.
+
+### 8.2. Depth one is excluded in large degree [proof-review, from Codex]
+
+If $D$ has gonality $e$, [Sine twist gonality](ledger/CLAIMS/sine-twist-gonality.md)
+gives either constant ratios or $p\le224672\,e$ for the final crossing. A
+constant-ratio family is a single point of $V_K$ up to scaling, which puts us
+back at the sporadic case. The crossing reaches degree $n\le2p$. So
+over a rational base ($e=1$), or any base of bounded gonality, (NF) is impossible
+once $n>449344$. A construction for all degrees therefore needs towers of
+crossings whose gonality grows at least linearly in $n$. The first informative
+case is two crossings.
+
+### 8.3. The symmetry attempt and where it breaks
+
+*Idea.* Proposition 2 says the curve must carry the target's full symmetry. So
+build $D$ with that symmetry from the start. Let the first crossing be
+$G(X)=t$ with $G=C_n+a_0C_{n-1}$ and $t$ moving in an interval where all $n$
+roots are real. All $n$ roots are crossings of the **same** two sine graphs
+(crop elsewhere), so the ordered tuple $(x_1,\dots,x_n)$ is constructible for
+every constructible $t$. So the Galois closure curve $Y$ of $G(X)=t$ has dense
+$P$-points [proof-review]. It has an $S_n$-action by relabeling. It is an engine
+curve with exactly the symmetry Proposition 2 asks for.
+
+*What is then needed.* The twist: a point of $Y^K$, not $Y$. Over $B(Y)$ the
+element $\Theta=\sum_i x_i\alpha_i$ generates $N(Y)$, so it would give $\alpha$.
+But $\Theta$ is a root of the twisted resolvent, of degree $n!$ with all
+coefficients present. A final sine crossing has five terms. So the second step
+must produce a five-term polynomial over $B(Y)$ with a norm-form factor (NF),
+where $g$ may now involve the functions $x_i$.
+
+**Break point (NF$_2$).** Is there a five-term polynomial over $B(Y)$, of any
+frequencies, with a factor $N_{K(Y)/B(Y)}(y-g)$ for some non-constant
+$g\in K(Y)$? An affirmative answer for one target at degree 11 would be the
+first prescribed-field construction beyond the decic theorem. The depth-one
+bound of §8.2 does not apply. $Y$ has gonality at least $1+\sqrt{1+n!/168}$ by
+Theorem G, far above $n/449344$. Codex's coefficient-span bound (Paired
+Auxiliaries (C)) does not apply either. Writing $g=\sum_k c_k\alpha^k$ with
+$c_k\in B(Y)$ gives a span of dimension $D=n$, and then
+$n\le96\,n\,2^{n-1}$ is vacuous. So neither obstruction reaches (NF$_2$).
+
+### 8.4. Data: low-degree rational curves on the degree-5 slice surface [exact]
+
+This tests the heuristic of Way Around §4 ("rational curves on the settings
+variety are isotrivial or degenerate") in a case its proof (Theorem C, which
+needs $p>28084$) does not cover. It uses the geometric surface
+$Y_5=\{(x_1,\dots,x_5):\operatorname{Tr}C_k(x)=(\operatorname{Tr}x)^k,\ k=2,3,4\}$,
+which contains every twist $V_K$ over $\overline{\mathbb Q}$.
+
+* **Lines.** [CHECK_slice_lines_n5.sing](scripts/CHECK_slice_lines_n5.sing). After
+  relabeling, rescaling and shifting the parameter, a line is
+  $x_1=s$, $x_i=u_i+sv_i$. The Gröbner basis of the 12 coefficient equations is
+  $\{1\}$. **$Y_5$ contains no lines**, so no $V_K$ does.
+* **Polynomial conics.** [CHECK_slice_conics_n5.sing](scripts/CHECK_slice_conics_n5.sing):
+  see the result line below.
+
+An earlier run of the line test dropped the $k=4$ equations through a
+loop-index bug and reported a one-dimensional family. Checking a numerical
+solution exposed the bug. The corrected run above is the valid one.
