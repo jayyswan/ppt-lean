@@ -11,8 +11,9 @@ For $N\le4$, $W_N$ is rational. For $N\ge5$, $\kappa(W_N)\ge\kappa(W_5)$.
 Along the binomial-square curve $\tilde W_5$ is canonical:
 transversally a cone over a smooth del Pezzo quartic.
 
-**Conditional** on (Can5), canonical singularities of $\tilde W_5$,
-every $W_N$ with $N\ge5$, $p\ge4$ is of general type. (Can5) is open
-at excess strata such as $(z-A)^2(z-B)^4$ for $(p,q)=(3,2)$. General
-type of readouts through a larger field is not claimed (§4.2).
-Wall unchanged.
+**Superseded 2027-01-02.** (Can5) fails at the all-zero
+configuration for every $p\ge4$. The fourfold is ruled by
+scaling. Bigness here refers to the singular model. The
+block formula in §4.2 misses some quotient ramification.
+See [correction](retractions/2027-01-02-sine-settings-canonical.md)
+and [audit §§2,7](../../Audit-Sine-Settings.md) [proof-review].

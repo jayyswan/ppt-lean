@@ -532,25 +532,53 @@ rounds or arbitrary $P$ primitives.
 
 ### 1.24. The settings variety of one sine crossing (2027-01-01 UTC)
 
-[Sine Settings Variety](../../Wall-Sine-Settings-Variety.md) [proof-review].
-One final primitive Engine S crossing reads a prescribed root iff a
-twist of $W_N(p,q)$ has a point over the settings field. $W_N(p,q)$ is
-the variety of five-term equations with $N$ marked roots, dimension 4
-for all $N$. Its canonical class is computed exactly ([exact]
-Riemann–Hurwitz check) and is big for $p\ge4$. Every $W_N$, $N\ge5$,
-is of general type **if** the normalized $W_5$ has canonical
-singularities (Can5). This is proved on the binomial-square curve,
-which carries the radical construction, and open at excess strata.
-Under (Can5) no covering rational or elliptic family of settings
-exists. Next: special subvarieties. [Claim](../CLAIMS/sine-settings-variety.md).
+[Sine Settings Variety](../../Wall-Sine-Settings-Variety.md)
+and [Way Around](../../Wall-Sine-Way-Around.md) reviewed in
+[Audit §§2–4,7](../../Audit-Sine-Settings.md) [proof-review].
+The dimension-four marked variety is ruled by scaling.
+**Superseded** the proposed general-type obstruction. (Can5)
+is false, even though the singular five-root model has big
+canonical class. See the [correction](../CLAIMS/retractions/2027-01-02-sine-settings-canonical.md).
+For moving ratios on a twist with alternating action,
+$p\le224672\,\mathrm{gon}(D)$ regardless of determinant
+cancellations. For primitive rational settings an odd
+field discriminant forces degree at most 34 in the real
+half-angle coordinate. Arbitrary base change remains open.
 
-*Update 2027-01-02.* [Way Around](../../Wall-Sine-Way-Around.md)
-§§5–9 [proof-review, exact data]. It covers low-genus rigidity (Theorem C) and
-the rational unordered family (Prop A). Codex's odd-degree family never has
-squarefree discriminant (§8). The readout $t=\tan(\theta/2)$ makes $F(t)/F$
-almost always ramified above 2 unless $F_{\mathfrak p}(i)/F_{\mathfrak p}$ is
-unramified (§9, conjectural pattern). An odd squarefree $S_6$ example exists
-over $\mathbb Q$, so adjoin $\sqrt3$ before the final crossing. The line is open.
+### 1.25. A quadratic readout on the squarefree target (2027-01-02 UTC)
+
+[Adjacent Chebyshev crossings](../CLAIMS/adjacent-chebyshev-crossings.md)
+[proof-review]. For every $n\ge5$ a subfamily of
+$A C_n+B C_{n-1}$ gives infinitely many totally real $S_n$
+fields with odd squarefree field discriminant. The settings
+for a hidden $x^2+\lambda x$ are recovered from two traces
+and checked by a norm. Inversion pairs the lifts. Above
+degree 34 the half-angle is necessarily quadratic over the
+answer. [Exact replay](../../scripts/WALL_audit_sine_settings.py)
+at degree 36. Arbitrary prescribed fields are open.
+[Review request](../IDEAS/2027-01-02-sine-settings-audit.md).
+
+---
+
+### 1.26. Paired readouts on a prescribed field (2027-01-02 UTC)
+
+[Paired Readouts](../../Wall-Paired-Readouts.md) [proof-review].
+For $n\ge53$ with odd squarefree field discriminant, a degree-two
+rational readout on the full $2n$ roots at coprime frequencies
+$n,q$ forces inverse pairs up to a phase. A rational Dickson
+generator is necessary and sufficient with the real conditions
+in §2. [Exact checks](../../scripts/WALL_paired_readouts.py)
+recover the hidden adjacent chart using 12 columns. The split-at-2
+class excludes **every** choice of such a generator for $n>63$.
+See [descent](../CLAIMS/paired-readout-descent.md).
+
+For larger fixed readout degree and linear frequency growth the
+[asymptotic exclusion](../CLAIMS/paired-readout-extra-roots.md)
+also allows unused roots, subject to the earlier §1.21 proof.
+Choosing a generator over an enlarged base with an unbounded
+readout back to the original field remains open. §7 excludes
+bounded-gonality motion asymptotically on the stated alternating
+twists even with unordered pairs. [Audit request](../IDEAS/2027-01-02-paired-readouts-audit.md).
 
 ---
 

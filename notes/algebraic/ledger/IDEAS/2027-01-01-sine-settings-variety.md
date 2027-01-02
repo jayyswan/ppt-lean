@@ -17,17 +17,12 @@ whether any carries a primitive squarefree-discriminant $S_N$ twist.
 Either outcome settles the sine route's place on the wall map.
 Write-up: project file `analyses/sine-line-next-step-2027-01-01.md`.
 
-**Update (same day).** Step (1) done up to one hypothesis:
-[Sine Settings Variety](../../Wall-Sine-Settings-Variety.md) computes the
-canonical class and proves it big for $p\ge4$. General type of every
-$W_N$, $N\ge5$, follows from (Can5), canonical singularities of the
-normalized $W_5$. (Can5) is proved on the binomial-square curve and open
-at excess strata. Step (2) is open: start with the excess strata of §5.
-
-**Way around (same day).** [Sine Way Around](../../Wall-Sine-Way-Around.md):
-general type excludes covering families only. Unordered settings are
-rational (Prop. A). Engine curves (Lemma E) have dense $P$-points and
-unbounded gonality, so they escape Special Curves Theorems Q and G.
-Open test: a non-isotrivial map from an engine curve into $Y^f$ or $W_K$.
-Rational and elliptic curves are expected to be isotrivial or degenerate
-(Brownawell–Masser heuristic, §4). Prove that first.
+**2027-01-02.** Step (1) **completed negatively** for the
+unquotiented geometry. Scaling rules the fourfold and (Can5)
+is false. The unordered rationality statement holds on the
+generic open. See the [correction](../CLAIMS/retractions/2027-01-02-sine-settings-canonical.md).
+Step (2) **completed for existence of a family** through
+paired inverse lifts. [Audit §§3–6](../../Audit-Sine-Settings.md)
+also closes the bounded-gonality curve test asymptotically
+for symmetric twists, including vanishing subsums. The
+arbitrary prescribed field remains open. [Next review](2027-01-02-sine-settings-audit.md).

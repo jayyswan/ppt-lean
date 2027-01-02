@@ -8,4 +8,8 @@ With $\psi_1=1$: $(2p-56168)\sum_{i\ge2}h(\psi_i)\le28084(2\gamma-2)$.
 For $p>28084$, curves of genus $\le1$ are isotrivial, and any
 non-isotrivial curve has genus $\ge p/28084$. The degenerate case
 (vanishing subsums, e.g. the radical family $(z^p-1)(az^p-b)$) is not
-classified. Wall unchanged.
+classified for arbitrary geometric curves. For the displayed
+inequality restrict to nonconstant ratios, since the genus-zero
+constant case can give a negative right side. On twists with
+the indicated alternating action the [gonality theorem](sine-twist-gonality.md)
+now covers cancellations [proof-review].
