@@ -669,6 +669,37 @@ checks the degree-12 boundary and degree-448 offset chain.
 Global acquisition after input-dependent preparation
 is open. [Audit request](../IDEAS/2027-01-02-inertia-cycles-audit.md).
 
+### 1.31. Using cosines to supply offset settings (2027-01-02 UTC)
+
+[Composition](../CLAIMS/cosine-offset-composition.md)
+[proof-review] fixes an accessible totally real $S_k$
+field in advance. For $k\ge13$ its conjugates can supply
+the unique shifts of a general normalized reciprocal
+presentation on a dense family outside the full cosine
+criterion. The [replay](../../scripts/WALL_cosine_offset_composition.py)
+[exact, interval] tests a local coefficient inverse in
+the smaller case $7\to448$. The [collision at a ramified
+prime](../CLAIMS/shift-collision-cubic.md) can obstruct
+squarefree discriminant. The isolated cycles alone miss
+the sufficient squarefree class of [Global Factors §6](../../Wall-Global-Factors.md).
+For a prescribed input see the pair test below.
+
+### 1.32. One pair versus both full products (2027-01-02 UTC)
+
+[One pair](../CLAIMS/cosine-subset-products.md) [proof-review]
+supplies the entire drawing for separated real labels of
+disjoint $S_n,S_m$ closures, $m>n\ge5$, $n$ odd, with
+all shifts available. Check (1a) over the unordered pair
+field. [Both full products](../CLAIMS/cosine-full-norms.md)
+can be squares with maximal remaining rank, even unramified
+and split at arbitrary preselected primes. The helper is
+fixed first. [Replay](../../scripts/WALL_cosine_square_products.py)
+[exact] tests the specialization and the independent
+[mod-4 rejection](../CLAIMS/cosine-dyadic-settings.md) for
+direct settings. Scaling evades the latter. Producing a
+pair for prescribed input remains open.
+[Audit request](../IDEAS/2027-01-02-cosine-square-products-audit.md).
+
 ---
 
 ## 2. Explicitly NOT Allowed / Unavailable (Hard Toolkit Limits)

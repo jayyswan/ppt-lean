@@ -15,6 +15,7 @@ two-sine rounds from $\mathbb Q$ with bounded-degree steps.
 [Sine audit](../../Audit-Sine-Settings.md) disproves (Can5).
 Inverse pairs reach odd squarefree $S_n$ families for $n\ge5$.
 [Disjoint Entry](../../Wall-Disjoint-Entry.md) settles (DE) for $n\ge9$.
-[Inertia Cycles](../../Wall-Inertia-Cycles.md) excludes universal moving
-cosine formulas over abelian constants. Offsets draw a family they miss.
-General preparation open. [Front 5](../FRONTS/engines-and-ppt-primitives.md) §§1.18–30.
+[Cycles](../../Wall-Inertia-Cycles.md) limit abelian settings.
+[One pair suffices](../../Wall-Cosine-Square-Products.md).
+Prescribed input open.
+[Front 5](../FRONTS/engines-and-ppt-primitives.md) §§1.18–32.
