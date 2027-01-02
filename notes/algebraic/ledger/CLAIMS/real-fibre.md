@@ -16,5 +16,7 @@ Where the action survives, a separated formula on the first
 cover specializes to a real generator even with apparent
 poles. All labels are read by two cosine graphs, a residual
 cubic and arithmetic. See §5 for the modification with up
-to three complex pairs. The existence of the formula is open.
+to three complex pairs. [Inertia Cycles](inertia-cycles.md)
+excludes a universal formula over abelian constants.
+General preparations remain open.
 This extends the real-fibre part of [Golden specialization](golden-specialization.md).

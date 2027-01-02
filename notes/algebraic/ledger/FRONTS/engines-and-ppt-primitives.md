@@ -647,8 +647,27 @@ The [recognizer](../../scripts/RECOGNIZE_real_fibre.py)
 recovers settings and crops from input coefficients
 in that class. [Replay](../../scripts/WALL_real_fibre.py)
 [exact, interval]. Arbitrary complex generators and
-the existence of a moving formula remain open.
+the existence of a moving formula with general settings remain open.
 [Audit request](../IDEAS/2027-01-02-real-fibre-audit.md).
+
+### 1.30. Two inertia cycles and an offset construction (2027-01-02 UTC)
+
+[Inertia Cycles](../CLAIMS/inertia-cycles.md) [proof-review]
+excludes a universal full-degree cosine formula over
+abelian constants even after adjoining all branches of
+monic first covers in the same parameter. The 5- and
+7-cycle test is sharp at twelve. With unused roots and
+multiple steps, the [product of frequencies](../CLAIMS/inertia-frequency-product.md)
+must grow exponentially on some families. A single high
+radical can absorb all the prescribed tame indices.
+
+[Isolated offset cycles](../CLAIMS/isolated-offset-cycles.md)
+[proof-review] gives an unbounded family outside that
+cosine prescription with an actual offset readout.
+[Replay](../../scripts/WALL_inertia_cycles.py) [exact]
+checks the degree-12 boundary and degree-448 offset chain.
+Global acquisition after input-dependent preparation
+is open. [Audit request](../IDEAS/2027-01-02-inertia-cycles-audit.md).
 
 ---
 

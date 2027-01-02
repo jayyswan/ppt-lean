@@ -20,4 +20,6 @@
 Avoiding the nonreal place with the full moving formula
 is **completed in scope**, pending review. A general
 single complex value and existence of a formula for a
-prescribed field remain open.
+prescribed field remain open with general settings.
+[Inertia Cycles](../CLAIMS/inertia-cycles.md) excludes
+universal existence in the full slice over abelian constants.

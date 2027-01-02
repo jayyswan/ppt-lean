@@ -20,4 +20,6 @@ See [review](../../Audit-Golden-Slice.md) [proof-review].
    first cover leaves a complex constant equation.
    [Real Fibre](2027-01-02-real-fibre-audit.md) bypasses
    infinity for a supplied moving formula on the adjacent
-   slice. Existence of such a formula remains open.
+   slice. The universal full slice over abelian settings
+   is **excluded** by [Inertia Cycles](../CLAIMS/inertia-cycles.md).
+   Existence with general preparation remains open.

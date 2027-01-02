@@ -18,4 +18,6 @@ splitting cover. See [scope correction](retractions/2027-01-02-golden-slice-scop
 Readouts §7](../../Wall-Paired-Readouts.md) under its hypotheses.
 See [specialization](golden-specialization.md) and
 [polynomial conics](golden-polynomial-conics.md). A moving
-real paired construction for a prescribed field remains open.
+real paired construction for a prescribed field remains open
+over general settings. [Inertia Cycles](inertia-cycles.md)
+excludes the universal full slice over abelian constants.
